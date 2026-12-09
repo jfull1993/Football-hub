@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Lineup - Football Data Hub</title>
+<style>
+:root{--bg:#f4f6f2;--card:#fff;--ink:#14201a;--muted:#55605a;--line:#d9ded8;--accent:#1f6f4a;--out-bg:#fbe3e0;--out:#8a1f11;--q-bg:#fff0cc;--q:#6b4a00;--ok-bg:#ddf0e4;--ok:#14502f;--gr-bg:#e8ece7;--gr:#34403a}
+@media (prefers-color-scheme:dark){:root{--bg:#101612;--card:#18211b;--ink:#e8efe9;--muted:#a3b0a7;--line:#2c3a31;--accent:#6fcf9b;--out-bg:#4a1d18;--out:#ffb4a8;--q-bg:#4a3a10;--q:#ffd98a;--ok-bg:#173a27;--ok:#9be3b9;--gr-bg:#243029;--gr:#c4d0c8}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.4}
+.wrap{max-width:1100px;margin:0 auto;padding:20px 16px 48px;display:flex;flex-direction:column;gap:20px}
+h1{margin:0;font-size:28px}h2{margin:0;font-size:18px}
+a{color:var(--accent)}
+.muted{color:var(--muted);font-size:13px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:12px}
+.chip{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;background:var(--gr-bg);color:var(--gr);margin:2px 4px 2px 0}
+.chip.out{background:var(--out-bg);color:var(--out)}.chip.q{background:var(--q-bg);color:var(--q)}.chip.ok{background:var(--ok-bg);color:var(--ok)}
+.controls{display:flex;gap:8px;flex-wrap:wrap}
+input,select,button{font:inherit;padding:10px;min-height:44px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+input{flex:1;min-width:160px}
+button{background:var(--accent);color:var(--bg);border-color:var(--accent);font-weight:600;cursor:pointer;padding:10px 16px}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th{text-align:left;font-size:12px;color:var(--muted);padding:6px 8px;border-bottom:1px solid var(--line)}
+td{padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
+.banner{background:var(--q-bg);color:var(--q);border-radius:10px;padding:12px 16px;font-size:14px}
+.err{color:var(--out);font-size:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div>
+    <h1>My Lineup</h1>
+    <div class="muted"><a href="index.html">&larr; Back to the main dashboard</a></div>
+  </div>
+
+  <div class="card">
+    <h2>Load my Sleeper team</h2>
+    <div class="controls">
+      <input id="user" type="text" placeholder="Sleeper username" autocomplete="off" aria-label="Sleeper username">
+      <button id="go" type="button">Load my team</button>
+    </div>
+    <select id="league" style="display:none" aria-label="League"></select>
+    <div class="muted" id="status">Your username is saved only in this browser. Nothing is stored in the repository.</div>
+  </div>
+
+  <div id="banner"></div>
+
+  <div class="card">
+    <h2>Starters</h2>
+    <div class="tw"><table>
+      <thead><tr><th>Slot</th><th>Player</th><th>Status</th><th>Matchup</th><th>Line</th></tr></thead>
+      <tbody id="starters"><tr><td colspan="5" class="muted">Load your team to see it here.</td></tr></tbody>
+    </table></div>
+  </div>
+
+  <div class="card">
+    <h2>Bench</h2>
+    <div class="tw"><table>
+      <thead><tr><th>Slot</th><th>Player</th><th>Status</th><th>Matchup</th><th>Line</th></tr></thead>
+      <tbody id="bench"></tbody>
+    </table></div>
+  </div>
+</div>
+
+<script>
+const API = "https://api.sleeper.app/v1";
+const FILES = { games: "data/games_upcoming.csv", inj: "data/injuries_latest.csv" };
+const SLOT_ORDER = ["QB", "RB", "WR", "TE", "K", "DEF"];
+let GAMES = [], INJMAP = {}, P = {}, LEAGUES = [], USER = null, SEASON = String(new Date().getFullYear());
+
+function parseCSV(text) {
+  const rows = [];
+  let row = [], f = "", q = false;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (q) {
+      if (c === '"') {
+        if (text[i + 1] === '"') { f += '"'; i++; } else { q = false; }
+      } else { f += c; }
+    } else if (c === '"') { q = true; }
+    else if (c === ",") { row.push(f); f = ""; }
+    else if (c === "\n") { row.push(f); rows.push(row); row = []; f = ""; }
+    else if (c !== "\r") { f += c; }
+  }
+  if (f !== "" || row.length) { row.push(f); rows.push(row); }
+  const head = rows.shift() || [];
+  return rows.filter(r => r.length > 1 || r[0]).map(r =>
+    Object.fromEntries(head.map((h, i) => [h, r[i] === undefined ? "" : r[i]])));
+}
+async function loadCSV(path) {
+  const res = await fetch(path + "?t=" + Date.now(), { cache: "no-store" });
+  if (!res.ok) throw new Error(path + " not found (" + res.status + ")");
+  return parseCSV(await res.text());
+}
+async function jget(url) {
+  const res = await fetch(url);
+  if (!res.ok) throw new Error("Sleeper request failed (" + res.status + ")");
+  return res.json();
+}
+
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const num = v => (v === "" || v === undefined || v === null ? null : Number(v));
+const nv = t => (t === "LAR" ? "LA" : t);
+function normName(s) {
+  return (s || "").toLowerCase().replace(/[^a-z ]/g, "").replace(/\b(jr|sr|ii|iii|iv|v)\b/g, "").replace(/\s+/g, " ").trim();
+}
+function fmtTime(t) {
+  if (!t) return "";
+  const [h, m] = t.split(":").map(Number);
+  return ((h % 12) || 12) + ":" + String(m || 0).padStart(2, "0") + (h >= 12 ? " PM" : " AM") + " ET";
+}
+function fmtDay(d) {
+  const dt = new Date(d + "T12:00:00");
+  return isNaN(dt) ? d : dt.toLocaleDateString(undefined, { weekday: "short", month: "short", day: "numeric" });
+}
+function chipClass(status) {
+  const s = (status || "").toLowerCase();
+  if (s === "ir" || s === "pup" || s === "sus" || s.includes("out") || s.includes("reserve")) return "out";
+  if (s.includes("doubtful") || s.includes("questionable") || s.includes("day")) return "q";
+  return "";
+}
+
+async function getPlayers() {
+  const url = API + "/players/nfl";
+  try {
+    const c = await caches.open("hub-sleeper");
+    const key = new Request("https://cache.local/sleeper-players-" + new Date().toISOString().slice(0, 10));
+    const hit = await c.match(key);
+    if (hit) return await hit.json();
+    const res = await fetch(url);
+    if (!res.ok) throw new Error("Sleeper player list failed (" + res.status + ")");
+    await c.put(key, res.clone());
+    for (const k of await c.keys()) { if (k.url !== key.url) await c.delete(k); }
+    return await res.json();
+  } catch (e) {
+    if (e.message.startsWith("Sleeper player list")) throw e;
+    const res = await fetch(url);
+    if (!res.ok) throw new Error("Sleeper player list failed (" + res.status + ")");
+    return await res.json();
+  }
+}
+
+function describe(id) {
+  const p = P[id];
+  const isDef = !p && /^[A-Z]{2,3}$/.test(id);
+  const name = isDef ? id + " DEF" : (p ? (p.full_name || ((p.first_name || "") + " " + (p.last_name || "")).trim()) : "Player " + id);
+  const team = nv(isDef ? id : ((p && p.team) || ""));
+  const pos = isDef ? "DEF" : ((p && p.position) || "");
+  const inj = isDef ? null : INJMAP[normName(name)];
+  const status = inj ? inj.status : ((p && p.injury_status) || "");
+  const detail = inj ? [inj.injury, inj.detail].filter(Boolean).join(" · ") : ((p && p.injury_body_part) || "");
+  const game = GAMES.find(g => g.home_team === team || g.away_team === team) || null;
+  return { name, team, pos, status, detail, game };
+}
+
+function matchupHTML(d) {
+  const g = d.game;
+  if (!g) return '<span class="muted">No game in the next 8 days (bye or not scheduled yet)</span>';
+  const home = g.home_team === d.team;
+  const opp = home ? g.away_team : g.home_team;
+  const indoors = (g.weather_note || "").includes("indoors");
+  let w, chips = "";
+  if (indoors) w = "Indoors";
+  else if (g.temp_f !== "") {
+    w = Math.round(g.temp_f) + "°F · wind " + Math.round(g.wind_mph) + " mph · precip " + g.precip_pct + "%";
+    if (num(g.wind_mph) >= 15) chips += '<span class="chip q">Windy</span>';
+    if (num(g.temp_f) <= 32) chips += '<span class="chip q">Freezing</span>';
+    if (num(g.precip_pct) >= 50) chips += '<span class="chip q">Rain/snow likely</span>';
+  } else w = g.weather_note || "Weather not available";
+  return "<strong>" + (home ? "vs " : "@ ") + esc(opp) + "</strong><div class=\"muted\">" + esc(fmtDay(g.gameday)) + " · " +
+    esc(fmtTime(g.gametime)) + " · " + esc(w) + "</div>" + chips;
+}
+function lineHTML(d) {
+  const g = d.game;
+  if (!g) return '<span class="muted">n/a</span>';
+  const n = num(g.spread_line);
+  let s = "n/a";
+  if (n !== null) { const mine = g.home_team === d.team ? -n : n; s = mine === 0 ? "PK" : (mine > 0 ? "+" : "") + mine; }
+  const t = num(g.total_line) === null ? "n/a" : g.total_line;
+  return esc(s) + '<div class="muted">total ' + esc(t) + "</div>";
+}
+function rowHTML(slot, id, d) {
+  if (!id || id === "0") return "<tr><td>" + esc(slot) + '</td><td colspan="4" class="muted">Empty slot</td></tr>';
+  d = d || describe(id);
+  const status = d.status ? '<span class="chip ' + chipClass(d.status) + '">' + esc(d.status) + "</span>" : '<span class="chip ok">Healthy</span>';
+  return "<tr><td>" + esc(slot) + "</td><td><strong>" + esc(d.name) + "</strong><div class=\"muted\">" + esc(d.team) + (d.pos ? " · " + esc(d.pos) : "") + "</div></td>" +
+    "<td>" + status + (d.detail ? '<div class="muted">' + esc(d.detail) + "</div>" : "") + "</td><td>" + matchupHTML(d) + "</td><td>" + lineHTML(d) + "</td></tr>";
+}
+
+function render(league, roster) {
+  const slots = (league.roster_positions || []).filter(s => s !== "BN");
+  const starters = roster.starters || [];
+  const flagged = [];
+  document.getElementById("starters").innerHTML = starters.map((id, i) => {
+    const slot = slots[i] || "FLEX";
+    if (!id || id === "0") return rowHTML(slot, id);
+    const d = describe(id);
+    if (chipClass(d.status)) flagged.push(d.name + " (" + d.status + ")");
+    return rowHTML(slot, id, d);
+  }).join("");
+  document.getElementById("banner").innerHTML = flagged.length
+    ? '<div class="banner"><strong>' + flagged.length + " starter" + (flagged.length > 1 ? "s" : "") + " with an injury designation:</strong> " + esc(flagged.join(", ")) + "</div>" : "";
+  const sset = new Set(starters);
+  const reserve = new Set(roster.reserve || []), taxi = new Set(roster.taxi || []);
+  const bench = (roster.players || []).filter(id => !sset.has(id)).map(id => ({ id, d: describe(id) }));
+  const rank = x => { const i = SLOT_ORDER.indexOf(x.d.pos); return i < 0 ? 99 : i; };
+  bench.sort((a, b) => rank(a) - rank(b) || a.d.name.localeCompare(b.d.name));
+  document.getElementById("bench").innerHTML = bench.map(x =>
+    rowHTML(reserve.has(x.id) ? "IR" : taxi.has(x.id) ? "Taxi" : "BN", x.id, x.d)).join("");
+}
+
+function setStatus(msg, bad) {
+  const el = document.getElementById("status");
+  el.textContent = msg;
+  el.className = bad ? "err" : "muted";
+}
+
+async function showLeague() {
+  const league = LEAGUES[Number(document.getElementById("league").value) || 0];
+  setStatus("Loading " + league.name + "...");
+  const rosters = await jget(API + "/league/" + league.league_id + "/rosters");
+  const mine = rosters.find(r => r.owner_id === USER.user_id || (r.co_owners || []).includes(USER.user_id));
+  if (!mine) throw new Error("Couldn't find your roster in " + league.name);
+  if (!Object.keys(P).length) P = await getPlayers();
+  render(league, mine);
+  setStatus(league.name + " · season " + SEASON);
+}
+
+async function loadTeam() {
+  const name = document.getElementById("user").value.trim();
+  if (!name) return;
+  try {
+    setStatus("Looking up " + name + "...");
+    const u = await jget(API + "/user/" + encodeURIComponent(name));
+    if (!u || !u.user_id) throw new Error("No Sleeper user named " + name);
+    USER = u;
+    try { localStorage.setItem("hubSleeperUser", name); } catch (e) {}
+    LEAGUES = await jget(API + "/user/" + u.user_id + "/leagues/nfl/" + SEASON);
+    if (!LEAGUES.length) throw new Error("No NFL leagues found for the " + SEASON + " season");
+    const sel = document.getElementById("league");
+    sel.innerHTML = LEAGUES.map((l, i) => '<option value="' + i + '">' + esc(l.name) + "</option>").join("");
+    sel.style.display = LEAGUES.length > 1 ? "" : "none";
+    await showLeague();
+  } catch (e) { setStatus(e.message, true); }
+}
+
+async function init() {
+  const [g, i] = await Promise.allSettled([loadCSV(FILES.games), loadCSV(FILES.inj)]);
+  if (g.status === "fulfilled") {
+    GAMES = g.value.sort((a, b) => (a.gameday + a.gametime).localeCompare(b.gameday + b.gametime));
+    if (GAMES[0] && GAMES[0].season) SEASON = GAMES[0].season;
+  }
+  if (i.status === "fulfilled") {
+    i.value.forEach(r => {
+      const k = normName(r.player);
+      const old = INJMAP[k];
+      if (!old || (old.status.toLowerCase().includes("reserve") && !r.status.toLowerCase().includes("reserve"))) INJMAP[k] = r;
+    });
+  }
+  document.getElementById("go").addEventListener("click", loadTeam);
+  document.getElementById("user").addEventListener("keydown", e => { if (e.key === "Enter") loadTeam(); });
+  document.getElementById("league").addEventListener("change", () => showLeague().catch(e => setStatus(e.message, true)));
+  let saved = "";
+  try { saved = localStorage.getItem("hubSleeperUser") || ""; } catch (e) {}
+  if (saved) { document.getElementById("user").value = saved; loadTeam(); }
+}
+init();
+</script>
+</body>
+</html>
