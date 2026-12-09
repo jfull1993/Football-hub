@@ -1,0 +1,17 @@
+game_id,season,week,gameday,gametime,away_team,home_team,stadium,location,roof,surface,spread_line,total_line,away_moneyline,home_moneyline,temp_f,wind_mph,precip_pct,weather_note
+2026_14_MIN_NE,2026,14,2026-12-10,20:15,MIN,NE,Gillette Stadium,Home,outdoors,fieldturf,-4.5,39.5,-227,189,39.4,3.8,2,
+2026_14_TB_BAL,2026,14,2026-12-13,13:00,TB,BAL,M&T Bank Stadium,Home,outdoors,grass,2.5,43.5,116,-138,55.2,9.5,0,
+2026_14_NO_CAR,2026,14,2026-12-13,13:00,NO,CAR,Bank of America Stadium,Home,outdoors,grass,5.5,45.5,205,-248,57.3,6.5,2,
+2026_14_KC_CIN,2026,14,2026-12-13,13:00,KC,CIN,Paycor Stadium,Home,outdoors,fieldturf,-2.5,46.5,-144,122,45.4,8.0,75,
+2026_14_ATL_CLE,2026,14,2026-12-13,13:00,ATL,CLE,Huntington Bank Field,Home,outdoors,grass,3,35.5,148,-175,47.2,14.5,48,
+2026_14_TEN_DET,2026,14,2026-12-13,13:00,TEN,DET,Ford Field,Home,dome,fieldturf,9.5,54.5,411,-543,47.2,9.7,29,indoors
+2026_14_CHI_MIA,2026,14,2026-12-13,13:00,CHI,MIA,Hard Rock Stadium,Home,outdoors,grass,-15.5,41.5,-1600,910,79.8,19.5,7,
+2026_14_DEN_NYJ,2026,14,2026-12-13,13:00,DEN,NYJ,MetLife Stadium,Home,outdoors,fieldturf,-3,42.5,-154,130,49.6,7.6,0,
+2026_14_IND_PHI,2026,14,2026-12-13,13:00,IND,PHI,Lincoln Financial Field,Home,outdoors,grass,2.5,41.5,122,-145,54.3,9.4,0,
+2026_14_HOU_WAS,2026,14,2026-12-13,13:00,HOU,WAS,Northwest Stadium,Home,outdoors,grass,-2.5,44.5,-141,119,54.8,10.8,0,
+2026_14_LAC_LV,2026,14,2026-12-13,16:05,LAC,LV,Allegiant Stadium,Home,dome,grass,3,43.5,136,-162,47.0,2.1,0,indoors
+2026_14_NYG_SEA,2026,14,2026-12-13,16:25,NYG,SEA,Lumen Field,Home,outdoors,fieldturf,7,40.5,260,-321,43.5,9.1,30,
+2026_14_LA_SF,2026,14,2026-12-13,16:25,LA,SF,Levi's Stadium,Home,outdoors,grass,5.5,46.5,222,-271,56.3,3.8,1,
+2026_14_BUF_GB,2026,14,2026-12-13,20:20,BUF,GB,Lambeau Field,Home,outdoors,grass,-2.5,49.5,-143,121,30.0,10.2,2,
+2026_14_PIT_JAX,2026,14,2026-12-14,20:15,PIT,JAX,EverBank Stadium,Home,outdoors,grass,6.5,38.5,245,-300,63.9,9.2,43,
+2026_15_SF_LAC,2026,15,2026-12-17,20:15,SF,LAC,SoFi Stadium,Home,dome,matrixturf,-13.5,46.5,-1040,670,68.5,7.5,12,indoors
