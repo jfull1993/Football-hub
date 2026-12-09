@@ -17,15 +17,18 @@ a{color:var(--accent)}
 .chip{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;background:var(--gr-bg);color:var(--gr);margin:2px 4px 2px 0}
 .chip.out{background:var(--out-bg);color:var(--out)}.chip.q{background:var(--q-bg);color:var(--q)}.chip.ok{background:var(--ok-bg);color:var(--ok)}
 .controls{display:flex;gap:8px;flex-wrap:wrap}
-input,select,button{font:inherit;padding:10px;min-height:44px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+input,select,button,textarea{font:inherit;padding:10px;min-height:44px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
 input{flex:1;min-width:160px}
+textarea{width:100%;min-height:160px;resize:vertical}
 button{background:var(--accent);color:var(--bg);border-color:var(--accent);font-weight:600;cursor:pointer;padding:10px 16px}
+button.alt{background:var(--card);color:var(--accent)}
 .tw{overflow-x:auto}
 table{border-collapse:collapse;width:100%;font-size:14px}
 th{text-align:left;font-size:12px;color:var(--muted);padding:6px 8px;border-bottom:1px solid var(--line)}
 td{padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
 .banner{background:var(--q-bg);color:var(--q);border-radius:10px;padding:12px 16px;font-size:14px}
 .err{color:var(--out);font-size:14px}
+.miss{font-size:13px;color:var(--q)}
 </style>
 </head>
 <body>
@@ -36,26 +39,46 @@ td{padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
   </div>
 
   <div class="card">
-    <h2>Load my Sleeper team</h2>
+    <h2>Load my team</h2>
     <div class="controls">
-      <input id="user" type="text" placeholder="Sleeper username" autocomplete="off" aria-label="Sleeper username">
-      <button id="go" type="button">Load my team</button>
+      <select id="source" aria-label="Fantasy platform">
+        <option value="sleeper">Sleeper (automatic)</option>
+        <option value="yahoo">Yahoo (paste roster)</option>
+        <option value="espn">ESPN (paste roster)</option>
+      </select>
     </div>
-    <select id="league" style="display:none" aria-label="League"></select>
-    <div class="muted" id="status">Your username is saved only in this browser. Nothing is stored in the repository.</div>
+
+    <div id="sleeperPanel">
+      <div class="controls">
+        <input id="user" type="text" placeholder="Sleeper username" autocomplete="off" aria-label="Sleeper username">
+        <button id="go" type="button">Load my team</button>
+      </div>
+      <select id="league" style="display:none;margin-top:8px" aria-label="League"></select>
+    </div>
+
+    <div id="pastePanel" style="display:none">
+      <textarea id="paste" aria-label="Roster, one player per line" placeholder="Paste your players, one per line. Examples:&#10;Josh Allen&#10;Saquon Barkley PHI RB&#10;Seahawks D/ST"></textarea>
+      <div class="controls" style="margin-top:8px">
+        <button id="saveRoster" type="button">Save and show roster</button>
+        <button id="clearRoster" type="button" class="alt">Clear</button>
+      </div>
+    </div>
+
+    <div class="muted" id="status">Your username or roster is saved only in this browser. Nothing is stored in the repository.</div>
+    <div class="miss" id="unmatched"></div>
   </div>
 
   <div id="banner"></div>
 
   <div class="card">
-    <h2>Starters</h2>
+    <h2 id="starTitle">Starters</h2>
     <div class="tw"><table>
       <thead><tr><th>Slot</th><th>Player</th><th>Status</th><th>Matchup</th><th>Line</th></tr></thead>
       <tbody id="starters"><tr><td colspan="5" class="muted">Load your team to see it here.</td></tr></tbody>
     </table></div>
   </div>
 
-  <div class="card">
+  <div class="card" id="benchCard">
     <h2>Bench</h2>
     <div class="tw"><table>
       <thead><tr><th>Slot</th><th>Player</th><th>Status</th><th>Matchup</th><th>Line</th></tr></thead>
@@ -68,7 +91,9 @@ td{padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
 const API = "https://api.sleeper.app/v1";
 const FILES = { games: "data/games_upcoming.csv", inj: "data/injuries_latest.csv" };
 const SLOT_ORDER = ["QB", "RB", "WR", "TE", "K", "DEF"];
-let GAMES = [], INJMAP = {}, P = {}, LEAGUES = [], USER = null, SEASON = String(new Date().getFullYear());
+const SRC_NAMES = { sleeper: "Sleeper", yahoo: "Yahoo", espn: "ESPN" };
+const NICKS = [["cardinals","ARI"],["falcons","ATL"],["ravens","BAL"],["bills","BUF"],["panthers","CAR"],["bears","CHI"],["bengals","CIN"],["browns","CLE"],["cowboys","DAL"],["broncos","DEN"],["lions","DET"],["packers","GB"],["texans","HOU"],["colts","IND"],["jaguars","JAX"],["chiefs","KC"],["raiders","LV"],["chargers","LAC"],["rams","LA"],["dolphins","MIA"],["vikings","MIN"],["patriots","NE"],["saints","NO"],["giants","NYG"],["jets","NYJ"],["eagles","PHI"],["steelers","PIT"],["49ers","SF"],["seahawks","SEA"],["buccaneers","TB"],["titans","TEN"],["commanders","WAS"]];
+let GAMES = [], INJMAP = {}, P = {}, IDX = null, LEAGUES = [], USER = null, SEASON = String(new Date().getFullYear());
 
 function parseCSV(text) {
   const rows = [];
@@ -100,11 +125,12 @@ async function jget(url) {
   return res.json();
 }
 
+const $ = id => document.getElementById(id);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const num = v => (v === "" || v === undefined || v === null ? null : Number(v));
 const nv = t => (t === "LAR" ? "LA" : t);
 function normName(s) {
-  return (s || "").toLowerCase().replace(/[^a-z ]/g, "").replace(/\b(jr|sr|ii|iii|iv|v)\b/g, "").replace(/\s+/g, " ").trim();
+  return (s || "").toLowerCase().replace(/[^a-z ]/g, " ").replace(/\b(jr|sr|ii|iii|iv|v)\b/g, "").replace(/\s+/g, " ").trim();
 }
 function fmtTime(t) {
   if (!t) return "";
@@ -121,6 +147,8 @@ function chipClass(status) {
   if (s.includes("doubtful") || s.includes("questionable") || s.includes("day")) return "q";
   return "";
 }
+function lsGet(k) { try { return localStorage.getItem(k) || ""; } catch (e) { return ""; } }
+function lsSet(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
 
 async function getPlayers() {
   const url = API + "/players/nfl";
@@ -142,8 +170,10 @@ async function getPlayers() {
   }
 }
 
-function describe(id) {
-  const p = P[id];
+function gameFor(team) {
+  return GAMES.find(g => g.home_team === team || g.away_team === team) || null;
+}
+function describeP(p, id) {
   const isDef = !p && /^[A-Z]{2,3}$/.test(id);
   const name = isDef ? id + " DEF" : (p ? (p.full_name || ((p.first_name || "") + " " + (p.last_name || "")).trim()) : "Player " + id);
   const team = nv(isDef ? id : ((p && p.team) || ""));
@@ -151,8 +181,12 @@ function describe(id) {
   const inj = isDef ? null : INJMAP[normName(name)];
   const status = inj ? inj.status : ((p && p.injury_status) || "");
   const detail = inj ? [inj.injury, inj.detail].filter(Boolean).join(" · ") : ((p && p.injury_body_part) || "");
-  const game = GAMES.find(g => g.home_team === team || g.away_team === team) || null;
-  return { name, team, pos, status, detail, game };
+  return { name, team, pos, status, detail, game: gameFor(team) };
+}
+function describe(id) { return describeP(P[id], id); }
+function describeDef(abbr, nick) {
+  const team = nv(abbr);
+  return { name: nick.charAt(0).toUpperCase() + nick.slice(1) + " D/ST", team, pos: "DEF", status: "", detail: "", game: gameFor(team) };
 }
 
 function matchupHTML(d) {
@@ -189,36 +223,40 @@ function rowHTML(slot, id, d) {
     "<td>" + status + (d.detail ? '<div class="muted">' + esc(d.detail) + "</div>" : "") + "</td><td>" + matchupHTML(d) + "</td><td>" + lineHTML(d) + "</td></tr>";
 }
 
+function setStatus(msg, bad) {
+  const el = $("status");
+  el.textContent = msg;
+  el.className = bad ? "err" : "muted";
+}
+function posRank(pos) { const i = SLOT_ORDER.indexOf(pos); return i < 0 ? 99 : i; }
+
+/* ---------- Sleeper (automatic) ---------- */
 function render(league, roster) {
+  $("starTitle").textContent = "Starters";
+  $("benchCard").style.display = "";
+  $("unmatched").innerHTML = "";
   const slots = (league.roster_positions || []).filter(s => s !== "BN");
   const starters = roster.starters || [];
   const flagged = [];
-  document.getElementById("starters").innerHTML = starters.map((id, i) => {
+  $("starters").innerHTML = starters.map((id, i) => {
     const slot = slots[i] || "FLEX";
     if (!id || id === "0") return rowHTML(slot, id);
     const d = describe(id);
     if (chipClass(d.status)) flagged.push(d.name + " (" + d.status + ")");
     return rowHTML(slot, id, d);
   }).join("");
-  document.getElementById("banner").innerHTML = flagged.length
+  $("banner").innerHTML = flagged.length
     ? '<div class="banner"><strong>' + flagged.length + " starter" + (flagged.length > 1 ? "s" : "") + " with an injury designation:</strong> " + esc(flagged.join(", ")) + "</div>" : "";
   const sset = new Set(starters);
   const reserve = new Set(roster.reserve || []), taxi = new Set(roster.taxi || []);
   const bench = (roster.players || []).filter(id => !sset.has(id)).map(id => ({ id, d: describe(id) }));
-  const rank = x => { const i = SLOT_ORDER.indexOf(x.d.pos); return i < 0 ? 99 : i; };
-  bench.sort((a, b) => rank(a) - rank(b) || a.d.name.localeCompare(b.d.name));
-  document.getElementById("bench").innerHTML = bench.map(x =>
+  bench.sort((a, b) => posRank(a.d.pos) - posRank(b.d.pos) || a.d.name.localeCompare(b.d.name));
+  $("bench").innerHTML = bench.map(x =>
     rowHTML(reserve.has(x.id) ? "IR" : taxi.has(x.id) ? "Taxi" : "BN", x.id, x.d)).join("");
 }
 
-function setStatus(msg, bad) {
-  const el = document.getElementById("status");
-  el.textContent = msg;
-  el.className = bad ? "err" : "muted";
-}
-
 async function showLeague() {
-  const league = LEAGUES[Number(document.getElementById("league").value) || 0];
+  const league = LEAGUES[Number($("league").value) || 0];
   setStatus("Loading " + league.name + "...");
   const rosters = await jget(API + "/league/" + league.league_id + "/rosters");
   const mine = rosters.find(r => r.owner_id === USER.user_id || (r.co_owners || []).includes(USER.user_id));
@@ -229,21 +267,110 @@ async function showLeague() {
 }
 
 async function loadTeam() {
-  const name = document.getElementById("user").value.trim();
+  const name = $("user").value.trim();
   if (!name) return;
   try {
     setStatus("Looking up " + name + "...");
     const u = await jget(API + "/user/" + encodeURIComponent(name));
     if (!u || !u.user_id) throw new Error("No Sleeper user named " + name);
     USER = u;
-    try { localStorage.setItem("hubSleeperUser", name); } catch (e) {}
+    lsSet("hubSleeperUser", name);
     LEAGUES = await jget(API + "/user/" + u.user_id + "/leagues/nfl/" + SEASON);
     if (!LEAGUES.length) throw new Error("No NFL leagues found for the " + SEASON + " season");
-    const sel = document.getElementById("league");
+    const sel = $("league");
     sel.innerHTML = LEAGUES.map((l, i) => '<option value="' + i + '">' + esc(l.name) + "</option>").join("");
     sel.style.display = LEAGUES.length > 1 ? "" : "none";
     await showLeague();
   } catch (e) { setStatus(e.message, true); }
+}
+
+/* ---------- Yahoo / ESPN (pasted roster) ---------- */
+function buildIndex() {
+  if (IDX) return;
+  IDX = {};
+  for (const id in P) {
+    const p = P[id];
+    if (!p || p.position === "DEF") continue;
+    const nm = p.full_name || ((p.first_name || "") + " " + (p.last_name || "")).trim();
+    if (!nm) continue;
+    const k = normName(nm);
+    (IDX[k] = IDX[k] || []).push({ id, p });
+  }
+}
+function matchLine(line) {
+  const raw = line.toLowerCase();
+  const nick = NICKS.find(n => raw.includes(n[0]));
+  if (nick && /d\/st|\bdst\b|\bdef\b|defense/.test(raw)) return { def: nick[1], nickname: nick[0] };
+  const toks = normName(line).split(" ").filter(Boolean);
+  for (let start = 0; start <= 2; start++) {
+    for (let k = 4; k >= 2; k--) {
+      if (start + k > toks.length) continue;
+      const cands = IDX[toks.slice(start, start + k).join(" ")];
+      if (!cands) continue;
+      const score = c => (c.p.team ? 2 : 0) + (c.p.status === "Active" ? 1 : 0) +
+        (c.p.team && toks.includes(String(c.p.team).toLowerCase()) ? 3 : 0) +
+        (c.p.position && toks.includes(String(c.p.position).toLowerCase()) ? 2 : 0);
+      const best = cands.slice().sort((a, b) => score(b) - score(a))[0];
+      return { id: best.id, p: best.p };
+    }
+  }
+  if (nick) return { def: nick[1], nickname: nick[0] };
+  return null;
+}
+function renderPasted(src, items, missed) {
+  $("starTitle").textContent = "Roster (" + SRC_NAMES[src] + ")";
+  $("benchCard").style.display = "none";
+  items.sort((a, b) => posRank(a.pos) - posRank(b.pos) || a.name.localeCompare(b.name));
+  const flagged = items.filter(d => chipClass(d.status)).map(d => d.name + " (" + d.status + ")");
+  $("banner").innerHTML = flagged.length
+    ? '<div class="banner"><strong>' + flagged.length + " player" + (flagged.length > 1 ? "s" : "") + " with an injury designation:</strong> " + esc(flagged.join(", ")) + "</div>" : "";
+  $("starters").innerHTML = items.length ? items.map(d => rowHTML(d.pos || "?", "p", d)).join("")
+    : '<tr><td colspan="5" class="muted">No players matched.</td></tr>';
+  $("unmatched").innerHTML = missed.length
+    ? "Couldn't match " + missed.length + " line" + (missed.length > 1 ? "s" : "") + " (check the spelling, or it may be a header like \"Bench\"): " + esc(missed.join(" | ")) : "";
+}
+async function showPasted(src) {
+  const text = $("paste").value;
+  lsSet("hubPaste_" + src, text);
+  if (!text.trim()) { setStatus("Paste your player names first, one per line.", true); return; }
+  try {
+    setStatus("Matching players...");
+    if (!Object.keys(P).length) P = await getPlayers();
+    buildIndex();
+    const items = [], missed = [];
+    text.split(/\r?\n/).map(s => s.trim()).filter(Boolean).forEach(line => {
+      const m = matchLine(line);
+      if (!m) missed.push(line);
+      else items.push(m.def ? describeDef(m.def, m.nickname) : describeP(m.p, m.id));
+    });
+    renderPasted(src, items, missed);
+    setStatus(SRC_NAMES[src] + " roster · " + items.length + " players matched · season " + SEASON);
+  } catch (e) { setStatus(e.message, true); }
+}
+
+/* ---------- Page setup ---------- */
+function clearTables() {
+  $("starters").innerHTML = '<tr><td colspan="5" class="muted">Load your team to see it here.</td></tr>';
+  $("bench").innerHTML = "";
+  $("banner").innerHTML = "";
+  $("unmatched").innerHTML = "";
+  $("starTitle").textContent = "Starters";
+  $("benchCard").style.display = "";
+}
+function applySource() {
+  const src = $("source").value;
+  lsSet("hubSource", src);
+  clearTables();
+  $("sleeperPanel").style.display = src === "sleeper" ? "" : "none";
+  $("pastePanel").style.display = src === "sleeper" ? "none" : "";
+  if (src === "sleeper") {
+    setStatus("Your username is saved only in this browser. Nothing is stored in the repository.");
+    if ($("user").value.trim()) loadTeam();
+  } else {
+    $("paste").value = lsGet("hubPaste_" + src);
+    setStatus("Copy your roster from the " + SRC_NAMES[src] + " app and paste it above, one player per line. It's saved only in this browser.");
+    if ($("paste").value.trim()) showPasted(src);
+  }
 }
 
 async function init() {
@@ -259,12 +386,22 @@ async function init() {
       if (!old || (old.status.toLowerCase().includes("reserve") && !r.status.toLowerCase().includes("reserve"))) INJMAP[k] = r;
     });
   }
-  document.getElementById("go").addEventListener("click", loadTeam);
-  document.getElementById("user").addEventListener("keydown", e => { if (e.key === "Enter") loadTeam(); });
-  document.getElementById("league").addEventListener("change", () => showLeague().catch(e => setStatus(e.message, true)));
-  let saved = "";
-  try { saved = localStorage.getItem("hubSleeperUser") || ""; } catch (e) {}
-  if (saved) { document.getElementById("user").value = saved; loadTeam(); }
+  $("go").addEventListener("click", loadTeam);
+  $("user").addEventListener("keydown", e => { if (e.key === "Enter") loadTeam(); });
+  $("league").addEventListener("change", () => showLeague().catch(e => setStatus(e.message, true)));
+  $("source").addEventListener("change", applySource);
+  $("saveRoster").addEventListener("click", () => showPasted($("source").value));
+  $("clearRoster").addEventListener("click", () => {
+    const src = $("source").value;
+    $("paste").value = "";
+    lsSet("hubPaste_" + src, "");
+    clearTables();
+    setStatus("Roster cleared.");
+  });
+  $("user").value = lsGet("hubSleeperUser");
+  const savedSrc = lsGet("hubSource");
+  if (SRC_NAMES[savedSrc]) $("source").value = savedSrc;
+  applySource();
 }
 init();
 </script>
