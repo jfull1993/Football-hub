@@ -46,6 +46,11 @@ td{padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
         <option value="yahoo">Yahoo (paste roster)</option>
         <option value="espn">ESPN (paste roster)</option>
       </select>
+      <select id="scoring" aria-label="Scoring format for projections">
+        <option value="ppr">PPR</option>
+        <option value="half">Half PPR</option>
+        <option value="std">Standard</option>
+      </select>
     </div>
 
     <div id="sleeperPanel">
@@ -65,6 +70,7 @@ td{padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
     </div>
 
     <div class="muted" id="status">Your username or roster is saved only in this browser. Nothing is stored in the repository.</div>
+    <div class="muted" id="projNote"></div>
     <div class="miss" id="unmatched"></div>
   </div>
 
@@ -73,15 +79,15 @@ td{padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
   <div class="card">
     <h2 id="starTitle">Starters</h2>
     <div class="tw"><table>
-      <thead><tr><th>Slot</th><th>Player</th><th>Status</th><th>Matchup</th><th>Line</th></tr></thead>
-      <tbody id="starters"><tr><td colspan="5" class="muted">Load your team to see it here.</td></tr></tbody>
+      <thead><tr><th>Slot</th><th>Player</th><th>Status</th><th>Matchup</th><th>Line</th><th>Proj</th></tr></thead>
+      <tbody id="starters"><tr><td colspan="6" class="muted">Load your team to see it here.</td></tr></tbody>
     </table></div>
   </div>
 
   <div class="card" id="benchCard">
     <h2>Bench</h2>
     <div class="tw"><table>
-      <thead><tr><th>Slot</th><th>Player</th><th>Status</th><th>Matchup</th><th>Line</th></tr></thead>
+      <thead><tr><th>Slot</th><th>Player</th><th>Status</th><th>Matchup</th><th>Line</th><th>Proj</th></tr></thead>
       <tbody id="bench"></tbody>
     </table></div>
   </div>
@@ -89,11 +95,13 @@ td{padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
 
 <script>
 const API = "https://api.sleeper.app/v1";
+const PROJ_API = "https://api.sleeper.app/projections/nfl";
 const FILES = { games: "data/games_upcoming.csv", inj: "data/injuries_latest.csv" };
 const SLOT_ORDER = ["QB", "RB", "WR", "TE", "K", "DEF"];
 const SRC_NAMES = { sleeper: "Sleeper", yahoo: "Yahoo", espn: "ESPN" };
 const NICKS = [["cardinals","ARI"],["falcons","ATL"],["ravens","BAL"],["bills","BUF"],["panthers","CAR"],["bears","CHI"],["bengals","CIN"],["browns","CLE"],["cowboys","DAL"],["broncos","DEN"],["lions","DET"],["packers","GB"],["texans","HOU"],["colts","IND"],["jaguars","JAX"],["chiefs","KC"],["raiders","LV"],["chargers","LAC"],["rams","LA"],["dolphins","MIA"],["vikings","MIN"],["patriots","NE"],["saints","NO"],["giants","NYG"],["jets","NYJ"],["eagles","PHI"],["steelers","PIT"],["49ers","SF"],["seahawks","SEA"],["buccaneers","TB"],["titans","TEN"],["commanders","WAS"]];
 let GAMES = [], INJMAP = {}, P = {}, IDX = null, LEAGUES = [], USER = null, SEASON = String(new Date().getFullYear());
+let PROJ = {}, PROJ_STATE = "none", WEEK = "", SCORING = "ppr", LAST = null;
 
 function parseCSV(text) {
   const rows = [];
@@ -170,6 +178,48 @@ async function getPlayers() {
   }
 }
 
+/* ---------- Projections (Sleeper's unofficial weekly estimates) ---------- */
+async function loadProj() {
+  if (PROJ_STATE === "ok" || PROJ_STATE === "failed") return;
+  if (!WEEK) { PROJ_STATE = "failed"; $("projNote").textContent = "Projections unavailable (couldn't tell which week it is)."; return; }
+  try {
+    const positions = ["QB", "RB", "WR", "TE", "K", "DEF"];
+    const results = await Promise.all(positions.map(pos =>
+      fetch(PROJ_API + "/" + SEASON + "/" + WEEK + "?season_type=regular&position%5B%5D=" + pos)
+        .then(r => { if (!r.ok) throw new Error("status " + r.status); return r.json(); })
+        .catch(() => [])));
+    let count = 0;
+    results.forEach(list => {
+      (Array.isArray(list) ? list : Object.values(list || {})).forEach(r => {
+        const s = r && r.stats;
+        if (!r || !r.player_id || !s) return;
+        PROJ[r.player_id] = {
+          ppr: typeof s.pts_ppr === "number" ? s.pts_ppr : null,
+          half: typeof s.pts_half_ppr === "number" ? s.pts_half_ppr : null,
+          std: typeof s.pts_std === "number" ? s.pts_std : null
+        };
+        count++;
+      });
+    });
+    if (!count) throw new Error("no projections returned");
+    PROJ_STATE = "ok";
+    $("projNote").textContent = "Projected points: week " + WEEK + " estimates from Sleeper, " + count + " players. These are estimates, not guarantees.";
+  } catch (e) {
+    PROJ_STATE = "failed";
+    $("projNote").textContent = "Projections unavailable right now (" + e.message + "). Everything else still works.";
+  }
+}
+function projOf(d) {
+  const r = d.pid ? PROJ[d.pid] : null;
+  if (!r) return null;
+  const v = r[SCORING];
+  return typeof v === "number" ? v : null;
+}
+function projHTML(d) {
+  const v = projOf(d);
+  return v === null ? '<span class="muted">n/a</span>' : "<strong>" + v.toFixed(1) + "</strong>";
+}
+
 function gameFor(team) {
   return GAMES.find(g => g.home_team === team || g.away_team === team) || null;
 }
@@ -181,12 +231,13 @@ function describeP(p, id) {
   const inj = isDef ? null : INJMAP[normName(name)];
   const status = inj ? inj.status : ((p && p.injury_status) || "");
   const detail = inj ? [inj.injury, inj.detail].filter(Boolean).join(" · ") : ((p && p.injury_body_part) || "");
-  return { name, team, pos, status, detail, game: gameFor(team) };
+  return { name, team, pos, status, detail, pid: id, game: gameFor(team) };
 }
 function describe(id) { return describeP(P[id], id); }
 function describeDef(abbr, nick) {
   const team = nv(abbr);
-  return { name: nick.charAt(0).toUpperCase() + nick.slice(1) + " D/ST", team, pos: "DEF", status: "", detail: "", game: gameFor(team) };
+  return { name: nick.charAt(0).toUpperCase() + nick.slice(1) + " D/ST", team, pos: "DEF", status: "", detail: "",
+    pid: abbr === "LA" ? "LAR" : abbr, game: gameFor(team) };
 }
 
 function matchupHTML(d) {
@@ -195,7 +246,7 @@ function matchupHTML(d) {
   const home = g.home_team === d.team;
   const opp = home ? g.away_team : g.home_team;
   const indoors = (g.weather_note || "").includes("indoors");
-  let w, chips = "";
+  let w, chips = '<span class="chip">' + esc(g.roof || "roof n/a") + '</span><span class="chip">' + esc(g.surface || "surface n/a") + '</span>';
   if (indoors) w = "Indoors";
   else if (g.temp_f !== "") {
     w = Math.round(g.temp_f) + "°F · wind " + Math.round(g.wind_mph) + " mph · precip " + g.precip_pct + "%";
@@ -216,11 +267,11 @@ function lineHTML(d) {
   return esc(s) + '<div class="muted">total ' + esc(t) + "</div>";
 }
 function rowHTML(slot, id, d) {
-  if (!id || id === "0") return "<tr><td>" + esc(slot) + '</td><td colspan="4" class="muted">Empty slot</td></tr>';
+  if (!id || id === "0") return "<tr><td>" + esc(slot) + '</td><td colspan="5" class="muted">Empty slot</td></tr>';
   d = d || describe(id);
   const status = d.status ? '<span class="chip ' + chipClass(d.status) + '">' + esc(d.status) + "</span>" : '<span class="chip ok">Healthy</span>';
   return "<tr><td>" + esc(slot) + "</td><td><strong>" + esc(d.name) + "</strong><div class=\"muted\">" + esc(d.team) + (d.pos ? " · " + esc(d.pos) : "") + "</div></td>" +
-    "<td>" + status + (d.detail ? '<div class="muted">' + esc(d.detail) + "</div>" : "") + "</td><td>" + matchupHTML(d) + "</td><td>" + lineHTML(d) + "</td></tr>";
+    "<td>" + status + (d.detail ? '<div class="muted">' + esc(d.detail) + "</div>" : "") + "</td><td>" + matchupHTML(d) + "</td><td>" + lineHTML(d) + "</td><td>" + projHTML(d) + "</td></tr>";
 }
 
 function setStatus(msg, bad) {
@@ -229,22 +280,29 @@ function setStatus(msg, bad) {
   el.className = bad ? "err" : "muted";
 }
 function posRank(pos) { const i = SLOT_ORDER.indexOf(pos); return i < 0 ? 99 : i; }
+function totalProj(ds) {
+  let sum = 0, n = 0;
+  ds.forEach(d => { const v = projOf(d); if (v !== null) { sum += v; n++; } });
+  return n ? sum : null;
+}
 
 /* ---------- Sleeper (automatic) ---------- */
 function render(league, roster) {
-  $("starTitle").textContent = "Starters";
   $("benchCard").style.display = "";
   $("unmatched").innerHTML = "";
   const slots = (league.roster_positions || []).filter(s => s !== "BN");
   const starters = roster.starters || [];
-  const flagged = [];
+  const flagged = [], sds = [];
   $("starters").innerHTML = starters.map((id, i) => {
     const slot = slots[i] || "FLEX";
     if (!id || id === "0") return rowHTML(slot, id);
     const d = describe(id);
+    sds.push(d);
     if (chipClass(d.status)) flagged.push(d.name + " (" + d.status + ")");
     return rowHTML(slot, id, d);
   }).join("");
+  const tot = totalProj(sds);
+  $("starTitle").textContent = "Starters" + (tot === null ? "" : " · " + tot.toFixed(1) + " projected");
   $("banner").innerHTML = flagged.length
     ? '<div class="banner"><strong>' + flagged.length + " starter" + (flagged.length > 1 ? "s" : "") + " with an injury designation:</strong> " + esc(flagged.join(", ")) + "</div>" : "";
   const sset = new Set(starters);
@@ -262,7 +320,14 @@ async function showLeague() {
   const mine = rosters.find(r => r.owner_id === USER.user_id || (r.co_owners || []).includes(USER.user_id));
   if (!mine) throw new Error("Couldn't find your roster in " + league.name);
   if (!Object.keys(P).length) P = await getPlayers();
-  render(league, mine);
+  await loadProj();
+  const rec = league.scoring_settings && league.scoring_settings.rec;
+  if (rec === 1 || rec === 0.5 || rec === 0) {
+    SCORING = rec === 1 ? "ppr" : rec === 0.5 ? "half" : "std";
+    $("scoring").value = SCORING;
+  }
+  LAST = () => render(league, mine);
+  LAST();
   setStatus(league.name + " · season " + SEASON);
 }
 
@@ -318,14 +383,14 @@ function matchLine(line) {
   return null;
 }
 function renderPasted(src, items, missed) {
-  $("starTitle").textContent = "Roster (" + SRC_NAMES[src] + ")";
   $("benchCard").style.display = "none";
   items.sort((a, b) => posRank(a.pos) - posRank(b.pos) || a.name.localeCompare(b.name));
+  $("starTitle").textContent = "Roster (" + SRC_NAMES[src] + ")";
   const flagged = items.filter(d => chipClass(d.status)).map(d => d.name + " (" + d.status + ")");
   $("banner").innerHTML = flagged.length
     ? '<div class="banner"><strong>' + flagged.length + " player" + (flagged.length > 1 ? "s" : "") + " with an injury designation:</strong> " + esc(flagged.join(", ")) + "</div>" : "";
   $("starters").innerHTML = items.length ? items.map(d => rowHTML(d.pos || "?", "p", d)).join("")
-    : '<tr><td colspan="5" class="muted">No players matched.</td></tr>';
+    : '<tr><td colspan="6" class="muted">No players matched.</td></tr>';
   $("unmatched").innerHTML = missed.length
     ? "Couldn't match " + missed.length + " line" + (missed.length > 1 ? "s" : "") + " (check the spelling, or it may be a header like \"Bench\"): " + esc(missed.join(" | ")) : "";
 }
@@ -337,20 +402,23 @@ async function showPasted(src) {
     setStatus("Matching players...");
     if (!Object.keys(P).length) P = await getPlayers();
     buildIndex();
+    await loadProj();
     const items = [], missed = [];
     text.split(/\r?\n/).map(s => s.trim()).filter(Boolean).forEach(line => {
       const m = matchLine(line);
       if (!m) missed.push(line);
       else items.push(m.def ? describeDef(m.def, m.nickname) : describeP(m.p, m.id));
     });
-    renderPasted(src, items, missed);
+    LAST = () => renderPasted(src, items, missed);
+    LAST();
     setStatus(SRC_NAMES[src] + " roster · " + items.length + " players matched · season " + SEASON);
   } catch (e) { setStatus(e.message, true); }
 }
 
 /* ---------- Page setup ---------- */
 function clearTables() {
-  $("starters").innerHTML = '<tr><td colspan="5" class="muted">Load your team to see it here.</td></tr>';
+  LAST = null;
+  $("starters").innerHTML = '<tr><td colspan="6" class="muted">Load your team to see it here.</td></tr>';
   $("bench").innerHTML = "";
   $("banner").innerHTML = "";
   $("unmatched").innerHTML = "";
@@ -378,6 +446,7 @@ async function init() {
   if (g.status === "fulfilled") {
     GAMES = g.value.sort((a, b) => (a.gameday + a.gametime).localeCompare(b.gameday + b.gametime));
     if (GAMES[0] && GAMES[0].season) SEASON = GAMES[0].season;
+    if (GAMES[0] && GAMES[0].week) WEEK = GAMES[0].week;
   }
   if (i.status === "fulfilled") {
     i.value.forEach(r => {
@@ -390,6 +459,11 @@ async function init() {
   $("user").addEventListener("keydown", e => { if (e.key === "Enter") loadTeam(); });
   $("league").addEventListener("change", () => showLeague().catch(e => setStatus(e.message, true)));
   $("source").addEventListener("change", applySource);
+  $("scoring").addEventListener("change", () => {
+    SCORING = $("scoring").value;
+    lsSet("hubScoring", SCORING);
+    if (LAST) LAST();
+  });
   $("saveRoster").addEventListener("click", () => showPasted($("source").value));
   $("clearRoster").addEventListener("click", () => {
     const src = $("source").value;
@@ -399,6 +473,9 @@ async function init() {
     setStatus("Roster cleared.");
   });
   $("user").value = lsGet("hubSleeperUser");
+  const sc = lsGet("hubScoring");
+  if (sc === "ppr" || sc === "half" || sc === "std") SCORING = sc;
+  $("scoring").value = SCORING;
   const savedSrc = lsGet("hubSource");
   if (SRC_NAMES[savedSrc]) $("source").value = savedSrc;
   applySource();
