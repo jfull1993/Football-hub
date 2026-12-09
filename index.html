@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Football Data Hub</title>
+<style>
+:root{--bg:#f4f6f2;--card:#fff;--ink:#14201a;--muted:#55605a;--line:#d9ded8;--accent:#1f6f4a;--out-bg:#fbe3e0;--out:#8a1f11;--q-bg:#fff0cc;--q:#6b4a00;--ok-bg:#ddf0e4;--ok:#14502f;--gr-bg:#e8ece7;--gr:#34403a}
+@media (prefers-color-scheme:dark){:root{--bg:#101612;--card:#18211b;--ink:#e8efe9;--muted:#a3b0a7;--line:#2c3a31;--accent:#6fcf9b;--out-bg:#4a1d18;--out:#ffb4a8;--q-bg:#4a3a10;--q:#ffd98a;--ok-bg:#173a27;--ok:#9be3b9;--gr-bg:#243029;--gr:#c4d0c8}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.4}
+.wrap{max-width:1100px;margin:0 auto;padding:20px 16px 48px;display:flex;flex-direction:column;gap:20px}
+h1{margin:0;font-size:28px}h2{margin:0;font-size:18px}
+.muted{color:var(--muted);font-size:13px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:12px}
+.game{border:1px solid var(--line);border-radius:10px;padding:12px;display:flex;flex-direction:column;gap:6px;font-size:14px}
+.game strong{font-size:16px}
+.chip{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;background:var(--gr-bg);color:var(--gr)}
+.chip.out{background:var(--out-bg);color:var(--out)}.chip.q{background:var(--q-bg);color:var(--q)}.chip.ok{background:var(--ok-bg);color:var(--ok)}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+details{font-size:13px}summary{cursor:pointer;color:var(--accent);font-weight:600}
+details div{padding:2px 0}
+.controls{display:flex;gap:8px;flex-wrap:wrap}
+input,select{font:inherit;padding:10px;min-height:44px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+input{flex:1;min-width:160px}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th{text-align:left;font-size:12px;color:var(--muted);padding:6px 8px;border-bottom:1px solid var(--line)}
+td{padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
+.err{color:var(--out);font-size:14px}
+ul{margin:0;padding-left:18px;font-size:14px}li{padding:2px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div>
+    <h1>Football Data Hub</h1>
+    <div class="muted" id="updated">Loading...</div>
+  </div>
+
+  <div class="card">
+    <h2>This week's games</h2>
+    <div id="games" class="grid"></div>
+  </div>
+
+  <div class="card">
+    <h2>Recent injury changes</h2>
+    <div id="changes"></div>
+  </div>
+
+  <div class="card">
+    <h2>Injury report</h2>
+    <div class="controls">
+      <input id="q" type="search" placeholder="Search player or team" aria-label="Search player or team">
+      <select id="team" aria-label="Team"><option value="">All teams</option></select>
+      <select id="status" aria-label="Status">
+        <option value="noir">Hide injured reserve</option>
+        <option value="">Show everything</option>
+        <option value="out">Out</option>
+        <option value="doubtful">Doubtful</option>
+        <option value="questionable">Questionable</option>
+        <option value="day-to-day">Day-to-day</option>
+        <option value="reserve">Injured reserve only</option>
+      </select>
+    </div>
+    <div class="muted" id="count"></div>
+    <div class="tw"><table>
+      <thead><tr><th>Player</th><th>Status</th><th>Injury</th><th>Note</th></tr></thead>
+      <tbody id="inj"></tbody>
+    </table></div>
+  </div>
+</div>
+
+<script>
+const FILES = {
+  games: "data/games_upcoming.csv",
+  hist: "data/line_history.csv",
+  inj: "data/injuries_latest.csv",
+  chg: "data/injury_changes.csv"
+};
+
+function parseCSV(text) {
+  const rows = [];
+  let row = [], f = "", q = false;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (q) {
+      if (c === '"') {
+        if (text[i + 1] === '"') { f += '"'; i++; } else { q = false; }
+      } else { f += c; }
+    } else if (c === '"') { q = true; }
+    else if (c === ",") { row.push(f); f = ""; }
+    else if (c === "\n") { row.push(f); rows.push(row); row = []; f = ""; }
+    else if (c !== "\r") { f += c; }
+  }
+  if (f !== "" || row.length) { row.push(f); rows.push(row); }
+  const head = rows.shift() || [];
+  return rows.filter(r => r.length > 1 || r[0]).map(r =>
+    Object.fromEntries(head.map((h, i) => [h, r[i] === undefined ? "" : r[i]])));
+}
+
+async function load(path) {
+  const res = await fetch(path + "?t=" + Date.now(), { cache: "no-store" });
+  if (!res.ok) throw new Error(path + " not found (" + res.status + ")");
+  return { rows: parseCSV(await res.text()), modified: res.headers.get("last-modified") };
+}
+
+function esc(s) {
+  return String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+}
+const num = v => (v === "" || v === undefined ? null : Number(v));
+
+function fmtTime(t) {
+  if (!t) return "";
+  const [h, m] = t.split(":").map(Number);
+  return ((h % 12) || 12) + ":" + String(m || 0).padStart(2, "0") + (h >= 12 ? " PM" : " AM") + " ET";
+}
+function fmtDay(d) {
+  const dt = new Date(d + "T12:00:00");
+  return isNaN(dt) ? d : dt.toLocaleDateString(undefined, { weekday: "short", month: "short", day: "numeric" });
+}
+function spreadText(g, v) {
+  const n = num(v);
+  if (n === null) return "n/a";
+  if (n === 0) return "PK";
+  return (n > 0 ? g.home_team : g.away_team) + " -" + Math.abs(n);
+}
+const mlText = v => { const n = num(v); return n === null ? "n/a" : (n > 0 ? "+" + n : String(n)); };
+const totalText = v => (num(v) === null ? "n/a" : String(num(v)));
+
+function renderGames(games, hist) {
+  const el = document.getElementById("games");
+  if (!games.length) { el.innerHTML = '<div class="muted">No games in the next 8 days.</div>'; return; }
+  games.sort((a, b) => (a.gameday + a.gametime).localeCompare(b.gameday + b.gametime));
+  el.innerHTML = games.map(g => {
+    const h = hist.filter(r => r.game_id === g.game_id);
+    const indoors = (g.weather_note || "").includes("indoors");
+    let weather;
+    if (indoors) weather = "Indoors";
+    else if (g.temp_f !== "") weather = Math.round(g.temp_f) + "°F · wind " + Math.round(g.wind_mph) + " mph · precip " + g.precip_pct + "%";
+    else weather = g.weather_note || "Weather not available";
+    const flags = [];
+    if (!indoors && g.temp_f !== "") {
+      if (num(g.wind_mph) >= 15) flags.push('<span class="chip q">Windy</span>');
+      if (num(g.temp_f) <= 32) flags.push('<span class="chip q">Freezing</span>');
+      if (num(g.precip_pct) >= 50) flags.push('<span class="chip q">Rain/snow likely</span>');
+    }
+    let move = "";
+    if (h.length > 1) {
+      const a = h[0], b = h[h.length - 1];
+      move = '<details><summary>Line movement (' + (h.length - 1) + ')</summary>' +
+        '<div>First logged: ' + esc(spreadText(g, a.spread_line)) + ' · total ' + esc(totalText(a.total_line)) + '</div>' +
+        '<div>Latest: ' + esc(spreadText(g, b.spread_line)) + ' · total ' + esc(totalText(b.total_line)) + '</div>' +
+        h.map(r => '<div class="muted">' + esc(r.detected_at) + ': ' + esc(spreadText(g, r.spread_line)) +
+          ' · ' + esc(totalText(r.total_line)) + ' · ML ' + esc(mlText(r.away_moneyline)) + ' / ' + esc(mlText(r.home_moneyline)) + '</div>').join("") +
+        '</details>';
+    } else if (h.length === 1) {
+      move = '<div class="muted">Line movement: starting line logged, no changes yet.</div>';
+    }
+    return '<div class="game"><strong>' + esc(g.away_team) + ' @ ' + esc(g.home_team) + '</strong>' +
+      '<span class="muted">' + esc(fmtDay(g.gameday)) + ' · ' + esc(fmtTime(g.gametime)) + ' · ' + esc(g.stadium) + '</span>' +
+      '<div class="chips"><span class="chip">' + esc(g.roof || "roof n/a") + '</span><span class="chip">' + esc(g.surface || "surface n/a") + '</span>' + flags.join("") + '</div>' +
+      '<span>' + esc(weather) + '</span>' +
+      '<span>Spread: ' + esc(spreadText(g, g.spread_line)) + ' · Total: ' + esc(totalText(g.total_line)) + '</span>' +
+      '<span>Moneyline: ' + esc(g.away_team) + ' ' + esc(mlText(g.away_moneyline)) + ' / ' + esc(g.home_team) + ' ' + esc(mlText(g.home_moneyline)) + '</span>' +
+      move + '</div>';
+  }).join("");
+}
+
+function chipClass(status) {
+  const s = (status || "").toLowerCase();
+  if (s.includes("out") || s.includes("reserve")) return "out";
+  if (s.includes("doubtful") || s.includes("questionable") || s.includes("day")) return "q";
+  return "";
+}
+
+let INJ = [];
+function renderInjuries() {
+  const q = document.getElementById("q").value.trim().toLowerCase();
+  const team = document.getElementById("team").value;
+  const st = document.getElementById("status").value;
+  const rows = INJ.filter(r => {
+    const s = r.status.toLowerCase();
+    if (team && r.team !== team) return false;
+    if (q && !(r.player + " " + r.team).toLowerCase().includes(q)) return false;
+    if (st === "noir" && s.includes("reserve")) return false;
+    if (st && st !== "noir" && !s.includes(st)) return false;
+    return true;
+  });
+  document.getElementById("count").textContent = rows.length + " players";
+  document.getElementById("inj").innerHTML = rows.map(r =>
+    "<tr><td><strong>" + esc(r.player) + "</strong><div class=\"muted\">" + esc(r.team) + (r.position ? " · " + esc(r.position) : "") + "</div></td>" +
+    '<td><span class="chip ' + chipClass(r.status) + '">' + esc(r.status) + "</span></td>" +
+    "<td>" + esc([r.injury, r.detail].filter(Boolean).join(" · ")) + (r.return_date ? '<div class="muted">Return: ' + esc(r.return_date) + "</div>" : "") + "</td>" +
+    '<td class="muted">' + esc(r.comment) + "</td></tr>").join("");
+}
+
+function renderChanges(rows) {
+  const el = document.getElementById("changes");
+  if (!rows.length) { el.innerHTML = '<div class="muted">No changes logged yet. They appear here as statuses change between updates.</div>'; return; }
+  el.innerHTML = "<ul>" + rows.slice(-25).reverse().map(r =>
+    "<li><span class=\"muted\">" + esc(r.detected_at) + "</span> · <strong>" + esc(r.player) + "</strong> (" + esc(r.team) + "): " +
+    esc(r.old_status) + " → <span class=\"chip " + chipClass(r.new_status) + "\">" + esc(r.new_status) + "</span></li>").join("") + "</ul>";
+}
+
+function showError(id, e) {
+  document.getElementById(id).innerHTML = '<div class="err">Could not load this section: ' + esc(e.message) + "</div>";
+}
+
+async function init() {
+  const [games, hist, inj, chg] = await Promise.allSettled([
+    load(FILES.games), load(FILES.hist), load(FILES.inj), load(FILES.chg)
+  ]);
+  if (games.status === "fulfilled") renderGames(games.value.rows, hist.status === "fulfilled" ? hist.value.rows : []);
+  else showError("games", games.reason);
+  if (chg.status === "fulfilled") renderChanges(chg.value.rows); else showError("changes", chg.reason);
+  if (inj.status === "fulfilled") {
+    INJ = inj.value.rows.sort((a, b) => a.team.localeCompare(b.team) || a.player.localeCompare(b.player));
+    const teams = [...new Set(INJ.map(r => r.team))].sort();
+    document.getElementById("team").innerHTML = '<option value="">All teams</option>' + teams.map(t => '<option>' + esc(t) + "</option>").join("");
+    ["q", "team", "status"].forEach(id => document.getElementById(id).addEventListener("input", renderInjuries));
+    renderInjuries();
+  } else showError("inj", inj.reason);
+  const mod = inj.status === "fulfilled" && inj.value.modified ? new Date(inj.value.modified) : null;
+  document.getElementById("updated").textContent = mod && !isNaN(mod) ? "Injury data updated " + mod.toLocaleString() : "Data updates on a schedule";
+}
+init();
+</script>
+</body>
+</html>
