@@ -4,7 +4,7 @@ import json
 import os
 import sys
 import urllib.request
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta, timezone
 
 GAMES_URL = "https://github.com/nflverse/nfldata/raw/master/data/games.csv"
 WEATHER_URL = ("https://api.open-meteo.com/v1/forecast?latitude={lat}&longitude={lon}"
@@ -26,6 +26,10 @@ STADIUMS = {
     "SEA": (47.5952, -122.3316), "SF": (37.4033, -121.9694), "TB": (27.9759, -82.5033),
     "TEN": (36.1665, -86.7713), "WAS": (38.9076, -76.8645),
 }
+
+LINE_COLS = ["spread_line", "total_line", "away_moneyline", "home_moneyline"]
+HISTORY = "data/line_history.csv"
+HISTORY_FIELDS = ["detected_at", "game_id", "gameday", "away_team", "home_team"] + LINE_COLS
 
 OUT_FIELDS = ["game_id", "season", "week", "gameday", "gametime", "away_team", "home_team",
               "stadium", "location", "roof", "surface", "spread_line", "total_line",
@@ -52,6 +56,34 @@ def fetch_weather(lat, lon):
             for i, t in enumerate(h["time"])}
 
 
+def log_line_changes(upcoming):
+    """Append a row to the history file whenever a game's lines differ from the last logged row."""
+    last = {}
+    if os.path.exists(HISTORY):
+        with open(HISTORY, newline="", encoding="utf-8") as f:
+            for r in csv.DictReader(f):
+                last[r["game_id"]] = r
+    now = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+    new_rows = []
+    for g in upcoming:
+        vals = {c: g.get(c, "") for c in LINE_COLS}
+        if not any(vals.values()):
+            continue
+        prev = last.get(g["game_id"])
+        if prev is None or any(prev[c] != vals[c] for c in LINE_COLS):
+            new_rows.append({"detected_at": now, "game_id": g["game_id"],
+                             "gameday": g.get("gameday", ""),
+                             "away_team": g.get("away_team", ""),
+                             "home_team": g.get("home_team", ""), **vals})
+    is_new = not os.path.exists(HISTORY)
+    with open(HISTORY, "a", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=HISTORY_FIELDS)
+        if is_new:
+            w.writeheader()
+        w.writerows(new_rows)
+    return len(new_rows)
+
+
 def main():
     season = current_season()
     text = get(GAMES_URL).decode("utf-8")
@@ -71,6 +103,8 @@ def main():
     last = today + timedelta(days=8)
     upcoming = [g for g in games
                 if g.get("gameday") and today.isoformat() <= g["gameday"] <= last.isoformat()]
+
+    logged = log_line_changes(upcoming)
 
     cache = {}
     rows = []
@@ -97,7 +131,8 @@ def main():
         w = csv.DictWriter(f, fieldnames=OUT_FIELDS)
         w.writeheader()
         w.writerows(rows)
-    print(f"{len(games)} games in season {season}, {len(rows)} upcoming with weather.")
+    print(f"{len(games)} games in season {season}, {len(rows)} upcoming with weather, "
+          f"{logged} line changes logged.")
 
 
 if __name__ == "__main__":
