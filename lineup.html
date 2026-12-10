@@ -29,6 +29,10 @@ td{padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
 .banner{background:var(--q-bg);color:var(--q);border-radius:10px;padding:12px 16px;font-size:14px}
 .err{color:var(--out);font-size:14px}
 .miss{font-size:13px;color:var(--q)}
+details.hist{margin-top:6px;font-size:13px;min-width:260px}
+details.hist summary{cursor:pointer;color:var(--accent);font-weight:600;min-height:24px}
+details.hist .sec{padding:6px 0;border-top:1px solid var(--line);margin-top:6px}
+details.hist ul{margin:4px 0 0;padding-left:18px}
 </style>
 </head>
 <body>
@@ -71,6 +75,7 @@ td{padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
 
     <div class="muted" id="status">Your username or roster is saved only in this browser. Nothing is stored in the repository.</div>
     <div class="muted" id="projNote"></div>
+    <div class="miss" id="histNote"></div>
     <div class="miss" id="unmatched"></div>
   </div>
 
@@ -96,12 +101,24 @@ td{padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
 <script>
 const API = "https://api.sleeper.app/v1";
 const PROJ_API = "https://api.sleeper.app/projections/nfl";
-const FILES = { games: "data/games_upcoming.csv", inj: "data/injuries_latest.csv" };
+const FILES = {
+  games: "data/games_upcoming.csv",
+  inj: "data/injuries_latest.csv",
+  season: "data/games_season.csv",
+  def: "data/defense_allowed.csv",
+  log: "data/vs_defense_log.csv",
+  opp: "data/player_vs_opp.csv",
+  coach: "data/player_vs_coach.csv",
+  spl: "data/player_splits.csv",
+  stad: "data/player_stadium.csv"
+};
 const SLOT_ORDER = ["QB", "RB", "WR", "TE", "K", "DEF"];
 const SRC_NAMES = { sleeper: "Sleeper", yahoo: "Yahoo", espn: "ESPN" };
 const NICKS = [["cardinals","ARI"],["falcons","ATL"],["ravens","BAL"],["bills","BUF"],["panthers","CAR"],["bears","CHI"],["bengals","CIN"],["browns","CLE"],["cowboys","DAL"],["broncos","DEN"],["lions","DET"],["packers","GB"],["texans","HOU"],["colts","IND"],["jaguars","JAX"],["chiefs","KC"],["raiders","LV"],["chargers","LAC"],["rams","LA"],["dolphins","MIA"],["vikings","MIN"],["patriots","NE"],["saints","NO"],["giants","NYG"],["jets","NYJ"],["eagles","PHI"],["steelers","PIT"],["49ers","SF"],["seahawks","SEA"],["buccaneers","TB"],["titans","TEN"],["commanders","WAS"]];
+const COND_LABELS = { indoor: "Indoors", outdoor: "Outdoors", cold: "Cold (40°F or below)", warm: "Warm (60°F+)", windy: "Windy (15+ mph)", grass: "Grass", turf: "Turf", home: "Home", away: "Away" };
 let GAMES = [], INJMAP = {}, P = {}, IDX = null, LEAGUES = [], USER = null, SEASON = String(new Date().getFullYear());
 let PROJ = {}, PROJ_STATE = "none", WEEK = "", SCORING = "ppr", LAST = null;
+let DEF = {}, LOG = [], OPP = {}, COACH = {}, STAD = {}, SPL_ID = {}, SPL_NAME = {}, COACHES = {};
 
 function parseCSV(text) {
   const rows = [];
@@ -220,6 +237,123 @@ function projHTML(d) {
   return v === null ? '<span class="muted">n/a</span>' : "<strong>" + v.toFixed(1) + "</strong>";
 }
 
+/* ---------- Matchup history (from the data folder) ---------- */
+function indexHistory(def, log, opp, coach, stad, spl, season) {
+  def.forEach(r => { DEF[r.team] = r; });
+  LOG = log;
+  opp.forEach(r => { OPP[r.gsis_id + "|" + r.opponent] = r; });
+  coach.forEach(r => { COACH[r.gsis_id + "|" + r.opp_head_coach] = r; });
+  stad.forEach(r => { STAD[r.gsis_id + "|" + r.stadium] = r; });
+  spl.forEach(r => { SPL_ID[r.gsis_id] = r; SPL_NAME[normName(r.name) + "|" + r.position] = r; });
+  season.forEach(r => { COACHES[r.game_id] = { home: r.home_coach || "", away: r.away_coach || "" }; });
+}
+function gsisOf(d) {
+  if (d.gsis && SPL_ID[d.gsis]) return d.gsis;
+  const r = SPL_NAME[normName(d.name) + "|" + d.pos];
+  if (r) return r.gsis_id;
+  return d.gsis || "";
+}
+const fnum = (v, dp) => { const n = num(v); return n === null ? "n/a" : n.toFixed(dp === undefined ? 1 : dp); };
+function gamesWord(n) { return n + (n === 1 ? " game" : " games"); }
+function smallChip(n) { return n < 3 ? ' <span class="chip q">small sample</span>' : ""; }
+function vsBase(avg, base) {
+  if (avg === null || base === null) return "";
+  const diff = avg - base;
+  return " <span class=\"muted\">(" + (diff >= 0 ? "+" : "") + diff.toFixed(1) + " vs his average)</span>";
+}
+function condKeys(g) {
+  const roof = (g.roof || "").toLowerCase();
+  const indoor = roof === "dome" || roof === "closed" || (g.weather_note || "").includes("indoors");
+  const c = [indoor ? "indoor" : "outdoor"];
+  const t = num(g.temp_f), w = num(g.wind_mph);
+  if (!indoor && t !== null) { if (t <= 40) c.push("cold"); if (t >= 60) c.push("warm"); }
+  if (!indoor && w !== null && w >= 15) c.push("windy");
+  const s = (g.surface || "").toLowerCase();
+  if (s) c.push(s.includes("grass") ? "grass" : "turf");
+  return c;
+}
+function logStat(r, pos) {
+  if (pos === "QB") return fnum(r.pass_yds, 0) + " pass yds, " + fnum(r.pass_td, 0) + " TD, " + fnum(r.int, 0) + " INT";
+  if (pos === "RB") return fnum(r.rush_yds, 0) + " rush yds, " + fnum(r.rec_yds, 0) + " rec yds";
+  return fnum(r.rec, 0) + " rec, " + fnum(r.rec_yds, 0) + " yds, " + fnum(r.rec_td, 0) + " TD";
+}
+function detailsHTML(d) {
+  const g = d.game;
+  if (!g || d.pos === "DEF" || !DEF || !Object.keys(DEF).length) return "";
+  const home = g.home_team === d.team;
+  const opp = home ? g.away_team : g.home_team;
+  const gs = gsisOf(d);
+  const base = gs && SPL_ID[gs] ? num(SPL_ID[gs].avg_ppr) : null;
+  const k = d.pos.toLowerCase();
+  const sec = [];
+
+  const dr = DEF[opp], lg = DEF.LEAGUE;
+  if (dr && dr[k + "_ppg"] !== undefined) {
+    const nTeams = Object.keys(DEF).filter(t => t !== "LEAGUE").length;
+    const rank = num(dr[k + "_rank"]);
+    let tag = "";
+    if (rank !== null && num(dr.games) >= 4) {
+      if (rank <= 8) tag = ' <span class="chip ok">Soft matchup</span>';
+      else if (rank > nTeams - 8) tag = ' <span class="chip q">Tough matchup</span>';
+    }
+    let line = "<strong>" + esc(opp) + " defense vs " + esc(d.pos) + "s:</strong> allows " + fnum(dr[k + "_ppg"]) + " pts per game" +
+      (lg ? " (league average " + fnum(lg[k + "_ppg"]) + ")" : "") + ", rank " + esc(dr[k + "_rank"]) + " of " + nTeams +
+      " (1 = allows the most), last 4 games " + fnum(dr[k + "_last4"]) + tag;
+    let extra = "";
+    if (d.pos === "QB") extra = fnum(dr.pass_yds_pg, 0) + " pass yds, " + fnum(dr.pass_td_pg) + " pass TD, " + fnum(dr.int_pg) + " INT per game";
+    else if (d.pos === "RB") extra = fnum(dr.rush_yds_pg, 0) + " rush yds and " + fnum(dr.rush_td_pg) + " rush TD per game to all players";
+    else extra = fnum(dr.rec_yds_pg, 0) + " rec yds and " + fnum(dr.rec_td_pg) + " rec TD per game to all pass catchers";
+    sec.push("<div class=\"sec\">" + line + "<div class=\"muted\">" + esc(opp) + " also allows " + extra + " (" + esc(dr.games) + " games)</div></div>");
+  }
+
+  if (gs) {
+    const o = OPP[gs + "|" + opp];
+    let s = "<strong>Against " + esc(opp) + " (last 5 seasons):</strong> ";
+    if (o) { const n = num(o.games); s += fnum(o.avg_ppr) + " avg PPR in " + gamesWord(n) + smallChip(n) + vsBase(num(o.avg_ppr), base); }
+    else s += "no games on record";
+    sec.push("<div class=\"sec\">" + s + "</div>");
+
+    const cs = COACHES[g.game_id];
+    const coach = cs ? (home ? cs.away : cs.home) : "";
+    if (coach) {
+      const c = COACH[gs + "|" + coach];
+      let t = "<strong>Against head coach " + esc(coach) + ":</strong> ";
+      if (c) { const n = num(c.games); t += fnum(c.avg_ppr) + " avg PPR in " + gamesWord(n) + smallChip(n) + vsBase(num(c.avg_ppr), base); }
+      else t += "no games on record";
+      sec.push("<div class=\"sec\">" + t + "<div class=\"muted\">Head coach only for now. Coordinators and play-callers aren't included yet.</div></div>");
+    }
+
+    const sp = SPL_ID[gs];
+    if (sp) {
+      const keys = condKeys(g).concat([home ? "home" : "away"]);
+      const items = keys.map(c => {
+        const n = num(sp[c + "_games"]) || 0;
+        if (!n) return "<li>" + esc(COND_LABELS[c]) + ": no games on record</li>";
+        return "<li>" + esc(COND_LABELS[c]) + ": " + fnum(sp[c + "_avg"]) + " avg in " + gamesWord(n) + smallChip(n) + vsBase(num(sp[c + "_avg"]), base) + "</li>";
+      });
+      const st = g.stadium ? STAD[gs + "|" + g.stadium] : null;
+      if (g.stadium) {
+        if (st) { const n = num(st.games); items.push("<li>At " + esc(g.stadium) + ": " + fnum(st.avg_ppr) + " avg in " + gamesWord(n) + smallChip(n) + vsBase(num(st.avg_ppr), base) + "</li>"); }
+        else items.push("<li>At " + esc(g.stadium) + ": no games on record</li>");
+      }
+      sec.push("<div class=\"sec\"><strong>Under this game's conditions</strong> (overall average " + fnum(base) + " PPR in " + gamesWord(num(sp.games) || 0) + "):<ul>" + items.join("") + "</ul></div>");
+    } else {
+      sec.push('<div class="sec muted">No historical splits found for this player.</div>');
+    }
+  } else {
+    sec.push('<div class="sec muted">Couldn\'t match this player to the history files.</div>');
+  }
+
+  let others = LOG.filter(r => r.opponent === opp && r.position === d.pos);
+  if (d.pos === "QB") others = others.filter(r => num(r.pass_yds) > 0).sort((a, b) => num(a.week) - num(b.week));
+  else others = others.sort((a, b) => num(b.ppr) - num(a.ppr)).slice(0, 6);
+  if (others.length) {
+    const items = others.map(r => "<li>Week " + esc(r.week) + ": " + esc(r.name) + " (" + esc(r.team) + ") " + fnum(r.ppr) + " pts, " + esc(logStat(r, d.pos)) + "</li>");
+    sec.push("<div class=\"sec\"><strong>Other " + esc(d.pos) + "s vs " + esc(opp) + " this season" + (d.pos === "QB" ? "" : " (top 6 by points)") + ":</strong><ul>" + items.join("") + "</ul></div>");
+  }
+  return '<details class="hist"><summary>History and splits</summary>' + sec.join("") + "</details>";
+}
+
 function gameFor(team) {
   return GAMES.find(g => g.home_team === team || g.away_team === team) || null;
 }
@@ -231,13 +365,13 @@ function describeP(p, id) {
   const inj = isDef ? null : INJMAP[normName(name)];
   const status = inj ? inj.status : ((p && p.injury_status) || "");
   const detail = inj ? [inj.injury, inj.detail].filter(Boolean).join(" · ") : ((p && p.injury_body_part) || "");
-  return { name, team, pos, status, detail, pid: id, game: gameFor(team) };
+  return { name, team, pos, status, detail, pid: id, gsis: (p && p.gsis_id) || "", game: gameFor(team) };
 }
 function describe(id) { return describeP(P[id], id); }
 function describeDef(abbr, nick) {
   const team = nv(abbr);
   return { name: nick.charAt(0).toUpperCase() + nick.slice(1) + " D/ST", team, pos: "DEF", status: "", detail: "",
-    pid: abbr === "LA" ? "LAR" : abbr, game: gameFor(team) };
+    pid: abbr === "LA" ? "LAR" : abbr, gsis: "", game: gameFor(team) };
 }
 
 function matchupHTML(d) {
@@ -255,7 +389,7 @@ function matchupHTML(d) {
     if (num(g.precip_pct) >= 50) chips += '<span class="chip q">Rain/snow likely</span>';
   } else w = g.weather_note || "Weather not available";
   return "<strong>" + (home ? "vs " : "@ ") + esc(opp) + "</strong><div class=\"muted\">" + esc(fmtDay(g.gameday)) + " · " +
-    esc(fmtTime(g.gametime)) + " · " + esc(w) + "</div>" + chips;
+    esc(fmtTime(g.gametime)) + " · " + esc(w) + "</div>" + chips + detailsHTML(d);
 }
 function lineHTML(d) {
   const g = d.game;
@@ -442,19 +576,21 @@ function applySource() {
 }
 
 async function init() {
-  const [g, i] = await Promise.allSettled([loadCSV(FILES.games), loadCSV(FILES.inj)]);
-  if (g.status === "fulfilled") {
-    GAMES = g.value.sort((a, b) => (a.gameday + a.gametime).localeCompare(b.gameday + b.gametime));
-    if (GAMES[0] && GAMES[0].season) SEASON = GAMES[0].season;
-    if (GAMES[0] && GAMES[0].week) WEEK = GAMES[0].week;
-  }
-  if (i.status === "fulfilled") {
-    i.value.forEach(r => {
-      const k = normName(r.player);
-      const old = INJMAP[k];
-      if (!old || (old.status.toLowerCase().includes("reserve") && !r.status.toLowerCase().includes("reserve"))) INJMAP[k] = r;
-    });
-  }
+  const keys = ["games", "inj", "season", "def", "log", "opp", "coach", "spl", "stad"];
+  const res = await Promise.allSettled(keys.map(k => loadCSV(FILES[k])));
+  const R = {};
+  const failed = [];
+  keys.forEach((k, i) => { if (res[i].status === "fulfilled") R[k] = res[i].value; else { R[k] = []; failed.push(FILES[k].replace("data/", "")); } });
+  GAMES = R.games.sort((a, b) => (a.gameday + a.gametime).localeCompare(b.gameday + b.gametime));
+  if (GAMES[0] && GAMES[0].season) SEASON = GAMES[0].season;
+  if (GAMES[0] && GAMES[0].week) WEEK = GAMES[0].week;
+  R.inj.forEach(r => {
+    const k = normName(r.player);
+    const old = INJMAP[k];
+    if (!old || (old.status.toLowerCase().includes("reserve") && !r.status.toLowerCase().includes("reserve"))) INJMAP[k] = r;
+  });
+  indexHistory(R.def, R.log, R.opp, R.coach, R.stad, R.spl, R.season);
+  if (failed.length) $("histNote").textContent = "Some data files didn't load, so parts of the page may be empty: " + failed.join(", ");
   $("go").addEventListener("click", loadTeam);
   $("user").addEventListener("keydown", e => { if (e.key === "Enter") loadTeam(); });
   $("league").addEventListener("change", () => showLeague().catch(e => setStatus(e.message, true)));
