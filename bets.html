@@ -82,7 +82,8 @@ details .in{padding:6px 0;font-size:12.5px}
       <label class="muted"><input type="checkbox" id="fBook"> only rows with a sportsbook line</label>
     </div>
     <div class="tw"><table>
-      <thead><tr><th>Player</th><th>Stat</th><th>Model line</th><th>Model B</th><th>Range</th><th>Book</th><th>Your line</th><th>Model chance at line</th><th>Gap</th><th>History</th><th>Slip</th></tr></thead>
+      <thead><tr><th>Player</th><th>Stat</th><th>Model line</th><th>Model B</th><th>Model B+</th>
+      <th>Range</th><th>Book</th><th>Your line</th><th>Model chance at line</th><th>Gap</th><th>History</th><th>Slip</th></tr></thead>
       <tbody id="props"><tr><td colspan="11" class="muted">Loading...</td></tr></tbody>
     </table></div>
     <div class="muted">Range = typical low to high (middle half of recent games, adjusted for this matchup). "Model chance at line" is how often the Over would have hit in the player's last 10 games after adjusting for this matchup, with a small smoothing. Gap = model chance minus the sportsbook's no-vig chance; positive means the model likes the Over more than the book does.</div>
@@ -286,7 +287,8 @@ function gamePropsHTML(g) {
           : '<button class="sm" data-add="' + esc(r.id) + '" data-side="over">Over</button> ' + (r.isTD ? "" : '<button class="alt sm" data-add="' + esc(r.id) + '" data-side="under">Under</button>')) + "</td></tr>";
     });
   });
-  return '<details data-k="' + esc(k) + '"' + open + "><summary>Player props (" + rows.length + ')</summary><div class="in"><div class="tw"><table><thead><tr><th>Player</th><th>Model line</th><th>Model B</th><th>Book</th><th>Model chance</th><th>Vs book</th><th>Slip</th></tr></thead><tbody>' + body + "</tbody></table></div>" +
+  return '<details data-k="' + esc(k) + '"' + open + "><summary>Player props (" + rows.length + ')</summary><div class="in"><div class="tw"><table><thead><tr><th>Player</th><th>Model line</th><th>Model B</th><th>Model B+</th>
+  <th>Book</th><th>Model chance</th><th>Vs book</th><th>Slip</th></tr></thead><tbody>' + body + "</tbody></table></div>" +
     '<div class="muted">Model chance is at your line, else the book line, else the model line. Click a name for the full player page.</div></div></details>';
 }
 function renderGames() {
@@ -765,7 +767,29 @@ async function drawFresh() {
 })();
 
   
-/* ---------- Setup ---------- */
+/* ---------- Model B+ column (next to Model B) ---------- */
+let BP = {};
+const _loadCSV2 = loadCSV;
+loadCSV = async function (path) {
+  const rows = await _loadCSV2(path);
+  if (path.indexOf("props_b.csv") >= 0) {
+    try { (await _loadCSV2("data/props_bplus.csv")).forEach(r => { BP[r.gsis_id + "|" + r.stat] = r; }); } catch (e) {}
+  }
+  return rows;
+};
+function bpCell(r) {
+  const b = BP[r.id];
+  if (!b) return '<span class="muted">-</span>';
+  const tag = b.bp_better === "Y" ? '<div><span class="chip ok">tested better than B</span></div>' : '<div class="muted">not shown to beat B yet</div>';
+  if (r.isTD) return "TD " + pct(num(b.bp_p_over)) + '<div class="muted">avg ' + f1(b.bp_mean, 2) + "</div>" + tag;
+  const hasBook = PB[r.id] && num(PB[r.id].book_line) !== null && num(b.bp_p_at_book) !== null;
+  return "<strong>" + esc(b.bp_line) + '</strong><div class="muted">avg ' + f1(b.bp_mean) + " · Over " + pct(hasBook ? num(b.bp_p_at_book) : num(b.bp_p_over)) + (hasBook ? " at book" : "") + "</div>" + tag;
+}
+const _bCell = bCell;
+bCell = function (r) { return _bCell(r) + "</td><td>" + bpCell(r); };
+
+
+  /* ---------- Setup ---------- */
 function fillFilters() {
   const gsel = $("fGame");
   gsel.innerHTML = '<option value="">All games</option>' + GAMES.map(g => '<option value="' + esc(g.game_id) + '">' + esc(g.away_team) + " @ " + esc(g.home_team) + " · " + esc(fmtDay(g.gameday)) + "</option>").join("");
