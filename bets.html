@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Betting View - Football Data Hub</title>
+<style>
+:root{--bg:#f4f6f2;--card:#fff;--ink:#14201a;--muted:#55605a;--line:#d9ded8;--accent:#1f6f4a;--out-bg:#fbe3e0;--out:#8a1f11;--q-bg:#fff0cc;--q:#6b4a00;--ok-bg:#ddf0e4;--ok:#14502f;--gr-bg:#e8ece7;--gr:#34403a}
+@media (prefers-color-scheme:dark){:root{--bg:#101612;--card:#18211b;--ink:#e8efe9;--muted:#a3b0a7;--line:#2c3a31;--accent:#6fcf9b;--out-bg:#4a1d18;--out:#ffb4a8;--q-bg:#4a3a10;--q:#ffd98a;--ok-bg:#173a27;--ok:#9be3b9;--gr-bg:#243029;--gr:#c4d0c8}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.4}
+.wrap{max-width:1200px;margin:0 auto;padding:20px 16px 80px;display:flex;flex-direction:column;gap:20px}
+h1{margin:0;font-size:28px}h2{margin:0;font-size:18px}h3{margin:0;font-size:15px}
+a{color:var(--accent)}
+.muted{color:var(--muted);font-size:13px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:12px}
+.chip{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;background:var(--gr-bg);color:var(--gr);margin:2px 4px 2px 0}
+.chip.out{background:var(--out-bg);color:var(--out)}.chip.q{background:var(--q-bg);color:var(--q)}.chip.ok{background:var(--ok-bg);color:var(--ok)}
+.controls{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+input,select,button{font:inherit;padding:8px 10px;min-height:40px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+button{background:var(--accent);color:var(--bg);border-color:var(--accent);font-weight:600;cursor:pointer;padding:6px 12px;min-height:34px}
+button.alt{background:var(--card);color:var(--accent)}
+button.sm{padding:3px 8px;min-height:28px;font-size:12px}
+input.line{width:84px}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th{text-align:left;font-size:12px;color:var(--muted);padding:6px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
+td{padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
+.games{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:14px}
+.game{border:1px solid var(--line);border-radius:10px;padding:12px;display:flex;flex-direction:column;gap:6px}
+.game .row{font-size:13px}
+.banner{background:var(--q-bg);color:var(--q);border-radius:10px;padding:12px 16px;font-size:13.5px}
+.miss{font-size:13px;color:var(--q)}
+details summary{cursor:pointer;color:var(--accent);font-weight:600;font-size:12.5px}
+details .in{padding:6px 0;font-size:12.5px}
+.slip{position:sticky;bottom:8px;border:2px solid var(--accent)}
+.big{font-size:20px;font-weight:700}
+.nowrap{white-space:nowrap}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div>
+    <h1>Betting View</h1>
+    <div class="muted"><a href="index.html">&larr; Main dashboard</a> · <a href="lineup.html">My lineup</a></div>
+  </div>
+
+  <div class="banner">This page is for information, not advice. "Model" lines are estimates built from past results, matchups, game script and weather. They have not been tested against real betting results, they can't see injury news or role changes that happened after the data was built, and small samples are noisy. Check every number before you bet, and only bet what you can afford to lose.</div>
+  <div class="miss" id="note"></div>
+
+  <div class="card">
+    <h2>This week's games</h2>
+    <div class="games" id="games"><div class="muted">Loading...</div></div>
+  </div>
+
+  <div class="card">
+    <h2>Player props</h2>
+    <div class="muted" id="propInfo"></div>
+    <div class="controls">
+      <select id="fGame" aria-label="Game"></select>
+      <select id="fPos" aria-label="Position"><option value="">All positions</option><option>QB</option><option>RB</option><option>WR</option><option>TE</option></select>
+      <select id="fStat" aria-label="Stat"><option value="">All stats</option></select>
+      <input id="fName" type="text" placeholder="Search player" aria-label="Search player">
+      <select id="fSort" aria-label="Sort">
+        <option value="game">Sort: game</option>
+        <option value="edge">Sort: biggest model vs book gap</option>
+        <option value="over">Sort: highest model Over %</option>
+        <option value="under">Sort: highest model Under %</option>
+      </select>
+      <label class="muted"><input type="checkbox" id="fBook"> only rows with a sportsbook line</label>
+    </div>
+    <div class="tw"><table>
+      <thead><tr><th>Player</th><th>Stat</th><th>Model line</th><th>Range</th><th>Book</th><th>Your line</th><th>Model chance at line</th><th>Gap</th><th>History</th><th>Slip</th></tr></thead>
+      <tbody id="props"><tr><td colspan="10" class="muted">Loading...</td></tr></tbody>
+    </table></div>
+    <div class="muted">Range = typical low to high (middle half of recent games, adjusted for this matchup). "Model chance at line" is how often the Over would have hit in the player's last 10 games after adjusting for this matchup, with a small smoothing. Gap = model chance minus the sportsbook's no-vig chance; positive means the model likes the Over more than the book does.</div>
+  </div>
+
+  <div class="card slip" id="slipCard" style="display:none">
+    <h2>Parlay slip</h2>
+    <div id="slip"></div>
+  </div>
+</div>
+
+<script>
+const FILES = {
+  games: "data/games_upcoming.csv", hist: "data/line_history.csv", trends: "data/team_trends.csv",
+  stints: "data/coordinators.csv", def: "data/defense_allowed.csv", props: "data/props.csv", book: "data/book_props.csv"
+};
+const EDGE = 0.07;
+let GAMES = [], HIST = [], TR = {}, STINTS = [], DEF = {}, PROPS = [], BOOK = {}, ROWS = [], SLIP = [], ENTERED = {}, PAYOUT = "";
+
+function parseCSV(text) {
+  const rows = [];
+  let row = [], f = "", q = false;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (q) {
+      if (c === '"') { if (text[i + 1] === '"') { f += '"'; i++; } else { q = false; } } else { f += c; }
+    } else if (c === '"') { q = true; }
+    else if (c === ",") { row.push(f); f = ""; }
+    else if (c === "\n") { row.push(f); rows.push(row); row = []; f = ""; }
+    else if (c !== "\r") { f += c; }
+  }
+  if (f !== "" || row.length) { row.push(f); rows.push(row); }
+  const head = rows.shift() || [];
+  return rows.filter(r => r.length > 1 || r[0]).map(r => Object.fromEntries(head.map((h, i) => [h, r[i] === undefined ? "" : r[i]])));
+}
+async function loadCSV(path) {
+  const res = await fetch(path + "?t=" + Date.now(), { cache: "no-store" });
+  if (!res.ok) throw new Error(path + " not found (" + res.status + ")");
+  return parseCSV(await res.text());
+}
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const num = v => (v === "" || v === undefined || v === null ? null : (isNaN(Number(v)) ? null : Number(v)));
+function normName(s) { return (s || "").toLowerCase().replace(/[^a-z ]/g, " ").replace(/\b(jr|sr|ii|iii|iv|v)\b/g, "").replace(/\s+/g, " ").trim(); }
+function fmtTime(t) { if (!t) return ""; const [h, m] = t.split(":").map(Number); return ((h % 12) || 12) + ":" + String(m || 0).padStart(2, "0") + (h >= 12 ? " PM" : " AM") + " ET"; }
+function fmtDay(d) { const dt = new Date(d + "T12:00:00"); return isNaN(dt) ? d : dt.toLocaleDateString(undefined, { weekday: "short", month: "short", day: "numeric" }); }
+function lsGet(k) { try { return localStorage.getItem(k) || ""; } catch (e) { return ""; } }
+function lsSet(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+const f1 = (v, d) => { const n = num(v); return n === null ? "n/a" : n.toFixed(d === undefined ? 1 : d); };
+const pct = p => (p === null ? "n/a" : Math.round(p * 100) + "%");
+const signed = n => (n >= 0 ? "+" : "") + n;
+function implied(price) { const n = num(price); if (n === null) return null; return n < 0 ? -n / (-n + 100) : 100 / (n + 100); }
+function fairOdds(p) { if (p === null || p <= 0 || p >= 1) return "n/a"; return p >= 0.5 ? String(Math.round(-(p / (1 - p)) * 100)) : "+" + Math.round((1 - p) / p * 100); }
+function median(a) { const s = a.slice().sort((x, y) => x - y); const m = s.length >> 1; return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2; }
+function list(s) { return s ? s.split(";").map(Number) : []; }
+
+function callerOn(team, side, day) {
+  let best = null;
+  STINTS.forEach(s => {
+    if (s.team !== team || s.side !== side || s.calls_plays !== "Y") return;
+    if (day < s.start_date || (s.end_date && day > s.end_date)) return;
+    if (!best || s.start_date > best.start_date) best = s;
+  });
+  return best;
+}
+
+/* ---------- Games ---------- */
+function spreadText(g, v) {
+  const n = num(v);
+  if (n === null) return "n/a";
+  if (n === 0) return "PK";
+  return (n > 0 ? g.home_team : g.away_team) + " -" + Math.abs(n);
+}
+function mlText(v) { const n = num(v); return n === null ? "n/a" : (n > 0 ? "+" + n : String(n)); }
+function weatherChips(g) {
+  let chips = '<span class="chip">' + esc(g.roof || "roof n/a") + '</span><span class="chip">' + esc(g.surface || "surface n/a") + "</span>";
+  const indoors = (g.weather_note || "").includes("indoors");
+  let line;
+  if (indoors) line = "Indoors";
+  else if (g.temp_f !== "" && g.temp_f !== undefined) {
+    line = Math.round(g.temp_f) + "°F · wind " + Math.round(g.wind_mph) + " mph · precip " + g.precip_pct + "%";
+    if (num(g.wind_mph) >= 15) chips += '<span class="chip q">Windy</span>';
+    if (num(g.temp_f) <= 32) chips += '<span class="chip q">Freezing</span>';
+    if (num(g.precip_pct) >= 50) { const tf = num(g.temp_f); chips += '<span class="chip q">' + (tf !== null && tf <= 32 ? "Snow" : tf !== null && tf <= 36 ? "Rain or snow" : "Rain") + " likely (" + Math.round(num(g.precip_pct)) + "%)</span>"; }
+  } else line = g.weather_note || "Weather not available";
+  return { line, chips };
+}
+function trendText(team) {
+  const t = TR[team];
+  if (!t) return "no trend data";
+  return "ATS " + t.ats_w + "-" + t.ats_l + (num(t.ats_p) ? "-" + t.ats_p : "") + " · O/U " + t.over + "O-" + t.under + "U (last " + t.games + ") · avg " + f1(t.avg_pf) + " for, " + f1(t.avg_pa) + " against" +
+    (t.head_coach ? "<br>HC " + esc(t.head_coach) + " since 2022: ATS " + esc(t.hc_ats) + ", " + esc(t.hc_ou) : "");
+}
+function defText(team) {
+  const d = DEF[team];
+  if (!d) return "n/a";
+  const n = Object.keys(DEF).filter(t => t !== "LEAGUE").length;
+  const part = (k, label) => label + " " + d[k + "_rank"] + "/" + n;
+  return part("qb", "QB") + " · " + part("rb", "RB") + " · " + part("wr", "WR") + " · " + part("te", "TE");
+}
+function coordText(team, day) {
+  const dc = callerOn(team, "DEF", day), oc = callerOn(team, "OFF", day);
+  return "Plays called by " + (oc ? esc(oc.name) : "n/a") + " · defense " + (dc ? esc(dc.name) : "n/a");
+}
+function moveText(g) {
+  const h = HIST.filter(r => r.game_id === g.game_id);
+  if (h.length < 2) return '<span class="muted">No line movement logged yet.</span>';
+  const a = h[0], b = h[h.length - 1];
+  const ds = num(b.spread_line) - num(a.spread_line), dt = num(b.total_line) - num(a.total_line);
+  const mv = (x, unit) => (x === 0 || isNaN(x)) ? "no change" : signed(Math.round(x * 10) / 10) + " " + unit;
+  return "Since " + esc(a.detected_at) + ": spread " + esc(spreadText(g, a.spread_line)) + " → " + esc(spreadText(g, b.spread_line)) + " (" + esc(g.home_team) + " line " + mv(-ds, "pts") +
+    "), total " + esc(a.total_line) + " → " + esc(b.total_line) + " (" + mv(dt, "pts") + ")";
+}
+function renderGames() {
+  const el = $("games");
+  if (!GAMES.length) { el.innerHTML = '<div class="muted">No games in the next 8 days.</div>'; return; }
+  el.innerHTML = GAMES.map(g => {
+    const w = weatherChips(g);
+    const sp = num(g.spread_line), tot = num(g.total_line);
+    let imp = "";
+    if (sp !== null && tot !== null) imp = g.away_team + " " + (tot / 2 - sp / 2).toFixed(1) + " · " + g.home_team + " " + (tot / 2 + sp / 2).toFixed(1);
+    return '<div class="game"><h3>' + esc(g.away_team) + " @ " + esc(g.home_team) + '</h3>' +
+      '<div class="muted">' + esc(fmtDay(g.gameday)) + " · " + esc(fmtTime(g.gametime)) + " · " + esc(g.stadium || "") + "</div>" +
+      '<div class="row"><strong>Spread</strong> ' + esc(spreadText(g, g.spread_line)) + " · <strong>Total</strong> " + esc(tot === null ? "n/a" : tot) +
+      " · <strong>ML</strong> " + esc(g.away_team) + " " + esc(mlText(g.away_moneyline)) + " / " + esc(g.home_team) + " " + esc(mlText(g.home_moneyline)) + "</div>" +
+      (imp ? '<div class="row muted">Implied scores: ' + esc(imp) + "</div>" : "") +
+      '<div class="row muted">' + esc(w.line) + "</div><div>" + w.chips + "</div>" +
+      '<div class="row muted">' + moveText(g) + "</div>" +
+      '<details><summary>Teams, coaches and defenses</summary><div class="in">' +
+      "<strong>" + esc(g.away_team) + "</strong>: " + trendText(g.away_team) + "<br>" + coordText(g.away_team, g.gameday) + "<br>Defense rank vs position (1 = allows most): " + esc(defText(g.away_team)) +
+      "<br><br><strong>" + esc(g.home_team) + "</strong>: " + trendText(g.home_team) + "<br>" + coordText(g.home_team, g.gameday) + "<br>Defense rank vs position (1 = allows most): " + esc(defText(g.home_team)) +
+      "</div></details></div>";
+  }).join("");
+}
+
+/* ---------- Props ---------- */
+function prepare() {
+  ROWS = PROPS.map(r => {
+    const x = Object.assign({}, r);
+    x.id = r.gsis_id + "|" + r.stat;
+    x.isTD = r.stat === "anytime_td";
+    x.scaledArr = list(r.scaled);
+    x.rawArr = list(r.samples);
+    x.key = normName(r.name) + "|" + r.stat;
+    return x;
+  });
+}
+function bookInfo(r) {
+  const entries = BOOK[r.key];
+  if (!entries || !entries.length) return null;
+  if (r.isTD) {
+    const ps = entries.map(e => implied(e.over)).filter(p => p !== null);
+    if (!ps.length) return null;
+    const best = entries.filter(e => num(e.over) !== null).sort((a, b) => num(b.over) - num(a.over))[0];
+    return { line: null, pBook: ps.reduce((a, b) => a + b, 0) / ps.length, text: "Yes " + mlText(best.over) + " (" + esc(best.book) + ", " + entries.length + " books)", vig: true };
+  }
+  const lines = entries.map(e => num(e.line)).filter(v => v !== null);
+  if (!lines.length) return null;
+  const L = median(lines);
+  const at = entries.filter(e => num(e.line) === L);
+  const ps = [];
+  at.forEach(e => {
+    const o = implied(e.over), u = implied(e.under);
+    if (o !== null && u !== null) ps.push(o / (o + u)); else if (o !== null) ps.push(o);
+  });
+  const o = at.map(e => num(e.over)).filter(v => v !== null), u = at.map(e => num(e.under)).filter(v => v !== null);
+  const range = Math.min(...lines) === Math.max(...lines) ? "" : " (books range " + Math.min(...lines) + "-" + Math.max(...lines) + ")";
+  return { line: L, pBook: ps.length ? ps.reduce((a, b) => a + b, 0) / ps.length : null,
+    text: "O/U " + L + " · best over " + (o.length ? mlText(Math.max(...o)) : "n/a") + " / best under " + (u.length ? mlText(Math.max(...u)) : "n/a") + range };
+}
+function pOver(r, L) {
+  if (r.isTD) return num(r.p_over);
+  const a = r.scaledArr;
+  if (!a.length) return null;
+  return (a.filter(v => v > L).length + 0.5) / (a.length + 1);
+}
+function evalRow(r) {
+  const b = bookInfo(r);
+  const mine = num(ENTERED[r.id]);
+  const L = r.isTD ? null : (mine !== null ? mine : (b && b.line !== null ? b.line : num(r.line)));
+  const p = pOver(r, L);
+  let gap = null;
+  if (b && b.pBook !== null) {
+    const pAtBook = r.isTD ? p : pOver(r, b.line);
+    gap = pAtBook === null ? null : pAtBook - b.pBook;
+  }
+  const hits = r.isTD || L === null ? null : r.rawArr.filter(v => v > L).length;
+  return { r, b, L, p, gap, hits, mine };
+}
+function ctx(r) {
+  const out = [];
+  const base = num(r.base);
+  const part = (label, avg, n) => {
+    if (!num(n)) return;
+    const a = num(avg);
+    const d = base ? " (" + signed(Math.round((a / base - 1) * 100)) + "%)" : "";
+    out.push(label + ": " + f1(avg) + " in " + n + (num(n) === 1 ? " game" : " games") + d);
+  };
+  part("vs " + r.opp, r.vs_opp_avg, r.vs_opp_n);
+  if (r.dc) part("vs DC " + r.dc, r.vs_dc_avg, r.vs_dc_n);
+  if (r.hc) part("vs HC " + r.hc, r.vs_hc_avg, r.vs_hc_n);
+  return out;
+}
+function statusChip(s) {
+  const x = (s || "").toLowerCase();
+  if (!x) return "";
+  return '<span class="chip ' + (x.includes("doubtful") || x.includes("questionable") || x.includes("day") ? "q" : "") + '">' + esc(s) + "</span>";
+}
+function renderProps() {
+  const g = $("fGame").value, pos = $("fPos").value, st = $("fStat").value, nm = normName($("fName").value), onlyBook = $("fBook").checked;
+  let list_ = ROWS.map(evalRow).filter(e => {
+    const r = e.r;
+    if (g && r.game_id !== g) return false;
+    if (pos && r.pos !== pos) return false;
+    if (st && r.stat !== st) return false;
+    if (nm && !normName(r.name).includes(nm)) return false;
+    if (onlyBook && !e.b) return false;
+    return true;
+  });
+  const sort = $("fSort").value;
+  const key = {
+    game: e => 0,
+    edge: e => -(e.gap === null ? -1 : Math.abs(e.gap)),
+    over: e => -(e.p === null ? -1 : e.p),
+    under: e => -(e.p === null ? -1 : 1 - e.p)
+  }[sort];
+  if (sort !== "game") list_.sort((a, b) => key(a) - key(b));
+  const shown = list_.slice(0, 250);
+  $("props").innerHTML = shown.length ? shown.map(e => {
+    const r = e.r;
+    const slipOn = SLIP.some(s => s.id === r.id);
+    let gapCell = '<span class="muted">n/a</span>';
+    if (e.gap !== null) {
+      const cls = e.gap >= EDGE ? "ok" : e.gap <= -EDGE ? "q" : "";
+      const lab = e.gap >= EDGE ? "Model likes Over" : e.gap <= -EDGE ? "Model likes Under" : "Close to book";
+      gapCell = '<span class="chip ' + cls + '">' + lab + "</span><div class=\"muted\">" + signed(Math.round(e.gap * 100)) + " pts" + (e.b.vig ? " (book price includes vig)" : "") + "</div>";
+    }
+    const chance = r.isTD ? "Model chance of a TD: <strong>" + pct(e.p) + "</strong><div class=\"muted\">fair odds " + esc(fairOdds(e.p)) + "</div>"
+      : "Over " + (e.L === null ? "" : e.L) + ": <strong>" + pct(e.p) + "</strong><div class=\"muted\">Under " + pct(e.p === null ? null : 1 - e.p) + " · last 10 raw: Over hit " + e.hits + "/" + r.rawArr.length + "</div>";
+    const history = ctx(r);
+    return "<tr><td><strong>" + esc(r.name) + "</strong>" + statusChip(r.status) + '<div class="muted">' + esc(r.team) + " · " + esc(r.pos) + " · " + (r.home === "Y" ? "vs " : "@ ") + esc(r.opp) + " · " + esc(r.gameday.slice(5)) + "</div>" +
+      (r.thin === "Y" ? '<span class="chip q">thin sample</span>' : "") + "</td>" +
+      "<td>" + esc(r.label) + "</td>" +
+      '<td class="nowrap">' + (r.isTD ? "n/a" : "<strong>" + esc(r.line) + "</strong>") + '<div class="muted">avg ' + f1(r.mean, r.isTD ? 2 : 1) + "</div></td>" +
+      '<td class="nowrap">' + (r.isTD ? "" : f1(r.floor) + " to " + f1(r.ceiling)) + "</td>" +
+      "<td>" + (e.b ? esc(e.b.text) : '<span class="muted">none loaded</span>') + "</td>" +
+      "<td>" + (r.isTD ? '<span class="muted">n/a</span>' : '<input class="line" inputmode="decimal" data-line="' + esc(r.id) + '" value="' + esc(ENTERED[r.id] === undefined ? "" : ENTERED[r.id]) + '" placeholder="book line">') + "</td>" +
+      "<td>" + chance + "</td><td>" + gapCell + "</td>" +
+      "<td>" + (history.length ? history.map(esc).join("<br>") : '<span class="muted">no history</span>') +
+      '<details><summary>Details</summary><div class="in">Last 10 games: ' + esc(r.samples.split(";").join(", ")) + "<br>Season avg " + f1(r.season_avg) + " · last 5 avg " + f1(r.l5_avg) +
+      " · weighted base " + f1(r.base) + "<br>Adjustments (1.00 = none): defense " + f1(r.def_factor, 2) + ", game script " + f1(r.script_factor, 2) + ", weather " + f1(r.weather_factor, 2) + ", history " + f1(r.history_factor, 2) + ", teammates " + f1(r.teammate_factor, 2) +
+      (r.notes ? "<br>Notes: " + esc(r.notes) : "") + "</div></details></td>" +
+      '<td class="nowrap">' + (slipOn ? '<button class="alt sm" data-rm="' + esc(r.id) + '">Remove</button>'
+        : '<button class="sm" data-add="' + esc(r.id) + '" data-side="over">Over</button> ' + (r.isTD ? "" : '<button class="alt sm" data-add="' + esc(r.id) + '" data-side="under">Under</button>')) + "</td></tr>";
+  }).join("") : '<tr><td colspan="10" class="muted">No props match these filters (or props.csv has not been built yet).</td></tr>';
+  $("propInfo").textContent = ROWS.length ? ROWS.length + " prop lines loaded. " + (Object.keys(BOOK).length ? "Sportsbook lines loaded for " + Object.keys(BOOK).length + " player-stat pairs." : "No sportsbook lines loaded yet, so type the book's line in 'Your line' to compare.") + (list_.length > 250 ? " Showing the first 250; narrow the filters to see more." : "") : "";
+}
+
+/* ---------- Parlay slip ---------- */
+function legInfo(s) {
+  const r = ROWS.find(x => x.id === s.id);
+  if (!r) return null;
+  const e = evalRow(r);
+  let p = e.p;
+  if (p !== null && s.side === "under") p = 1 - p;
+  return { r, e, p, s };
+}
+function saveSlip() { lsSet("hubSlip", JSON.stringify(SLIP)); }
+function renderSlip() {
+  const card = $("slipCard");
+  const legs = SLIP.map(legInfo).filter(Boolean);
+  if (!legs.length) { card.style.display = "none"; return; }
+  card.style.display = "";
+  const ps = legs.map(l => l.p).filter(p => p !== null);
+  const prod = ps.length === legs.length ? ps.reduce((a, b) => a * b, 1) : null;
+  const games = {}, teams = {};
+  legs.forEach(l => { games[l.r.game_id] = (games[l.r.game_id] || 0) + 1; teams[l.r.team + l.r.game_id] = (teams[l.r.team + l.r.game_id] || 0) + 1; });
+  const sameGame = Object.values(games).some(n => n > 1);
+  const po = implied(PAYOUT);
+  let compare = "";
+  if (po !== null && prod !== null) {
+    const diff = prod - po;
+    compare = "<div>The payout you entered implies <strong>" + pct(po) + "</strong>. Model chance " + pct(prod) + " (" + signed(Math.round(diff * 100)) + " pts). " +
+      (diff > 0 ? "On these numbers the model thinks the payout is better than fair." : "On these numbers the payout is not better than fair.") + "</div>";
+  }
+  $("slip").innerHTML = '<div class="tw"><table><thead><tr><th>Leg</th><th>Line</th><th>Chance</th><th></th></tr></thead><tbody>' + legs.map(l =>
+    "<tr><td><strong>" + esc(l.r.name) + "</strong> " + esc(l.r.label) + " " + (l.s.side === "over" ? "Over" : "Under") + '<div class="muted">' + esc(l.r.team) + " " + (l.r.home === "Y" ? "vs " : "@ ") + esc(l.r.opp) + "</div></td>" +
+    "<td>" + (l.r.isTD ? "Anytime TD" : esc(l.e.L)) + "</td><td>" + pct(l.p) + '</td><td><button class="alt sm" data-rm="' + esc(l.r.id) + '">Remove</button></td></tr>').join("") + "</tbody></table></div>" +
+    '<div class="controls"><div>Combined model chance if the legs were independent: <span class="big">' + pct(prod) + "</span> · fair odds " + esc(fairOdds(prod)) + "</div></div>" +
+    (sameGame ? '<div class="banner">Some legs are in the same game, and legs in one game are usually linked (a QB\'s yards and his receiver\'s yards tend to rise and fall together, for example). Multiplying the chances overstates the odds in that case, and books price those combinations differently.</div>' : "") +
+    '<div class="controls"><label>Payout offered (American odds, e.g. +650): <input id="payout" value="' + esc(PAYOUT) + '" inputmode="text" style="width:110px"></label><button class="alt sm" id="clearSlip">Clear slip</button></div>' + compare;
+}
+
+/* ---------- Setup ---------- */
+function fillFilters() {
+  const gsel = $("fGame");
+  gsel.innerHTML = '<option value="">All games</option>' + GAMES.map(g => '<option value="' + esc(g.game_id) + '">' + esc(g.away_team) + " @ " + esc(g.home_team) + " · " + esc(fmtDay(g.gameday)) + "</option>").join("");
+  const stats = {};
+  ROWS.forEach(r => { stats[r.stat] = r.label; });
+  $("fStat").innerHTML = '<option value="">All stats</option>' + Object.keys(stats).map(k => '<option value="' + k + '">' + esc(stats[k]) + "</option>").join("");
+}
+function redraw() { renderProps(); renderSlip(); }
+
+async function init() {
+  try { ENTERED = JSON.parse(lsGet("hubLines") || "{}"); SLIP = JSON.parse(lsGet("hubSlip") || "[]"); PAYOUT = lsGet("hubPayout"); } catch (e) { ENTERED = {}; SLIP = []; }
+  const keys = Object.keys(FILES);
+  const res = await Promise.allSettled(keys.map(k => loadCSV(FILES[k])));
+  const R = {}, failed = [];
+  keys.forEach((k, i) => { if (res[i].status === "fulfilled") R[k] = res[i].value; else { R[k] = []; failed.push(FILES[k].replace("data/", "")); } });
+  GAMES = R.games.sort((a, b) => (a.gameday + a.gametime).localeCompare(b.gameday + b.gametime));
+  HIST = R.hist; STINTS = R.stints; PROPS = R.props;
+  R.trends.forEach(r => { TR[r.team] = r; });
+  R.def.forEach(r => { DEF[r.team] = r; });
+  R.book.forEach(r => { const k = normName(r.player) + "|" + r.stat; (BOOK[k] = BOOK[k] || []).push({ book: r.book, line: r.line, over: r.over_price, under: r.under_price }); });
+  const missing = failed.filter(f => f !== "book_props.csv");
+  $("note").textContent = missing.length ? "Some data files didn't load, so parts of the page may be empty: " + missing.join(", ") : "";
+  prepare();
+  fillFilters();
+  renderGames();
+  redraw();
+  ["fGame", "fPos", "fStat", "fSort", "fBook"].forEach(id => $(id).addEventListener("change", redraw));
+  $("fName").addEventListener("input", redraw);
+  document.body.addEventListener("click", ev => {
+    const t = ev.target;
+    if (!(t instanceof HTMLElement)) return;
+    if (t.dataset.add) { if (!SLIP.some(s => s.id === t.dataset.add)) SLIP.push({ id: t.dataset.add, side: t.dataset.side }); saveSlip(); redraw(); }
+    else if (t.dataset.rm) { SLIP = SLIP.filter(s => s.id !== t.dataset.rm); saveSlip(); redraw(); }
+    else if (t.id === "clearSlip") { SLIP = []; saveSlip(); redraw(); }
+  });
+  document.body.addEventListener("change", ev => {
+    const t = ev.target;
+    if (t.dataset && t.dataset.line !== undefined) {
+      const v = t.value.trim();
+      if (v === "" || num(v) === null) delete ENTERED[t.dataset.line]; else ENTERED[t.dataset.line] = v;
+      lsSet("hubLines", JSON.stringify(ENTERED));
+      redraw();
+    } else if (t.id === "payout") { PAYOUT = t.value.trim(); lsSet("hubPayout", PAYOUT); renderSlip(); }
+  });
+}
+init();
+</script>
+</body>
+</html>
