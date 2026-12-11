@@ -25,6 +25,9 @@ jobs:
         run: python scripts/fetch_context.py
       - name: Build Model B and backtest
         run: python scripts/fetch_model_b.py
+      - name: Build Model B+ column
+        continue-on-error: true
+        run: python scripts/fetch_model_bplus.py
       - name: Save a snapshot for later scoring
         run: python scripts/save_history.py
       - name: Save results
