@@ -1,0 +1,86 @@
+team,side,role,name,start_date,end_date,calls_plays,confidence,note
+ARI,DEF,DC,Nick Rallis,2023-03-01,2026-11-23,Y,wikipedia+news,fired late Nov 2026
+ARI,DEF,DC,Teryl Austin,2026-11-24,,Y,news,interim
+ARI,OFF,OC,Nathaniel Hackett,2026-03-01,,N,wikipedia,
+ARI,OFF,PLAYCALLER,Mike LaFleur,2026-03-01,,Y,unverified,head coach calls plays
+ATL,DEF,DC,Jeff Ulbrich,2025-03-01,,Y,wikipedia,
+ATL,OFF,OC,Tommy Rees,2026-03-01,,Y,wikipedia,
+BAL,DEF,DC,Anthony Weaver,2026-03-01,,Y,wikipedia,
+BAL,OFF,OC,Declan Doyle,2026-03-01,,Y,wikipedia,
+BUF,DEF,DC,Jim Leonhard,2026-03-01,,Y,wikipedia,
+BUF,OFF,PLAYCALLER,Joe Brady,2023-11-15,,Y,known,head coach calls plays
+BUF,OFF,OC,Pete Carmichael Jr.,2026-03-01,,N,wikipedia,
+CAR,DEF,DC,Ejiro Evero,2023-03-01,2026-10-30,Y,wikipedia+news,fired Oct 30 2026
+CAR,DEF,DC,Todd Wash,2026-10-31,,Y,news,interim; calls the defense
+CAR,OFF,OC,Brad Idzik,2024-03-01,,Y,wikipedia,
+CHI,DEF,DC,Dennis Allen,2025-03-01,,Y,wikipedia,
+CHI,OFF,PLAYCALLER,Ben Johnson,2025-03-01,,Y,known,head coach calls plays
+CHI,OFF,OC,Press Taylor,2026-03-01,,N,wikipedia,
+CIN,DEF,DC,Al Golden,2025-03-01,,Y,wikipedia,
+CIN,OFF,OC,Dan Pitcher,2024-03-01,,N,wikipedia,
+CIN,OFF,PLAYCALLER,Zac Taylor,2024-03-01,,Y,unverified,head coach calls plays
+CLE,DEF,DC,Mike Rutenberg,2026-03-01,,Y,wikipedia,
+CLE,OFF,OC,Travis Switzer,2026-03-01,,N,wikipedia,
+CLE,OFF,PLAYCALLER,Todd Monken,2026-03-01,,Y,unverified,head coach calls plays
+DAL,DEF,DC,Christian Parker,2026-03-01,,Y,wikipedia,
+DAL,OFF,OC,Klayton Adams,2025-03-01,,N,wikipedia,
+DAL,OFF,PLAYCALLER,Brian Schottenheimer,2025-03-01,,Y,known,head coach calls plays
+DEN,DEF,DC,Vance Joseph,2023-03-01,,Y,wikipedia,
+DEN,OFF,PLAYCALLER,Sean Payton,2023-03-01,2026-09-01,Y,known,head coach calls plays
+DEN,OFF,OC,Davis Webb,2026-09-01,2026-10-05,Y,news,called plays Weeks 1-4
+DEN,OFF,PLAYCALLER,Sean Payton,2026-10-06,,Y,news,took plays back after Week 4
+DET,DEF,DC,Kelvin Sheppard,2025-03-01,,Y,wikipedia,
+DET,OFF,OC,Drew Petzing,2026-03-01,,Y,wikipedia,
+GB,DEF,DC,Jonathan Gannon,2026-03-01,,Y,wikipedia,
+GB,OFF,PLAYCALLER,Matt LaFleur,2019-03-01,,Y,known,head coach calls plays
+GB,OFF,OC,Adam Stenavich,2022-03-01,,N,wikipedia,
+HOU,DEF,DC,Matt Burke,2023-03-01,,Y,wikipedia,
+HOU,OFF,OC,Nick Caley,2025-03-01,,Y,wikipedia,
+IND,DEF,DC,Lou Anarumo,2025-03-01,,Y,wikipedia,
+IND,OFF,OC,Jim Bob Cooter,2023-03-01,,N,wikipedia,
+IND,OFF,PLAYCALLER,Shane Steichen,2023-03-01,,Y,known,head coach calls plays
+JAX,DEF,DC,Anthony Campanile,2025-03-01,,Y,wikipedia,
+JAX,OFF,OC,Grant Udinski,2025-03-01,,N,wikipedia,
+JAX,OFF,PLAYCALLER,Liam Coen,2025-03-01,,Y,known,head coach calls plays
+KC,DEF,DC,Steve Spagnuolo,2019-03-01,,Y,wikipedia,
+KC,OFF,PLAYCALLER,Andy Reid,2013-03-01,,Y,known,head coach calls plays
+KC,OFF,OC,Eric Bieniemy,2026-03-01,,N,wikipedia,
+LA,DEF,DC,Chris Shula,2024-03-01,,Y,wikipedia,
+LA,OFF,PLAYCALLER,Sean McVay,2017-03-01,,Y,known,head coach calls plays
+LA,OFF,OC,Nathan Scheelhaase,2026-03-01,,N,wikipedia,
+LAC,DEF,DC,Chris O'Leary,2026-03-01,,Y,wikipedia,
+LAC,OFF,OC,Mike McDaniel,2026-03-01,2026-12-07,Y,news,fired Dec 7 2026
+LAC,OFF,PLAYCALLER,Shane Day,2026-12-08,,Y,news,took over play-calling; not confirmed as OC
+LV,DEF,DC,Rob Leonard,2026-03-01,,Y,wikipedia,
+LV,OFF,OC,Andrew Janocko,2026-03-01,,N,wikipedia,
+LV,OFF,PLAYCALLER,Klint Kubiak,2026-03-01,,Y,unverified,head coach calls plays
+MIA,DEF,DC,Sean Duggan,2026-03-01,,Y,wikipedia,
+MIA,OFF,OC,Bobby Slowik,2026-03-01,,Y,wikipedia,
+MIN,DEF,DC,Brian Flores,2023-03-01,,Y,wikipedia,
+MIN,OFF,OC,Wes Phillips,2022-03-01,,N,wikipedia,
+MIN,OFF,PLAYCALLER,Kevin O'Connell,2022-03-01,,Y,known,head coach calls plays
+NE,DEF,DC,Zak Kuhr,2026-03-01,,Y,wikipedia,
+NE,OFF,OC,Josh McDaniels,2025-03-01,,Y,wikipedia,
+NO,DEF,DC,Brandon Staley,2025-03-01,,Y,wikipedia,
+NO,OFF,OC,Doug Nussmeier,2025-03-01,,N,wikipedia,
+NO,OFF,PLAYCALLER,Kellen Moore,2026-03-01,,Y,unverified,head coach calls plays
+NYG,DEF,DC,Dennard Wilson,2026-03-01,,Y,wikipedia,
+NYG,OFF,OC,Matt Nagy,2026-03-01,,Y,wikipedia,
+NYJ,DEF,DC,Brian Duker,2026-03-01,,Y,wikipedia,
+NYJ,OFF,OC,Frank Reich,2026-03-01,,Y,wikipedia,
+PHI,DEF,DC,Vic Fangio,2024-03-01,,Y,wikipedia,
+PHI,OFF,OC,Sean Mannion,2026-03-01,,Y,wikipedia,
+PIT,DEF,DC,Patrick Graham,2026-03-01,,Y,wikipedia,
+PIT,OFF,OC,Brian Angelichio,2026-03-01,,N,wikipedia,
+PIT,OFF,PLAYCALLER,Mike McCarthy,2026-03-01,,Y,unverified,head coach calls plays
+SEA,DEF,DC,Aden Durde,2024-03-01,,Y,wikipedia,
+SEA,OFF,OC,Brian Fleury,2026-03-01,,Y,wikipedia,
+SF,DEF,DC,Raheem Morris,2026-03-01,,Y,wikipedia,
+SF,OFF,PLAYCALLER,Kyle Shanahan,2017-03-01,,Y,known,head coach calls plays
+SF,OFF,OC,Klay Kubiak,2025-03-01,,N,wikipedia,
+TB,DEF,DC,Todd Bowles,2019-03-01,,Y,wikipedia,
+TB,OFF,OC,Zac Robinson,2026-03-01,,Y,wikipedia,
+TEN,DEF,DC,Gus Bradley,2026-03-01,,Y,wikipedia,
+TEN,OFF,OC,Brian Daboll,2026-03-01,,Y,wikipedia,
+WAS,DEF,DC,Daronte Jones,2026-03-01,,Y,wikipedia,
+WAS,OFF,OC,David Blough,2026-03-01,,Y,wikipedia,
