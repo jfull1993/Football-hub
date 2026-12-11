@@ -1,18 +1,18 @@
 game_id,season,week,gameday,gametime,away_team,home_team,stadium,location,roof,surface,spread_line,total_line,away_moneyline,home_moneyline,temp_f,wind_mph,precip_pct,weather_note
-2026_14_TB_BAL,2026,14,2026-12-13,13:00,TB,BAL,M&T Bank Stadium,Home,outdoors,grass,2.5,43.5,117,-139,54.7,9.7,0,
-2026_14_NO_CAR,2026,14,2026-12-13,13:00,NO,CAR,Bank of America Stadium,Home,outdoors,grass,5.5,45.5,210,-255,55.9,3.9,7,
-2026_14_KC_CIN,2026,14,2026-12-13,13:00,KC,CIN,Paycor Stadium,Home,outdoors,fieldturf,-2.5,47.5,-147,124,47.4,6.0,84,
-2026_14_ATL_CLE,2026,14,2026-12-13,13:00,ATL,CLE,Huntington Bank Field,Home,outdoors,grass,3,35.5,146,-173,46.0,11.1,47,
-2026_14_TEN_DET,2026,14,2026-12-13,13:00,TEN,DET,Ford Field,Home,dome,fieldturf,9.5,53.5,431,-575,45.8,4.3,65,indoors
-2026_14_CHI_MIA,2026,14,2026-12-13,13:00,CHI,MIA,Hard Rock Stadium,Home,outdoors,grass,-15.5,40.5,-1260,780,80.2,20.8,7,
-2026_14_DEN_NYJ,2026,14,2026-12-13,13:00,DEN,NYJ,MetLife Stadium,Home,outdoors,fieldturf,-3,42.5,-156,132,52.9,9.7,0,
-2026_14_IND_PHI,2026,14,2026-12-13,13:00,IND,PHI,Lincoln Financial Field,Home,outdoors,grass,3,42.5,132,-157,54.3,10.2,0,
-2026_14_HOU_WAS,2026,14,2026-12-13,13:00,HOU,WAS,Northwest Stadium,Home,outdoors,grass,-3,44.5,-158,133,55.1,10.1,0,
-2026_14_LAC_LV,2026,14,2026-12-13,16:05,LAC,LV,Allegiant Stadium,Home,dome,grass,3,43.5,145,-172,49.0,4.1,0,indoors
-2026_14_NYG_SEA,2026,14,2026-12-13,16:25,NYG,SEA,Lumen Field,Home,outdoors,fieldturf,8.5,39.5,330,-420,44.1,4.8,80,
-2026_14_LA_SF,2026,14,2026-12-13,16:25,LA,SF,Levi's Stadium,Home,outdoors,grass,5.5,46.5,219,-267,56.5,3.2,0,
-2026_14_BUF_GB,2026,14,2026-12-13,20:20,BUF,GB,Lambeau Field,Home,outdoors,grass,-2.5,50.5,-144,122,30.4,6.8,0,
-2026_14_PIT_JAX,2026,14,2026-12-14,20:15,PIT,JAX,EverBank Stadium,Home,outdoors,grass,6.5,38.5,249,-306,66.4,12.8,54,
-2026_15_SF_LAC,2026,15,2026-12-17,20:15,SF,LAC,SoFi Stadium,Home,dome,matrixturf,-13.5,46.5,-1060,680,69.0,6.0,6,indoors
-2026_15_SEA_PHI,2026,15,2026-12-19,17:00,SEA,PHI,Lincoln Financial Field,Home,outdoors,grass,-7.5,40.5,-437,341,43.0,3.8,4,
-2026_15_CHI_BUF,2026,15,2026-12-19,20:20,CHI,BUF,Highmark Stadium,Home,outdoors,a_turf,1.5,51.5,104,-123,31.6,2.4,12,
+2026_14_TB_BAL,2026,14,2026-12-13,13:00,TB,BAL,M&T Bank Stadium,Home,outdoors,grass,2.5,43.5,118,-139,54.7,9.7,0,
+2026_14_NO_CAR,2026,14,2026-12-13,13:00,NO,CAR,Bank of America Stadium,Home,outdoors,grass,5.5,45.5,203,-246,55.9,3.9,5,
+2026_14_KC_CIN,2026,14,2026-12-13,13:00,KC,CIN,Paycor Stadium,Home,outdoors,fieldturf,-2.5,47.5,-141,119,47.4,6.0,87,
+2026_14_ATL_CLE,2026,14,2026-12-13,13:00,ATL,CLE,Huntington Bank Field,Home,outdoors,grass,3,35.5,147,-174,46.0,11.1,75,
+2026_14_TEN_DET,2026,14,2026-12-13,13:00,TEN,DET,Ford Field,Home,dome,fieldturf,10,53.5,443,-594,45.8,4.3,71,indoors
+2026_14_CHI_MIA,2026,14,2026-12-13,13:00,CHI,MIA,Hard Rock Stadium,Home,outdoors,grass,-15.5,40.5,-1240,770,80.2,20.8,5,
+2026_14_DEN_NYJ,2026,14,2026-12-13,13:00,DEN,NYJ,MetLife Stadium,Home,outdoors,fieldturf,-3,42.5,-156,131,52.9,9.7,0,
+2026_14_IND_PHI,2026,14,2026-12-13,13:00,IND,PHI,Lincoln Financial Field,Home,outdoors,grass,3,42.5,130,-153,54.3,10.2,0,
+2026_14_HOU_WAS,2026,14,2026-12-13,13:00,HOU,WAS,Northwest Stadium,Home,outdoors,grass,-3,45.5,-158,134,55.1,10.1,0,
+2026_14_LAC_LV,2026,14,2026-12-13,16:05,LAC,LV,Allegiant Stadium,Home,dome,grass,3,43.5,144,-171,49.0,4.1,0,indoors
+2026_14_NYG_SEA,2026,14,2026-12-13,16:25,NYG,SEA,Lumen Field,Home,outdoors,fieldturf,8.5,39.5,357,-460,44.1,4.8,85,
+2026_14_LA_SF,2026,14,2026-12-13,16:25,LA,SF,Levi's Stadium,Home,outdoors,grass,5.5,46.5,216,-262,56.5,3.2,0,
+2026_14_BUF_GB,2026,14,2026-12-13,20:20,BUF,GB,Lambeau Field,Home,outdoors,grass,-2.5,50.5,-145,123,30.4,6.8,0,
+2026_14_PIT_JAX,2026,14,2026-12-14,20:15,PIT,JAX,EverBank Stadium,Home,outdoors,grass,6.5,38.5,238,-292,66.4,12.8,83,
+2026_15_SF_LAC,2026,15,2026-12-17,20:15,SF,LAC,SoFi Stadium,Home,dome,matrixturf,-13.5,46.5,-1060,680,69.0,6.0,5,indoors
+2026_15_SEA_PHI,2026,15,2026-12-19,17:00,SEA,PHI,Lincoln Financial Field,Home,outdoors,grass,-7,40.5,-434,340,43.0,3.8,6,
+2026_15_CHI_BUF,2026,15,2026-12-19,20:20,CHI,BUF,Highmark Stadium,Home,outdoors,a_turf,1.5,51.5,104,-123,31.6,2.4,15,
