@@ -654,7 +654,117 @@ function renderSlip() {
     '<div class="muted">The links between legs are football-logic estimates (a QB and his receiver, a shootout, a runner and a passer), not yet fitted to real results. Treat the combined number as a better guide than multiplying, not as exact.</div>' +
     '<div class="controls"><label>Payout offered (American odds, e.g. +650): <input id="payout" value="' + esc(PAYOUT) + '" inputmode="text" style="width:110px"></label><button class="alt sm" id="clearSlip">Clear slip</button></div>' + compare;
 }
+/* ---------- Freshness stamps, live injury flags, "both models agree" filter ---------- */
+FILES.inj = "data/injuries_latest.csv";
+let INJ_ROWS = [], BOOK_STAMP = "", BOOK_GAMES = 0;
+const _loadCSV = loadCSV;
+loadCSV = async function (path) {
+  const rows = await _loadCSV(path);
+  if (path.indexOf("injuries_latest") >= 0) INJ_ROWS = rows;
+  if (path.indexOf("book_props") >= 0) {
+    const g = {};
+    rows.forEach(r => { if (/^\d{4}-\d\d-\d\d \d\d:\d\d/.test(r.fetched_at || "") && r.fetched_at > BOOK_STAMP) BOOK_STAMP = r.fetched_at; g[r.game] = 1; });
+    BOOK_GAMES = Object.keys(g).length;
+  }
+  return rows;
+};
+function isOutStatus(s) { return /\b(out|ir|doubtful|inactive|suspended|sus|pup|nfi|reserve)\b/i.test(s || ""); }
+const _prepare = prepare;
+prepare = function () {
+  _prepare();
+  const inj = {};
+  INJ_ROWS.forEach(r => { inj[normName(r.player)] = r; });
+  ROWS.forEach(r => {
+    r.status0 = r.status || "";
+    const i = inj[normName(r.name)];
+    if (i && i.status) {
+      const cur = i.status;
+      r.status = cur.toLowerCase() === r.status0.toLowerCase() ? cur : cur + (r.status0 ? " (was " + r.status0 + ")" : " (new)");
+      r.statusNow = cur;
+    } else { r.statusNow = r.status0; }
+  });
+};
+statusChip = function (s) {
+  const x = (s || "").trim();
+  if (!x) return "";
+  const cls = isOutStatus(x) ? "out" : /questionable|day|limited/i.test(x) ? "q" : "";
+  return '<span class="chip ' + cls + '">' + esc(x) + "</span>";
+};
+function bothSide(r) {
+  const b = PB[r.id];
+  if (!b || r.isTD) return null;
+  const bl = num(b.book_line), ma = num(r.mean), mb = num(b.b_mean);
+  if (bl === null || ma === null || mb === null) return null;
+  const t = Math.max(0.5, bl * 0.04);
+  if (ma - bl > t && mb - bl > t) return "over";
+  if (bl - ma > t && bl - mb > t) return "under";
+  return null;
+}
+const _renderProps = renderProps;
+renderProps = function () {
+  const all = ROWS, hideOut = $("xOut") && $("xOut").checked, both = $("xBoth") && $("xBoth").checked;
+  ROWS = all.filter(r => (!hideOut || !isOutStatus(r.statusNow)) && (!both || bothSide(r)));
+  const shownCount = ROWS.length;
+  try { _renderProps(); } finally { ROWS = all; }
+  const hidden = all.length - shownCount;
+  if (hidden > 0 && $("propInfo")) $("propInfo").textContent += " " + hidden + " hidden by the filters above.";
+};
+const _renderSlip = renderSlip;
+renderSlip = function () {
+  _renderSlip();
+  const legs = SLIP.map(legInfo).filter(Boolean).filter(l => isOutStatus(l.r.statusNow));
+  if (legs.length && $("slip")) $("slip").insertAdjacentHTML("afterbegin", '<div class="banner">Check your slip: ' + legs.map(l => esc(l.r.name) + " is listed " + esc(l.r.statusNow)).join("; ") + ". A leg on a player who does not play loses or is voided depending on the book.</div>");
+};
 
+function ago(d) {
+  const m = Math.round((Date.now() - d.getTime()) / 60000);
+  if (m < 2) return "just now";
+  if (m < 90) return m + " min ago";
+  const h = m / 60;
+  if (h < 36) return Math.round(h) + " h ago";
+  return Math.round(h / 24) + " days ago";
+}
+function stale(d, hours) { return Date.now() - d.getTime() > hours * 3600000; }
+async function commitDate(path, user, repo) {
+  const key = "hubStamp|" + path;
+  try { const c = JSON.parse(sessionStorage.getItem(key) || "null"); if (c && Date.now() - c.t < 600000) return new Date(c.d); } catch (e) {}
+  const res = await fetch("https://api.github.com/repos/" + user + "/" + repo + "/commits?per_page=1&path=" + encodeURIComponent(path));
+  if (!res.ok) throw new Error("no");
+  const j = await res.json();
+  const d = j[0] && j[0].commit && j[0].commit.committer && j[0].commit.committer.date;
+  if (!d) throw new Error("none");
+  try { sessionStorage.setItem(key, JSON.stringify({ t: Date.now(), d: d })); } catch (e) {}
+  return new Date(d);
+}
+async function drawFresh() {
+  const host = location.hostname, seg = location.pathname.split("/").filter(Boolean)[0];
+  const parts = [];
+  if (BOOK_STAMP) {
+    const d = new Date(BOOK_STAMP.replace(" UTC", "").replace(" ", "T") + ":00Z");
+    if (!isNaN(d)) parts.push('Sportsbook lines (' + BOOK_GAMES + ' games): ' + (stale(d, 36) ? '<span class="chip q">' : "<strong>") + ago(d) + (stale(d, 36) ? "</span>" : "</strong>") + '<span class="muted"> (each game is refreshed ~90 min before kickoff)</span>');
+  }
+  if (/\.github\.io$/.test(host) && seg) {
+    const user = host.split(".")[0];
+    const files = [["Props", "data/props.csv"], ["Model B", "data/props_b.csv"], ["Injury list", "data/injuries_latest.csv"]];
+    const res = await Promise.allSettled(files.map(f => commitDate(f[1], user, seg)));
+    res.forEach((r, i) => { if (r.status === "fulfilled") parts.push(files[i][0] + ": " + (stale(r.value, 48) ? '<span class="chip q">' : "<strong>") + ago(r.value) + (stale(r.value, 48) ? "</span>" : "</strong>")); });
+  }
+  const el = $("fresh");
+  if (!parts.length) { if (el) el.style.display = "none"; return; }
+  if (el) el.innerHTML = "<strong>Data last updated</strong> · " + parts.join(" · ");
+}
+(function () {
+  const note = $("note");
+  if (note) note.insertAdjacentHTML("afterend", '<div class="card" id="fresh" style="padding:10px 16px;font-size:13px;display:block"><span class="muted">Checking when the data was last updated...</span></div>');
+  const bk = $("fBook");
+  if (bk && bk.parentElement) bk.parentElement.insertAdjacentHTML("afterend",
+    ' <label class="muted"><input type="checkbox" id="xOut" checked> hide players listed Out/Doubtful</label>' +
+    ' <label class="muted"><input type="checkbox" id="xBoth"> only where both models beat the book line the same way</label>');
+  document.addEventListener("change", ev => { if (ev.target && (ev.target.id === "xOut" || ev.target.id === "xBoth")) redraw(); });
+  window.addEventListener("load", () => { setTimeout(() => { drawFresh().catch(() => { const el = $("fresh"); if (el && /Checking/.test(el.textContent)) el.style.display = "none"; }); }, 1200); });
+})();
+
+  
 /* ---------- Setup ---------- */
 function fillFilters() {
   const gsel = $("fGame");
