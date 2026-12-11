@@ -54,7 +54,7 @@
     if (d.pos !== "RB" && (g.weather_note || "").indexOf("indoors") === -1) {
       var w = num(g.wind_mph), pr = num(g.precip_pct), t = num(g.temp_f);
       if (w !== null && w >= 15) { score -= 1; reasons.push("windy (" + Math.round(w) + " mph)"); }
-      if (pr !== null && pr >= 50) { score -= 0.5; reasons.push("rain/snow likely"); }
+      if (pr !== null && pr >= 50) { score -= 0.5; reasons.push((t !== null && t <= 32 ? "snow" : t !== null && t <= 36 ? "rain or snow" : "rain") + " likely (" + Math.round(pr) + "%)"); }
       if (t !== null && t <= 32) { score -= 0.5; reasons.push("freezing"); }
     }
     if (inj === "q") reasons.push("listed " + d.status);
