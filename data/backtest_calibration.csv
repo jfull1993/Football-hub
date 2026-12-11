@@ -11,12 +11,12 @@ pass_yds,Model A,40-50%,125,0.4103,0.416
 pass_yds,Model A,50-60%,277,0.5464,0.5199
 pass_yds,Model A,60-70%,97,0.6804,0.4845
 pass_yds,Model A,70-100%,97,0.7976,0.5567
-pass_yds,Model B,0-30%,51,0.2458,0.2157
-pass_yds,Model B,30-40%,107,0.3548,0.243
-pass_yds,Model B,40-50%,216,0.4575,0.5046
-pass_yds,Model B,50-60%,193,0.5462,0.5544
-pass_yds,Model B,60-70%,108,0.6464,0.5648
-pass_yds,Model B,70-100%,52,0.7603,0.6731
+pass_yds,Model B,0-30%,51,0.2448,0.2157
+pass_yds,Model B,30-40%,107,0.355,0.2336
+pass_yds,Model B,40-50%,212,0.4565,0.5
+pass_yds,Model B,50-60%,196,0.545,0.5612
+pass_yds,Model B,60-70%,109,0.6465,0.5688
+pass_yds,Model B,70-100%,52,0.7606,0.6731
 completions,Baseline,0-30%,14,0.2273,0.5714
 completions,Baseline,30-40%,67,0.3199,0.4179
 completions,Baseline,40-50%,166,0.4095,0.5
@@ -29,12 +29,12 @@ completions,Model A,40-50%,108,0.4108,0.5278
 completions,Model A,50-60%,251,0.5473,0.4183
 completions,Model A,60-70%,116,0.681,0.569
 completions,Model A,70-100%,102,0.795,0.6078
-completions,Model B,0-30%,68,0.2343,0.2059
-completions,Model B,30-40%,106,0.3556,0.3585
-completions,Model B,40-50%,206,0.4514,0.4417
-completions,Model B,50-60%,183,0.5468,0.5574
-completions,Model B,60-70%,114,0.6442,0.5965
-completions,Model B,70-100%,50,0.7632,0.76
+completions,Model B,0-30%,67,0.233,0.209
+completions,Model B,30-40%,108,0.3553,0.3519
+completions,Model B,40-50%,206,0.4519,0.4417
+completions,Model B,50-60%,184,0.5478,0.5598
+completions,Model B,60-70%,114,0.6459,0.6053
+completions,Model B,70-100%,48,0.7655,0.75
 pass_tds,Baseline,0-30%,53,0.2107,0.2642
 pass_tds,Baseline,30-40%,129,0.3193,0.4031
 pass_tds,Baseline,40-50%,161,0.4103,0.3727
@@ -47,12 +47,12 @@ pass_tds,Model A,40-50%,134,0.4105,0.4104
 pass_tds,Model A,50-60%,260,0.545,0.4462
 pass_tds,Model A,60-70%,96,0.6792,0.6042
 pass_tds,Model A,70-100%,42,0.7926,0.4286
-pass_tds,Model B,0-30%,99,0.2137,0.1818
-pass_tds,Model B,30-40%,151,0.3541,0.3311
-pass_tds,Model B,40-50%,224,0.4642,0.4866
-pass_tds,Model B,50-60%,132,0.5367,0.4697
-pass_tds,Model B,60-70%,81,0.6495,0.6173
-pass_tds,Model B,70-100%,40,0.7511,0.725
+pass_tds,Model B,0-30%,99,0.214,0.1818
+pass_tds,Model B,30-40%,150,0.3539,0.3333
+pass_tds,Model B,40-50%,230,0.4648,0.4696
+pass_tds,Model B,50-60%,127,0.538,0.4961
+pass_tds,Model B,60-70%,80,0.6489,0.6125
+pass_tds,Model B,70-100%,41,0.7494,0.7317
 rush_yds,Baseline,0-30%,154,0.2241,0.3377
 rush_yds,Baseline,30-40%,536,0.322,0.3806
 rush_yds,Baseline,40-50%,1003,0.4108,0.4177
@@ -65,12 +65,12 @@ rush_yds,Model A,40-50%,773,0.4109,0.3984
 rush_yds,Model A,50-60%,1246,0.5348,0.4318
 rush_yds,Model A,60-70%,245,0.6793,0.4653
 rush_yds,Model A,70-100%,95,0.7805,0.5263
-rush_yds,Model B,0-30%,446,0.2531,0.2915
-rush_yds,Model B,30-40%,1153,0.3512,0.3773
-rush_yds,Model B,40-50%,1117,0.445,0.4449
-rush_yds,Model B,50-60%,491,0.5395,0.4725
-rush_yds,Model B,60-70%,76,0.6344,0.5526
-rush_yds,Model B,70-100%,9,0.7566,0.5556
+rush_yds,Model B,0-30%,452,0.2537,0.292
+rush_yds,Model B,30-40%,1153,0.3519,0.379
+rush_yds,Model B,40-50%,1110,0.4453,0.4378
+rush_yds,Model B,50-60%,492,0.5399,0.4858
+rush_yds,Model B,60-70%,76,0.6355,0.5526
+rush_yds,Model B,70-100%,9,0.7584,0.5556
 carries,Baseline,0-30%,51,0.22,0.3137
 carries,Baseline,30-40%,254,0.3222,0.4567
 carries,Baseline,40-50%,535,0.4107,0.4336
@@ -83,12 +83,12 @@ carries,Model A,40-50%,430,0.4111,0.4512
 carries,Model A,50-60%,751,0.5423,0.4687
 carries,Model A,60-70%,215,0.6801,0.4512
 carries,Model A,70-100%,161,0.7955,0.5031
-carries,Model B,0-30%,222,0.2629,0.3288
-carries,Model B,30-40%,591,0.3536,0.3909
-carries,Model B,40-50%,645,0.4469,0.4465
-carries,Model B,50-60%,406,0.5447,0.5616
-carries,Model B,60-70%,146,0.6402,0.5616
-carries,Model B,70-100%,36,0.76,0.6111
+carries,Model B,0-30%,223,0.2625,0.3229
+carries,Model B,30-40%,587,0.3534,0.3969
+carries,Model B,40-50%,644,0.4463,0.4457
+carries,Model B,50-60%,411,0.5444,0.5547
+carries,Model B,60-70%,145,0.6398,0.5655
+carries,Model B,70-100%,36,0.7612,0.6111
 receptions,Baseline,0-30%,468,0.2161,0.3205
 receptions,Baseline,30-40%,1082,0.3208,0.3734
 receptions,Baseline,40-50%,1728,0.4103,0.4115
@@ -101,12 +101,12 @@ receptions,Model A,40-50%,1529,0.4102,0.4088
 receptions,Model A,50-60%,2765,0.5381,0.4481
 receptions,Model A,60-70%,587,0.6803,0.5128
 receptions,Model A,70-100%,298,0.7873,0.557
-receptions,Model B,0-30%,624,0.2555,0.2676
-receptions,Model B,30-40%,1908,0.3527,0.3485
-receptions,Model B,40-50%,2561,0.4492,0.4502
-receptions,Model B,50-60%,1249,0.5416,0.5004
-receptions,Model B,60-70%,423,0.64,0.591
-receptions,Model B,70-100%,95,0.7387,0.6421
+receptions,Model B,0-30%,626,0.2554,0.2812
+receptions,Model B,30-40%,1901,0.3525,0.3425
+receptions,Model B,40-50%,2581,0.4496,0.4487
+receptions,Model B,50-60%,1226,0.5417,0.5073
+receptions,Model B,60-70%,429,0.6391,0.5874
+receptions,Model B,70-100%,97,0.7377,0.6392
 rec_yds,Baseline,0-30%,276,0.2241,0.3551
 rec_yds,Baseline,30-40%,1158,0.3205,0.3903
 rec_yds,Baseline,40-50%,2329,0.4102,0.3963
@@ -119,12 +119,12 @@ rec_yds,Model A,40-50%,2016,0.4101,0.3924
 rec_yds,Model A,50-60%,2751,0.5307,0.4246
 rec_yds,Model A,60-70%,337,0.6804,0.4332
 rec_yds,Model A,70-100%,86,0.7769,0.4651
-rec_yds,Model B,0-30%,765,0.2519,0.2693
-rec_yds,Model B,30-40%,2196,0.356,0.3479
-rec_yds,Model B,40-50%,2327,0.4438,0.4353
-rec_yds,Model B,50-60%,1125,0.5407,0.4764
-rec_yds,Model B,60-70%,335,0.6359,0.5582
-rec_yds,Model B,70-100%,76,0.7422,0.5921
+rec_yds,Model B,0-30%,768,0.2521,0.2682
+rec_yds,Model B,30-40%,2195,0.356,0.3503
+rec_yds,Model B,40-50%,2334,0.444,0.4314
+rec_yds,Model B,50-60%,1115,0.5412,0.4798
+rec_yds,Model B,60-70%,337,0.6359,0.5579
+rec_yds,Model B,70-100%,75,0.7419,0.6133
 anytime_td,Baseline,0-30%,5950,0.1657,0.1953
 anytime_td,Baseline,30-40%,1829,0.3386,0.3084
 anytime_td,Baseline,40-50%,865,0.4463,0.3919
@@ -155,9 +155,9 @@ ALL,Model A,40-50%,5969,0.4154,0.4038
 ALL,Model A,50-60%,8797,0.5368,0.4396
 ALL,Model A,60-70%,1900,0.6762,0.4989
 ALL,Model A,70-100%,1013,0.7858,0.5489
-ALL,Model B,0-30%,8862,0.2047,0.2136
-ALL,Model B,30-40%,7689,0.3516,0.3544
-ALL,Model B,40-50%,7922,0.4472,0.4451
-ALL,Model B,50-60%,4126,0.5422,0.5041
-ALL,Model B,60-70%,1445,0.64,0.5848
-ALL,Model B,70-100%,370,0.749,0.6595
+ALL,Model B,0-30%,8873,0.2048,0.2145
+ALL,Model B,30-40%,7678,0.3517,0.3541
+ALL,Model B,40-50%,7943,0.4474,0.4418
+ALL,Model B,50-60%,4098,0.5424,0.5095
+ALL,Model B,60-70%,1452,0.6398,0.5847
+ALL,Model B,70-100%,370,0.7489,0.6622
