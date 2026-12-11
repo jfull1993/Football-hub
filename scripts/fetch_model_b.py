@@ -19,6 +19,7 @@ from sklearn.model_selection import KFold
 from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler
 
+import ctx_features as cx
 from fetch_splits import YEARS_BACK, current_season, load_games, load_stats, norm_team, to_float
 from fetch_coordinators import load_stints
 from fetch_props import (MIN_RECENT, PASS_TYPE, POS_STATS, POSITIONS, TD_PRIOR, build_logs, half_line,
@@ -41,7 +42,9 @@ ALLOW = {"pass_yds": "pass_yds", "completions": "completions", "pass_tds": "pass
 FEATURES = ["w8", "m3", "sp", "career", "n_prior", "sd8", "tgt4", "car4", "att4", "imp", "fav", "tot", "home",
             "indoor", "temp", "wind", "opp_rel", "opp_n", "pos_qb", "pos_rb", "pos_wr", "pos_te", "vo_rel",
             "miss_tgt", "miss_car", "miss_att"]
-MODELS = ["Baseline", "Model A", "Model B"]
+NBASE = len(FEATURES)
+MODELS = ["Baseline", "Model A", "Model B", "Model B+"]   # Model B+ = Model B plus the extra context in ctx_features.py
+MARGIN = 0.002           # Model B+ must beat Model B's Brier score by this much to be used for a stat
 BLOCK_WEEKS = 6          # retrain every this many weeks during the backtest
 MIN_TRAIN = 1500         # rows needed before a stat gets a model
 TEST_START = None        # set in main()
@@ -115,6 +118,7 @@ def build_context(logs, info, games):
             imps.append(tot / 2)
     c.avg_imp = (sum(imps) / len(imps)) if imps else 22.0
     c.missing_cache = {}
+    cx.prepare(c)
     return c
 
 
@@ -169,7 +173,7 @@ def eligible(pos, stat, prior):
     return mean([g[stat] for g in rec4]) >= MIN_RECENT[stat]
 
 
-def make_row(c, pid, i, stat, pos, g_ctx, opp, key, team, missing):
+def make_row(c, pid, i, stat, pos, g_ctx, opp, key, team, missing, gkey=None):
     """Features for predicting player `pid`'s stat in a game coming after his first `i` games."""
     gl = c.logs[pid]
     vals = c.vals[pid][stat][:i]
@@ -203,7 +207,8 @@ def make_row(c, pid, i, stat, pos, g_ctx, opp, key, team, missing):
          "opp_n": float(len(window)), "pos_qb": 1.0 if pos == "QB" else 0.0, "pos_rb": 1.0 if pos == "RB" else 0.0,
          "pos_wr": 1.0 if pos == "WR" else 0.0, "pos_te": 1.0 if pos == "TE" else 0.0, "vo_rel": vo_rel,
          "miss_tgt": missing[0], "miss_car": missing[1], "miss_att": missing[2]}
-    return {"x": [f[n] for n in FEATURES], "f": f, "last10": vals[-10:], "key": key, "pid": pid, "stat": stat,
+    x = [f[n] for n in FEATURES] + cx.features(c, pid, pos, stat, team, opp, key, i, gkey or key)
+    return {"x": x, "f": f, "last10": vals[-10:], "key": key, "pid": pid, "stat": stat,
             "vs": vs, "flags12": [1.0 if g["tds"] > 0 else 0.0 for g in prior[-12:]], "pos": pos}
 
 
@@ -284,10 +289,11 @@ def baseline_td(r):
 
 # ---------------------------------------------------------------- Model B
 class ModelB:
-    def __init__(self, stat, rows):
+    def __init__(self, stat, rows, ncols=None):
         self.stat = stat
         self.td = stat == "anytime_td"
-        X = np.array([r["x"] for r in rows], dtype=float)
+        self.ncols = ncols or NBASE
+        X = np.array([r["x"][:self.ncols] for r in rows], dtype=float)
         y = np.array([r["y"] for r in rows], dtype=float)
         if self.td:
             self.lin = make_pipeline(StandardScaler(), LogisticRegression(C=0.3, max_iter=400))
@@ -320,7 +326,7 @@ class ModelB:
                                              l2_regularization=2.0, random_state=0)
 
     def mean(self, xs):
-        X = np.array(xs, dtype=float)
+        X = np.array([x[:self.ncols] for x in xs], dtype=float)
         if self.td:
             return (self.lin.predict_proba(X)[:, 1] + self.gb.predict_proba(X)[:, 1]) / 2
         return np.clip((self.lin.predict(X) + self.gb.predict(X)) / 2, 0.0, None)
@@ -367,14 +373,21 @@ def run_backtest(c, rows):
             test = [r for r in rows[stat] if r["key"] in set(blk)]
             if len(train) < MIN_TRAIN or not test:
                 continue
-            mb = ModelB(stat, train)
+            mb = ModelB(stat, train, NBASE)
             mus = mb.mean([r["x"] for r in test])
-            for r, mub in zip(test, mus):
+            mbp = ModelB(stat, train, len(train[0]["x"])) if "Model B+" in MODELS else None
+            if mbp is not None:
+                musp = mbp.mean([r["x"] for r in test])
+            else:
+                musp = [None] * len(test)
+            for r, mub, mup in zip(test, mus, musp):
                 y = r["y"]
                 if stat == "anytime_td":
                     acc[(stat, "Baseline")].append((None, y, baseline_td(r), y))
                     acc[(stat, "Model A")].append((None, y, model_a(c, r), y))
                     acc[(stat, "Model B")].append((None, y, float(mub), y))
+                    if mup is not None:
+                        acc[(stat, "Model B+")].append((None, y, float(mup), y))
                     continue
                 nl = naive_line(r["f"])
                 hit = 1.0 if y > nl else 0.0
@@ -382,8 +395,24 @@ def run_backtest(c, rows):
                 acc[(stat, "Baseline")].append((r["f"]["w8"], y, p_over_samples(r["last10"], r["f"]["w8"], nl) if r["last10"] else 0.5, hit))
                 acc[(stat, "Model A")].append((mua, y, p_over_samples(r["last10"], mua, nl), hit))
                 acc[(stat, "Model B")].append((float(mub), y, mb.p_over(float(mub), nl), hit))
+                if mup is not None:
+                    acc[(stat, "Model B+")].append((float(mup), y, mbp.p_over(float(mup), nl), hit))
     span = f"{test_keys[0][0]} wk {test_keys[0][1]} to {test_keys[-1][0]} wk {test_keys[-1][1]}"
     return acc, span
+
+
+def pick_variants(acc):
+    """Per stat, use Model B+ only if it beat Model B in the backtest (by Brier score, with a small margin)."""
+    out = {}
+    for stat in STATS:
+        a, b = acc.get((stat, "Model B"), []), acc.get((stat, "Model B+"), [])
+        if a and b and len(a) == len(b):
+            ba = sum((p - h) ** 2 for _, _, p, h in a) / len(a)
+            bb = sum((p - h) ** 2 for _, _, p, h in b) / len(b)
+            out[stat] = "B+" if bb < ba - MARGIN else "B"
+        else:
+            out[stat] = "B"
+    return out
 
 
 def summarize(acc, span):
@@ -423,7 +452,7 @@ def book_medians():
     return {k: sorted(v)[len(v) // 2] for k, v in out.items()}
 
 
-def predict_upcoming(c, rows):
+def predict_upcoming(c, rows, variants):
     props = read_csv(PROPS)
     if not props:
         print("data/props.csv is missing; skipping this week's Model B lines.")
@@ -441,7 +470,8 @@ def predict_upcoming(c, rows):
     models = {}
     for stat in STATS:
         if len(rows[stat]) >= MIN_TRAIN:
-            models[stat] = ModelB(stat, rows[stat])
+            plus = variants.get(stat) == "B+"
+            models[stat] = ModelB(stat, rows[stat], len(rows[stat][0]["x"]) if plus else NBASE)
     last_key = max((k for gl in c.keys.values() for k in gl), default=(0, 0))
     far = (last_key[0], last_key[1] + 1)
     out = []
@@ -453,89 +483,4 @@ def predict_upcoming(c, rows):
         if not g:
             continue
         team, opp = p["team"], p["opp"]
-        indoors = "indoors" in (g.get("weather_note") or "") or (g.get("roof") or "").lower() in ("dome", "closed")
-        sp, tot = to_float(g.get("spread_line")), to_float(g.get("total_line"))
-        home = p["home"] == "Y"
-        fav = None if sp is None else (sp if home else -sp)
-        gc = {"imp": (tot / 2 + fav / 2) if (tot and fav is not None) else None, "fav": fav, "tot": tot,
-              "home": 1.0 if home else 0.0, "indoor": 1.0 if indoors else 0.0,
-              "temp": to_float(g.get("temp_f")), "wind": to_float(g.get("wind_mph"))}
-        gone = [m for m in inj.get(team, []) if m != pid]
-        miss = [0.0, 0.0, 0.0]
-        for m in gone:
-            a, b, d = usage_before(c, m, far)
-            miss = [miss[0] + a, miss[1] + b, miss[2] + d]
-        n = len(c.logs[pid])
-        row = make_row(c, pid, n, stat, p["pos"], gc, opp, far, team, miss)
-        mb = models[stat]
-        mu = float(mb.mean([row["x"]])[0])
-        rec = {"gsis_id": pid, "stat": stat, "name": p["name"], "b_mean": round(mu, 3)}
-        a_line = to_float(p.get("line"))
-        if stat == "anytime_td":
-            rec.update({"b_line": "", "b_floor": "", "b_ceiling": "", "b_p_over": round(mu, 3),
-                        "b_p_at_a_line": "", "book_line": "", "b_p_at_book": ""})
-        else:
-            line, lo, hi = mb.line_and_range(mu)
-            bl = books.get((norm_name(p["name"]), stat))
-            rec.update({"b_line": line, "b_floor": round(lo, 1), "b_ceiling": round(hi, 1),
-                        "b_p_over": round(mb.p_over(mu, line), 3),
-                        "b_p_at_a_line": round(mb.p_over(mu, a_line), 3) if a_line is not None else "",
-                        "book_line": "" if bl is None else bl,
-                        "b_p_at_book": "" if bl is None else round(mb.p_over(mu, bl), 3)})
-        out.append(rec)
-    return out
-
-
-def write_csv(path, rows, cols=None):
-    if not rows:
-        return
-    os.makedirs("data", exist_ok=True)
-    with open(path, "w", newline="", encoding="utf-8") as f:
-        w = csv.DictWriter(f, fieldnames=cols or list(rows[0].keys()))
-        w.writeheader()
-        w.writerows(rows)
-
-
-def main():
-    global TEST_START
-    this_season = current_season()
-    TEST_START = (this_season - 2, 1)
-    games = load_games()
-    stats = {}
-    for season in range(this_season - YEARS_BACK, this_season + 1):
-        r = load_stats(season)
-        if r:
-            stats[season] = r
-    if not stats:
-        print("No player stats could be loaded; leaving existing data untouched.")
-        sys.exit(1)
-    stints = load_stints() if os.path.exists("data/coordinators.csv") else []
-    logs, info = build_logs(games, stats, stints)
-    print("Building features from history...")
-    c = build_context(logs, info, games)
-    rows = dataset(c)
-    print("Rows per stat:", {s: len(rows[s]) for s in STATS})
-    print("Running the backtest (this takes a few minutes)...")
-    acc, span = run_backtest(c, rows)
-    summary, cal = summarize(acc, span)
-    if summary:
-        write_csv(OUT_SUM, summary)
-        write_csv(OUT_CAL, cal)
-        print(f"Backtest saved ({span}).")
-        for s in summary:
-            if s["stat"] == "ALL":
-                print(f"  {s['model']:9s} n={s['n']:6d} brier={s['brier']} picks={s['picks']} hit={s['pick_hit_rate']}")
-    else:
-        print("Not enough history for a backtest; skipping it.")
-    print("Training on all history and predicting this week...")
-    preds = predict_upcoming(c, rows)
-    if preds:
-        write_csv(OUT_B, preds)
-        print(f"Saved Model B lines for {len(preds)} props.")
-    elif not summary:
-        print("Nothing to save.")
-        sys.exit(1)
-
-
-if __name__ == "__main__":
-    main()
+        indoors = "indoors" in (g.get("weather_note") or "") or (g.get("roof") or "").lower() in ("dome
