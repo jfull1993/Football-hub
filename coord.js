@@ -56,7 +56,12 @@
           fnum(r.league_pass_yds_pg, 0) + " / " + fnum(r.league_rush_yds_pg, 0) + "), " +
           gamesWord(num(r.games)) + " with " + esc(opp) + smallChip(num(r.games));
       }
-      out += "<div class=\"sec\">" + t + (more ? "<div class=\"muted\">" + more + "</div>" : "") + "</div>";
+      var ca = CREC2["DEF|ALL|" + dc.name], career = "";
+      if (ca && ca[k + "_ppg"] !== undefined && ca[k + "_ppg"] !== "") {
+        career = "Career since 2022 across all his teams: " + fnum(ca[k + "_ppg"]) + " PPR/game to " + esc(d.pos) + "s" + vsLg(ca[k + "_vs_league"]) +
+          ", " + fnum(ca.points_pg) + " points/game allowed, " + gamesWord(num(ca.games)) + smallChip(num(ca.games));
+      }
+      out += "<div class=\"sec\">" + t + (more ? "<div class=\"muted\">" + more + "</div>" : "") + (career ? "<div class=\"muted\">" + career + "</div>" : "") + "</div>";
     }
     var oc = callerOn(d.team, "OFF", day);
     if (oc) {
@@ -66,7 +71,9 @@
         fnum(r2.pass_yds_pg, 0) + " pass yds and " + fnum(r2.rush_yds_pg, 0) + " rush yds per game (league " +
         fnum(r2.league_pass_yds_pg, 0) + " / " + fnum(r2.league_rush_yds_pg, 0) + "), " + gamesWord(num(r2.games)) + smallChip(num(r2.games));
       else t2 += "no games on record";
-      out += "<div class=\"sec\">" + t2 + note(oc) + "</div>";
+      var ca2 = CREC2["OFF|ALL|" + oc.name], career2 = "";
+      if (ca2) career2 = "Career since 2022 across all his teams: " + fnum(ca2.points_pg) + " points/game (league " + fnum(ca2.league_points_pg) + "), " + gamesWord(num(ca2.games)) + smallChip(num(ca2.games));
+      out += "<div class=\"sec\">" + t2 + note(oc) + (career2 ? "<div class=\"muted\">" + career2 + "</div>" : "") + "</div>";
     }
     return out;
   }
