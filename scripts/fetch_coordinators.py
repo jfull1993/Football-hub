@@ -155,8 +155,28 @@ def record_rows(stints, dc_games, oc_games, league, pbg):
         row["league_rush_yds_pg"] = base["off_rush_yds"]
         row["skill_ppr_pg"] = sum(g.get("ppr", 0.0) for _, g in items) / n
         row["league_skill_ppr_pg"] = base["off_ppr"]
-        rows.append(row)
+                rows.append(row)
+    rows += career_rows(rows)
     return rows
+
+
+def career_rows(rows):
+    """For anyone with games at more than one team, add a team='ALL' row (games-weighted average)."""
+    groups = defaultdict(list)
+    for r in rows:
+        groups[(r["side"], r["name"])].append(r)
+    out = []
+    for (side, name), rs in groups.items():
+        if len(rs) < 2:
+            continue
+        total = sum(r["games"] for r in rs)
+        agg = {"name": name, "side": side, "team": "ALL", "games": total}
+        for col in REC_COLS[4:]:
+            vals = [(r["games"], r[col]) for r in rs if isinstance(r.get(col), float)]
+            wsum = sum(g for g, _ in vals)
+            agg[col] = sum(g * v for g, v in vals) / wsum if wsum else ""
+        out.append(agg)
+    return out
 
 
 REC_COLS = ["name", "side", "team", "games", "points_pg", "league_points_pg",
