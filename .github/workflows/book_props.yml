@@ -1,0 +1,30 @@
+name: Fetch sportsbook props
+
+on:
+  schedule:
+    - cron: "20 13 * * 3"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch sportsbook props
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+        run: python scripts/fetch_book_props.py
+      - name: Save results
+        run: |
+          git config user.name "football-hub bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || git commit -m "Update sportsbook props"
+          git pull --rebase
+          git push
