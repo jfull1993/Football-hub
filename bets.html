@@ -233,4 +233,615 @@ function drawScore() {
   });
   $("scBody").innerHTML = h + '</tbody></table></div><div class="muted">Brier measures how honest the stated chances were: 0.25 is what always saying 50% scores. Pick hit rate = how often the Over/Under call was right when a model was at least 60% or at most 40% sure about a normal-looking line. Average miss is in the stat\'s own units. Baseline = plain recent average.</div>';
   const labels = {}; SUMM.forEach(r => { labels[r.stat] = r.label; });
-  $("calStat").innerHTML = Object.keys(labels).map(k => '
+  $("calStat").innerHTML = Object.keys(labels).map(k => '<option value="' + esc(k) + '">' + esc(labels[k]) + "</option>").join("");
+  drawCal();
+}
+function drawCal() {
+  const st = $("calStat").value, rows = CALIB.filter(r => r.stat === st);
+  const MODELS = ["Baseline", "Model A", "Model B", "Model B+"];
+  if (!rows.length) { $("calTable").innerHTML = "<tr><td>No data.</td></tr>"; return; }
+  const bs = [...new Set(rows.map(r => r.bucket))].sort((a, b) => parseInt(a) - parseInt(b));
+  let h = "<tr><th>Model said</th>" + MODELS.map(m => "<th>" + m + "</th>").join("") + "</tr>";
+  bs.forEach(b => {
+    h += "<tr><td>" + esc(b) + "</td>";
+    MODELS.forEach(m => {
+      const r = rows.find(x => x.bucket === b && x.model === m);
+      if (!r) { h += "<td>-</td>"; return; }
+      const gap = Math.abs(+r.actual_rate - +r.avg_predicted);
+      h += "<td>real " + pct(+r.actual_rate) + ' <span class="muted">(said ' + pct(+r.avg_predicted) + ", n=" + r.n + ")</span> " +
+        (+r.n >= 30 ? '<span class="chip ' + (gap <= 0.06 ? "ok" : gap <= 0.12 ? "" : "q") + '">' + (gap <= 0.06 ? "honest" : gap <= 0.12 ? "a bit off" : "off") + "</span>" : '<span class="muted">few games</span>') + "</td>";
+    });
+    h += "</tr>";
+  });
+  $("calTable").innerHTML = h;
+}
+let OPEN = new Set();
+function gamePropsHTML(g) {
+  const rows = ROWS.filter(r => r.game_id === g.game_id);
+  const k = "p|" + g.game_id;
+  const open = OPEN.has(k) ? " open" : "";
+  if (!rows.length) return '<details data-k="' + esc(k) + '"' + open + '><summary>Player props (0)</summary><div class="in muted">No props for this game yet. They appear after the props workflow runs.</div></details>';
+  const order = { QB: 0, RB: 1, WR: 2, TE: 3 }, so = ORDER_STATS;
+  const teams = [g.away_team, g.home_team];
+  let body = "";
+  teams.forEach(t => {
+    const rs = rows.filter(r => r.team === t).sort((a, b) => (order[a.pos] - order[b.pos]) || a.name.localeCompare(b.name) || (so.indexOf(a.stat) - so.indexOf(b.stat)));
+    if (!rs.length) return;
+    body += '<tr><td colspan="7"><strong>' + esc(t) + "</strong></td></tr>";
+    rs.forEach(r => {
+      const e = evalRow(r);
+      const slipOn = SLIP.some(s => s.id === r.id);
+      let gapCell = '<span class="muted">-</span>';
+      if (e.gap !== null) {
+        const cls = e.gap >= EDGE ? "ok" : e.gap <= -EDGE ? "q" : "";
+        const lab = e.gap >= EDGE ? "Likes Over" : e.gap <= -EDGE ? "Likes Under" : "Close";
+        gapCell = '<span class="chip ' + cls + '">' + lab + "</span>";
+      }
+      body += "<tr><td>" + '<a href="player.html?id=' + encodeURIComponent(r.gsis_id) + '"><strong>' + esc(r.name) + "</strong></a>" + statusChip(r.status) +
+        '<div class="muted">' + esc(r.pos) + " · " + esc(r.label) + "</div></td>" +
+        '<td class="nowrap">' + (r.isTD ? "n/a" : "<strong>" + esc(r.line) + "</strong>") + "</td>" +
+        "<td>" + bCell(r) + "</td>" +
+        "<td>" + (e.b ? esc(e.b.text) : '<span class="muted">-</span>') + "</td>" +
+        '<td class="nowrap">' + (r.isTD ? "TD " + pct(e.p) : "Over " + pct(e.p)) + "</td><td>" + gapCell + "</td>" +
+        '<td class="nowrap">' + (slipOn ? '<button class="alt sm" data-rm="' + esc(r.id) + '">Remove</button>'
+          : '<button class="sm" data-add="' + esc(r.id) + '" data-side="over">Over</button> ' + (r.isTD ? "" : '<button class="alt sm" data-add="' + esc(r.id) + '" data-side="under">Under</button>')) + "</td></tr>";
+    });
+  });
+  return '<details data-k="' + esc(k) + '"' + open + "><summary>Player props (" + rows.length + ')</summary><div class="in"><div class="tw"><table><thead><tr><th>Player</th><th>Model line</th><th>Model B</th><th>Model B+</th><th>Book</th><th>Model chance</th><th>Vs book</th><th>Slip</th></tr></thead><tbody>' + body + "</tbody></table></div>" +
+    '<div class="muted">Model chance is at your line, else the book line, else the model line. Click a name for the full player page.</div></div></details>';
+}
+function renderGames() {
+  const el = $("games");
+  if (!GAMES.length) { el.innerHTML = '<div class="muted">No games in the next 8 days.</div>'; return; }
+  el.innerHTML = GAMES.map(g => {
+    const w = weatherChips(g);
+    const sp = num(g.spread_line), tot = num(g.total_line);
+    let imp = "";
+    if (sp !== null && tot !== null) imp = g.away_team + " " + (tot / 2 - sp / 2).toFixed(1) + " · " + g.home_team + " " + (tot / 2 + sp / 2).toFixed(1);
+    return '<div class="game"><h3>' + esc(g.away_team) + " @ " + esc(g.home_team) + '</h3>' +
+      '<div class="muted">' + esc(fmtDay(g.gameday)) + " · " + esc(fmtTime(g.gametime)) + " · " + esc(g.stadium || "") + "</div>" +
+      '<div class="row"><strong>Spread</strong> ' + esc(spreadText(g, g.spread_line)) + " · <strong>Total</strong> " + esc(tot === null ? "n/a" : tot) +
+      " · <strong>ML</strong> " + esc(g.away_team) + " " + esc(mlText(g.away_moneyline)) + " / " + esc(g.home_team) + " " + esc(mlText(g.home_moneyline)) + "</div>" +
+      (imp ? '<div class="row muted">Implied scores: ' + esc(imp) + "</div>" : "") +
+      '<div class="row muted">' + esc(w.line) + "</div><div>" + w.chips + "</div>" +
+      '<div class="row muted">' + moveText(g) + "</div>" +
+      '<details data-k="t|' + esc(g.game_id) + '"' + (OPEN.has("t|" + g.game_id) ? " open" : "") + '><summary>Teams, coaches and defenses</summary><div class="in">' +
+      "<strong>" + esc(g.away_team) + "</strong>: " + trendText(g.away_team) + "<br>" + coordText(g.away_team, g.gameday) + "<br>Defense rank vs position (1 = allows most): " + esc(defText(g.away_team)) +
+      "<br><br><strong>" + esc(g.home_team) + "</strong>: " + trendText(g.home_team) + "<br>" + coordText(g.home_team, g.gameday) + "<br>Defense rank vs position (1 = allows most): " + esc(defText(g.home_team)) +
+      "</div></details>" + gamePropsHTML(g) + "</div>";
+  }).join("");
+}
+
+/* ---------- Props ---------- */
+function prepare() {
+  ROWS = PROPS.map(r => {
+    const x = Object.assign({}, r);
+    x.id = r.gsis_id + "|" + r.stat;
+    x.isTD = r.stat === "anytime_td";
+    x.scaledArr = list(r.scaled);
+    x.rawArr = list(r.samples);
+    x.key = normName(r.name) + "|" + r.stat;
+    return x;
+  });
+}
+function bookInfo(r) {
+  const entries = BOOK[r.key];
+  if (!entries || !entries.length) return null;
+  if (r.isTD) {
+    const ps = entries.map(e => implied(e.over)).filter(p => p !== null);
+    if (!ps.length) return null;
+    const best = entries.filter(e => num(e.over) !== null).sort((a, b) => num(b.over) - num(a.over))[0];
+    return { line: null, pBook: ps.reduce((a, b) => a + b, 0) / ps.length, text: "Yes " + mlText(best.over) + " (" + esc(best.book) + ", " + entries.length + " books)", vig: true };
+  }
+  const lines = entries.map(e => num(e.line)).filter(v => v !== null);
+  if (!lines.length) return null;
+  const L = median(lines);
+  const at = entries.filter(e => num(e.line) === L);
+  const ps = [];
+  at.forEach(e => {
+    const o = implied(e.over), u = implied(e.under);
+    if (o !== null && u !== null) ps.push(o / (o + u)); else if (o !== null) ps.push(o);
+  });
+  const o = at.map(e => num(e.over)).filter(v => v !== null), u = at.map(e => num(e.under)).filter(v => v !== null);
+  const range = Math.min(...lines) === Math.max(...lines) ? "" : " (books range " + Math.min(...lines) + "-" + Math.max(...lines) + ")";
+  return { line: L, pBook: ps.length ? ps.reduce((a, b) => a + b, 0) / ps.length : null,
+    text: "O/U " + L + " · best over " + (o.length ? mlText(Math.max(...o)) : "n/a") + " / best under " + (u.length ? mlText(Math.max(...u)) : "n/a") + range };
+}
+function pOver(r, L) {
+  if (r.isTD) return num(r.p_over);
+  const a = r.scaledArr;
+  if (!a.length) return null;
+  return (a.filter(v => v > L).length + 0.5) / (a.length + 1);
+}
+function evalRow(r) {
+  const b = bookInfo(r);
+  const mine = num(ENTERED[r.id]);
+  const L = r.isTD ? null : (mine !== null ? mine : (b && b.line !== null ? b.line : num(r.line)));
+  const p = pOver(r, L);
+  let gap = null;
+  if (b && b.pBook !== null) {
+    const pAtBook = r.isTD ? p : pOver(r, b.line);
+    gap = pAtBook === null ? null : pAtBook - b.pBook;
+  }
+  const hits = r.isTD || L === null ? null : r.rawArr.filter(v => v > L).length;
+  return { r, b, L, p, gap, hits, mine };
+}
+function ctx(r) {
+  const out = [];
+  const base = num(r.base);
+  const part = (label, avg, n) => {
+    if (!num(n)) return;
+    const a = num(avg);
+    const d = base ? " (" + signed(Math.round((a / base - 1) * 100)) + "%)" : "";
+    out.push(label + ": " + f1(avg) + " in " + n + (num(n) === 1 ? " game" : " games") + d);
+  };
+  part("vs " + r.opp, r.vs_opp_avg, r.vs_opp_n);
+  if (r.dc) part("vs DC " + r.dc, r.vs_dc_avg, r.vs_dc_n);
+  if (r.hc) part("vs HC " + r.hc, r.vs_hc_avg, r.vs_hc_n);
+  return out;
+}
+function statusChip(s) {
+  const x = (s || "").toLowerCase();
+  if (!x) return "";
+  return '<span class="chip ' + (x.includes("doubtful") || x.includes("questionable") || x.includes("day") ? "q" : "") + '">' + esc(s) + "</span>";
+}
+function renderProps() {
+  const g = $("fGame").value, pos = $("fPos").value, st = $("fStat").value, nm = normName($("fName").value), onlyBook = $("fBook").checked;
+  let list_ = ROWS.map(evalRow).filter(e => {
+    const r = e.r;
+    if (g && r.game_id !== g) return false;
+    if (pos && r.pos !== pos) return false;
+    if (st && r.stat !== st) return false;
+    if (nm && !normName(r.name).includes(nm)) return false;
+    if (onlyBook && !e.b) return false;
+    return true;
+  });
+  const sort = $("fSort").value;
+  const key = {
+    game: e => 0,
+    edge: e => -(e.gap === null ? -1 : Math.abs(e.gap)),
+    over: e => -(e.p === null ? -1 : e.p),
+    under: e => -(e.p === null ? -1 : 1 - e.p)
+  }[sort];
+  if (sort !== "game") list_.sort((a, b) => key(a) - key(b));
+  const shown = list_.slice(0, 250);
+  $("props").innerHTML = shown.length ? shown.map(e => {
+    const r = e.r;
+    const slipOn = SLIP.some(s => s.id === r.id);
+    let gapCell = '<span class="muted">n/a</span>';
+    if (e.gap !== null) {
+      const cls = e.gap >= EDGE ? "ok" : e.gap <= -EDGE ? "q" : "";
+      const lab = e.gap >= EDGE ? "Model likes Over" : e.gap <= -EDGE ? "Model likes Under" : "Close to book";
+      gapCell = '<span class="chip ' + cls + '">' + lab + "</span><div class=\"muted\">" + signed(Math.round(e.gap * 100)) + " pts" + (e.b.vig ? " (book price includes vig)" : "") + "</div>";
+    }
+    const chance = r.isTD ? "Model chance of a TD: <strong>" + pct(e.p) + "</strong><div class=\"muted\">fair odds " + esc(fairOdds(e.p)) + "</div>"
+      : "Over " + (e.L === null ? "" : e.L) + ": <strong>" + pct(e.p) + "</strong><div class=\"muted\">Under " + pct(e.p === null ? null : 1 - e.p) + " · last 10 raw: Over hit " + e.hits + "/" + r.rawArr.length + "</div>";
+    const history = ctx(r);
+    return '<tr><td><a href="player.html?id=' + encodeURIComponent(r.gsis_id) + '"><strong>' + esc(r.name) + "</strong></a>" + statusChip(r.status) + '<div class="muted">' + esc(r.team) + " · " + esc(r.pos) + " · " + (r.home === "Y" ? "vs " : "@ ") + esc(r.opp) + " · " + esc(r.gameday.slice(5)) + "</div>" +
+      (r.thin === "Y" ? '<span class="chip q">thin sample</span>' : "") + "</td>" +
+      "<td>" + esc(r.label) + "</td>" +
+      '<td class="nowrap">' + (r.isTD ? "n/a" : "<strong>" + esc(r.line) + "</strong>") + '<div class="muted">avg ' + f1(r.mean, r.isTD ? 2 : 1) + "</div></td>" +
+      "<td>" + bCell(r) + "</td>" +
+      '<td class="nowrap">' + (r.isTD ? "" : f1(r.floor) + " to " + f1(r.ceiling)) + "</td>" +
+      "<td>" + (e.b ? esc(e.b.text) : '<span class="muted">none loaded</span>') + "</td>" +
+      "<td>" + (r.isTD ? '<span class="muted">n/a</span>' : '<input class="line" inputmode="decimal" data-line="' + esc(r.id) + '" value="' + esc(ENTERED[r.id] === undefined ? "" : ENTERED[r.id]) + '" placeholder="book line">') + "</td>" +
+      "<td>" + chance + "</td><td>" + gapCell + "</td>" +
+      "<td>" + (history.length ? history.map(esc).join("<br>") : '<span class="muted">no history</span>') +
+      '<details><summary>Details</summary><div class="in">Last 10 games: ' + esc(r.samples.split(";").join(", ")) + "<br>Season avg " + f1(r.season_avg) + " · last 5 avg " + f1(r.l5_avg) +
+      " · weighted base " + f1(r.base) + "<br>Adjustments (1.00 = none): defense " + f1(r.def_factor, 2) + ", game script " + f1(r.script_factor, 2) + ", weather " + f1(r.weather_factor, 2) + ", history " + f1(r.history_factor, 2) + ", teammates " + f1(r.teammate_factor, 2) +
+      (r.notes ? "<br>Notes: " + esc(r.notes) : "") + "</div></details></td>" +
+      '<td class="nowrap">' + (slipOn ? '<button class="alt sm" data-rm="' + esc(r.id) + '">Remove</button>'
+        : '<button class="sm" data-add="' + esc(r.id) + '" data-side="over">Over</button> ' + (r.isTD ? "" : '<button class="alt sm" data-add="' + esc(r.id) + '" data-side="under">Under</button>')) + "</td></tr>";
+  }).join("") : '<tr><td colspan="11" class="muted">No props match these filters (or props.csv has not been built yet).</td></tr>';
+  $("propInfo").textContent = ROWS.length ? ROWS.length + " prop lines loaded. " + (Object.keys(BOOK).length ? "Sportsbook lines loaded for " + Object.keys(BOOK).length + " player-stat pairs." : "No sportsbook lines loaded yet, so type the book's line in 'Your line' to compare.") + (list_.length > 250 ? " Showing the first 250; narrow the filters to see more." : "") : "";
+}
+
+/* ---------- Parlay slip ---------- */
+function legInfo(s) {
+  const r = ROWS.find(x => x.id === s.id);
+  if (!r) return null;
+  const e = evalRow(r);
+  let p = e.p;
+  if (p !== null && s.side === "under") p = 1 - p;
+  return { r, e, p, s };
+}
+function saveSlip() { lsSet("hubSlip", JSON.stringify(SLIP)); }
+function renderSlip() {
+  const card = $("slipCard");
+  const legs = SLIP.map(legInfo).filter(Boolean);
+  if (!legs.length) { card.style.display = "none"; return; }
+  card.style.display = "";
+  const ps = legs.map(l => l.p).filter(p => p !== null);
+  const prod = ps.length === legs.length ? ps.reduce((a, b) => a * b, 1) : null;
+  const games = {}, teams = {};
+  legs.forEach(l => { games[l.r.game_id] = (games[l.r.game_id] || 0) + 1; teams[l.r.team + l.r.game_id] = (teams[l.r.team + l.r.game_id] || 0) + 1; });
+  const sameGame = Object.values(games).some(n => n > 1);
+  const po = implied(PAYOUT);
+  let compare = "";
+  if (po !== null && prod !== null) {
+    const diff = prod - po;
+    compare = "<div>The payout you entered implies <strong>" + pct(po) + "</strong>. Model chance " + pct(prod) + " (" + signed(Math.round(diff * 100)) + " pts). " +
+      (diff > 0 ? "On these numbers the model thinks the payout is better than fair." : "On these numbers the payout is not better than fair.") + "</div>";
+  }
+  $("slip").innerHTML = '<div class="tw"><table><thead><tr><th>Leg</th><th>Line</th><th>Chance</th><th></th></tr></thead><tbody>' + legs.map(l =>
+    "<tr><td><strong>" + esc(l.r.name) + "</strong> " + esc(l.r.label) + " " + (l.s.side === "over" ? "Over" : "Under") + '<div class="muted">' + esc(l.r.team) + " " + (l.r.home === "Y" ? "vs " : "@ ") + esc(l.r.opp) + "</div></td>" +
+    "<td>" + (l.r.isTD ? "Anytime TD" : esc(l.e.L)) + "</td><td>" + pct(l.p) + '</td><td><button class="alt sm" data-rm="' + esc(l.r.id) + '">Remove</button></td></tr>').join("") + "</tbody></table></div>" +
+    '<div class="controls"><div>Combined model chance if the legs were independent: <span class="big">' + pct(prod) + "</span> · fair odds " + esc(fairOdds(prod)) + "</div></div>" +
+    (sameGame ? '<div class="banner">Some legs are in the same game, and legs in one game are usually linked (a QB\'s yards and his receiver\'s yards tend to rise and fall together, for example). Multiplying the chances overstates the odds in that case, and books price those combinations differently.</div>' : "") +
+    '<div class="controls"><label>Payout offered (American odds, e.g. +650): <input id="payout" value="' + esc(PAYOUT) + '" inputmode="text" style="width:110px"></label><button class="alt sm" id="clearSlip">Clear slip</button></div>' + compare;
+}
+
+/* ---------- Parlay slip v2 (linked legs): these replace the older slip functions above ---------- */
+function legInfo(s) {
+  const r = ROWS.find(x => x.id === s.id);
+  if (!r) return null;
+  const e = evalRow(r);
+  let p = e.p;
+  if (p !== null && s.side === "under") p = 1 - p;
+  return { r, e, p, s };
+}
+function saveSlip() { lsSet("hubSlip", JSON.stringify(SLIP)); }
+
+/* How two legs tend to move together, for the Over side of both (-1 to 1).
+   These are football-logic estimates, not fitted to data yet. */
+function rhoOver(a, b) {
+  if (a.game_id !== b.game_id) return 0;
+  const A = a.stat, B = b.stat;
+  const pair = (x, y) => (A === x && B === y) || (A === y && B === x);
+  if (a.gsis_id === b.gsis_id) {
+    if (pair("pass_yds", "pass_tds")) return 0.5;
+    if (pair("rec_yds", "receptions")) return 0.8;
+    if (pair("rush_yds", "anytime_td") || pair("rec_yds", "anytime_td")) return 0.3;
+    if (pair("receptions", "anytime_td")) return 0.2;
+    if (pair("pass_tds", "anytime_td")) return 0.1;
+    return 0.1;
+  }
+  if (a.team === b.team) {
+    const qb = a.pos === "QB" ? a : b.pos === "QB" ? b : null;
+    if (qb) {
+      const o = qb === a ? b : a, qs = qb.stat, yds = qs === "pass_yds";
+      if (qs === "pass_yds" || qs === "pass_tds") {
+        if (o.pos === "WR" || o.pos === "TE") {
+          if (o.stat === "rec_yds") return yds ? 0.5 : 0.35;
+          if (o.stat === "receptions") return yds ? 0.4 : 0.25;
+          if (o.stat === "anytime_td") return yds ? 0.2 : 0.4;
+        }
+        if (o.pos === "RB") {
+          if (o.stat === "rec_yds" || o.stat === "receptions") return 0.2;
+          if (o.stat === "rush_yds") return -0.15;
+          if (o.stat === "anytime_td") return yds ? 0.05 : 0.2;
+        }
+      }
+      return 0.05;
+    }
+    if (A === "rush_yds" && B === "rush_yds") return -0.3;
+    const rA = A === "rush_yds", rB = B === "rush_yds";
+    if (rA !== rB) {
+      const o = rA ? b : a;
+      if (o.stat === "rec_yds" || o.stat === "receptions") return -0.1;
+      if (o.stat === "anytime_td") return 0.1;
+    }
+    return 0.07;
+  }
+  const passy = r => ["pass_yds", "pass_tds", "rec_yds", "receptions"].includes(r.stat);
+  return passy(a) && passy(b) ? 0.15 : 0.05;
+}
+function sgn(side) { return side === "under" ? -1 : 1; }
+function rhoEff(ra, sa, rb, sb) { return rhoOver(ra, rb) * sgn(sa) * sgn(sb); }
+
+function qnorm(p) {
+  const a = [-39.69683028665376, 220.9460984245205, -275.9285104469687, 138.357751867269, -30.66479806614716, 2.506628277459239];
+  const b = [-54.47609879822406, 161.5858368580409, -155.6989798598866, 66.80131188771972, -13.28068155288572];
+  const c = [-0.007784894002430293, -0.3223964580411365, -2.400758277161838, -2.549732539343734, 4.374664141464968, 2.938163982698783];
+  const d = [0.007784695709041462, 0.3224671290700398, 2.445134137142996, 3.754408661907416];
+  const lo = 0.02425;
+  let q, r;
+  if (p < lo) { q = Math.sqrt(-2 * Math.log(p)); return (((((c[0] * q + c[1]) * q + c[2]) * q + c[3]) * q + c[4]) * q + c[5]) / ((((d[0] * q + d[1]) * q + d[2]) * q + d[3]) * q + 1); }
+  if (p > 1 - lo) { q = Math.sqrt(-2 * Math.log(1 - p)); return -(((((c[0] * q + c[1]) * q + c[2]) * q + c[3]) * q + c[4]) * q + c[5]) / ((((d[0] * q + d[1]) * q + d[2]) * q + d[3]) * q + 1); }
+  q = p - 0.5; r = q * q;
+  return (((((a[0] * r + a[1]) * r + a[2]) * r + a[3]) * r + a[4]) * r + a[5]) * q / (((((b[0] * r + b[1]) * r + b[2]) * r + b[3]) * r + b[4]) * r + 1);
+}
+function chol(R) {
+  const n = R.length, L = R.map(() => new Array(n).fill(0));
+  for (let i = 0; i < n; i++) for (let j = 0; j <= i; j++) {
+    let s = R[i][j];
+    for (let k = 0; k < j; k++) s -= L[i][k] * L[j][k];
+    if (i === j) { if (s <= 1e-9) return null; L[i][j] = Math.sqrt(s); } else L[i][j] = s / L[j][j];
+  }
+  return L;
+}
+function seeded(seed) {
+  return function () { seed = (seed + 0x6D2B79F5) | 0; let t = Math.imul(seed ^ (seed >>> 15), 1 | seed); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+}
+/* Chance that every leg hits, with legs allowed to move together (a Gaussian copula, simulated 40,000 times). */
+function jointProb(ps, R, seedText) {
+  const n = ps.length;
+  if (n === 1) return ps[0];
+  let M = R, L = chol(M), tries = 0;
+  while (!L && tries < 20) { M = M.map((row, i) => row.map((v, j) => i === j ? 1 : v * 0.85)); L = chol(M); tries++; }
+  if (!L) return ps.reduce((a, b) => a * b, 1);
+  let h = 7; for (let i = 0; i < seedText.length; i++) h = (Math.imul(h, 31) + seedText.charCodeAt(i)) | 0;
+  const rnd = seeded(h), thr = ps.map(p => qnorm(Math.min(0.995, Math.max(0.005, p))));
+  const N = 40000; let hits = 0;
+  const z = new Array(n);
+  for (let t = 0; t < N; t++) {
+    for (let i = 0; i < n; i += 2) {
+      const u = Math.sqrt(-2 * Math.log(rnd() || 1e-12)), v = 2 * Math.PI * rnd();
+      z[i] = u * Math.cos(v); if (i + 1 < n) z[i + 1] = u * Math.sin(v);
+    }
+    let ok = true;
+    for (let i = 0; i < n && ok; i++) { let x = 0; for (let k = 0; k <= i; k++) x += L[i][k] * z[k]; if (x >= thr[i]) ok = false; }
+    if (ok) hits++;
+  }
+  return hits / N;
+}
+function legBookP(l) {
+  const b = l.e.b;
+  if (!b || b.pBook === null) return null;
+  if (!l.r.isTD && (l.e.mine !== null || b.line !== l.e.L)) return null;
+  return l.s.side === "under" ? 1 - b.pBook : b.pBook;
+}
+function pairWord(rho) { return rho >= 0.15 ? "tend to hit together (helps the combo)" : rho <= -0.15 ? "tend to work against each other (hurts the combo)" : ""; }
+function legName(l) { return l.r.name + " " + l.r.label + " " + (l.s.side === "over" ? "Over" : "Under"); }
+
+function ideas(legs) {
+  const inSlip = new Set(legs.map(l => l.r.id));
+  const gameIds = new Set(legs.map(l => l.r.game_id));
+  const out = [];
+  ROWS.forEach(r => {
+    if (inSlip.has(r.id) || !gameIds.has(r.game_id)) return;
+    const e = evalRow(r);
+    if (e.p === null) return;
+    (r.isTD ? ["over"] : ["over", "under"]).forEach(side => {
+      const p = side === "over" ? e.p : 1 - e.p;
+      if (p < 0.5) return;
+      const same = legs.filter(l => l.r.game_id === r.game_id);
+      const avg = same.reduce((a, l) => a + rhoEff(r, side, l.r, l.s.side), 0) / same.length;
+      if (avg < 0.2) return;
+      out.push({ r, side, p, avg, L: e.L });
+    });
+  });
+  out.sort((a, b) => b.avg * b.p - a.avg * a.p);
+  return out.slice(0, 5);
+}
+
+function renderSlip() {
+  const card = $("slipCard");
+  const legs = SLIP.map(legInfo).filter(Boolean);
+  if (!legs.length) { card.style.display = "none"; return; }
+  card.style.display = "";
+  const ps = legs.map(l => l.p);
+  const complete = ps.every(p => p !== null);
+  const prod = complete ? ps.reduce((a, b) => a * b, 1) : null;
+  const n = legs.length;
+  const R = legs.map((a, i) => legs.map((b, j) => i === j ? 1 : rhoEff(a.r, a.s.side, b.r, b.s.side)));
+  const adj = complete ? jointProb(ps, R, legs.map(l => l.r.id + l.s.side).sort().join(",")) : null;
+  const pairs = [];
+  for (let i = 0; i < n; i++) for (let j = i + 1; j < n; j++) {
+    const w = pairWord(R[i][j]);
+    if (w) pairs.push({ a: legs[i], b: legs[j], rho: R[i][j], w });
+  }
+  pairs.sort((x, y) => Math.abs(y.rho) - Math.abs(x.rho));
+  const bp = legs.map(legBookP);
+  const bookProd = bp.every(v => v !== null) ? bp.reduce((a, b) => a * b, 1) : null;
+  const po = implied(PAYOUT);
+  let compare = "";
+  if (po !== null && adj !== null) {
+    const diff = adj - po;
+    compare = "<div>The payout you entered implies <strong>" + pct(po) + "</strong>. Model chance with linked legs " + pct(adj) + " (" + signed(Math.round(diff * 100)) + " pts). " +
+      (diff > 0 ? "On these numbers the model thinks the payout is better than fair." : "On these numbers the payout is not better than fair.") +
+      " Your sportsbook's own same-game price may differ from a simple multiplication.</div>";
+  }
+  let summary = "";
+  if (adj !== null) {
+    const shift = adj - prod;
+    summary = '<div class="controls"><div>Model chance all ' + n + ' hit, with linked legs: <span class="big">' + pct(adj) + "</span> · fair odds " + esc(fairOdds(adj)) + "</div></div>" +
+      '<div class="muted">If the legs were unrelated it would be ' + pct(prod) + " (" + esc(fairOdds(prod)) + "). " +
+      (n > 1 && Math.abs(shift) >= 0.005 ? "Linking them " + (shift > 0 ? "raises" : "lowers") + " it by " + Math.abs(Math.round(shift * 100)) + (Math.abs(Math.round(shift * 100)) === 1 ? " pt." : " pts.") : "These legs are not meaningfully linked.") +
+      (bookProd !== null ? " Sportsbook lines multiplied together: " + pct(bookProd) + "." : "") + "</div>";
+  } else {
+    summary = '<div class="muted">Some legs have no model chance yet, so the combined chance cannot be worked out.</div>';
+  }
+  const pairHTML = pairs.length ? '<div><strong>How your legs relate</strong><ul style="margin:6px 0 0;padding-left:18px">' + pairs.slice(0, 6).map(x =>
+    "<li>" + esc(legName(x.a)) + " + " + esc(legName(x.b)) + ': <span class="chip ' + (x.rho > 0 ? "ok" : "q") + '">' + (x.rho > 0 ? "+" : "") + x.rho.toFixed(2) + "</span> " + esc(x.w) + "</li>").join("") + "</ul></div>" : "";
+  const sug = ideas(legs);
+  const ideaHTML = sug.length ? '<details><summary>Legs that tend to go with yours (' + sug.length + ')</summary><div class="in"><div class="muted">Same game, the model likes the side shown, and the leg tends to hit when yours do.</div><div class="tw"><table><tbody>' + sug.map(s =>
+    "<tr><td><strong>" + esc(s.r.name) + "</strong> " + esc(s.r.label) + " " + (s.side === "over" ? "Over" : "Under") + (s.r.isTD ? "" : " " + esc(s.L)) + '<div class="muted">' + esc(s.r.team) + "</div></td><td>" + pct(s.p) + '</td><td>link +' + s.avg.toFixed(2) +
+    '</td><td><button class="sm" data-add="' + esc(s.r.id) + '" data-side="' + s.side + '">Add</button></td></tr>').join("") + "</tbody></table></div></div></details>" : "";
+  $("slip").innerHTML = '<div class="tw"><table><thead><tr><th>Leg</th><th>Line</th><th>Chance</th><th></th></tr></thead><tbody>' + legs.map(l =>
+    "<tr><td><strong>" + esc(l.r.name) + "</strong> " + esc(l.r.label) + " " + (l.s.side === "over" ? "Over" : "Under") + '<div class="muted">' + esc(l.r.team) + " " + (l.r.home === "Y" ? "vs " : "@ ") + esc(l.r.opp) + "</div></td>" +
+    "<td>" + (l.r.isTD ? "Anytime TD" : esc(l.e.L)) + "</td><td>" + pct(l.p) + '</td><td><button class="alt sm" data-rm="' + esc(l.r.id) + '">Remove</button></td></tr>').join("") + "</tbody></table></div>" +
+    summary + pairHTML + ideaHTML +
+    '<div class="muted">The links between legs are football-logic estimates (a QB and his receiver, a shootout, a runner and a passer), not yet fitted to real results. Treat the combined number as a better guide than multiplying, not as exact.</div>' +
+    '<div class="controls"><label>Payout offered (American odds, e.g. +650): <input id="payout" value="' + esc(PAYOUT) + '" inputmode="text" style="width:110px"></label><button class="alt sm" id="clearSlip">Clear slip</button></div>' + compare;
+}
+/* ---------- Freshness stamps, live injury flags, "both models agree" filter ---------- */
+FILES.inj = "data/injuries_latest.csv";
+let INJ_ROWS = [], BOOK_STAMP = "", BOOK_GAMES = 0;
+const _loadCSV = loadCSV;
+loadCSV = async function (path) {
+  const rows = await _loadCSV(path);
+  if (path.indexOf("injuries_latest") >= 0) INJ_ROWS = rows;
+  if (path.indexOf("book_props") >= 0) {
+    const g = {};
+    rows.forEach(r => { if (/^\d{4}-\d\d-\d\d \d\d:\d\d/.test(r.fetched_at || "") && r.fetched_at > BOOK_STAMP) BOOK_STAMP = r.fetched_at; g[r.game] = 1; });
+    BOOK_GAMES = Object.keys(g).length;
+  }
+  return rows;
+};
+function isOutStatus(s) { return /\b(out|ir|doubtful|inactive|suspended|sus|pup|nfi|reserve)\b/i.test(s || ""); }
+const _prepare = prepare;
+prepare = function () {
+  _prepare();
+  const inj = {};
+  INJ_ROWS.forEach(r => { inj[normName(r.player)] = r; });
+  ROWS.forEach(r => {
+    r.status0 = r.status || "";
+    const i = inj[normName(r.name)];
+    if (i && i.status) {
+      const cur = i.status;
+      r.status = cur.toLowerCase() === r.status0.toLowerCase() ? cur : cur + (r.status0 ? " (was " + r.status0 + ")" : " (new)");
+      r.statusNow = cur;
+    } else { r.statusNow = r.status0; }
+  });
+};
+statusChip = function (s) {
+  const x = (s || "").trim();
+  if (!x) return "";
+  const cls = isOutStatus(x) ? "out" : /questionable|day|limited/i.test(x) ? "q" : "";
+  return '<span class="chip ' + cls + '">' + esc(x) + "</span>";
+};
+function bothSide(r) {
+  const b = PB[r.id];
+  if (!b || r.isTD) return null;
+  const bl = num(b.book_line), ma = num(r.mean), mb = num(b.b_mean);
+  if (bl === null || ma === null || mb === null) return null;
+  const t = Math.max(0.5, bl * 0.04);
+  if (ma - bl > t && mb - bl > t) return "over";
+  if (bl - ma > t && bl - mb > t) return "under";
+  return null;
+}
+const _renderProps = renderProps;
+renderProps = function () {
+  const all = ROWS, hideOut = $("xOut") && $("xOut").checked, both = $("xBoth") && $("xBoth").checked;
+  ROWS = all.filter(r => (!hideOut || !isOutStatus(r.statusNow)) && (!both || bothSide(r)));
+  const shownCount = ROWS.length;
+  try { _renderProps(); } finally { ROWS = all; }
+  const hidden = all.length - shownCount;
+  if (hidden > 0 && $("propInfo")) $("propInfo").textContent += " " + hidden + " hidden by the filters above.";
+};
+const _renderSlip = renderSlip;
+renderSlip = function () {
+  _renderSlip();
+  const legs = SLIP.map(legInfo).filter(Boolean).filter(l => isOutStatus(l.r.statusNow));
+  if (legs.length && $("slip")) $("slip").insertAdjacentHTML("afterbegin", '<div class="banner">Check your slip: ' + legs.map(l => esc(l.r.name) + " is listed " + esc(l.r.statusNow)).join("; ") + ". A leg on a player who does not play loses or is voided depending on the book.</div>");
+};
+
+function ago(d) {
+  const m = Math.round((Date.now() - d.getTime()) / 60000);
+  if (m < 2) return "just now";
+  if (m < 90) return m + " min ago";
+  const h = m / 60;
+  if (h < 36) return Math.round(h) + " h ago";
+  return Math.round(h / 24) + " days ago";
+}
+function stale(d, hours) { return Date.now() - d.getTime() > hours * 3600000; }
+async function commitDate(path, user, repo) {
+  const key = "hubStamp|" + path;
+  try { const c = JSON.parse(sessionStorage.getItem(key) || "null"); if (c && Date.now() - c.t < 600000) return new Date(c.d); } catch (e) {}
+  const res = await fetch("https://api.github.com/repos/" + user + "/" + repo + "/commits?per_page=1&path=" + encodeURIComponent(path));
+  if (!res.ok) throw new Error("no");
+  const j = await res.json();
+  const d = j[0] && j[0].commit && j[0].commit.committer && j[0].commit.committer.date;
+  if (!d) throw new Error("none");
+  try { sessionStorage.setItem(key, JSON.stringify({ t: Date.now(), d: d })); } catch (e) {}
+  return new Date(d);
+}
+async function drawFresh() {
+  const host = location.hostname, seg = location.pathname.split("/").filter(Boolean)[0];
+  const parts = [];
+  if (BOOK_STAMP) {
+    const d = new Date(BOOK_STAMP.replace(" UTC", "").replace(" ", "T") + ":00Z");
+    if (!isNaN(d)) parts.push('Sportsbook lines (' + BOOK_GAMES + ' games): ' + (stale(d, 36) ? '<span class="chip q">' : "<strong>") + ago(d) + (stale(d, 36) ? "</span>" : "</strong>") + '<span class="muted"> (each game is refreshed ~90 min before kickoff)</span>');
+  }
+  if (/\.github\.io$/.test(host) && seg) {
+    const user = host.split(".")[0];
+    const files = [["Props", "data/props.csv"], ["Model B", "data/props_b.csv"], ["Injury list", "data/injuries_latest.csv"]];
+    const res = await Promise.allSettled(files.map(f => commitDate(f[1], user, seg)));
+    res.forEach((r, i) => { if (r.status === "fulfilled") parts.push(files[i][0] + ": " + (stale(r.value, 48) ? '<span class="chip q">' : "<strong>") + ago(r.value) + (stale(r.value, 48) ? "</span>" : "</strong>")); });
+  }
+  const el = $("fresh");
+  if (!parts.length) { if (el) el.style.display = "none"; return; }
+  if (el) el.innerHTML = "<strong>Data last updated</strong> · " + parts.join(" · ");
+}
+(function () {
+  const note = $("note");
+  if (note) note.insertAdjacentHTML("afterend", '<div class="card" id="fresh" style="padding:10px 16px;font-size:13px;display:block"><span class="muted">Checking when the data was last updated...</span></div>');
+  const bk = $("fBook");
+  if (bk && bk.parentElement) bk.parentElement.insertAdjacentHTML("afterend",
+    ' <label class="muted"><input type="checkbox" id="xOut" checked> hide players listed Out/Doubtful</label>' +
+    ' <label class="muted"><input type="checkbox" id="xBoth"> only where both models beat the book line the same way</label>');
+  document.addEventListener("change", ev => { if (ev.target && (ev.target.id === "xOut" || ev.target.id === "xBoth")) redraw(); });
+  window.addEventListener("load", () => { setTimeout(() => { drawFresh().catch(() => { const el = $("fresh"); if (el && /Checking/.test(el.textContent)) el.style.display = "none"; }); }, 1200); });
+})();
+
+/* ---------- Model B+ column (next to Model B) ---------- */
+let BP = {};
+const _loadCSV2 = loadCSV;
+const BP_LOAD = _loadCSV2("data/props_bplus.csv").catch(() => []);
+loadCSV = async function (path) {
+  const rows = await _loadCSV2(path);
+  if (path.indexOf("props_b.csv") >= 0) {
+    (await BP_LOAD).forEach(r => { BP[r.gsis_id + "|" + r.stat] = r; });
+  }
+  return rows;
+};
+function bpCell(r) {
+  const b = BP[r.id];
+  if (!b) return '<span class="muted">-</span>';
+  const tag = b.bp_better === "Y" ? '<div><span class="chip ok">tested better than B</span></div>' : '<div class="muted">not shown to beat B yet</div>';
+  if (r.isTD) return "TD " + pct(num(b.bp_p_over)) + '<div class="muted">avg ' + f1(b.bp_mean, 2) + "</div>" + tag;
+  const hasBook = PB[r.id] && num(PB[r.id].book_line) !== null && num(b.bp_p_at_book) !== null;
+  return "<strong>" + esc(b.bp_line) + '</strong><div class="muted">avg ' + f1(b.bp_mean) + " · Over " + pct(hasBook ? num(b.bp_p_at_book) : num(b.bp_p_over)) + (hasBook ? " at book" : "") + "</div>" + tag;
+}
+const _bCell = bCell;
+bCell = function (r) { return _bCell(r) + "</td><td>" + bpCell(r); };
+
+/* ---------- Setup ---------- */
+function fillFilters() {
+  const gsel = $("fGame");
+  gsel.innerHTML = '<option value="">All games</option>' + GAMES.map(g => '<option value="' + esc(g.game_id) + '">' + esc(g.away_team) + " @ " + esc(g.home_team) + " · " + esc(fmtDay(g.gameday)) + "</option>").join("");
+  const stats = {};
+  ROWS.forEach(r => { stats[r.stat] = r.label; });
+  $("fStat").innerHTML = '<option value="">All stats</option>' + Object.keys(stats).map(k => '<option value="' + k + '">' + esc(stats[k]) + "</option>").join("");
+}
+function redraw() { renderProps(); renderSlip(); }
+function redrawAll() { renderGames(); redraw(); }
+
+async function init() {
+  try { ENTERED = JSON.parse(lsGet("hubLines") || "{}"); SLIP = JSON.parse(lsGet("hubSlip") || "[]"); PAYOUT = lsGet("hubPayout"); } catch (e) { ENTERED = {}; SLIP = []; }
+  const keys = Object.keys(FILES);
+  const res = await Promise.allSettled(keys.map(k => loadCSV(FILES[k])));
+  const R = {}, failed = [];
+  keys.forEach((k, i) => { if (res[i].status === "fulfilled") R[k] = res[i].value; else { R[k] = []; failed.push(FILES[k].replace("data/", "")); } });
+  GAMES = R.games.sort((a, b) => (a.gameday + a.gametime).localeCompare(b.gameday + b.gametime));
+  HIST = R.hist; STINTS = R.stints; PROPS = R.props; SUMM = R.sum; CALIB = R.cal;
+  R.pb.forEach(r => { PB[r.gsis_id + "|" + r.stat] = r; });
+  R.trends.forEach(r => { TR[r.team] = r; });
+  R.def.forEach(r => { DEF[r.team] = r; });
+  R.book.forEach(r => { const k = normName(r.player) + "|" + r.stat; (BOOK[k] = BOOK[k] || []).push({ book: r.book, line: r.line, over: r.over_price, under: r.under_price }); });
+  const missing = failed.filter(f => !["book_props.csv", "props_b.csv", "backtest_summary.csv", "backtest_calibration.csv"].includes(f));
+  $("note").textContent = missing.length ? "Some data files didn't load, so parts of the page may be empty: " + missing.join(", ") : "";
+  prepare();
+  fillFilters();
+  document.addEventListener("toggle", ev => {
+    const d = ev.target;
+    if (d && d.dataset && d.dataset.k) { if (d.open) OPEN.add(d.dataset.k); else OPEN.delete(d.dataset.k); }
+  }, true);
+  renderGames();
+  redraw();
+  drawScore();
+  $("calStat").addEventListener("change", drawCal);
+  ["fGame", "fPos", "fStat", "fSort", "fBook"].forEach(id => $(id).addEventListener("change", redraw));
+  $("fName").addEventListener("input", redraw);
+  document.body.addEventListener("click", ev => {
+    const t = ev.target;
+    if (!(t instanceof HTMLElement)) return;
+    if (t.dataset.add) { if (!SLIP.some(s => s.id === t.dataset.add)) SLIP.push({ id: t.dataset.add, side: t.dataset.side }); saveSlip(); redrawAll(); }
+    else if (t.dataset.rm) { SLIP = SLIP.filter(s => s.id !== t.dataset.rm); saveSlip(); redrawAll(); }
+    else if (t.id === "clearSlip") { SLIP = []; saveSlip(); redrawAll(); }
+  });
+  document.body.addEventListener("change", ev => {
+    const t = ev.target;
+    if (t.dataset && t.dataset.line !== undefined) {
+      const v = t.value.trim();
+      if (v === "" || num(v) === null) delete ENTERED[t.dataset.line]; else ENTERED[t.dataset.line] = v;
+      lsSet("hubLines", JSON.stringify(ENTERED));
+      redrawAll();
+    } else if (t.id === "payout") { PAYOUT = t.value.trim(); lsSet("hubPayout", PAYOUT); renderSlip(); }
+  });
+}
+init();
+</script>
+</body>
+</html>
