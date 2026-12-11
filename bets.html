@@ -26,7 +26,8 @@ input.line{width:84px}
 table{border-collapse:collapse;width:100%;font-size:13.5px}
 th{text-align:left;font-size:12px;color:var(--muted);padding:6px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
 td{padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
-.games{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:14px}
+.games{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr));gap:14px}
+.game:has(details[data-k^="p|"][open]){grid-column:1/-1}
 .game{border:1px solid var(--line);border-radius:10px;padding:12px;display:flex;flex-direction:column;gap:6px}
 .game .row{font-size:13px}
 .banner{background:var(--q-bg);color:var(--q);border-radius:10px;padding:12px 16px;font-size:13.5px}
@@ -88,6 +89,7 @@ const FILES = {
   stints: "data/coordinators.csv", def: "data/defense_allowed.csv", props: "data/props.csv", book: "data/book_props.csv"
 };
 const EDGE = 0.07;
+const ORDER_STATS = ["pass_yds", "completions", "pass_tds", "rush_yds", "carries", "receptions", "rec_yds", "anytime_td"];
 let GAMES = [], HIST = [], TR = {}, STINTS = [], DEF = {}, PROPS = [], BOOK = {}, ROWS = [], SLIP = [], ENTERED = {}, PAYOUT = "";
 
 function parseCSV(text) {
@@ -184,6 +186,40 @@ function moveText(g) {
   return "Since " + esc(a.detected_at) + ": spread " + esc(spreadText(g, a.spread_line)) + " → " + esc(spreadText(g, b.spread_line)) + " (" + esc(g.home_team) + " line " + mv(-ds, "pts") +
     "), total " + esc(a.total_line) + " → " + esc(b.total_line) + " (" + mv(dt, "pts") + ")";
 }
+let OPEN = new Set();
+function gamePropsHTML(g) {
+  const rows = ROWS.filter(r => r.game_id === g.game_id);
+  const k = "p|" + g.game_id;
+  const open = OPEN.has(k) ? " open" : "";
+  if (!rows.length) return '<details data-k="' + esc(k) + '"' + open + '><summary>Player props (0)</summary><div class="in muted">No props for this game yet. They appear after the props workflow runs.</div></details>';
+  const order = { QB: 0, RB: 1, WR: 2, TE: 3 }, so = ORDER_STATS;
+  const teams = [g.away_team, g.home_team];
+  let body = "";
+  teams.forEach(t => {
+    const rs = rows.filter(r => r.team === t).sort((a, b) => (order[a.pos] - order[b.pos]) || a.name.localeCompare(b.name) || (so.indexOf(a.stat) - so.indexOf(b.stat)));
+    if (!rs.length) return;
+    body += '<tr><td colspan="6"><strong>' + esc(t) + "</strong></td></tr>";
+    rs.forEach(r => {
+      const e = evalRow(r);
+      const slipOn = SLIP.some(s => s.id === r.id);
+      let gapCell = '<span class="muted">-</span>';
+      if (e.gap !== null) {
+        const cls = e.gap >= EDGE ? "ok" : e.gap <= -EDGE ? "q" : "";
+        const lab = e.gap >= EDGE ? "Likes Over" : e.gap <= -EDGE ? "Likes Under" : "Close";
+        gapCell = '<span class="chip ' + cls + '">' + lab + "</span>";
+      }
+      body += "<tr><td>" + '<a href="player.html?id=' + encodeURIComponent(r.gsis_id) + '"><strong>' + esc(r.name) + "</strong></a>" + statusChip(r.status) +
+        '<div class="muted">' + esc(r.pos) + " · " + esc(r.label) + "</div></td>" +
+        '<td class="nowrap">' + (r.isTD ? "n/a" : "<strong>" + esc(r.line) + "</strong>") + "</td>" +
+        "<td>" + (e.b ? esc(e.b.text) : '<span class="muted">-</span>') + "</td>" +
+        '<td class="nowrap">' + (r.isTD ? "TD " + pct(e.p) : "Over " + pct(e.p)) + "</td><td>" + gapCell + "</td>" +
+        '<td class="nowrap">' + (slipOn ? '<button class="alt sm" data-rm="' + esc(r.id) + '">Remove</button>'
+          : '<button class="sm" data-add="' + esc(r.id) + '" data-side="over">Over</button> ' + (r.isTD ? "" : '<button class="alt sm" data-add="' + esc(r.id) + '" data-side="under">Under</button>')) + "</td></tr>";
+    });
+  });
+  return '<details data-k="' + esc(k) + '"' + open + "><summary>Player props (" + rows.length + ')</summary><div class="in"><div class="tw"><table><thead><tr><th>Player</th><th>Model line</th><th>Book</th><th>Model chance</th><th>Vs book</th><th>Slip</th></tr></thead><tbody>' + body + "</tbody></table></div>" +
+    '<div class="muted">Model chance is at your line, else the book line, else the model line. Click a name for the full player page.</div></div></details>';
+}
 function renderGames() {
   const el = $("games");
   if (!GAMES.length) { el.innerHTML = '<div class="muted">No games in the next 8 days.</div>'; return; }
@@ -199,10 +235,10 @@ function renderGames() {
       (imp ? '<div class="row muted">Implied scores: ' + esc(imp) + "</div>" : "") +
       '<div class="row muted">' + esc(w.line) + "</div><div>" + w.chips + "</div>" +
       '<div class="row muted">' + moveText(g) + "</div>" +
-      '<details><summary>Teams, coaches and defenses</summary><div class="in">' +
+      '<details data-k="t|' + esc(g.game_id) + '"' + (OPEN.has("t|" + g.game_id) ? " open" : "") + '><summary>Teams, coaches and defenses</summary><div class="in">' +
       "<strong>" + esc(g.away_team) + "</strong>: " + trendText(g.away_team) + "<br>" + coordText(g.away_team, g.gameday) + "<br>Defense rank vs position (1 = allows most): " + esc(defText(g.away_team)) +
       "<br><br><strong>" + esc(g.home_team) + "</strong>: " + trendText(g.home_team) + "<br>" + coordText(g.home_team, g.gameday) + "<br>Defense rank vs position (1 = allows most): " + esc(defText(g.home_team)) +
-      "</div></details></div>";
+      "</div></details>" + gamePropsHTML(g) + "</div>";
   }).join("");
 }
 
@@ -373,6 +409,7 @@ function fillFilters() {
   $("fStat").innerHTML = '<option value="">All stats</option>' + Object.keys(stats).map(k => '<option value="' + k + '">' + esc(stats[k]) + "</option>").join("");
 }
 function redraw() { renderProps(); renderSlip(); }
+function redrawAll() { renderGames(); redraw(); }
 
 async function init() {
   try { ENTERED = JSON.parse(lsGet("hubLines") || "{}"); SLIP = JSON.parse(lsGet("hubSlip") || "[]"); PAYOUT = lsGet("hubPayout"); } catch (e) { ENTERED = {}; SLIP = []; }
@@ -389,6 +426,10 @@ async function init() {
   $("note").textContent = missing.length ? "Some data files didn't load, so parts of the page may be empty: " + missing.join(", ") : "";
   prepare();
   fillFilters();
+  document.addEventListener("toggle", ev => {
+    const d = ev.target;
+    if (d && d.dataset && d.dataset.k) { if (d.open) OPEN.add(d.dataset.k); else OPEN.delete(d.dataset.k); }
+  }, true);
   renderGames();
   redraw();
   ["fGame", "fPos", "fStat", "fSort", "fBook"].forEach(id => $(id).addEventListener("change", redraw));
@@ -396,9 +437,9 @@ async function init() {
   document.body.addEventListener("click", ev => {
     const t = ev.target;
     if (!(t instanceof HTMLElement)) return;
-    if (t.dataset.add) { if (!SLIP.some(s => s.id === t.dataset.add)) SLIP.push({ id: t.dataset.add, side: t.dataset.side }); saveSlip(); redraw(); }
-    else if (t.dataset.rm) { SLIP = SLIP.filter(s => s.id !== t.dataset.rm); saveSlip(); redraw(); }
-    else if (t.id === "clearSlip") { SLIP = []; saveSlip(); redraw(); }
+    if (t.dataset.add) { if (!SLIP.some(s => s.id === t.dataset.add)) SLIP.push({ id: t.dataset.add, side: t.dataset.side }); saveSlip(); redrawAll(); }
+    else if (t.dataset.rm) { SLIP = SLIP.filter(s => s.id !== t.dataset.rm); saveSlip(); redrawAll(); }
+    else if (t.id === "clearSlip") { SLIP = []; saveSlip(); redrawAll(); }
   });
   document.body.addEventListener("change", ev => {
     const t = ev.target;
@@ -406,7 +447,7 @@ async function init() {
       const v = t.value.trim();
       if (v === "" || num(v) === null) delete ENTERED[t.dataset.line]; else ENTERED[t.dataset.line] = v;
       lsSet("hubLines", JSON.stringify(ENTERED));
-      redraw();
+      redrawAll();
     } else if (t.id === "payout") { PAYOUT = t.value.trim(); lsSet("hubPayout", PAYOUT); renderSlip(); }
   });
 }
