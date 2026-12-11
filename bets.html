@@ -214,7 +214,7 @@ function bCell(r) {
 function drawScore() {
   if (!SUMM.length) return;
   $("scSpan").textContent = SUMM[0].tested;
-  const MODELS = ["Baseline", "Model A", "Model B"];
+  const MODELS = ["Baseline", "Model A", "Model B", "Model B+"];
   const stats = [...new Set(SUMM.map(r => r.stat))].sort((a, b) => (a === "ALL") - (b === "ALL"));
   let h = '<div class="tw"><table><thead><tr><th>Stat</th><th>Model</th><th>Games tested</th><th>Average miss</th><th>Brier (lower is better)</th><th>Pick hit rate</th><th>Picks</th></tr></thead><tbody>';
   stats.forEach(st => {
@@ -237,7 +237,7 @@ function drawScore() {
 }
 function drawCal() {
   const st = $("calStat").value, rows = CALIB.filter(r => r.stat === st);
-  const MODELS = ["Baseline", "Model A", "Model B"];
+  const MODELS = ["Baseline", "Model A", "Model B", "Model B+"];
   if (!rows.length) { $("calTable").innerHTML = "<tr><td>No data.</td></tr>"; return; }
   const bs = [...new Set(rows.map(r => r.bucket))].sort((a, b) => parseInt(a) - parseInt(b));
   let h = "<tr><th>Model said</th>" + MODELS.map(m => "<th>" + m + "</th>").join("") + "</tr>";
