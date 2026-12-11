@@ -568,7 +568,7 @@ def main():
     else:
         print("Not enough history for a backtest; skipping it.")
     print("Training on all history and predicting this week...")
-    preds = predict_upcoming(c, rows, variants)
+    preds = predict_upcoming(c, rows, {})
     if preds:
         write_csv(OUT_B, preds)
         print(f"Saved Model B lines for {len(preds)} props.")
