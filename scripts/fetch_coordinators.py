@@ -155,7 +155,7 @@ def record_rows(stints, dc_games, oc_games, league, pbg):
         row["league_rush_yds_pg"] = base["off_rush_yds"]
         row["skill_ppr_pg"] = sum(g.get("ppr", 0.0) for _, g in items) / n
         row["league_skill_ppr_pg"] = base["off_ppr"]
-                rows.append(row)
+        rows.append(row)
     rows += career_rows(rows)
     return rows
 
