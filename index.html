@@ -144,7 +144,7 @@ function renderGames(games, hist) {
     if (!indoors && g.temp_f !== "") {
       if (num(g.wind_mph) >= 15) flags.push('<span class="chip q">Windy</span>');
       if (num(g.temp_f) <= 32) flags.push('<span class="chip q">Freezing</span>');
-      if (num(g.precip_pct) >= 50) flags.push('<span class="chip q">Rain/snow likely</span>');
+            if (num(g.precip_pct) >= 50) { const tf = num(g.temp_f); flags.push('<span class="chip q">' + (tf <= 32 ? "Snow" : tf <= 36 ? "Rain or snow" : "Rain") + " likely (" + Math.round(num(g.precip_pct)) + "%)</span>"); }
     }
     let move = "";
     if (h.length > 1) {
