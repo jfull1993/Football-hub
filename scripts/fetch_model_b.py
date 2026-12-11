@@ -483,4 +483,99 @@ def predict_upcoming(c, rows, variants):
         if not g:
             continue
         team, opp = p["team"], p["opp"]
-        indoors = "indoors" in (g.get("weather_note") or "") or (g.get("roof") or "").lower() in ("dome
+        indoors = "indoors" in (g.get("weather_note") or "") or (g.get("roof") or "").lower() in ("dome", "closed")
+        sp, tot = to_float(g.get("spread_line")), to_float(g.get("total_line"))
+        home = p["home"] == "Y"
+        fav = None if sp is None else (sp if home else -sp)
+        gc = {"imp": (tot / 2 + fav / 2) if (tot and fav is not None) else None, "fav": fav, "tot": tot,
+              "home": 1.0 if home else 0.0, "indoor": 1.0 if indoors else 0.0,
+              "temp": to_float(g.get("temp_f")), "wind": to_float(g.get("wind_mph"))}
+        gone = [m for m in inj.get(team, []) if m != pid]
+        miss = [0.0, 0.0, 0.0]
+        for m in gone:
+            a, b, d = usage_before(c, m, far)
+            miss = [miss[0] + a, miss[1] + b, miss[2] + d]
+        n = len(c.logs[pid])
+        gkey = (int(g["season"]), int(g["week"])) if (g.get("season") and g.get("week")) else far
+        row = make_row(c, pid, n, stat, p["pos"], gc, opp, far, team, miss, gkey)
+        mb = models[stat]
+        mu = float(mb.mean([row["x"]])[0])
+        rec = {"gsis_id": pid, "stat": stat, "name": p["name"], "b_mean": round(mu, 3), "variant": variants.get(stat, "B")}
+        a_line = to_float(p.get("line"))
+        if stat == "anytime_td":
+            rec.update({"b_line": "", "b_floor": "", "b_ceiling": "", "b_p_over": round(mu, 3),
+                        "b_p_at_a_line": "", "book_line": "", "b_p_at_book": ""})
+        else:
+            line, lo, hi = mb.line_and_range(mu)
+            bl = books.get((norm_name(p["name"]), stat))
+            rec.update({"b_line": line, "b_floor": round(lo, 1), "b_ceiling": round(hi, 1),
+                        "b_p_over": round(mb.p_over(mu, line), 3),
+                        "b_p_at_a_line": round(mb.p_over(mu, a_line), 3) if a_line is not None else "",
+                        "book_line": "" if bl is None else bl,
+                        "b_p_at_book": "" if bl is None else round(mb.p_over(mu, bl), 3)})
+        out.append(rec)
+    return out
+
+
+def write_csv(path, rows, cols=None):
+    if not rows:
+        return
+    os.makedirs("data", exist_ok=True)
+    with open(path, "w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=cols or list(rows[0].keys()))
+        w.writeheader()
+        w.writerows(rows)
+
+
+def main():
+    global TEST_START
+    this_season = current_season()
+    TEST_START = (this_season - 2, 1)
+    games = load_games()
+    stats = {}
+    for season in range(this_season - YEARS_BACK, this_season + 1):
+        r = load_stats(season)
+        if r:
+            stats[season] = r
+    if not stats:
+        print("No player stats could be loaded; leaving existing data untouched.")
+        sys.exit(1)
+    stints = load_stints() if os.path.exists("data/coordinators.csv") else []
+    logs, info = build_logs(games, stats, stints)
+    print("Building features from history...")
+    c = build_context(logs, info, games)
+    global MODELS
+    if not c.ctx_ok:
+        MODELS = [m for m in MODELS if m != "Model B+"]
+        print("No context files found (run scripts/fetch_context.py first); skipping Model B+.")
+    else:
+        print("Context files loaded; Model B+ will be tested against Model B.")
+    rows = dataset(c)
+    print("Rows per stat:", {s: len(rows[s]) for s in STATS})
+    print("Running the backtest (this takes a few minutes)...")
+    acc, span = run_backtest(c, rows)
+    summary, cal = summarize(acc, span)
+    variants = pick_variants(acc) if "Model B+" in MODELS else {}
+    if variants:
+        print("Model used per stat:", variants)
+    if summary:
+        write_csv(OUT_SUM, summary)
+        write_csv(OUT_CAL, cal)
+        print(f"Backtest saved ({span}).")
+        for s in summary:
+            if s["stat"] == "ALL":
+                print(f"  {s['model']:9s} n={s['n']:6d} brier={s['brier']} picks={s['picks']} hit={s['pick_hit_rate']}")
+    else:
+        print("Not enough history for a backtest; skipping it.")
+    print("Training on all history and predicting this week...")
+    preds = predict_upcoming(c, rows, variants)
+    if preds:
+        write_csv(OUT_B, preds)
+        print(f"Saved Model B lines for {len(preds)} props.")
+    elif not summary:
+        print("Nothing to save.")
+        sys.exit(1)
+
+
+if __name__ == "__main__":
+    main()
