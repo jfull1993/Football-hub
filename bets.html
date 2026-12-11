@@ -770,10 +770,11 @@ async function drawFresh() {
 /* ---------- Model B+ column (next to Model B) ---------- */
 let BP = {};
 const _loadCSV2 = loadCSV;
+const BP_LOAD = _loadCSV2("data/props_bplus.csv").catch(() => []);
 loadCSV = async function (path) {
   const rows = await _loadCSV2(path);
   if (path.indexOf("props_b.csv") >= 0) {
-    try { (await _loadCSV2("data/props_bplus.csv")).forEach(r => { BP[r.gsis_id + "|" + r.stat] = r; }); } catch (e) {}
+        (await BP_LOAD).forEach(r => { BP[r.gsis_id + "|" + r.stat] = r; });
   }
   return rows;
 };
