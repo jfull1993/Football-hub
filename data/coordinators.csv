@@ -63,13 +63,35 @@ NE,DEF,DC,Zak Kuhr,2026-03-01,,Y,wikipedia,
 NE,OFF,OC,Josh McDaniels,2025-03-01,,Y,wikipedia,
 NO,DEF,DC,Brandon Staley,2025-03-01,,Y,wikipedia,
 NO,OFF,OC,Doug Nussmeier,2025-03-01,,N,wikipedia,
-NO,OFF,PLAYCALLER,Kellen Moore,2026-03-01,,Y,unverified,head coach calls plays
+NO,OFF,PLAYCALLER,Kellen Moore,2025-03-01,,Y,known,head coach calls plays
 NYG,DEF,DC,Dennard Wilson,2026-03-01,,Y,wikipedia,
 NYG,OFF,OC,Matt Nagy,2026-03-01,,Y,wikipedia,
 NYJ,DEF,DC,Brian Duker,2026-03-01,,Y,wikipedia,
 NYJ,OFF,OC,Frank Reich,2026-03-01,,Y,wikipedia,
 PHI,DEF,DC,Vic Fangio,2024-03-01,,Y,wikipedia,
 PHI,OFF,OC,Sean Mannion,2026-03-01,,Y,wikipedia,
+ARI,DEF,DC,Vance Joseph,2022-03-01,2023-01-31,Y,known,earlier stop
+ATL,OFF,PLAYCALLER,Zac Robinson,2024-03-01,2026-01-31,Y,known,earlier stop as OC
+BAL,OFF,PLAYCALLER,Todd Monken,2023-03-01,2026-01-31,Y,known,earlier stop as OC
+CIN,DEF,DC,Lou Anarumo,2022-03-01,2025-01-31,Y,known,earlier stop
+DAL,OFF,PLAYCALLER,Kellen Moore,2022-03-01,2023-01-31,Y,known,earlier stop as OC
+DAL,OFF,PLAYCALLER,Mike McCarthy,2023-03-01,2025-01-31,Y,known,earlier stop as head coach
+DET,OFF,PLAYCALLER,Ben Johnson,2022-03-01,2025-01-31,Y,known,earlier stop as OC
+HOU,OFF,PLAYCALLER,Bobby Slowik,2023-03-01,2025-01-31,Y,known,earlier stop as OC
+IND,DEF,DC,Gus Bradley,2023-03-01,2025-01-31,Y,known,earlier stop
+LA,DEF,DC,Raheem Morris,2022-03-01,2024-01-31,Y,known,earlier stop
+LAC,DEF,DC,Brandon Staley,2022-03-01,2023-12-14,Y,approx,head coach who called the defense
+LAC,OFF,PLAYCALLER,Kellen Moore,2023-03-01,2024-01-31,Y,known,earlier stop as OC
+LV,DEF,DC,Patrick Graham,2022-03-01,2024-01-31,Y,known,earlier stop
+LV,OFF,PLAYCALLER,Josh McDaniels,2022-03-01,2023-10-31,Y,known,earlier stop as head coach
+MIA,DEF,DC,Vic Fangio,2022-03-01,2023-01-31,Y,known,earlier stop
+MIA,DEF,DC,Anthony Weaver,2024-03-01,2025-12-31,Y,approx,earlier stop; end date approximate
+NYJ,DEF,DC,Jeff Ulbrich,2022-03-01,2024-12-31,Y,approx,earlier stop; end date approximate
+PHI,DEF,DC,Jonathan Gannon,2022-03-01,2023-02-28,Y,known,earlier stop
+PHI,OFF,PLAYCALLER,Shane Steichen,2022-03-01,2023-01-31,Y,known,earlier stop as OC
+SEA,OFF,PLAYCALLER,Klint Kubiak,2025-03-01,2026-02-28,Y,known,earlier stop as OC
+TB,OFF,PLAYCALLER,Liam Coen,2024-03-01,2025-01-31,Y,known,earlier stop as OC
+TEN,DEF,DC,Dennard Wilson,2024-03-01,2025-12-31,Y,approx,earlier stop; end date approximate
 PIT,DEF,DC,Patrick Graham,2026-03-01,,Y,wikipedia,
 PIT,OFF,OC,Brian Angelichio,2026-03-01,,N,wikipedia,
 PIT,OFF,PLAYCALLER,Mike McCarthy,2026-03-01,,Y,unverified,head coach calls plays
