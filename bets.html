@@ -34,7 +34,7 @@ td{padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
 .miss{font-size:13px;color:var(--q)}
 details summary{cursor:pointer;color:var(--accent);font-weight:600;font-size:12.5px}
 details .in{padding:6px 0;font-size:12.5px}
-.slip{position:sticky;bottom:8px;border:2px solid var(--accent)}
+.slip{position:sticky;bottom:8px;border:2px solid var(--accent);max-height:75vh;overflow:auto}
 .big{font-size:20px;font-weight:700}
 .nowrap{white-space:nowrap}
 </style>
@@ -467,6 +467,191 @@ function renderSlip() {
     "<td>" + (l.r.isTD ? "Anytime TD" : esc(l.e.L)) + "</td><td>" + pct(l.p) + '</td><td><button class="alt sm" data-rm="' + esc(l.r.id) + '">Remove</button></td></tr>').join("") + "</tbody></table></div>" +
     '<div class="controls"><div>Combined model chance if the legs were independent: <span class="big">' + pct(prod) + "</span> · fair odds " + esc(fairOdds(prod)) + "</div></div>" +
     (sameGame ? '<div class="banner">Some legs are in the same game, and legs in one game are usually linked (a QB\'s yards and his receiver\'s yards tend to rise and fall together, for example). Multiplying the chances overstates the odds in that case, and books price those combinations differently.</div>' : "") +
+    '<div class="controls"><label>Payout offered (American odds, e.g. +650): <input id="payout" value="' + esc(PAYOUT) + '" inputmode="text" style="width:110px"></label><button class="alt sm" id="clearSlip">Clear slip</button></div>' + compare;
+}
+
+/* ---------- Parlay slip v2 (linked legs): these replace the older slip functions above ---------- */
+function legInfo(s) {
+  const r = ROWS.find(x => x.id === s.id);
+  if (!r) return null;
+  const e = evalRow(r);
+  let p = e.p;
+  if (p !== null && s.side === "under") p = 1 - p;
+  return { r, e, p, s };
+}
+function saveSlip() { lsSet("hubSlip", JSON.stringify(SLIP)); }
+
+/* How two legs tend to move together, for the Over side of both (-1 to 1).
+   These are football-logic estimates, not fitted to data yet. */
+function rhoOver(a, b) {
+  if (a.game_id !== b.game_id) return 0;
+  const A = a.stat, B = b.stat;
+  const pair = (x, y) => (A === x && B === y) || (A === y && B === x);
+  if (a.gsis_id === b.gsis_id) {
+    if (pair("pass_yds", "pass_tds")) return 0.5;
+    if (pair("rec_yds", "receptions")) return 0.8;
+    if (pair("rush_yds", "anytime_td") || pair("rec_yds", "anytime_td")) return 0.3;
+    if (pair("receptions", "anytime_td")) return 0.2;
+    if (pair("pass_tds", "anytime_td")) return 0.1;
+    return 0.1;
+  }
+  if (a.team === b.team) {
+    const qb = a.pos === "QB" ? a : b.pos === "QB" ? b : null;
+    if (qb) {
+      const o = qb === a ? b : a, qs = qb.stat, yds = qs === "pass_yds";
+      if (qs === "pass_yds" || qs === "pass_tds") {
+        if (o.pos === "WR" || o.pos === "TE") {
+          if (o.stat === "rec_yds") return yds ? 0.5 : 0.35;
+          if (o.stat === "receptions") return yds ? 0.4 : 0.25;
+          if (o.stat === "anytime_td") return yds ? 0.2 : 0.4;
+        }
+        if (o.pos === "RB") {
+          if (o.stat === "rec_yds" || o.stat === "receptions") return 0.2;
+          if (o.stat === "rush_yds") return -0.15;
+          if (o.stat === "anytime_td") return yds ? 0.05 : 0.2;
+        }
+      }
+      return 0.05;
+    }
+    if (A === "rush_yds" && B === "rush_yds") return -0.3;
+    const rA = A === "rush_yds", rB = B === "rush_yds";
+    if (rA !== rB) {
+      const o = rA ? b : a;
+      if (o.stat === "rec_yds" || o.stat === "receptions") return -0.1;
+      if (o.stat === "anytime_td") return 0.1;
+    }
+    return 0.07;
+  }
+  const passy = r => ["pass_yds", "pass_tds", "rec_yds", "receptions"].includes(r.stat);
+  return passy(a) && passy(b) ? 0.15 : 0.05;
+}
+function sgn(side) { return side === "under" ? -1 : 1; }
+function rhoEff(ra, sa, rb, sb) { return rhoOver(ra, rb) * sgn(sa) * sgn(sb); }
+
+function qnorm(p) {
+  const a = [-39.69683028665376, 220.9460984245205, -275.9285104469687, 138.357751867269, -30.66479806614716, 2.506628277459239];
+  const b = [-54.47609879822406, 161.5858368580409, -155.6989798598866, 66.80131188771972, -13.28068155288572];
+  const c = [-0.007784894002430293, -0.3223964580411365, -2.400758277161838, -2.549732539343734, 4.374664141464968, 2.938163982698783];
+  const d = [0.007784695709041462, 0.3224671290700398, 2.445134137142996, 3.754408661907416];
+  const lo = 0.02425;
+  let q, r;
+  if (p < lo) { q = Math.sqrt(-2 * Math.log(p)); return (((((c[0] * q + c[1]) * q + c[2]) * q + c[3]) * q + c[4]) * q + c[5]) / ((((d[0] * q + d[1]) * q + d[2]) * q + d[3]) * q + 1); }
+  if (p > 1 - lo) { q = Math.sqrt(-2 * Math.log(1 - p)); return -(((((c[0] * q + c[1]) * q + c[2]) * q + c[3]) * q + c[4]) * q + c[5]) / ((((d[0] * q + d[1]) * q + d[2]) * q + d[3]) * q + 1); }
+  q = p - 0.5; r = q * q;
+  return (((((a[0] * r + a[1]) * r + a[2]) * r + a[3]) * r + a[4]) * r + a[5]) * q / (((((b[0] * r + b[1]) * r + b[2]) * r + b[3]) * r + b[4]) * r + 1);
+}
+function chol(R) {
+  const n = R.length, L = R.map(() => new Array(n).fill(0));
+  for (let i = 0; i < n; i++) for (let j = 0; j <= i; j++) {
+    let s = R[i][j];
+    for (let k = 0; k < j; k++) s -= L[i][k] * L[j][k];
+    if (i === j) { if (s <= 1e-9) return null; L[i][j] = Math.sqrt(s); } else L[i][j] = s / L[j][j];
+  }
+  return L;
+}
+function seeded(seed) {
+  return function () { seed = (seed + 0x6D2B79F5) | 0; let t = Math.imul(seed ^ (seed >>> 15), 1 | seed); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+}
+/* Chance that every leg hits, with legs allowed to move together (a Gaussian copula, simulated 40,000 times). */
+function jointProb(ps, R, seedText) {
+  const n = ps.length;
+  if (n === 1) return ps[0];
+  let M = R, L = chol(M), tries = 0;
+  while (!L && tries < 20) { M = M.map((row, i) => row.map((v, j) => i === j ? 1 : v * 0.85)); L = chol(M); tries++; }
+  if (!L) return ps.reduce((a, b) => a * b, 1);
+  let h = 7; for (let i = 0; i < seedText.length; i++) h = (Math.imul(h, 31) + seedText.charCodeAt(i)) | 0;
+  const rnd = seeded(h), thr = ps.map(p => qnorm(Math.min(0.995, Math.max(0.005, p))));
+  const N = 40000; let hits = 0;
+  const z = new Array(n);
+  for (let t = 0; t < N; t++) {
+    for (let i = 0; i < n; i += 2) {
+      const u = Math.sqrt(-2 * Math.log(rnd() || 1e-12)), v = 2 * Math.PI * rnd();
+      z[i] = u * Math.cos(v); if (i + 1 < n) z[i + 1] = u * Math.sin(v);
+    }
+    let ok = true;
+    for (let i = 0; i < n && ok; i++) { let x = 0; for (let k = 0; k <= i; k++) x += L[i][k] * z[k]; if (x >= thr[i]) ok = false; }
+    if (ok) hits++;
+  }
+  return hits / N;
+}
+function legBookP(l) {
+  const b = l.e.b;
+  if (!b || b.pBook === null) return null;
+  if (!l.r.isTD && (l.e.mine !== null || b.line !== l.e.L)) return null;
+  return l.s.side === "under" ? 1 - b.pBook : b.pBook;
+}
+function pairWord(rho) { return rho >= 0.15 ? "tend to hit together (helps the combo)" : rho <= -0.15 ? "tend to work against each other (hurts the combo)" : ""; }
+function legName(l) { return l.r.name + " " + l.r.label + " " + (l.s.side === "over" ? "Over" : "Under"); }
+
+function ideas(legs) {
+  const inSlip = new Set(legs.map(l => l.r.id));
+  const gameIds = new Set(legs.map(l => l.r.game_id));
+  const out = [];
+  ROWS.forEach(r => {
+    if (inSlip.has(r.id) || !gameIds.has(r.game_id)) return;
+    const e = evalRow(r);
+    if (e.p === null) return;
+    (r.isTD ? ["over"] : ["over", "under"]).forEach(side => {
+      const p = side === "over" ? e.p : 1 - e.p;
+      if (p < 0.5) return;
+      const same = legs.filter(l => l.r.game_id === r.game_id);
+      const avg = same.reduce((a, l) => a + rhoEff(r, side, l.r, l.s.side), 0) / same.length;
+      if (avg < 0.2) return;
+      out.push({ r, side, p, avg, L: e.L });
+    });
+  });
+  out.sort((a, b) => b.avg * b.p - a.avg * a.p);
+  return out.slice(0, 5);
+}
+
+function renderSlip() {
+  const card = $("slipCard");
+  const legs = SLIP.map(legInfo).filter(Boolean);
+  if (!legs.length) { card.style.display = "none"; return; }
+  card.style.display = "";
+  const ps = legs.map(l => l.p);
+  const complete = ps.every(p => p !== null);
+  const prod = complete ? ps.reduce((a, b) => a * b, 1) : null;
+  const n = legs.length;
+  const R = legs.map((a, i) => legs.map((b, j) => i === j ? 1 : rhoEff(a.r, a.s.side, b.r, b.s.side)));
+  const adj = complete ? jointProb(ps, R, legs.map(l => l.r.id + l.s.side).sort().join(",")) : null;
+  const pairs = [];
+  for (let i = 0; i < n; i++) for (let j = i + 1; j < n; j++) {
+    const w = pairWord(R[i][j]);
+    if (w) pairs.push({ a: legs[i], b: legs[j], rho: R[i][j], w });
+  }
+  pairs.sort((x, y) => Math.abs(y.rho) - Math.abs(x.rho));
+  const bp = legs.map(legBookP);
+  const bookProd = bp.every(v => v !== null) ? bp.reduce((a, b) => a * b, 1) : null;
+  const po = implied(PAYOUT);
+  let compare = "";
+  if (po !== null && adj !== null) {
+    const diff = adj - po;
+    compare = "<div>The payout you entered implies <strong>" + pct(po) + "</strong>. Model chance with linked legs " + pct(adj) + " (" + signed(Math.round(diff * 100)) + " pts). " +
+      (diff > 0 ? "On these numbers the model thinks the payout is better than fair." : "On these numbers the payout is not better than fair.") +
+      " Your sportsbook's own same-game price may differ from a simple multiplication.</div>";
+  }
+  let summary = "";
+  if (adj !== null) {
+    const shift = adj - prod;
+    summary = '<div class="controls"><div>Model chance all ' + n + ' hit, with linked legs: <span class="big">' + pct(adj) + "</span> · fair odds " + esc(fairOdds(adj)) + "</div></div>" +
+      '<div class="muted">If the legs were unrelated it would be ' + pct(prod) + " (" + esc(fairOdds(prod)) + "). " +
+      (n > 1 && Math.abs(shift) >= 0.005 ? "Linking them " + (shift > 0 ? "raises" : "lowers") + " it by " + Math.abs(Math.round(shift * 100)) + (Math.abs(Math.round(shift * 100)) === 1 ? " pt." : " pts.") : "These legs are not meaningfully linked.") +
+      (bookProd !== null ? " Sportsbook lines multiplied together: " + pct(bookProd) + "." : "") + "</div>";
+  } else {
+    summary = '<div class="muted">Some legs have no model chance yet, so the combined chance cannot be worked out.</div>';
+  }
+  const pairHTML = pairs.length ? '<div><strong>How your legs relate</strong><ul style="margin:6px 0 0;padding-left:18px">' + pairs.slice(0, 6).map(x =>
+    "<li>" + esc(legName(x.a)) + " + " + esc(legName(x.b)) + ': <span class="chip ' + (x.rho > 0 ? "ok" : "q") + '">' + (x.rho > 0 ? "+" : "") + x.rho.toFixed(2) + "</span> " + esc(x.w) + "</li>").join("") + "</ul></div>" : "";
+  const sug = ideas(legs);
+  const ideaHTML = sug.length ? '<details><summary>Legs that tend to go with yours (' + sug.length + ')</summary><div class="in"><div class="muted">Same game, the model likes the side shown, and the leg tends to hit when yours do.</div><div class="tw"><table><tbody>' + sug.map(s =>
+    "<tr><td><strong>" + esc(s.r.name) + "</strong> " + esc(s.r.label) + " " + (s.side === "over" ? "Over" : "Under") + (s.r.isTD ? "" : " " + esc(s.L)) + '<div class="muted">' + esc(s.r.team) + "</div></td><td>" + pct(s.p) + '</td><td>link +' + s.avg.toFixed(2) +
+    '</td><td><button class="sm" data-add="' + esc(s.r.id) + '" data-side="' + s.side + '">Add</button></td></tr>').join("") + "</tbody></table></div></div></details>" : "";
+  $("slip").innerHTML = '<div class="tw"><table><thead><tr><th>Leg</th><th>Line</th><th>Chance</th><th></th></tr></thead><tbody>' + legs.map(l =>
+    "<tr><td><strong>" + esc(l.r.name) + "</strong> " + esc(l.r.label) + " " + (l.s.side === "over" ? "Over" : "Under") + '<div class="muted">' + esc(l.r.team) + " " + (l.r.home === "Y" ? "vs " : "@ ") + esc(l.r.opp) + "</div></td>" +
+    "<td>" + (l.r.isTD ? "Anytime TD" : esc(l.e.L)) + "</td><td>" + pct(l.p) + '</td><td><button class="alt sm" data-rm="' + esc(l.r.id) + '">Remove</button></td></tr>').join("") + "</tbody></table></div>" +
+    summary + pairHTML + ideaHTML +
+    '<div class="muted">The links between legs are football-logic estimates (a QB and his receiver, a shootout, a runner and a passer), not yet fitted to real results. Treat the combined number as a better guide than multiplying, not as exact.</div>' +
     '<div class="controls"><label>Payout offered (American odds, e.g. +650): <input id="payout" value="' + esc(PAYOUT) + '" inputmode="text" style="width:110px"></label><button class="alt sm" id="clearSlip">Clear slip</button></div>' + compare;
 }
 
