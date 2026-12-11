@@ -311,7 +311,7 @@ function renderProps() {
     const chance = r.isTD ? "Model chance of a TD: <strong>" + pct(e.p) + "</strong><div class=\"muted\">fair odds " + esc(fairOdds(e.p)) + "</div>"
       : "Over " + (e.L === null ? "" : e.L) + ": <strong>" + pct(e.p) + "</strong><div class=\"muted\">Under " + pct(e.p === null ? null : 1 - e.p) + " · last 10 raw: Over hit " + e.hits + "/" + r.rawArr.length + "</div>";
     const history = ctx(r);
-    return "<tr><td><strong>" + esc(r.name) + "</strong>" + statusChip(r.status) + '<div class="muted">' + esc(r.team) + " · " + esc(r.pos) + " · " + (r.home === "Y" ? "vs " : "@ ") + esc(r.opp) + " · " + esc(r.gameday.slice(5)) + "</div>" +
+    return '<tr><td><a href="player.html?id=' + encodeURIComponent(r.gsis_id) + '"><strong>' + esc(r.name) + "</strong></a>" + statusChip(r.status) + '<div class="muted">' + esc(r.team) + " · " + esc(r.pos) + " · " + (r.home === "Y" ? "vs " : "@ ") + esc(r.opp) + " · " + esc(r.gameday.slice(5)) + "</div>" +
       (r.thin === "Y" ? '<span class="chip q">thin sample</span>' : "") + "</td>" +
       "<td>" + esc(r.label) + "</td>" +
       '<td class="nowrap">' + (r.isTD ? "n/a" : "<strong>" + esc(r.line) + "</strong>") + '<div class="muted">avg ' + f1(r.mean, r.isTD ? 2 : 1) + "</div></td>" +
