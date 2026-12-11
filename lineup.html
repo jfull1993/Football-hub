@@ -386,7 +386,7 @@ function matchupHTML(d) {
     w = Math.round(g.temp_f) + "°F · wind " + Math.round(g.wind_mph) + " mph · precip " + g.precip_pct + "%";
     if (num(g.wind_mph) >= 15) chips += '<span class="chip q">Windy</span>';
     if (num(g.temp_f) <= 32) chips += '<span class="chip q">Freezing</span>';
-    if (num(g.precip_pct) >= 50) chips += '<span class="chip q">Rain/snow likely</span>';
+    if (num(g.precip_pct) >= 50) { const tf = num(g.temp_f); chips += '<span class="chip q">' + (tf !== null && tf <= 32 ? "Snow" : tf !== null && tf <= 36 ? "Rain or snow" : "Rain") + " likely (" + Math.round(num(g.precip_pct)) + "%)</span>"; }
   } else w = g.weather_note || "Weather not available";
   return "<strong>" + (home ? "vs " : "@ ") + esc(opp) + "</strong><div class=\"muted\">" + esc(fmtDay(g.gameday)) + " · " +
     esc(fmtTime(g.gametime)) + " · " + esc(w) + "</div>" + chips + detailsHTML(d);
