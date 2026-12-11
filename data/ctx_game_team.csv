@@ -1,0 +1,2719 @@
+team,season,week,rest,tz_shift,ref_pen,referee
+LA,2022,1,7.0,0,0.0,Carl Cheffers
+BUF,2022,1,7.0,-3,0.0,Carl Cheffers
+NYJ,2022,1,7.0,0,0.0,Craig Wrolstad
+BAL,2022,1,7.0,0,0.0,Craig Wrolstad
+CAR,2022,1,7.0,0,0.0,Brad Rogers
+CLE,2022,1,7.0,0,0.0,Brad Rogers
+MIN,2022,1,7.0,0,0.0,Bill Vinovich
+GB,2022,1,7.0,0,0.0,Bill Vinovich
+HOU,2022,1,7.0,0,0.0,Land Clark
+IND,2022,1,7.0,-1,0.0,Land Clark
+WAS,2022,1,7.0,0,0.0,Tra Blake
+JAX,2022,1,7.0,0,0.0,Tra Blake
+ARI,2022,1,7.0,0,0.0,Scott Novak
+KC,2022,1,7.0,-1,0.0,Scott Novak
+LAC,2022,1,7.0,0,0.0,Shawn Smith
+LV,2022,1,7.0,0,0.0,Shawn Smith
+MIA,2022,1,7.0,0,0.0,John Hussey
+NE,2022,1,7.0,0,0.0,John Hussey
+ATL,2022,1,7.0,0,0.0,Alex Kemp
+NO,2022,1,7.0,1,0.0,Alex Kemp
+TEN,2022,1,7.0,0,0.0,Jerome Boger
+NYG,2022,1,7.0,-1,0.0,Jerome Boger
+DET,2022,1,7.0,0,0.0,Brad Allen
+PHI,2022,1,7.0,0,0.0,Brad Allen
+CIN,2022,1,7.0,0,0.0,Shawn Hochuli
+PIT,2022,1,7.0,0,0.0,Shawn Hochuli
+CHI,2022,1,7.0,0,0.0,Clay Martin
+SF,2022,1,7.0,2,0.0,Clay Martin
+DAL,2022,1,7.0,0,0.0,Ron Torbert
+TB,2022,1,7.0,-1,0.0,Ron Torbert
+SEA,2022,1,7.0,0,0.0,Clete Blakeman
+DEN,2022,1,7.0,-1,0.0,Clete Blakeman
+KC,2022,2,4.0,0,-0.591,John Hussey
+LAC,2022,2,4.0,2,-0.591,John Hussey
+LV,2022,2,7.0,0,0.52,Clete Blakeman
+ARI,2022,2,7.0,-1,0.52,Clete Blakeman
+LA,2022,2,10.0,0,0.298,Clay Martin
+ATL,2022,2,7.0,-3,0.298,Clay Martin
+NYG,2022,2,7.0,0,0.298,Ron Torbert
+CAR,2022,2,7.0,0,0.298,Ron Torbert
+GB,2022,2,7.0,0,-0.147,Craig Wrolstad
+CHI,2022,2,7.0,0,-0.147,Craig Wrolstad
+DAL,2022,2,7.0,0,0.52,Brad Allen
+CIN,2022,2,7.0,-1,0.52,Brad Allen
+DEN,2022,2,6.0,0,-0.369,Carl Cheffers
+HOU,2022,2,7.0,-1,-0.369,Carl Cheffers
+JAX,2022,2,7.0,0,0.409,Alex Kemp
+IND,2022,2,7.0,0,0.409,Alex Kemp
+BAL,2022,2,7.0,0,0.0,Adrian Hill
+MIA,2022,2,7.0,0,0.0,Adrian Hill
+PIT,2022,2,7.0,0,0.076,Land Clark
+NE,2022,2,7.0,0,0.076,Land Clark
+CLE,2022,2,7.0,0,0.742,Tra Blake
+NYJ,2022,2,7.0,0,0.742,Tra Blake
+SF,2022,2,7.0,0,0.52,Brad Rogers
+SEA,2022,2,6.0,0,0.52,Brad Rogers
+NO,2022,2,7.0,0,-0.036,Shawn Hochuli
+TB,2022,2,7.0,-1,-0.036,Shawn Hochuli
+DET,2022,2,7.0,0,-0.813,Bill Vinovich
+WAS,2022,2,7.0,0,-0.813,Bill Vinovich
+PHI,2022,2,8.0,0,-0.48,Scott Novak
+MIN,2022,2,8.0,1,-0.48,Scott Novak
+BUF,2022,2,11.0,0,-0.48,Shawn Smith
+TEN,2022,2,8.0,1,-0.48,Shawn Smith
+CLE,2022,3,4.0,0,-0.164,Clay Martin
+PIT,2022,3,4.0,0,-0.164,Clay Martin
+SEA,2022,3,7.0,0,0.736,Tra Blake
+ATL,2022,3,7.0,-3,0.736,Tra Blake
+NE,2022,3,7.0,0,-1.664,Bill Vinovich
+BAL,2022,3,7.0,0,-1.664,Bill Vinovich
+MIA,2022,3,7.0,0,-0.064,Alex Kemp
+BUF,2022,3,6.0,0,-0.064,Alex Kemp
+NYJ,2022,3,7.0,0,0.298,Jerome Boger
+CIN,2022,3,7.0,0,0.298,Jerome Boger
+MIN,2022,3,6.0,0,-0.864,John Hussey
+DET,2022,3,7.0,-1,-0.864,John Hussey
+TB,2022,3,7.0,0,-0.364,Scott Novak
+GB,2022,3,7.0,1,-0.364,Scott Novak
+CHI,2022,3,7.0,0,1.436,Clete Blakeman
+HOU,2022,3,7.0,0,1.436,Clete Blakeman
+LAC,2022,3,10.0,0,-0.364,Craig Wrolstad
+JAX,2022,3,7.0,-3,-0.364,Craig Wrolstad
+IND,2022,3,7.0,0,0.036,Shawn Smith
+KC,2022,3,10.0,1,0.036,Shawn Smith
+ARI,2022,3,7.0,0,-0.369,Adrian Hill
+LA,2022,3,7.0,1,-0.369,Adrian Hill
+TEN,2022,3,6.0,0,0.336,Brad Rogers
+LV,2022,3,7.0,2,0.336,Brad Rogers
+CAR,2022,3,7.0,0,0.536,Carl Cheffers
+NO,2022,3,7.0,1,0.536,Carl Cheffers
+WAS,2022,3,7.0,0,0.336,Ron Torbert
+PHI,2022,3,6.0,0,0.336,Ron Torbert
+DEN,2022,3,7.0,0,0.436,Shawn Hochuli
+SF,2022,3,7.0,1,0.436,Shawn Hochuli
+NYG,2022,3,8.0,0,-0.164,Land Clark
+DAL,2022,3,8.0,1,-0.164,Land Clark
+CIN,2022,4,4.0,0,0.276,Tra Blake
+MIA,2022,4,4.0,0,0.276,Tra Blake
+CAR,2022,4,7.0,0,-0.996,John Hussey
+ARI,2022,4,7.0,2,-0.996,John Hussey
+BAL,2022,4,7.0,0,-0.064,Jerome Boger
+BUF,2022,4,7.0,0,-0.064,Jerome Boger
+NYG,2022,4,6.0,0,0.367,Carl Cheffers
+CHI,2022,4,7.0,1,0.367,Carl Cheffers
+ATL,2022,4,7.0,0,-0.633,Craig Wrolstad
+CLE,2022,4,10.0,0,-0.633,Craig Wrolstad
+LV,2022,4,7.0,0,0.185,Land Clark
+DEN,2022,4,7.0,-1,0.185,Land Clark
+PHI,2022,4,7.0,0,0.367,Shawn Hochuli
+JAX,2022,4,7.0,0,0.367,Shawn Hochuli
+TB,2022,4,7.0,0,-2.178,Bill Vinovich
+KC,2022,4,7.0,1,-2.178,Bill Vinovich
+HOU,2022,4,7.0,0,-0.178,Alex Kemp
+LAC,2022,4,7.0,2,-0.178,Alex Kemp
+NO,2022,4,7.0,0,1.004,Clete Blakeman
+MIN,2022,4,7.0,0,1.004,Clete Blakeman
+GB,2022,4,7.0,0,-0.364,Adrian Hill
+NE,2022,4,7.0,-1,-0.364,Adrian Hill
+PIT,2022,4,10.0,0,0.367,Brad Rogers
+NYJ,2022,4,7.0,0,0.367,Brad Rogers
+DET,2022,4,7.0,0,-0.36,Clay Martin
+SEA,2022,4,7.0,3,-0.36,Clay Martin
+IND,2022,4,7.0,0,-0.178,Scott Novak
+TEN,2022,4,7.0,1,-0.178,Scott Novak
+DAL,2022,4,6.0,0,-0.178,Shawn Smith
+WAS,2022,4,7.0,-1,-0.178,Shawn Smith
+SF,2022,4,8.0,0,0.436,Brad Allen
+LA,2022,4,8.0,0,0.436,Brad Allen
+DEN,2022,5,4.0,0,0.56,Brad Rogers
+IND,2022,5,4.0,-2,0.56,Brad Rogers
+TB,2022,5,7.0,0,0.004,Jerome Boger
+ATL,2022,5,7.0,0,0.004,Jerome Boger
+MIN,2022,5,7.0,0,-0.107,Shawn Hochuli
+CHI,2022,5,7.0,0,-0.107,Shawn Hochuli
+BAL,2022,5,7.0,0,-0.107,Scott Novak
+CIN,2022,5,10.0,0,-0.107,Scott Novak
+LA,2022,5,6.0,0,-2.273,Bill Vinovich
+DAL,2022,5,7.0,-2,-2.273,Bill Vinovich
+NE,2022,5,7.0,0,-0.94,Craig Wrolstad
+DET,2022,5,7.0,0,-0.94,Craig Wrolstad
+JAX,2022,5,7.0,0,0.004,Ron Torbert
+HOU,2022,5,7.0,1,0.004,Ron Torbert
+CLE,2022,5,7.0,0,-0.451,Adrian Hill
+LAC,2022,5,7.0,3,-0.451,Adrian Hill
+NYJ,2022,5,7.0,0,0.227,Clay Martin
+MIA,2022,5,10.0,0,0.227,Clay Martin
+GB,2022,5,7.0,0,0.06,Alex Kemp
+NYG,2022,5,7.0,-1,0.06,Alex Kemp
+ARI,2022,5,7.0,0,0.227,Tra Blake
+PHI,2022,5,7.0,-2,0.227,Tra Blake
+BUF,2022,5,7.0,0,-0.94,John Hussey
+PIT,2022,5,7.0,0,-0.94,John Hussey
+NO,2022,5,7.0,0,-0.269,Brad Allen
+SEA,2022,5,7.0,2,-0.269,Brad Allen
+CAR,2022,5,7.0,0,0.06,Shawn Smith
+SF,2022,5,6.0,3,0.06,Shawn Smith
+WAS,2022,5,7.0,0,0.06,Land Clark
+TEN,2022,5,7.0,1,0.06,Land Clark
+KC,2022,5,8.0,0,0.31,Carl Cheffers
+LV,2022,5,8.0,2,0.31,Carl Cheffers
+CHI,2022,6,4.0,0,-0.607,Adrian Hill
+WAS,2022,6,4.0,-1,-0.607,Adrian Hill
+SEA,2022,6,7.0,0,-0.046,Shawn Hochuli
+ARI,2022,6,7.0,-1,-0.046,Shawn Hochuli
+NYG,2022,6,7.0,0,0.492,Clay Martin
+BAL,2022,6,7.0,0,0.492,Clay Martin
+KC,2022,6,6.0,0,0.227,Brad Allen
+BUF,2022,6,7.0,-1,0.227,Brad Allen
+LA,2022,6,7.0,0,-0.354,Tra Blake
+CAR,2022,6,7.0,-3,-0.354,Tra Blake
+NO,2022,6,7.0,0,0.415,Land Clark
+CIN,2022,6,7.0,-1,0.415,Land Clark
+PHI,2022,6,7.0,0,-0.969,John Hussey
+DAL,2022,6,7.0,1,-0.969,John Hussey
+IND,2022,6,10.0,0,-0.023,Jerome Boger
+JAX,2022,6,7.0,0,-0.023,Jerome Boger
+MIA,2022,6,7.0,0,0.723,Brad Rogers
+MIN,2022,6,7.0,1,0.723,Brad Rogers
+CLE,2022,6,7.0,0,-0.277,Scott Novak
+NE,2022,6,7.0,0,-0.277,Scott Novak
+GB,2022,6,7.0,0,1.143,Clete Blakeman
+NYJ,2022,6,7.0,-1,1.143,Clete Blakeman
+ATL,2022,6,7.0,0,0.569,Carl Cheffers
+SF,2022,6,7.0,3,0.569,Carl Cheffers
+PIT,2022,6,7.0,0,0.185,Shawn Smith
+TB,2022,6,7.0,0,0.185,Shawn Smith
+LAC,2022,6,8.0,0,-0.19,Ron Torbert
+DEN,2022,6,11.0,-1,-0.19,Ron Torbert
+ARI,2022,7,4.0,0,-0.123,Jerome Boger
+NO,2022,7,4.0,-1,-0.123,Jerome Boger
+CIN,2022,7,7.0,0,1.185,Clete Blakeman
+ATL,2022,7,7.0,0,1.185,Clete Blakeman
+BAL,2022,7,7.0,0,0.22,Shawn Smith
+CLE,2022,7,7.0,0,0.22,Shawn Smith
+DAL,2022,7,7.0,0,-0.662,Adrian Hill
+DET,2022,7,14.0,-1,-0.662,Adrian Hill
+WAS,2022,7,10.0,0,0.506,Clay Martin
+GB,2022,7,7.0,1,0.506,Clay Martin
+LV,2022,7,13.0,0,-0.923,John Hussey
+HOU,2022,7,14.0,-2,-0.923,John Hussey
+TEN,2022,7,14.0,0,0.338,Ron Torbert
+IND,2022,7,7.0,-1,0.338,Ron Torbert
+SF,2022,7,7.0,0,0.108,Alex Kemp
+KC,2022,7,7.0,-2,0.108,Alex Kemp
+JAX,2022,7,7.0,0,-0.494,Tra Blake
+NYG,2022,7,7.0,0,-0.494,Tra Blake
+DEN,2022,7,6.0,0,-2.431,Bill Vinovich
+NYJ,2022,7,7.0,-2,-2.431,Bill Vinovich
+MIA,2022,7,7.0,0,0.22,Scott Novak
+PIT,2022,7,7.0,0,0.22,Scott Novak
+LAC,2022,7,6.0,0,0.006,Land Clark
+SEA,2022,7,7.0,0,0.006,Land Clark
+CAR,2022,7,7.0,0,-0.815,Craig Wrolstad
+TB,2022,7,7.0,0,-0.815,Craig Wrolstad
+NE,2022,7,8.0,0,0.185,Brad Allen
+CHI,2022,7,11.0,1,0.185,Brad Allen
+TB,2022,8,4.0,0,0.363,Carl Cheffers
+BAL,2022,8,4.0,0,0.363,Carl Cheffers
+MIN,2022,8,14.0,0,-0.137,Brad Allen
+ARI,2022,8,10.0,1,-0.137,Brad Allen
+ATL,2022,8,7.0,0,-0.066,Shawn Hochuli
+CAR,2022,8,7.0,0,-0.066,Shawn Hochuli
+DAL,2022,8,7.0,0,0.649,Brad Rogers
+CHI,2022,8,6.0,0,0.649,Brad Rogers
+JAX,2022,8,7.0,0,-0.423,Adrian Hill
+DEN,2022,8,7.0,2,-0.423,Adrian Hill
+BUF,2022,8,14.0,0,-0.137,Ron Torbert
+GB,2022,8,7.0,1,-0.137,Ron Torbert
+NO,2022,8,10.0,0,0.051,Scott Novak
+LV,2022,8,7.0,2,0.051,Scott Novak
+DET,2022,8,7.0,0,0.506,Alex Kemp
+MIA,2022,8,7.0,0,0.506,Alex Kemp
+NYJ,2022,8,7.0,0,-0.016,Shawn Smith
+NE,2022,8,6.0,0,-0.016,Shawn Smith
+SEA,2022,8,7.0,0,-0.137,Jerome Boger
+NYG,2022,8,7.0,-3,-0.137,Jerome Boger
+PHI,2022,8,14.0,0,0.791,Clete Blakeman
+PIT,2022,8,7.0,0,0.791,Clete Blakeman
+LA,2022,8,14.0,0,-1.149,John Hussey
+SF,2022,8,7.0,0,-1.149,John Hussey
+HOU,2022,8,7.0,0,0.717,Clay Martin
+TEN,2022,8,7.0,0,0.717,Clay Martin
+IND,2022,8,7.0,0,-1.137,Craig Wrolstad
+WAS,2022,8,7.0,0,-1.137,Craig Wrolstad
+CLE,2022,8,8.0,0,-2.066,Bill Vinovich
+CIN,2022,8,8.0,0,-2.066,Bill Vinovich
+HOU,2022,9,4.0,0,-1.483,Craig Wrolstad
+PHI,2022,9,4.0,-1,-1.483,Craig Wrolstad
+NYJ,2022,9,7.0,0,0.117,Land Clark
+BUF,2022,9,7.0,0,0.117,Land Clark
+CIN,2022,9,6.0,0,0.517,Alex Kemp
+CAR,2022,9,7.0,0,0.517,Alex Kemp
+DET,2022,9,7.0,0,0.117,Tra Blake
+GB,2022,9,7.0,1,0.117,Tra Blake
+NE,2022,9,7.0,0,0.652,Clay Martin
+IND,2022,9,7.0,0,0.652,Clay Martin
+ATL,2022,9,7.0,0,-1.41,John Hussey
+LAC,2022,9,14.0,3,-1.41,John Hussey
+TB,2022,9,10.0,0,0.184,Shawn Hochuli
+LA,2022,9,7.0,3,0.184,Shawn Hochuli
+JAX,2022,9,7.0,0,-2.216,Bill Vinovich
+LV,2022,9,7.0,3,-2.216,Bill Vinovich
+CHI,2022,9,7.0,0,-0.149,Ron Torbert
+MIA,2022,9,7.0,-1,-0.149,Ron Torbert
+WAS,2022,9,7.0,0,-0.349,Jerome Boger
+MIN,2022,9,7.0,1,-0.349,Jerome Boger
+ARI,2022,9,7.0,0,0.251,Carl Cheffers
+SEA,2022,9,7.0,1,0.251,Carl Cheffers
+KC,2022,9,14.0,0,1.051,Clete Blakeman
+TEN,2022,9,7.0,0,1.051,Clete Blakeman
+NO,2022,9,8.0,0,0.584,Brad Rogers
+BAL,2022,9,11.0,-1,0.584,Brad Rogers
+CAR,2022,10,4.0,0,-0.083,Adrian Hill
+ATL,2022,10,4.0,0,-0.083,Adrian Hill
+LA,2022,10,7.0,0,1.34,Clete Blakeman
+ARI,2022,10,7.0,-1,1.34,Clete Blakeman
+MIA,2022,10,7.0,0,0.09,Shawn Hochuli
+CLE,2022,10,13.0,0,0.09,Shawn Hochuli
+GB,2022,10,7.0,0,0.384,Brad Allen
+DAL,2022,10,14.0,0,0.384,Brad Allen
+TEN,2022,10,7.0,0,-0.035,Scott Novak
+DEN,2022,10,14.0,1,-0.035,Scott Novak
+CHI,2022,10,7.0,0,-0.285,Land Clark
+DET,2022,10,7.0,-1,-0.285,Land Clark
+NYG,2022,10,14.0,0,-2.285,Bill Vinovich
+HOU,2022,10,10.0,1,-2.285,Bill Vinovich
+LV,2022,10,7.0,0,0.277,Tra Blake
+IND,2022,10,7.0,-3,0.277,Tra Blake
+KC,2022,10,7.0,0,0.402,Brad Rogers
+JAX,2022,10,7.0,-1,0.402,Brad Rogers
+SF,2022,10,14.0,0,-0.16,Shawn Smith
+LAC,2022,10,7.0,0,-0.16,Shawn Smith
+BUF,2022,10,7.0,0,-1.66,Craig Wrolstad
+MIN,2022,10,7.0,1,-1.66,Craig Wrolstad
+PIT,2022,10,14.0,0,0.59,Carl Cheffers
+NO,2022,10,6.0,1,0.59,Carl Cheffers
+TB,2022,10,7.0,0,-1.64,John Hussey
+SEA,2022,10,7.0,3,-1.64,John Hussey
+PHI,2022,10,11.0,0,0.465,Alex Kemp
+WAS,2022,10,8.0,0,0.465,Alex Kemp
+GB,2022,11,4.0,0,-2.169,Bill Vinovich
+TEN,2022,11,4.0,0,-2.169,Bill Vinovich
+BAL,2022,11,13.0,0,-0.598,Jerome Boger
+CAR,2022,11,10.0,0,-0.598,Jerome Boger
+ATL,2022,11,10.0,0,0.36,Tra Blake
+CHI,2022,11,7.0,1,0.36,Tra Blake
+PIT,2022,11,7.0,0,0.527,Brad Allen
+CIN,2022,11,14.0,0,0.527,Brad Allen
+BUF,2022,11,7.0,0,0.027,Adrian Hill
+CLE,2022,11,7.0,0,0.027,Adrian Hill
+MIN,2022,11,7.0,0,0.242,Clay Martin
+DAL,2022,11,7.0,0,0.242,Clay Martin
+NYG,2022,11,7.0,0,-0.052,Brad Rogers
+DET,2022,11,7.0,0,-0.052,Brad Rogers
+LAC,2022,11,7.0,0,0.007,Shawn Hochuli
+KC,2022,11,7.0,-2,0.007,Shawn Hochuli
+NO,2022,11,7.0,0,-0.473,Ron Torbert
+LA,2022,11,7.0,2,-0.473,Ron Torbert
+DEN,2022,11,7.0,0,-0.522,Shawn Smith
+LV,2022,11,7.0,1,-0.522,Shawn Smith
+NE,2022,11,14.0,0,0.595,Carl Cheffers
+NYJ,2022,11,14.0,0,0.595,Carl Cheffers
+IND,2022,11,7.0,0,-0.346,Land Clark
+PHI,2022,11,6.0,0,-0.346,Land Clark
+HOU,2022,11,7.0,0,0.242,Scott Novak
+WAS,2022,11,6.0,-1,0.242,Scott Novak
+ARI,2022,11,8.0,0,-1.464,Craig Wrolstad
+SF,2022,11,8.0,1,-1.464,Craig Wrolstad
+DET,2022,12,4.0,0,1.419,Clete Blakeman
+BUF,2022,12,4.0,0,1.419,Clete Blakeman
+MIN,2022,12,4.0,0,0.419,Alex Kemp
+NE,2022,12,4.0,-1,0.419,Alex Kemp
+DAL,2022,12,4.0,0,-0.067,Scott Novak
+NYG,2022,12,4.0,-1,-0.067,Scott Novak
+WAS,2022,12,7.0,0,-0.011,Brad Rogers
+ATL,2022,12,7.0,0,-0.011,Brad Rogers
+JAX,2022,12,14.0,0,-0.178,Land Clark
+BAL,2022,12,7.0,0,-0.178,Land Clark
+NYJ,2022,12,7.0,0,-1.678,John Hussey
+CHI,2022,12,7.0,1,-1.678,John Hussey
+TEN,2022,12,10.0,0,0.489,Carl Cheffers
+CIN,2022,12,7.0,-1,0.489,Carl Cheffers
+CAR,2022,12,7.0,0,0.267,Clay Martin
+DEN,2022,12,7.0,2,0.267,Clay Martin
+PHI,2022,12,7.0,0,-0.4,Shawn Smith
+GB,2022,12,10.0,1,-0.4,Shawn Smith
+MIA,2022,12,14.0,0,-0.169,Jerome Boger
+HOU,2022,12,7.0,1,-0.169,Jerome Boger
+ARI,2022,12,6.0,0,-0.699,Ron Torbert
+LAC,2022,12,7.0,1,-0.699,Ron Torbert
+KC,2022,12,7.0,0,0.125,Adrian Hill
+LA,2022,12,7.0,2,0.125,Adrian Hill
+SEA,2022,12,14.0,0,0.595,Brad Allen
+LV,2022,12,7.0,0,0.595,Brad Allen
+SF,2022,12,6.0,0,-0.233,Shawn Hochuli
+NO,2022,12,7.0,-2,-0.233,Shawn Hochuli
+CLE,2022,12,7.0,0,0.156,Tra Blake
+TB,2022,12,14.0,0,0.156,Tra Blake
+IND,2022,12,8.0,0,-2.344,Bill Vinovich
+PIT,2022,12,8.0,0,-2.344,Bill Vinovich
+NE,2022,13,7.0,0,-0.185,Shawn Hochuli
+BUF,2022,13,7.0,0,-0.185,Shawn Hochuli
+HOU,2022,13,7.0,0,-0.448,Land Clark
+CLE,2022,13,7.0,-1,-0.448,Land Clark
+BAL,2022,13,7.0,0,0.211,Alex Kemp
+DEN,2022,13,7.0,2,0.211,Alex Kemp
+CHI,2022,13,7.0,0,0.341,Scott Novak
+GB,2022,13,7.0,0,0.341,Scott Novak
+DAL,2022,13,10.0,0,0.709,Carl Cheffers
+IND,2022,13,6.0,-1,0.709,Carl Cheffers
+DET,2022,13,10.0,0,-0.344,Jerome Boger
+JAX,2022,13,7.0,0,-0.344,Jerome Boger
+CIN,2022,13,7.0,0,-2.133,John Hussey
+KC,2022,13,7.0,1,-2.133,John Hussey
+LV,2022,13,7.0,0,-1.622,Craig Wrolstad
+LAC,2022,13,7.0,0,-1.622,Craig Wrolstad
+SF,2022,13,7.0,0,0.236,Tra Blake
+MIA,2022,13,7.0,-3,0.236,Tra Blake
+MIN,2022,13,10.0,0,1.1,Clete Blakeman
+NYJ,2022,13,7.0,-1,1.1,Clete Blakeman
+ATL,2022,13,7.0,0,-0.956,Ron Torbert
+PIT,2022,13,6.0,0,-0.956,Ron Torbert
+LA,2022,13,7.0,0,-0.659,Shawn Smith
+SEA,2022,13,7.0,0,-0.659,Shawn Smith
+PHI,2022,13,7.0,0,-0.122,Adrian Hill
+TEN,2022,13,7.0,1,-0.122,Adrian Hill
+NYG,2022,13,10.0,0,0.378,Brad Allen
+WAS,2022,13,7.0,0,0.378,Brad Allen
+TB,2022,13,8.0,0,0.025,Clay Martin
+NO,2022,13,8.0,1,0.025,Clay Martin
+LA,2022,14,4.0,0,-0.343,Brad Rogers
+LV,2022,14,4.0,0,-0.343,Brad Rogers
+PIT,2022,14,7.0,0,0.236,Adrian Hill
+BAL,2022,14,7.0,0,0.236,Adrian Hill
+SEA,2022,14,7.0,0,-2.606,Bill Vinovich
+CAR,2022,14,14.0,-3,-2.606,Bill Vinovich
+CIN,2022,14,7.0,0,-0.659,Jerome Boger
+CLE,2022,14,7.0,0,-0.659,Jerome Boger
+DAL,2022,14,7.0,0,-2.142,John Hussey
+HOU,2022,14,7.0,0,-2.142,John Hussey
+TEN,2022,14,7.0,0,-0.092,Clay Martin
+JAX,2022,14,7.0,-1,-0.092,Clay Martin
+DEN,2022,14,7.0,0,-1.817,Craig Wrolstad
+KC,2022,14,7.0,-1,-1.817,Craig Wrolstad
+LAC,2022,14,7.0,0,0.058,Scott Novak
+MIA,2022,14,7.0,-3,0.058,Scott Novak
+DET,2022,14,7.0,0,-0.87,Ron Torbert
+MIN,2022,14,7.0,1,-0.87,Ron Torbert
+BUF,2022,14,10.0,0,-0.08,Alex Kemp
+NYJ,2022,14,7.0,0,-0.08,Alex Kemp
+NYG,2022,14,7.0,0,0.867,Clete Blakeman
+PHI,2022,14,7.0,0,0.867,Clete Blakeman
+SF,2022,14,7.0,0,0.288,Brad Allen
+TB,2022,14,6.0,-3,0.288,Brad Allen
+ARI,2022,14,15.0,0,-0.742,Shawn Smith
+NE,2022,14,11.0,-2,-0.742,Shawn Smith
+SEA,2022,15,4.0,0,-0.092,Alex Kemp
+SF,2022,15,4.0,0,-0.092,Alex Kemp
+CLE,2022,15,6.0,0,0.158,Brad Allen
+BAL,2022,15,6.0,0,0.158,Brad Allen
+MIN,2022,15,6.0,0,0.208,Tra Blake
+IND,2022,15,13.0,-1,0.208,Tra Blake
+BUF,2022,15,6.0,0,-2.642,Bill Vinovich
+MIA,2022,15,6.0,0,-2.642,Bill Vinovich
+DEN,2022,15,7.0,0,-0.592,Jerome Boger
+ARI,2022,15,6.0,0,-0.592,Jerome Boger
+NO,2022,15,13.0,0,0.558,Clete Blakeman
+ATL,2022,15,14.0,-1,0.558,Clete Blakeman
+TB,2022,15,7.0,0,-0.042,Adrian Hill
+CIN,2022,15,7.0,0,-0.042,Adrian Hill
+JAX,2022,15,7.0,0,-0.531,Shawn Smith
+DAL,2022,15,7.0,1,-0.531,Shawn Smith
+NYJ,2022,15,7.0,0,-1.842,Craig Wrolstad
+DET,2022,15,7.0,0,-1.842,Craig Wrolstad
+HOU,2022,15,7.0,0,0.508,Carl Cheffers
+KC,2022,15,7.0,0,0.508,Carl Cheffers
+LV,2022,15,10.0,0,-0.942,Ron Torbert
+NE,2022,15,6.0,-3,-0.942,Ron Torbert
+WAS,2022,15,14.0,0,-2.293,John Hussey
+NYG,2022,15,7.0,0,-2.293,John Hussey
+CHI,2022,15,14.0,0,-0.242,Brad Rogers
+PHI,2022,15,7.0,-1,-0.242,Brad Rogers
+CAR,2022,15,7.0,0,0.04,Scott Novak
+PIT,2022,15,7.0,0,0.04,Scott Novak
+LAC,2022,15,7.0,0,-0.492,Land Clark
+TEN,2022,15,7.0,-2,-0.492,Land Clark
+GB,2022,15,15.0,0,-0.192,Shawn Hochuli
+LA,2022,15,11.0,2,-0.192,Shawn Hochuli
+NYJ,2022,16,4.0,0,-0.151,Brad Allen
+JAX,2022,16,4.0,0,-0.151,Brad Allen
+BAL,2022,16,7.0,0,-2.389,Bill Vinovich
+ATL,2022,16,6.0,0,-2.389,Bill Vinovich
+CHI,2022,16,6.0,0,0.564,Carl Cheffers
+BUF,2022,16,7.0,-1,0.564,Carl Cheffers
+NE,2022,16,6.0,0,-1.96,Craig Wrolstad
+CIN,2022,16,6.0,0,-1.96,Craig Wrolstad
+CAR,2022,16,6.0,0,-0.198,Shawn Hochuli
+DET,2022,16,6.0,0,-0.198,Shawn Hochuli
+TEN,2022,16,6.0,0,-0.795,Shawn Smith
+HOU,2022,16,6.0,0,-0.795,Shawn Smith
+PIT,2022,16,6.0,0,0.564,Tra Blake
+LV,2022,16,6.0,3,0.564,Tra Blake
+CLE,2022,16,7.0,0,-0.436,Brad Rogers
+NO,2022,16,6.0,1,-0.436,Brad Rogers
+MIN,2022,16,7.0,0,-0.103,Adrian Hill
+NYG,2022,16,6.0,-1,-0.103,Adrian Hill
+DAL,2022,16,6.0,0,0.04,Alex Kemp
+PHI,2022,16,6.0,-1,0.04,Alex Kemp
+KC,2022,16,6.0,0,0.373,Clete Blakeman
+SEA,2022,16,9.0,2,0.373,Clete Blakeman
+SF,2022,16,9.0,0,-0.627,Jerome Boger
+WAS,2022,16,6.0,-3,-0.627,Jerome Boger
+LA,2022,16,6.0,0,-0.579,Ron Torbert
+DEN,2022,16,7.0,-1,-0.579,Ron Torbert
+MIA,2022,16,8.0,0,-0.627,Land Clark
+GB,2022,16,6.0,1,-0.627,Land Clark
+ARI,2022,16,7.0,0,-2.249,John Hussey
+TB,2022,16,7.0,-2,-2.249,John Hussey
+IND,2022,16,9.0,0,-0.008,Clay Martin
+LAC,2022,16,8.0,3,-0.008,Clay Martin
+TEN,2022,17,5.0,0,-0.113,Shawn Hochuli
+DAL,2022,17,5.0,0,-0.113,Shawn Hochuli
+ATL,2022,17,8.0,0,-0.249,Alex Kemp
+ARI,2022,17,7.0,2,-0.249,Alex Kemp
+TB,2022,17,7.0,0,-0.704,Brad Rogers
+CAR,2022,17,8.0,0,-0.704,Brad Rogers
+DET,2022,17,8.0,0,-0.249,Adrian Hill
+CHI,2022,17,8.0,1,-0.249,Adrian Hill
+WAS,2022,17,8.0,0,-2.567,Bill Vinovich
+CLE,2022,17,8.0,0,-2.567,Bill Vinovich
+KC,2022,17,8.0,0,0.205,Tra Blake
+DEN,2022,17,7.0,1,0.205,Tra Blake
+NYG,2022,17,8.0,0,-1.613,Craig Wrolstad
+IND,2022,17,6.0,0,-1.613,Craig Wrolstad
+HOU,2022,17,8.0,0,0.024,Scott Novak
+JAX,2022,17,10.0,-1,0.024,Scott Novak
+LAC,2022,17,6.0,0,0.296,Clete Blakeman
+LA,2022,17,7.0,0,0.296,Clete Blakeman
+NE,2022,17,8.0,0,-0.158,Brad Allen
+MIA,2022,17,7.0,0,-0.158,Brad Allen
+GB,2022,17,7.0,0,0.478,Carl Cheffers
+MIN,2022,17,8.0,0,0.478,Carl Cheffers
+PHI,2022,17,8.0,0,-0.704,Jerome Boger
+NO,2022,17,8.0,1,-0.704,Jerome Boger
+SEA,2022,17,8.0,0,-0.704,Ron Torbert
+NYJ,2022,17,10.0,-3,-0.704,Ron Torbert
+BAL,2022,17,8.0,0,-0.567,Land Clark
+PIT,2022,17,8.0,0,-0.567,Land Clark
+LV,2022,17,8.0,0,-0.204,Clay Martin
+SF,2022,17,8.0,0,-0.204,Clay Martin
+LV,2022,18,6.0,0,-0.122,Scott Novak
+KC,2022,18,6.0,-2,-0.122,Scott Novak
+JAX,2022,18,6.0,0,-2.644,Bill Vinovich
+TEN,2022,18,9.0,1,-2.644,Bill Vinovich
+SF,2022,18,7.0,0,-0.383,Adrian Hill
+ARI,2022,18,7.0,-1,-0.383,Adrian Hill
+CIN,2022,18,6.0,0,-0.904,Ron Torbert
+BAL,2022,18,7.0,0,-0.904,Ron Torbert
+NO,2022,18,7.0,0,-0.209,Alex Kemp
+CAR,2022,18,7.0,-1,-0.209,Alex Kemp
+PIT,2022,18,7.0,0,-0.035,Clete Blakeman
+CLE,2022,18,7.0,0,-0.035,Clete Blakeman
+WAS,2022,18,7.0,0,0.009,Tra Blake
+DAL,2022,18,10.0,1,0.009,Tra Blake
+GB,2022,18,7.0,0,-0.513,Brad Rogers
+DET,2022,18,7.0,-1,-0.513,Brad Rogers
+IND,2022,18,7.0,0,-0.73,Jerome Boger
+HOU,2022,18,7.0,1,-0.73,Jerome Boger
+DEN,2022,18,7.0,0,-0.078,Shawn Hochuli
+LAC,2022,18,7.0,1,-0.078,Shawn Hochuli
+SEA,2022,18,7.0,0,-1.644,Craig Wrolstad
+LA,2022,18,7.0,0,-1.644,Craig Wrolstad
+CHI,2022,18,7.0,0,-0.035,Brad Allen
+MIN,2022,18,7.0,0,-0.035,Brad Allen
+BUF,2022,18,6.0,0,-0.078,Clay Martin
+NE,2022,18,7.0,0,-0.078,Clay Martin
+PHI,2022,18,7.0,0,0.313,Carl Cheffers
+NYG,2022,18,7.0,0,0.313,Carl Cheffers
+MIA,2022,18,7.0,0,-2.209,John Hussey
+NYJ,2022,18,7.0,0,-2.209,John Hussey
+ATL,2022,18,7.0,0,-0.644,Land Clark
+TB,2022,18,7.0,0,-0.644,Land Clark
+KC,2023,1,7.0,0,-2.172,John Hussey
+DET,2023,1,7.0,-1,-2.172,John Hussey
+WAS,2023,1,7.0,0,0.0,Alan Eck
+ARI,2023,1,7.0,2,0.0,Alan Eck
+ATL,2023,1,7.0,0,-0.63,Brad Rogers
+CAR,2023,1,7.0,0,-0.63,Brad Rogers
+CLE,2023,1,7.0,0,-0.005,Clete Blakeman
+CIN,2023,1,7.0,0,-0.005,Clete Blakeman
+NYG,2023,1,7.0,0,-0.505,Adrian Hill
+DAL,2023,1,7.0,1,-0.505,Adrian Hill
+CHI,2023,1,7.0,0,-1.797,Craig Wrolstad
+GB,2023,1,7.0,0,-1.797,Craig Wrolstad
+BAL,2023,1,7.0,0,-0.172,Tra Blake
+HOU,2023,1,7.0,1,-0.172,Tra Blake
+IND,2023,1,7.0,0,-0.422,Clay Martin
+JAX,2023,1,7.0,0,-0.422,Clay Martin
+SEA,2023,1,7.0,0,-0.904,Shawn Smith
+LA,2023,1,7.0,0,-0.904,Shawn Smith
+DEN,2023,1,7.0,0,-2.63,Bill Vinovich
+LV,2023,1,7.0,1,-2.63,Bill Vinovich
+LAC,2023,1,7.0,0,-0.13,Brad Allen
+MIA,2023,1,7.0,-3,-0.13,Brad Allen
+NE,2023,1,7.0,0,-0.255,Shawn Hochuli
+PHI,2023,1,7.0,0,-0.255,Shawn Hochuli
+PIT,2023,1,7.0,0,-0.547,Alex Kemp
+SF,2023,1,7.0,3,-0.547,Alex Kemp
+MIN,2023,1,7.0,0,-0.172,Scott Novak
+TB,2023,1,7.0,-1,-0.172,Scott Novak
+NO,2023,1,7.0,0,-1.047,Ron Torbert
+TEN,2023,1,7.0,0,-1.047,Ron Torbert
+NYJ,2023,1,7.0,0,0.287,Carl Cheffers
+BUF,2023,1,7.0,0,0.287,Carl Cheffers
+PHI,2023,2,4.0,0,-0.578,Clay Martin
+MIN,2023,2,4.0,1,-0.578,Clay Martin
+CIN,2023,2,7.0,0,-0.258,Shawn Hochuli
+BAL,2023,2,7.0,0,-0.258,Shawn Hochuli
+TB,2023,2,7.0,0,-2.218,Bill Vinovich
+CHI,2023,2,7.0,1,-2.218,Bill Vinovich
+ATL,2023,2,7.0,0,0.222,Tra Blake
+GB,2023,2,7.0,1,0.222,Tra Blake
+HOU,2023,2,7.0,0,0.062,Carl Cheffers
+IND,2023,2,7.0,-1,0.062,Carl Cheffers
+JAX,2023,2,7.0,0,-0.538,Adrian Hill
+KC,2023,2,10.0,1,-0.538,Adrian Hill
+TEN,2023,2,7.0,0,0.52,Alan Eck
+LAC,2023,2,7.0,2,0.52,Alan Eck
+BUF,2023,2,6.0,0,-1.578,Craig Wrolstad
+LV,2023,2,7.0,3,-1.578,Craig Wrolstad
+NE,2023,2,7.0,0,-0.797,Shawn Smith
+MIA,2023,2,7.0,0,-0.797,Shawn Smith
+ARI,2023,2,7.0,0,-0.922,Land Clark
+NYG,2023,2,7.0,-2,-0.922,Land Clark
+DAL,2023,2,7.0,0,-0.138,Clete Blakeman
+NYJ,2023,2,6.0,-1,-0.138,Clete Blakeman
+DET,2023,2,10.0,0,-0.338,Alex Kemp
+SEA,2023,2,7.0,3,-0.338,Alex Kemp
+LA,2023,2,7.0,0,-0.138,Brad Allen
+SF,2023,2,7.0,0,-0.138,Brad Allen
+DEN,2023,2,7.0,0,-0.498,Brad Rogers
+WAS,2023,2,7.0,-2,-0.498,Brad Rogers
+PIT,2023,2,8.0,0,-0.978,Ron Torbert
+CLE,2023,2,8.0,0,-0.978,Ron Torbert
+CAR,2023,2,8.0,0,-0.298,Scott Novak
+NO,2023,2,8.0,1,-0.298,Scott Novak
+SF,2023,3,4.0,0,-0.299,Shawn Hochuli
+NYG,2023,3,4.0,-3,-0.299,Shawn Hochuli
+DET,2023,3,7.0,0,0.009,Carl Cheffers
+ATL,2023,3,7.0,0,0.009,Carl Cheffers
+WAS,2023,3,7.0,0,-0.698,Land Clark
+BUF,2023,3,7.0,0,-0.698,Land Clark
+SEA,2023,3,7.0,0,-0.914,Ron Torbert
+CAR,2023,3,6.0,-3,-0.914,Ron Torbert
+KC,2023,3,7.0,0,0.336,Alan Eck
+CHI,2023,3,7.0,0,0.336,Alan Eck
+ARI,2023,3,7.0,0,-0.299,Alex Kemp
+DAL,2023,3,7.0,-1,-0.299,Alex Kemp
+MIA,2023,3,7.0,0,-0.683,Clay Martin
+DEN,2023,3,7.0,2,-0.683,Clay Martin
+JAX,2023,3,7.0,0,-0.414,Scott Novak
+HOU,2023,3,7.0,1,-0.414,Scott Novak
+BAL,2023,3,7.0,0,-0.183,Clete Blakeman
+IND,2023,3,7.0,0,-0.183,Clete Blakeman
+MIN,2023,3,10.0,0,-0.818,Shawn Smith
+LAC,2023,3,7.0,2,-0.818,Shawn Smith
+NYJ,2023,3,7.0,0,-2.145,Bill Vinovich
+NE,2023,3,7.0,0,-2.145,Bill Vinovich
+GB,2023,3,7.0,0,-0.299,Brad Rogers
+NO,2023,3,6.0,0,-0.299,Brad Rogers
+LV,2023,3,7.0,0,0.24,Tra Blake
+PIT,2023,3,6.0,-3,0.24,Tra Blake
+CLE,2023,3,6.0,0,-1.76,Craig Wrolstad
+TEN,2023,3,7.0,1,-1.76,Craig Wrolstad
+CIN,2023,3,8.0,0,-2.298,John Hussey
+LA,2023,3,8.0,3,-2.298,John Hussey
+TB,2023,3,8.0,0,-0.452,Adrian Hill
+PHI,2023,3,11.0,0,-0.452,Adrian Hill
+GB,2023,4,4.0,0,0.004,Alan Eck
+DET,2023,4,4.0,-1,0.004,Alan Eck
+SF,2023,4,10.0,0,-0.373,Clete Blakeman
+ARI,2023,4,7.0,-1,-0.373,Clete Blakeman
+JAX,2023,4,7.0,0,-1.67,Craig Wrolstad
+ATL,2023,4,7.0,0,-1.67,Craig Wrolstad
+CLE,2023,4,7.0,0,-0.145,Brad Allen
+BAL,2023,4,7.0,0,-0.145,Brad Allen
+TEN,2023,4,7.0,0,-0.568,Shawn Smith
+CIN,2023,4,6.0,-1,-0.568,Shawn Smith
+CHI,2023,4,7.0,0,0.071,Carl Cheffers
+DEN,2023,4,7.0,1,0.071,Carl Cheffers
+NYJ,2023,4,7.0,0,0.034,Alex Kemp
+KC,2023,4,7.0,1,0.034,Alex Kemp
+IND,2023,4,7.0,0,-0.837,Land Clark
+LA,2023,4,6.0,3,-0.837,Land Clark
+LAC,2023,4,7.0,0,-2.26,John Hussey
+LV,2023,4,7.0,0,-2.26,John Hussey
+BUF,2023,4,7.0,0,-0.633,Adrian Hill
+MIA,2023,4,7.0,0,-0.633,Adrian Hill
+CAR,2023,4,7.0,0,0.256,Tra Blake
+MIN,2023,4,7.0,1,0.256,Tra Blake
+DAL,2023,4,7.0,0,-0.336,Scott Novak
+NE,2023,4,7.0,-1,-0.336,Scott Novak
+HOU,2023,4,7.0,0,-2.188,Bill Vinovich
+PIT,2023,4,7.0,-1,-2.188,Bill Vinovich
+NO,2023,4,7.0,0,-0.299,Shawn Hochuli
+TB,2023,4,6.0,-1,-0.299,Shawn Hochuli
+PHI,2023,4,6.0,0,-0.559,Ron Torbert
+WAS,2023,4,7.0,0,-0.559,Ron Torbert
+NYG,2023,4,11.0,0,-0.077,Brad Rogers
+SEA,2023,4,8.0,3,-0.077,Brad Rogers
+WAS,2023,5,4.0,0,-0.371,Scott Novak
+CHI,2023,5,4.0,1,-0.371,Scott Novak
+PIT,2023,5,7.0,0,0.236,Carl Cheffers
+BAL,2023,5,7.0,0,0.236,Carl Cheffers
+DET,2023,5,10.0,0,-0.621,Adrian Hill
+CAR,2023,5,7.0,0,-0.621,Adrian Hill
+ARI,2023,5,7.0,0,-0.633,Clay Martin
+CIN,2023,5,7.0,-2,-0.633,Clay Martin
+SF,2023,5,7.0,0,-0.023,Alan Eck
+DAL,2023,5,7.0,-2,-0.023,Alan Eck
+ATL,2023,5,7.0,0,-0.086,Shawn Hochuli
+HOU,2023,5,7.0,1,-0.086,Shawn Hochuli
+BUF,2023,5,7.0,0,-0.633,Shawn Smith
+JAX,2023,5,7.0,0,-0.633,Shawn Smith
+MIN,2023,5,7.0,0,-0.67,Land Clark
+KC,2023,5,7.0,0,-0.67,Land Clark
+NE,2023,5,7.0,0,0.021,Alex Kemp
+NO,2023,5,7.0,1,0.021,Alex Kemp
+MIA,2023,5,7.0,0,-0.336,Ron Torbert
+NYG,2023,5,6.0,0,-0.336,Ron Torbert
+DEN,2023,5,7.0,0,-2.151,John Hussey
+NYJ,2023,5,7.0,-2,-2.151,John Hussey
+LA,2023,5,7.0,0,-2.193,Bill Vinovich
+PHI,2023,5,7.0,-3,-2.193,Bill Vinovich
+IND,2023,5,7.0,0,-0.014,Brad Rogers
+TEN,2023,5,7.0,1,-0.014,Brad Rogers
+LV,2023,5,8.0,0,-0.046,Alan Eck
+GB,2023,5,11.0,-2,-0.046,Alan Eck
+KC,2023,6,4.0,0,-0.094,Shawn Hochuli
+DEN,2023,6,4.0,1,-0.094,Shawn Hochuli
+LA,2023,6,7.0,0,-0.335,Ron Torbert
+ARI,2023,6,7.0,-1,-0.335,Ron Torbert
+TEN,2023,6,7.0,0,-2.266,Bill Vinovich
+BAL,2023,6,7.0,-1,-2.266,Bill Vinovich
+MIA,2023,6,7.0,0,-1.836,Craig Wrolstad
+CAR,2023,6,7.0,0,-1.836,Craig Wrolstad
+TB,2023,6,14.0,0,-0.836,Clay Martin
+DET,2023,6,7.0,0,-0.836,Clay Martin
+JAX,2023,6,7.0,0,0.182,Alex Kemp
+IND,2023,6,7.0,0,0.182,Alex Kemp
+CHI,2023,6,10.0,0,-0.04,Brad Allen
+MIN,2023,6,7.0,0,-0.04,Brad Allen
+LV,2023,6,6.0,0,-0.025,Brad Rogers
+NE,2023,6,7.0,-3,-0.025,Brad Rogers
+HOU,2023,6,7.0,0,-0.423,Alan Eck
+NO,2023,6,7.0,0,-0.423,Alan Eck
+BUF,2023,6,7.0,0,0.271,Tra Blake
+NYG,2023,6,7.0,0,0.271,Tra Blake
+NYJ,2023,6,7.0,0,-0.646,Scott Novak
+PHI,2023,6,7.0,0,-0.646,Scott Novak
+CIN,2023,6,7.0,0,-0.611,Adrian Hill
+SEA,2023,6,13.0,3,-0.611,Adrian Hill
+CLE,2023,6,14.0,0,-2.05,John Hussey
+SF,2023,6,7.0,3,-2.05,John Hussey
+ATL,2023,6,7.0,0,-0.336,Clete Blakeman
+WAS,2023,6,10.0,0,-0.336,Clete Blakeman
+LAC,2023,6,15.0,0,-0.586,Land Clark
+DAL,2023,6,8.0,-2,-0.586,Land Clark
+NO,2023,7,4.0,0,-0.301,Land Clark
+JAX,2023,7,4.0,-1,-0.301,Land Clark
+SEA,2023,7,7.0,0,-0.568,Scott Novak
+ARI,2023,7,7.0,-1,-0.568,Scott Novak
+TB,2023,7,7.0,0,-0.368,Ron Torbert
+ATL,2023,7,7.0,0,-0.368,Ron Torbert
+NE,2023,7,7.0,0,-0.404,Clete Blakeman
+BUF,2023,7,7.0,0,-0.404,Clete Blakeman
+IND,2023,7,7.0,0,-0.371,Shawn Smith
+CLE,2023,7,7.0,0,-0.371,Shawn Smith
+BAL,2023,7,7.0,0,0.099,Brad Rogers
+DET,2023,7,7.0,0,0.099,Brad Rogers
+DEN,2023,7,10.0,0,0.132,Alex Kemp
+GB,2023,7,13.0,-1,0.132,Alex Kemp
+KC,2023,7,10.0,0,0.389,Tra Blake
+LAC,2023,7,6.0,2,0.389,Tra Blake
+CHI,2023,7,7.0,0,-0.887,Clay Martin
+LV,2023,7,7.0,2,-0.887,Clay Martin
+PHI,2023,7,7.0,0,-0.121,Brad Allen
+MIA,2023,7,7.0,0,-0.121,Brad Allen
+LA,2023,7,7.0,0,-1.99,Craig Wrolstad
+PIT,2023,7,14.0,-3,-1.99,Craig Wrolstad
+NYG,2023,7,7.0,0,-1.542,John Hussey
+WAS,2023,7,7.0,0,-1.542,John Hussey
+MIN,2023,7,8.0,0,-0.025,Carl Cheffers
+SF,2023,7,8.0,2,-0.025,Carl Cheffers
+BUF,2023,8,4.0,0,-0.592,Scott Novak
+TB,2023,8,4.0,0,-0.592,Scott Novak
+TEN,2023,8,14.0,0,-0.901,Clay Martin
+ATL,2023,8,7.0,-1,-0.901,Clay Martin
+ARI,2023,8,7.0,0,0.299,Tra Blake
+BAL,2023,8,7.0,-2,0.299,Tra Blake
+LAC,2023,8,7.0,0,-0.012,Brad Rogers
+CHI,2023,8,7.0,-2,-0.012,Brad Rogers
+SF,2023,8,6.0,0,-0.173,Ron Torbert
+CIN,2023,8,14.0,-3,-0.173,Ron Torbert
+SEA,2023,8,7.0,0,-2.101,Bill Vinovich
+CLE,2023,8,7.0,-3,-2.101,Bill Vinovich
+CAR,2023,8,14.0,0,-1.435,John Hussey
+HOU,2023,8,14.0,1,-1.435,John Hussey
+PIT,2023,8,7.0,0,-0.549,Alan Eck
+JAX,2023,8,10.0,0,-0.549,Alan Eck
+DEN,2023,8,7.0,0,-0.197,Brad Allen
+KC,2023,8,7.0,-1,-0.197,Brad Allen
+DAL,2023,8,13.0,0,-0.601,Adrian Hill
+LA,2023,8,7.0,2,-0.601,Adrian Hill
+GB,2023,8,7.0,0,-0.168,Shawn Hochuli
+MIN,2023,8,6.0,0,-0.168,Shawn Hochuli
+MIA,2023,8,7.0,0,-0.435,Land Clark
+NE,2023,8,7.0,0,-0.435,Land Clark
+IND,2023,8,7.0,0,-1.901,Craig Wrolstad
+NO,2023,8,10.0,1,-1.901,Craig Wrolstad
+NYG,2023,8,7.0,0,-0.37,Shawn Smith
+NYJ,2023,8,14.0,0,-0.37,Shawn Smith
+WAS,2023,8,7.0,0,-0.101,Carl Cheffers
+PHI,2023,8,7.0,0,-0.101,Carl Cheffers
+DET,2023,8,8.0,0,-0.235,Clete Blakeman
+LV,2023,8,8.0,3,-0.235,Clete Blakeman
+PIT,2023,9,4.0,0,-1.366,John Hussey
+TEN,2023,9,4.0,1,-1.366,John Hussey
+CLE,2023,9,7.0,0,-0.173,Carl Cheffers
+ARI,2023,9,7.0,2,-0.173,Carl Cheffers
+CIN,2023,9,7.0,0,0.214,Alex Kemp
+BUF,2023,9,10.0,0,0.214,Alex Kemp
+NO,2023,9,7.0,0,-0.365,Ron Torbert
+CHI,2023,9,7.0,0,-0.365,Ron Torbert
+PHI,2023,9,7.0,0,0.279,Tra Blake
+DAL,2023,9,7.0,1,0.279,Tra Blake
+CAR,2023,9,7.0,0,-2.076,Bill Vinovich
+IND,2023,9,7.0,0,-2.076,Bill Vinovich
+GB,2023,9,7.0,0,-0.334,Clete Blakeman
+LA,2023,9,7.0,2,-0.334,Clete Blakeman
+KC,2023,9,7.0,0,-0.979,Clay Martin
+MIA,2023,9,7.0,-1,-0.979,Clay Martin
+ATL,2023,9,7.0,0,-0.268,Shawn Smith
+MIN,2023,9,7.0,1,-0.268,Shawn Smith
+LV,2023,9,6.0,0,-0.535,Alan Eck
+NYG,2023,9,7.0,-3,-0.535,Alan Eck
+BAL,2023,9,7.0,0,0.021,Shawn Hochuli
+SEA,2023,9,7.0,3,0.021,Shawn Hochuli
+HOU,2023,9,7.0,0,-0.496,Land Clark
+TB,2023,9,10.0,-1,-0.496,Land Clark
+NE,2023,9,7.0,0,-0.721,Adrian Hill
+WAS,2023,9,7.0,0,-0.721,Adrian Hill
+NYJ,2023,9,8.0,0,-1.786,Craig Wrolstad
+LAC,2023,9,8.0,3,-1.786,Craig Wrolstad
+CHI,2023,10,4.0,0,-0.303,Clete Blakeman
+CAR,2023,10,4.0,-1,-0.303,Clete Blakeman
+ARI,2023,10,7.0,0,-1.74,Craig Wrolstad
+ATL,2023,10,7.0,-2,-1.74,Craig Wrolstad
+BAL,2023,10,7.0,0,-0.303,Land Clark
+CLE,2023,10,7.0,0,-0.303,Land Clark
+LAC,2023,10,6.0,0,-0.366,Shawn Smith
+DET,2023,10,13.0,-3,-0.366,Shawn Smith
+PIT,2023,10,10.0,0,-0.334,Scott Novak
+GB,2023,10,7.0,1,-0.334,Scott Novak
+CIN,2023,10,7.0,0,-0.24,Carl Cheffers
+HOU,2023,10,7.0,1,-0.24,Carl Cheffers
+NE,2023,10,7.0,0,0.51,Tra Blake
+IND,2023,10,7.0,0,0.51,Tra Blake
+MIN,2023,10,7.0,0,-0.834,Adrian Hill
+NO,2023,10,7.0,0,-0.834,Adrian Hill
+DAL,2023,10,7.0,0,-0.115,Brad Rogers
+NYG,2023,10,7.0,-1,-0.115,Brad Rogers
+LV,2023,10,7.0,0,-0.115,Shawn Hochuli
+NYJ,2023,10,6.0,-3,-0.115,Shawn Hochuli
+JAX,2023,10,14.0,0,-0.235,Brad Allen
+SF,2023,10,14.0,3,-0.235,Brad Allen
+TB,2023,10,7.0,0,-0.817,Alan Eck
+TEN,2023,10,10.0,1,-0.817,Alan Eck
+SEA,2023,10,7.0,0,0.166,Alex Kemp
+WAS,2023,10,7.0,-3,0.166,Alex Kemp
+BUF,2023,10,8.0,0,-1.928,Bill Vinovich
+DEN,2023,10,15.0,2,-1.928,Bill Vinovich
+BAL,2023,11,4.0,0,-0.758,Adrian Hill
+CIN,2023,11,4.0,0,-0.758,Adrian Hill
+HOU,2023,11,7.0,0,0.212,Alex Kemp
+ARI,2023,11,7.0,1,0.212,Alex Kemp
+DET,2023,11,7.0,0,-0.455,Scott Novak
+CHI,2023,11,10.0,1,-0.455,Scott Novak
+CAR,2023,11,10.0,0,-0.865,Clay Martin
+DAL,2023,11,7.0,1,-0.865,Clay Martin
+GB,2023,11,7.0,0,-1.178,John Hussey
+LAC,2023,11,7.0,2,-1.178,John Hussey
+MIA,2023,11,14.0,0,-1.788,Bill Vinovich
+LV,2023,11,7.0,3,-1.788,Bill Vinovich
+DEN,2023,11,6.0,0,-0.455,Ron Torbert
+MIN,2023,11,7.0,-1,-0.455,Ron Torbert
+WAS,2023,11,7.0,0,-0.237,Brad Allen
+NYG,2023,11,7.0,0,-0.237,Brad Allen
+BUF,2023,11,6.0,0,-0.789,Alan Eck
+NYJ,2023,11,7.0,0,-0.789,Alan Eck
+CLE,2023,11,7.0,0,-0.152,Shawn Hochuli
+PIT,2023,11,7.0,0,-0.152,Shawn Hochuli
+LA,2023,11,14.0,0,-0.273,Carl Cheffers
+SEA,2023,11,7.0,0,-0.273,Carl Cheffers
+SF,2023,11,7.0,0,-1.606,Craig Wrolstad
+TB,2023,11,7.0,-3,-1.606,Craig Wrolstad
+JAX,2023,11,7.0,0,-0.152,Brad Rogers
+TEN,2023,11,7.0,1,-0.152,Brad Rogers
+KC,2023,11,15.0,0,-0.521,Shawn Smith
+PHI,2023,11,15.0,-1,-0.521,Shawn Smith
+DET,2023,12,4.0,0,-0.009,Carl Cheffers
+GB,2023,12,4.0,1,-0.009,Carl Cheffers
+SEA,2023,12,4.0,0,0.394,Tra Blake
+SF,2023,12,4.0,0,0.394,Tra Blake
+DAL,2023,12,4.0,0,-1.804,Bill Vinovich
+WAS,2023,12,4.0,-1,-1.804,Bill Vinovich
+NYJ,2023,12,5.0,0,-1.212,John Hussey
+MIA,2023,12,5.0,0,-1.212,John Hussey
+LAC,2023,12,7.0,0,-0.712,Alan Eck
+BAL,2023,12,10.0,-3,-0.712,Alan Eck
+PHI,2023,12,6.0,0,-0.304,Shawn Hochuli
+BUF,2023,12,7.0,0,-0.304,Shawn Hochuli
+TEN,2023,12,7.0,0,-0.509,Ron Torbert
+CAR,2023,12,7.0,-1,-0.509,Ron Torbert
+DEN,2023,12,7.0,0,-0.568,Adrian Hill
+CLE,2023,12,7.0,-2,-0.568,Adrian Hill
+HOU,2023,12,7.0,0,-0.818,Clay Martin
+JAX,2023,12,7.0,-1,-0.818,Clay Martin
+LV,2023,12,7.0,0,-0.152,Land Clark
+KC,2023,12,6.0,-2,-0.152,Land Clark
+ARI,2023,12,7.0,0,-0.455,Shawn Smith
+LA,2023,12,7.0,1,-0.455,Shawn Smith
+NYG,2023,12,7.0,0,-0.48,Scott Novak
+NE,2023,12,14.0,0,-0.48,Scott Novak
+ATL,2023,12,14.0,0,-0.428,Brad Allen
+NO,2023,12,14.0,1,-0.428,Brad Allen
+CIN,2023,12,10.0,0,-0.186,Brad Rogers
+PIT,2023,12,7.0,0,-0.186,Brad Rogers
+IND,2023,12,14.0,0,-0.303,Clete Blakeman
+TB,2023,12,7.0,0,-0.303,Clete Blakeman
+MIN,2023,12,8.0,0,0.079,Alex Kemp
+CHI,2023,12,8.0,0,0.079,Alex Kemp
+DAL,2023,13,7.0,0,-0.392,Clete Blakeman
+SEA,2023,13,7.0,2,-0.392,Clete Blakeman
+PIT,2023,13,7.0,0,-0.392,Land Clark
+ARI,2023,13,7.0,2,-0.392,Land Clark
+NYJ,2023,13,9.0,0,-0.504,Ron Torbert
+ATL,2023,13,7.0,0,-0.504,Ron Torbert
+TB,2023,13,7.0,0,-0.247,Brad Rogers
+CAR,2023,13,7.0,0,-0.247,Brad Rogers
+LA,2023,13,7.0,0,-1.186,John Hussey
+CLE,2023,13,7.0,-3,-1.186,John Hussey
+HOU,2023,13,7.0,0,-0.509,Shawn Smith
+DEN,2023,13,7.0,1,-0.509,Shawn Smith
+NO,2023,13,7.0,0,-0.774,Clay Martin
+DET,2023,13,10.0,-1,-0.774,Clay Martin
+TEN,2023,13,7.0,0,-1.627,Craig Wrolstad
+IND,2023,13,7.0,-1,-1.627,Craig Wrolstad
+GB,2023,13,10.0,0,-0.455,Brad Allen
+KC,2023,13,7.0,0,-0.455,Brad Allen
+NE,2023,13,7.0,0,-1.79,Bill Vinovich
+LAC,2023,13,7.0,3,-1.79,Bill Vinovich
+WAS,2023,13,10.0,0,0.255,Tra Blake
+MIA,2023,13,9.0,0,0.255,Tra Blake
+PHI,2023,13,7.0,0,0.039,Alex Kemp
+SF,2023,13,10.0,3,0.039,Alex Kemp
+JAX,2023,13,8.0,0,-0.647,Scott Novak
+CIN,2023,13,8.0,0,-0.647,Scott Novak
+PIT,2023,14,4.0,0,-0.761,Clay Martin
+NE,2023,14,4.0,0,-0.761,Clay Martin
+KC,2023,14,7.0,0,0.039,Carl Cheffers
+BUF,2023,14,14.0,-1,0.039,Carl Cheffers
+NO,2023,14,7.0,0,-0.792,Alan Eck
+CAR,2023,14,7.0,-1,-0.792,Alan Eck
+LAC,2023,14,7.0,0,-0.19,Clete Blakeman
+DEN,2023,14,7.0,-1,-0.19,Clete Blakeman
+CHI,2023,14,13.0,0,0.039,Tra Blake
+DET,2023,14,7.0,-1,0.039,Tra Blake
+NYJ,2023,14,7.0,0,-0.451,Brad Allen
+HOU,2023,14,7.0,1,-0.451,Brad Allen
+CIN,2023,14,6.0,0,-0.218,Shawn Hochuli
+IND,2023,14,7.0,0,-0.218,Shawn Hochuli
+CLE,2023,14,7.0,0,-0.36,Ron Torbert
+JAX,2023,14,6.0,0,-0.36,Ron Torbert
+BAL,2023,14,14.0,0,-0.61,Scott Novak
+LA,2023,14,7.0,3,-0.61,Scott Novak
+LV,2023,14,14.0,0,-1.561,Craig Wrolstad
+MIN,2023,14,13.0,-2,-1.561,Craig Wrolstad
+DAL,2023,14,10.0,0,-1.104,John Hussey
+PHI,2023,14,7.0,-1,-1.104,John Hussey
+SF,2023,14,7.0,0,-0.249,Brad Rogers
+SEA,2023,14,10.0,0,-0.249,Brad Rogers
+ATL,2023,14,7.0,0,0.029,Alex Kemp
+TB,2023,14,7.0,0,0.029,Alex Kemp
+NYG,2023,14,15.0,0,-0.304,Land Clark
+GB,2023,14,8.0,1,-0.304,Land Clark
+MIA,2023,14,8.0,0,-0.447,Adrian Hill
+TEN,2023,14,8.0,1,-0.447,Adrian Hill
+LV,2023,15,4.0,0,-0.278,Ron Torbert
+LAC,2023,15,4.0,0,-0.278,Ron Torbert
+DET,2023,15,6.0,0,-0.971,John Hussey
+DEN,2023,15,6.0,2,-0.971,John Hussey
+CIN,2023,15,6.0,0,-1.888,Bill Vinovich
+MIN,2023,15,6.0,1,-1.888,Bill Vinovich
+IND,2023,15,6.0,0,-0.332,Adrian Hill
+PIT,2023,15,9.0,0,-0.332,Adrian Hill
+CAR,2023,15,7.0,0,-0.388,Land Clark
+ATL,2023,15,7.0,0,-0.388,Land Clark
+JAX,2023,15,7.0,0,-0.561,Shawn Smith
+BAL,2023,15,7.0,0,-0.561,Shawn Smith
+CLE,2023,15,7.0,0,-0.447,Brad Allen
+CHI,2023,15,7.0,1,-0.447,Brad Allen
+BUF,2023,15,7.0,0,-1.61,Craig Wrolstad
+DAL,2023,15,7.0,1,-1.61,Craig Wrolstad
+TEN,2023,15,6.0,0,-0.36,Clete Blakeman
+HOU,2023,15,7.0,0,-0.36,Clete Blakeman
+NE,2023,15,10.0,0,-0.166,Shawn Hochuli
+KC,2023,15,7.0,1,-0.166,Shawn Hochuli
+NO,2023,15,7.0,0,0.001,Carl Cheffers
+NYG,2023,15,6.0,-1,0.001,Carl Cheffers
+MIA,2023,15,6.0,0,-0.305,Brad Rogers
+NYJ,2023,15,7.0,0,-0.305,Brad Rogers
+ARI,2023,15,14.0,0,-0.602,Scott Novak
+SF,2023,15,7.0,1,-0.602,Scott Novak
+GB,2023,15,6.0,0,0.029,Tra Blake
+TB,2023,15,7.0,-1,0.029,Tra Blake
+LA,2023,15,7.0,0,-1.008,Alan Eck
+WAS,2023,15,14.0,-3,-1.008,Alan Eck
+SEA,2023,15,8.0,0,-0.86,Clay Martin
+PHI,2023,15,8.0,-3,-0.86,Clay Martin
+LA,2023,16,4.0,0,-0.2,Brad Rogers
+NO,2023,16,4.0,-2,-0.2,Brad Rogers
+LAC,2023,16,9.0,0,-0.386,Adrian Hill
+BUF,2023,16,6.0,-3,-0.386,Adrian Hill
+PIT,2023,16,7.0,0,-1.737,Craig Wrolstad
+CIN,2023,16,7.0,0,-1.737,Craig Wrolstad
+CHI,2023,16,7.0,0,-1.116,John Hussey
+ARI,2023,16,7.0,1,-1.116,John Hussey
+HOU,2023,16,7.0,0,-0.089,Tra Blake
+CLE,2023,16,7.0,-1,-0.089,Tra Blake
+MIA,2023,16,7.0,0,-0.305,Shawn Hochuli
+DAL,2023,16,7.0,1,-0.305,Shawn Hochuli
+MIN,2023,16,8.0,0,-0.494,Land Clark
+DET,2023,16,8.0,-1,-0.494,Land Clark
+CAR,2023,16,7.0,0,-0.143,Alex Kemp
+GB,2023,16,7.0,1,-0.143,Alex Kemp
+ATL,2023,16,7.0,0,-1.158,Alan Eck
+IND,2023,16,8.0,0,-1.158,Alan Eck
+TB,2023,16,7.0,0,-0.416,Brad Allen
+JAX,2023,16,7.0,0,-0.416,Brad Allen
+DEN,2023,16,8.0,0,-0.035,Carl Cheffers
+NE,2023,16,7.0,-2,-0.035,Carl Cheffers
+TEN,2023,16,7.0,0,-0.554,Shawn Smith
+SEA,2023,16,6.0,2,-0.554,Shawn Smith
+NYJ,2023,16,7.0,0,-0.9,Clay Martin
+WAS,2023,16,7.0,0,-0.9,Clay Martin
+SF,2023,16,8.0,0,-1.981,Bill Vinovich
+BAL,2023,16,8.0,-3,-1.981,Bill Vinovich
+KC,2023,16,8.0,0,-0.332,Clete Blakeman
+LV,2023,16,11.0,2,-0.332,Clete Blakeman
+PHI,2023,16,7.0,0,-0.332,Ron Torbert
+NYG,2023,16,8.0,0,-0.332,Ron Torbert
+CLE,2023,17,4.0,0,-0.095,Alex Kemp
+NYJ,2023,17,4.0,0,-0.095,Alex Kemp
+DAL,2023,17,6.0,0,-0.521,Brad Allen
+DET,2023,17,6.0,-1,-0.521,Brad Allen
+PHI,2023,17,6.0,0,-1.832,Bill Vinovich
+ARI,2023,17,7.0,2,-1.832,Bill Vinovich
+CHI,2023,17,7.0,0,-0.358,Adrian Hill
+ATL,2023,17,7.0,-1,-0.358,Adrian Hill
+JAX,2023,17,7.0,0,-0.226,Carl Cheffers
+CAR,2023,17,7.0,0,-0.226,Carl Cheffers
+KC,2023,17,6.0,0,-1.226,John Hussey
+CIN,2023,17,8.0,-1,-1.226,John Hussey
+MIN,2023,17,7.0,0,-0.621,Clay Martin
+GB,2023,17,7.0,0,-0.621,Clay Martin
+DEN,2023,17,7.0,0,-1.884,Craig Wrolstad
+LAC,2023,17,8.0,1,-1.884,Craig Wrolstad
+NYG,2023,17,6.0,0,0.089,Tra Blake
+LA,2023,17,10.0,3,0.089,Tra Blake
+IND,2023,17,7.0,0,-0.44,Shawn Smith
+LV,2023,17,6.0,3,-0.44,Shawn Smith
+BAL,2023,17,6.0,0,-0.411,Clete Blakeman
+MIA,2023,17,7.0,0,-0.411,Clete Blakeman
+BUF,2023,17,8.0,0,-1.296,Alan Eck
+NE,2023,17,7.0,0,-1.296,Alan Eck
+TB,2023,17,7.0,0,-0.358,Land Clark
+NO,2023,17,10.0,1,-0.358,Land Clark
+SEA,2023,17,7.0,0,-0.332,Shawn Hochuli
+PIT,2023,17,8.0,-3,-0.332,Shawn Hochuli
+WAS,2023,17,7.0,0,-0.331,Ron Torbert
+SF,2023,17,6.0,3,-0.331,Ron Torbert
+HOU,2023,17,7.0,0,-0.779,Scott Novak
+TEN,2023,17,7.0,0,-0.779,Scott Novak
+IND,2023,18,6.0,0,-1.87,Bill Vinovich
+HOU,2023,18,6.0,1,-1.87,Bill Vinovich
+BAL,2023,18,6.0,0,-0.542,Brad Allen
+PIT,2023,18,6.0,0,-0.542,Brad Allen
+NO,2023,18,7.0,0,-1.357,John Hussey
+ATL,2023,18,7.0,-1,-1.357,John Hussey
+MIA,2023,18,7.0,0,0.002,Alex Kemp
+BUF,2023,18,7.0,0,0.002,Alex Kemp
+GB,2023,18,7.0,0,-0.434,Carl Cheffers
+CHI,2023,18,7.0,0,-0.434,Carl Cheffers
+CIN,2023,18,7.0,0,-1.505,Alan Eck
+CLE,2023,18,10.0,0,-1.505,Alan Eck
+WAS,2023,18,7.0,0,-0.437,Shawn Smith
+DAL,2023,18,8.0,1,-0.437,Shawn Smith
+LV,2023,18,7.0,0,-0.485,Shawn Hochuli
+DEN,2023,18,7.0,-1,-0.485,Shawn Hochuli
+TEN,2023,18,7.0,0,0.028,Tra Blake
+JAX,2023,18,7.0,-1,0.028,Tra Blake
+LAC,2023,18,7.0,0,-0.972,Scott Novak
+KC,2023,18,7.0,-2,-0.972,Scott Novak
+SF,2023,18,7.0,0,-0.665,Clay Martin
+LA,2023,18,7.0,0,-0.665,Clay Martin
+DET,2023,18,8.0,0,-0.357,Brad Rogers
+MIN,2023,18,7.0,1,-0.357,Brad Rogers
+NE,2023,18,7.0,0,-0.408,Land Clark
+NYJ,2023,18,10.0,0,-0.408,Land Clark
+NYG,2023,18,7.0,0,-1.895,Craig Wrolstad
+PHI,2023,18,7.0,0,-1.895,Craig Wrolstad
+ARI,2023,18,7.0,0,-0.511,Adrian Hill
+SEA,2023,18,7.0,1,-0.511,Adrian Hill
+CAR,2023,18,7.0,0,-0.408,Clete Blakeman
+TB,2023,18,7.0,0,-0.408,Clete Blakeman
+KC,2024,1,7.0,0,-0.681,Shawn Hochuli
+BAL,2024,1,7.0,-1,-0.681,Shawn Hochuli
+PHI,2024,1,7.0,0,-0.431,Ron Torbert
+GB,2024,1,7.0,1,-0.431,Ron Torbert
+BUF,2024,1,7.0,0,-0.006,Tra Blake
+ARI,2024,1,7.0,2,-0.006,Tra Blake
+NO,2024,1,7.0,0,-1.618,Alan Eck
+CAR,2024,1,7.0,-1,-1.618,Alan Eck
+CLE,2024,1,7.0,0,-0.556,Clete Blakeman
+DAL,2024,1,7.0,1,-0.556,Clete Blakeman
+SEA,2024,1,7.0,0,-0.665,Brad Allen
+DEN,2024,1,7.0,-1,-0.665,Brad Allen
+IND,2024,1,7.0,0,-1.356,John Hussey
+HOU,2024,1,7.0,1,-1.356,John Hussey
+MIA,2024,1,7.0,0,-2.031,Craig Wrolstad
+JAX,2024,1,7.0,0,-2.031,Craig Wrolstad
+DET,2024,1,7.0,0,-0.681,Adrian Hill
+LA,2024,1,7.0,3,-0.681,Adrian Hill
+LAC,2024,1,7.0,0,-1.156,Scott Novak
+LV,2024,1,7.0,0,-1.156,Scott Novak
+NYG,2024,1,7.0,0,-0.056,Alex Kemp
+MIN,2024,1,7.0,1,-0.056,Alex Kemp
+CIN,2024,1,7.0,0,-0.581,Land Clark
+NE,2024,1,7.0,0,-0.581,Land Clark
+ATL,2024,1,7.0,0,-0.356,Brad Rogers
+PIT,2024,1,7.0,0,-0.356,Brad Rogers
+CHI,2024,1,7.0,0,-0.588,Shawn Smith
+TEN,2024,1,7.0,0,-0.588,Shawn Smith
+TB,2024,1,7.0,0,-1.781,Bill Vinovich
+WAS,2024,1,7.0,0,-1.781,Bill Vinovich
+SF,2024,1,7.0,0,-0.681,Carl Cheffers
+NYJ,2024,1,7.0,-3,-0.681,Carl Cheffers
+MIA,2024,2,4.0,0,-1.721,Bill Vinovich
+BUF,2024,2,4.0,0,-1.721,Bill Vinovich
+HOU,2024,2,7.0,0,-0.697,Land Clark
+CHI,2024,2,7.0,0,-0.697,Land Clark
+KC,2024,2,10.0,0,0.035,Alex Kemp
+CIN,2024,2,7.0,-1,0.035,Alex Kemp
+JAX,2024,2,7.0,0,-0.672,Adrian Hill
+CLE,2024,2,7.0,0,-0.672,Adrian Hill
+GB,2024,2,9.0,0,-0.648,Shawn Hochuli
+IND,2024,2,7.0,-1,-0.648,Shawn Hochuli
+CAR,2024,2,7.0,0,-0.306,Brad Rogers
+LAC,2024,2,7.0,3,-0.306,Brad Rogers
+ARI,2024,2,7.0,0,-1.404,John Hussey
+LA,2024,2,7.0,1,-1.404,John Hussey
+BAL,2024,2,10.0,0,0.035,Tra Blake
+LV,2024,2,7.0,3,0.035,Tra Blake
+DAL,2024,2,7.0,0,-0.497,Adrian Hill
+NO,2024,2,7.0,0,-0.497,Adrian Hill
+WAS,2024,2,7.0,0,-1.209,Scott Novak
+NYG,2024,2,7.0,0,-1.209,Scott Novak
+TEN,2024,2,7.0,0,-1.414,Alan Eck
+NYJ,2024,2,6.0,-1,-1.414,Alan Eck
+DEN,2024,2,7.0,0,-0.306,Clete Blakeman
+PIT,2024,2,7.0,-2,-0.306,Clete Blakeman
+NE,2024,2,7.0,0,-0.794,Carl Cheffers
+SEA,2024,2,7.0,3,-0.794,Carl Cheffers
+MIN,2024,2,7.0,0,-0.606,Brad Allen
+SF,2024,2,6.0,2,-0.606,Brad Allen
+DET,2024,2,7.0,0,-0.781,Clay Martin
+TB,2024,2,7.0,0,-0.781,Clay Martin
+PHI,2024,2,10.0,0,-1.867,Craig Wrolstad
+ATL,2024,2,8.0,0,-1.867,Craig Wrolstad
+NYJ,2024,3,4.0,0,-1.497,John Hussey
+NE,2024,3,4.0,0,-1.497,John Hussey
+DAL,2024,3,7.0,0,-0.306,Ron Torbert
+BAL,2024,3,7.0,-1,-0.306,Ron Torbert
+LV,2024,3,7.0,0,-1.783,Bill Vinovich
+CAR,2024,3,7.0,-3,-1.783,Bill Vinovich
+IND,2024,3,7.0,0,-0.563,Adrian Hill
+CHI,2024,3,7.0,1,-0.563,Adrian Hill
+TB,2024,3,7.0,0,-1.373,Alan Eck
+DEN,2024,3,7.0,2,-1.373,Alan Eck
+ARI,2024,3,7.0,0,-0.307,Brad Rogers
+DET,2024,3,7.0,-2,-0.307,Brad Rogers
+TEN,2024,3,7.0,0,-0.867,Clay Martin
+GB,2024,3,7.0,0,-0.867,Clay Martin
+MIN,2024,3,7.0,0,-0.711,Shawn Hochuli
+HOU,2024,3,7.0,0,-0.711,Shawn Hochuli
+ATL,2024,3,6.0,0,0.074,Tra Blake
+KC,2024,3,7.0,1,0.074,Tra Blake
+PIT,2024,3,7.0,0,0.027,Alex Kemp
+LAC,2024,3,7.0,3,0.027,Alex Kemp
+SEA,2024,3,7.0,0,-0.473,Land Clark
+MIA,2024,3,10.0,-3,-0.473,Land Clark
+CLE,2024,3,7.0,0,-1.831,Craig Wrolstad
+NYG,2024,3,7.0,0,-1.831,Craig Wrolstad
+NO,2024,3,7.0,0,-1.116,Scott Novak
+PHI,2024,3,6.0,-1,-1.116,Scott Novak
+LA,2024,3,7.0,0,-0.14,Clete Blakeman
+SF,2024,3,7.0,0,-0.14,Clete Blakeman
+BUF,2024,3,11.0,0,-0.506,Shawn Smith
+JAX,2024,3,8.0,0,-0.506,Shawn Smith
+CIN,2024,3,8.0,0,-0.623,Brad Allen
+WAS,2024,3,8.0,0,-0.623,Brad Allen
+NYG,2024,4,4.0,0,-0.854,Clay Martin
+DAL,2024,4,4.0,1,-0.854,Clay Martin
+BAL,2024,4,7.0,0,-1.443,Alan Eck
+BUF,2024,4,6.0,0,-1.443,Alan Eck
+CAR,2024,4,7.0,0,-0.535,Adrian Hill
+CIN,2024,4,6.0,0,-0.535,Adrian Hill
+LV,2024,4,7.0,0,-0.711,Brad Allen
+CLE,2024,4,7.0,-3,-0.711,Brad Allen
+NYJ,2024,4,10.0,0,-0.14,Ron Torbert
+DEN,2024,4,7.0,2,-0.14,Ron Torbert
+HOU,2024,4,7.0,0,0.065,Tra Blake
+JAX,2024,4,6.0,-1,0.065,Tra Blake
+LAC,2024,4,7.0,0,-0.477,Shawn Smith
+KC,2024,4,7.0,-2,-0.477,Shawn Smith
+CHI,2024,4,7.0,0,-0.284,Brad Rogers
+LA,2024,4,7.0,2,-0.284,Brad Rogers
+GB,2024,4,7.0,0,-1.726,Bill Vinovich
+MIN,2024,4,7.0,0,-1.726,Bill Vinovich
+SF,2024,4,7.0,0,-1.144,Scott Novak
+NE,2024,4,10.0,-3,-1.144,Scott Novak
+ATL,2024,4,7.0,0,-1.447,John Hussey
+NO,2024,4,7.0,1,-1.447,John Hussey
+TB,2024,4,7.0,0,-0.854,Carl Cheffers
+PHI,2024,4,7.0,0,-0.854,Carl Cheffers
+IND,2024,4,7.0,0,-0.237,Land Clark
+PIT,2024,4,7.0,0,-0.237,Land Clark
+ARI,2024,4,7.0,0,-1.749,Craig Wrolstad
+WAS,2024,4,6.0,-2,-1.749,Craig Wrolstad
+DET,2024,4,8.0,0,-0.028,Alex Kemp
+SEA,2024,4,8.0,3,-0.028,Alex Kemp
+MIA,2024,4,8.0,0,-0.074,Clete Blakeman
+TEN,2024,4,8.0,1,-0.074,Clete Blakeman
+ATL,2024,5,4.0,0,-0.005,Ron Torbert
+TB,2024,5,4.0,0,-0.005,Ron Torbert
+SF,2024,5,7.0,0,-0.285,Land Clark
+ARI,2024,5,7.0,-1,-0.285,Land Clark
+CIN,2024,5,7.0,0,-1.626,Bill Vinovich
+BAL,2024,5,7.0,0,-1.626,Bill Vinovich
+HOU,2024,5,7.0,0,-0.772,Clay Martin
+BUF,2024,5,7.0,-1,-0.772,Clay Martin
+CHI,2024,5,7.0,0,0.193,Tra Blake
+CAR,2024,5,7.0,-1,0.193,Tra Blake
+WAS,2024,5,7.0,0,-1.404,Alan Eck
+CLE,2024,5,7.0,0,-1.404,Alan Eck
+PIT,2024,5,7.0,0,-0.609,Shawn Hochuli
+DAL,2024,5,10.0,1,-0.609,Shawn Hochuli
+LA,2024,5,7.0,0,-0.726,Brad Allen
+GB,2024,5,7.0,-2,-0.726,Brad Allen
+JAX,2024,5,7.0,0,-0.935,Carl Cheffers
+IND,2024,5,7.0,0,-0.935,Carl Cheffers
+DEN,2024,5,7.0,0,-1.785,Craig Wrolstad
+LV,2024,5,7.0,1,-1.785,Craig Wrolstad
+NE,2024,5,7.0,0,-0.552,Adrian Hill
+MIA,2024,5,6.0,0,-0.552,Adrian Hill
+SEA,2024,5,6.0,0,-0.426,Shawn Smith
+NYG,2024,5,10.0,-3,-0.426,Shawn Smith
+MIN,2024,5,7.0,0,-1.194,Scott Novak
+NYJ,2024,5,7.0,-1,-1.194,Scott Novak
+KC,2024,5,8.0,0,-0.194,Brad Rogers
+NO,2024,5,8.0,0,-0.194,Brad Rogers
+SEA,2024,6,4.0,0,-1.574,Craig Wrolstad
+SF,2024,6,4.0,0,-1.574,Craig Wrolstad
+GB,2024,6,7.0,0,0.147,Alex Kemp
+ARI,2024,6,7.0,1,0.147,Alex Kemp
+CAR,2024,6,7.0,0,-0.785,Clay Martin
+ATL,2024,6,10.0,0,-0.785,Clay Martin
+NYG,2024,6,7.0,0,-1.012,Carl Cheffers
+CIN,2024,6,7.0,0,-1.012,Carl Cheffers
+PHI,2024,6,14.0,0,-0.444,Shawn Hochuli
+CLE,2024,6,7.0,0,-0.444,Shawn Hochuli
+DAL,2024,6,7.0,0,-1.353,John Hussey
+DET,2024,6,13.0,-1,-1.353,John Hussey
+NE,2024,6,7.0,0,0.011,Ron Torbert
+HOU,2024,6,7.0,1,0.011,Ron Torbert
+TEN,2024,6,13.0,0,-0.219,Brad Rogers
+IND,2024,6,7.0,-1,-0.219,Brad Rogers
+CHI,2024,6,7.0,0,-0.716,Brad Allen
+JAX,2024,6,7.0,-1,-0.716,Brad Allen
+DEN,2024,6,7.0,0,0.115,Tra Blake
+LAC,2024,6,14.0,1,0.115,Tra Blake
+LV,2024,6,7.0,0,-1.301,Alan Eck
+PIT,2024,6,7.0,-3,-1.301,Alan Eck
+NO,2024,6,6.0,0,0.056,Clete Blakeman
+TB,2024,6,10.0,-1,0.056,Clete Blakeman
+BAL,2024,6,7.0,0,-0.441,Land Clark
+WAS,2024,6,7.0,0,-0.441,Land Clark
+NYJ,2024,6,8.0,0,-0.417,Adrian Hill
+BUF,2024,6,8.0,0,-0.417,Adrian Hill
+NO,2024,7,4.0,0,-0.504,Land Clark
+DEN,2024,7,4.0,1,-0.504,Land Clark
+WAS,2024,7,7.0,0,-1.085,Carl Cheffers
+CAR,2024,7,7.0,0,-1.085,Carl Cheffers
+CLE,2024,7,7.0,0,0.026,Ron Torbert
+CIN,2024,7,7.0,0,0.026,Ron Torbert
+MIN,2024,7,14.0,0,-0.708,Clay Martin
+DET,2024,7,7.0,-1,-0.708,Clay Martin
+GB,2024,7,7.0,0,-1.019,Scott Novak
+HOU,2024,7,7.0,0,-1.019,Scott Novak
+SF,2024,7,10.0,0,-1.302,Alan Eck
+KC,2024,7,13.0,-2,-1.302,Alan Eck
+LA,2024,7,14.0,0,-0.441,Shawn Hochuli
+LV,2024,7,7.0,0,-0.441,Shawn Hochuli
+IND,2024,7,7.0,0,-1.504,Craig Wrolstad
+MIA,2024,7,14.0,0,-1.504,Craig Wrolstad
+JAX,2024,7,7.0,0,-0.134,Brad Rogers
+NE,2024,7,7.0,0,-0.134,Brad Rogers
+PIT,2024,7,7.0,0,-0.516,Shawn Smith
+NYJ,2024,7,6.0,0,-0.516,Shawn Smith
+NYG,2024,7,7.0,0,0.062,Tra Blake
+PHI,2024,7,7.0,0,0.062,Tra Blake
+ATL,2024,7,7.0,0,-1.663,Bill Vinovich
+SEA,2024,7,10.0,3,-1.663,Bill Vinovich
+BUF,2024,7,6.0,0,-1.33,John Hussey
+TEN,2024,7,7.0,1,-1.33,John Hussey
+TB,2024,7,8.0,0,0.27,Alex Kemp
+BAL,2024,7,8.0,0,0.27,Alex Kemp
+ARI,2024,7,8.0,0,0.204,Clete Blakeman
+LAC,2024,7,8.0,1,0.204,Clete Blakeman
+LA,2024,8,4.0,0,0.032,Tra Blake
+MIN,2024,8,4.0,-2,0.032,Tra Blake
+MIA,2024,8,7.0,0,-0.612,Clay Martin
+ARI,2024,8,6.0,2,-0.612,Clay Martin
+TB,2024,8,6.0,0,-0.417,Shawn Hochuli
+ATL,2024,8,7.0,0,-0.417,Shawn Hochuli
+CLE,2024,8,7.0,0,-0.58,Shawn Smith
+BAL,2024,8,6.0,0,-0.58,Shawn Smith
+SEA,2024,8,7.0,0,0.04,Ron Torbert
+BUF,2024,8,7.0,-3,0.04,Ron Torbert
+DEN,2024,8,10.0,0,0.366,Alex Kemp
+CAR,2024,8,7.0,-2,0.366,Alex Kemp
+WAS,2024,8,7.0,0,0.105,Clete Blakeman
+CHI,2024,8,14.0,1,0.105,Clete Blakeman
+SF,2024,8,7.0,0,-1.59,Bill Vinovich
+DAL,2024,8,14.0,-2,-1.59,Bill Vinovich
+JAX,2024,8,7.0,0,-0.5,Land Clark
+GB,2024,8,7.0,1,-0.5,Land Clark
+HOU,2024,8,7.0,0,-0.752,Brad Allen
+IND,2024,8,7.0,-1,-0.752,Brad Allen
+LV,2024,8,7.0,0,-0.202,Adrian Hill
+KC,2024,8,7.0,-2,-0.202,Adrian Hill
+LAC,2024,8,6.0,0,-1.334,Alan Eck
+NO,2024,8,10.0,-2,-1.334,Alan Eck
+NE,2024,8,7.0,0,-1.521,Craig Wrolstad
+NYJ,2024,8,7.0,0,-1.521,Craig Wrolstad
+CIN,2024,8,7.0,0,-1.286,John Hussey
+PHI,2024,8,7.0,0,-1.286,John Hussey
+DET,2024,8,7.0,0,-1.025,Carl Cheffers
+TEN,2024,8,7.0,1,-1.025,Carl Cheffers
+PIT,2024,8,8.0,0,-0.982,Scott Novak
+NYG,2024,8,8.0,0,-0.982,Scott Novak
+NYJ,2024,9,4.0,0,-0.457,Shawn Hochuli
+HOU,2024,9,4.0,1,-0.457,Shawn Hochuli
+ARI,2024,9,7.0,0,-1.053,Carl Cheffers
+CHI,2024,9,7.0,-1,-1.053,Carl Cheffers
+ATL,2024,9,7.0,0,-0.883,Scott Novak
+DAL,2024,9,7.0,1,-0.883,Scott Novak
+BAL,2024,9,7.0,0,-0.183,Adrian Hill
+DEN,2024,9,7.0,2,-0.183,Adrian Hill
+GB,2024,9,7.0,0,0.117,Clete Blakeman
+DET,2024,9,7.0,-1,0.117,Clete Blakeman
+MIN,2024,9,10.0,0,-0.53,Shawn Smith
+IND,2024,9,7.0,-1,-0.53,Shawn Smith
+PHI,2024,9,7.0,0,-1.333,Alan Eck
+JAX,2024,9,7.0,0,-1.333,Alan Eck
+CLE,2024,9,7.0,0,-1.5,Bill Vinovich
+LAC,2024,9,7.0,3,-1.5,Bill Vinovich
+SEA,2024,9,7.0,0,-0.734,Clay Martin
+LA,2024,9,10.0,0,-0.734,Clay Martin
+CIN,2024,9,7.0,0,-0.159,Brad Rogers
+LV,2024,9,7.0,3,-0.159,Brad Rogers
+BUF,2024,9,7.0,0,0.087,Tra Blake
+MIA,2024,9,7.0,0,0.087,Tra Blake
+TEN,2024,9,7.0,0,0.351,Alex Kemp
+NE,2024,9,7.0,-1,0.351,Alex Kemp
+CAR,2024,9,7.0,0,0.288,Ron Torbert
+NO,2024,9,7.0,1,0.288,Ron Torbert
+NYG,2024,9,6.0,0,-0.699,Brad Allen
+WAS,2024,9,7.0,0,-0.699,Brad Allen
+KC,2024,9,8.0,0,-1.415,John Hussey
+TB,2024,9,8.0,-1,-1.415,John Hussey
+BAL,2024,10,4.0,0,0.15,Clete Blakeman
+CIN,2024,10,4.0,0,0.15,Clete Blakeman
+NO,2024,10,7.0,0,-1.121,Carl Cheffers
+ATL,2024,10,7.0,-1,-1.121,Carl Cheffers
+IND,2024,10,7.0,0,-0.85,Scott Novak
+BUF,2024,10,7.0,0,-0.85,Scott Novak
+KC,2024,10,6.0,0,-0.755,Brad Allen
+DEN,2024,10,7.0,1,-0.755,Brad Allen
+HOU,2024,10,10.0,0,-1.538,Bill Vinovich
+DET,2024,10,7.0,-1,-1.538,Bill Vinovich
+JAX,2024,10,7.0,0,-0.125,Adrian Hill
+MIN,2024,10,7.0,1,-0.125,Adrian Hill
+CHI,2024,10,7.0,0,-0.517,Land Clark
+NE,2024,10,7.0,-1,-0.517,Land Clark
+CAR,2024,10,7.0,0,-0.371,Shawn Hochuli
+NYG,2024,10,7.0,0,-0.371,Shawn Hochuli
+ARI,2024,10,7.0,0,-1.454,John Hussey
+NYJ,2024,10,10.0,-2,-1.454,John Hussey
+DAL,2024,10,7.0,0,0.462,Alex Kemp
+PHI,2024,10,7.0,-1,0.462,Alex Kemp
+WAS,2024,10,7.0,0,-0.142,Brad Rogers
+PIT,2024,10,13.0,0,-0.142,Brad Rogers
+TB,2024,10,6.0,0,-0.569,Shawn Smith
+SF,2024,10,14.0,3,-0.569,Shawn Smith
+LAC,2024,10,7.0,0,-1.475,Craig Wrolstad
+TEN,2024,10,7.0,-2,-1.475,Craig Wrolstad
+LA,2024,10,8.0,0,0.358,Ron Torbert
+MIA,2024,10,8.0,-3,0.358,Ron Torbert
+PHI,2024,11,4.0,0,-0.189,Adrian Hill
+WAS,2024,11,4.0,0,-0.189,Adrian Hill
+DEN,2024,11,7.0,0,-1.304,Alan Eck
+ATL,2024,11,7.0,-2,-1.304,Alan Eck
+PIT,2024,11,7.0,0,-0.558,Clay Martin
+BAL,2024,11,10.0,0,-0.558,Clay Martin
+LAC,2024,11,7.0,0,-0.808,Brad Allen
+CIN,2024,11,10.0,-3,-0.808,Brad Allen
+NO,2024,11,7.0,0,0.446,Alex Kemp
+CLE,2024,11,14.0,-1,0.446,Alex Kemp
+CHI,2024,11,7.0,0,-1.594,Bill Vinovich
+GB,2024,11,14.0,0,-1.594,Bill Vinovich
+NYJ,2024,11,7.0,0,0.079,Tra Blake
+IND,2024,11,7.0,0,0.079,Tra Blake
+DET,2024,11,7.0,0,-0.819,Scott Novak
+JAX,2024,11,7.0,0,-0.819,Scott Novak
+BUF,2024,11,7.0,0,-0.513,Land Clark
+KC,2024,11,7.0,1,-0.513,Land Clark
+NE,2024,11,7.0,0,-0.585,Shawn Smith
+LA,2024,11,6.0,3,-0.585,Shawn Smith
+MIA,2024,11,6.0,0,-1.513,John Hussey
+LV,2024,11,14.0,3,-1.513,John Hussey
+TEN,2024,11,7.0,0,0.181,Clete Blakeman
+MIN,2024,11,7.0,0,0.181,Clete Blakeman
+SF,2024,11,7.0,0,-0.186,Brad Rogers
+SEA,2024,11,14.0,0,-0.186,Brad Rogers
+DAL,2024,11,8.0,0,-1.411,Craig Wrolstad
+HOU,2024,11,8.0,0,-1.411,Craig Wrolstad
+CLE,2024,12,4.0,0,-0.778,Brad Allen
+PIT,2024,12,4.0,0,-0.778,Brad Allen
+SEA,2024,12,7.0,0,-0.849,Scott Novak
+ARI,2024,12,14.0,-1,-0.849,Scott Novak
+WAS,2024,12,10.0,0,-0.029,Tra Blake
+DAL,2024,12,6.0,1,-0.029,Tra Blake
+LV,2024,12,7.0,0,0.242,Ron Torbert
+DEN,2024,12,7.0,-1,0.242,Ron Torbert
+IND,2024,12,7.0,0,-0.349,Shawn Hochuli
+DET,2024,12,7.0,0,-0.349,Shawn Hochuli
+CAR,2024,12,14.0,0,-0.538,Shawn Smith
+KC,2024,12,7.0,1,-0.538,Shawn Smith
+CHI,2024,12,7.0,0,-0.411,Clay Martin
+MIN,2024,12,7.0,0,-0.411,Clay Martin
+MIA,2024,12,7.0,0,-1.333,Alan Eck
+NE,2024,12,7.0,0,-1.333,Alan Eck
+LA,2024,12,7.0,0,-0.569,Land Clark
+PHI,2024,12,10.0,-3,-0.569,Land Clark
+GB,2024,12,7.0,0,-1.269,Craig Wrolstad
+SF,2024,12,7.0,2,-1.269,Craig Wrolstad
+NYG,2024,12,14.0,0,-0.27,Adrian Hill
+TB,2024,12,14.0,0,-0.27,Adrian Hill
+HOU,2024,12,6.0,0,-0.169,Brad Rogers
+TEN,2024,12,7.0,0,-0.169,Brad Rogers
+LAC,2024,12,8.0,0,-1.211,Craig Wrolstad
+BAL,2024,12,8.0,-3,-1.211,Craig Wrolstad
+DET,2024,13,4.0,0,-1.277,Alan Eck
+CHI,2024,13,4.0,1,-1.277,Alan Eck
+GB,2024,13,4.0,0,-0.39,Shawn Smith
+MIA,2024,13,4.0,-1,-0.39,Shawn Smith
+DAL,2024,13,4.0,0,-0.074,Brad Rogers
+NYG,2024,13,4.0,-1,-0.074,Brad Rogers
+KC,2024,13,5.0,0,-0.409,Clay Martin
+LV,2024,13,5.0,2,-0.409,Clay Martin
+MIN,2024,13,7.0,0,-1.609,Bill Vinovich
+ARI,2024,13,7.0,1,-1.609,Bill Vinovich
+JAX,2024,13,14.0,0,-0.642,Land Clark
+HOU,2024,13,7.0,1,-0.642,Land Clark
+NE,2024,13,7.0,0,-0.348,Adrian Hill
+IND,2024,13,7.0,0,-0.348,Adrian Hill
+ATL,2024,13,14.0,0,0.231,Clete Blakeman
+LAC,2024,13,6.0,3,0.231,Clete Blakeman
+NO,2024,13,14.0,0,-0.729,Brad Allen
+LA,2024,13,7.0,2,-0.729,Brad Allen
+BAL,2024,13,6.0,0,-1.117,Craig Wrolstad
+PHI,2024,13,7.0,0,-1.117,Craig Wrolstad
+CIN,2024,13,14.0,0,-0.289,Shawn Hochuli
+PIT,2024,13,10.0,0,-0.289,Shawn Hochuli
+NYJ,2024,13,14.0,0,-1.064,Carl Cheffers
+SEA,2024,13,7.0,3,-1.064,Carl Cheffers
+BUF,2024,13,14.0,0,0.351,Alex Kemp
+SF,2024,13,7.0,3,0.351,Alex Kemp
+CAR,2024,13,7.0,0,-0.035,Tra Blake
+TB,2024,13,7.0,0,-0.035,Tra Blake
+WAS,2024,13,7.0,0,0.191,Ron Torbert
+TEN,2024,13,7.0,1,0.191,Ron Torbert
+DEN,2024,13,8.0,0,-1.509,John Hussey
+CLE,2024,13,11.0,-2,-1.509,John Hussey
+DET,2024,14,7.0,0,-1.544,John Hussey
+GB,2024,14,7.0,1,-1.544,John Hussey
+MIN,2024,14,7.0,0,0.24,Alex Kemp
+ATL,2024,14,7.0,-1,0.24,Alex Kemp
+LA,2024,14,7.0,0,-1.102,Craig Wrolstad
+BUF,2024,14,7.0,-3,-1.102,Craig Wrolstad
+PHI,2024,14,7.0,0,-0.949,Carl Cheffers
+CAR,2024,14,7.0,0,-0.949,Carl Cheffers
+SF,2024,14,7.0,0,0.318,Ron Torbert
+CHI,2024,14,10.0,-2,0.318,Ron Torbert
+PIT,2024,14,7.0,0,-0.732,Land Clark
+CLE,2024,14,6.0,0,-0.732,Land Clark
+TEN,2024,14,7.0,0,-0.002,Tra Blake
+JAX,2024,14,7.0,-1,-0.002,Tra Blake
+KC,2024,14,9.0,0,-1.564,Bill Vinovich
+LAC,2024,14,7.0,2,-1.564,Bill Vinovich
+TB,2024,14,7.0,0,-1.197,Alan Eck
+LV,2024,14,9.0,3,-1.197,Alan Eck
+NYG,2024,14,10.0,0,0.162,Clete Blakeman
+NO,2024,14,7.0,1,0.162,Clete Blakeman
+MIA,2024,14,10.0,0,-0.133,Shawn Hochuli
+NYJ,2024,14,7.0,0,-0.133,Shawn Hochuli
+ARI,2024,14,7.0,0,-0.329,Clay Martin
+SEA,2024,14,7.0,1,-0.329,Clay Martin
+DAL,2024,14,11.0,0,-0.878,Scott Novak
+CIN,2024,14,8.0,-1,-0.878,Scott Novak
+SF,2024,15,4.0,0,-0.271,Clay Martin
+LA,2024,15,4.0,0,-0.271,Clay Martin
+NYG,2024,15,7.0,0,-0.819,Brad Allen
+BAL,2024,15,14.0,0,-0.819,Brad Allen
+DET,2024,15,10.0,0,-0.404,Adrian Hill
+BUF,2024,15,7.0,0,-0.404,Adrian Hill
+TEN,2024,15,7.0,0,-1.013,Craig Wrolstad
+CIN,2024,15,6.0,-1,-1.013,Craig Wrolstad
+CAR,2024,15,7.0,0,-1.482,Bill Vinovich
+DAL,2024,15,6.0,1,-1.482,Bill Vinovich
+SEA,2024,15,7.0,0,0.268,Clete Blakeman
+GB,2024,15,10.0,-2,0.268,Clete Blakeman
+DEN,2024,15,13.0,0,-0.897,Carl Cheffers
+IND,2024,15,14.0,-2,-0.897,Carl Cheffers
+CLE,2024,15,7.0,0,-0.064,Tra Blake
+KC,2024,15,7.0,1,-0.064,Tra Blake
+HOU,2024,15,14.0,0,0.345,Alex Kemp
+MIA,2024,15,7.0,-1,0.345,Alex Kemp
+ARI,2024,15,7.0,0,0.248,Ron Torbert
+NE,2024,15,14.0,-2,0.248,Ron Torbert
+JAX,2024,15,7.0,0,0.056,Brad Rogers
+NYJ,2024,15,7.0,0,0.056,Brad Rogers
+PHI,2024,15,7.0,0,-1.279,Alan Eck
+PIT,2024,15,7.0,0,-1.279,Alan Eck
+LAC,2024,15,7.0,0,-0.829,Scott Novak
+TB,2024,15,7.0,-3,-0.829,Scott Novak
+NO,2024,15,7.0,0,-0.021,Shawn Hochuli
+WAS,2024,15,14.0,-1,-0.021,Shawn Hochuli
+LV,2024,15,8.0,0,-0.289,Shawn Smith
+ATL,2024,15,8.0,-3,-0.289,Shawn Smith
+MIN,2024,15,8.0,0,-1.482,John Hussey
+CHI,2024,15,8.0,0,-1.482,John Hussey
+LAC,2024,16,4.0,0,-0.347,Clay Martin
+DEN,2024,16,4.0,-1,-0.347,Clay Martin
+KC,2024,16,6.0,0,-0.848,Carl Cheffers
+HOU,2024,16,6.0,0,-0.848,Carl Cheffers
+BAL,2024,16,6.0,0,-1.272,Bill Vinovich
+PIT,2024,16,6.0,0,-1.272,Bill Vinovich
+CAR,2024,16,7.0,0,-0.421,Adrian Hill
+ARI,2024,16,7.0,2,-0.421,Adrian Hill
+CIN,2024,16,7.0,0,0.124,Brad Rogers
+CLE,2024,16,7.0,0,0.124,Brad Rogers
+CHI,2024,16,6.0,0,0.219,Clete Blakeman
+DET,2024,16,7.0,-1,0.219,Clete Blakeman
+LV,2024,16,6.0,0,-0.008,Shawn Hochuli
+JAX,2024,16,7.0,-3,-0.008,Shawn Hochuli
+NYJ,2024,16,7.0,0,0.162,Ron Torbert
+LA,2024,16,10.0,3,0.162,Ron Torbert
+SEA,2024,16,7.0,0,-0.746,Craig Wrolstad
+MIN,2024,16,6.0,-2,-0.746,Craig Wrolstad
+BUF,2024,16,7.0,0,-0.694,Brad Allen
+NE,2024,16,7.0,0,-0.694,Brad Allen
+ATL,2024,16,6.0,0,-0.106,Tra Blake
+NYG,2024,16,7.0,0,-0.106,Tra Blake
+WAS,2024,16,7.0,0,-0.27,Shawn Smith
+PHI,2024,16,7.0,0,-0.27,Shawn Smith
+MIA,2024,16,7.0,0,-0.762,Scott Novak
+SF,2024,16,10.0,3,-0.762,Scott Novak
+DAL,2024,16,7.0,0,-0.668,Land Clark
+TB,2024,16,7.0,-1,-0.668,Land Clark
+IND,2024,16,7.0,0,-1.328,John Hussey
+TEN,2024,16,7.0,1,-1.328,John Hussey
+GB,2024,16,8.0,0,0.389,Alex Kemp
+NO,2024,16,8.0,0,0.389,Alex Kemp
+HOU,2024,17,4.0,0,-1.254,Alan Eck
+BAL,2024,17,4.0,-1,-1.254,Alan Eck
+PIT,2024,17,4.0,0,-0.631,Craig Wrolstad
+KC,2024,17,4.0,1,-0.631,Craig Wrolstad
+CHI,2024,17,4.0,0,-0.662,Scott Novak
+SEA,2024,17,4.0,2,-0.662,Scott Novak
+LA,2024,17,6.0,0,0.079,Brad Rogers
+ARI,2024,17,6.0,-1,0.079,Brad Rogers
+CIN,2024,17,6.0,0,-0.274,Adrian Hill
+DEN,2024,17,9.0,2,-0.274,Adrian Hill
+NE,2024,17,6.0,0,-1.347,John Hussey
+LAC,2024,17,9.0,3,-1.347,John Hussey
+WAS,2024,17,7.0,0,0.394,Alex Kemp
+ATL,2024,17,7.0,0,0.394,Alex Kemp
+TB,2024,17,7.0,0,-0.402,Clay Martin
+CAR,2024,17,7.0,0,-0.402,Clay Martin
+PHI,2024,17,7.0,0,-0.574,Brad Allen
+DAL,2024,17,7.0,1,-0.574,Brad Allen
+MIN,2024,17,7.0,0,-0.913,Carl Cheffers
+GB,2024,17,6.0,0,-0.913,Carl Cheffers
+NYG,2024,17,7.0,0,-1.347,Bill Vinovich
+IND,2024,17,7.0,0,-1.347,Bill Vinovich
+NO,2024,17,6.0,0,-0.68,Land Clark
+LV,2024,17,7.0,2,-0.68,Land Clark
+CLE,2024,17,7.0,0,0.172,Ron Torbert
+MIA,2024,17,7.0,0,0.172,Ron Torbert
+BUF,2024,17,7.0,0,0.301,Clete Blakeman
+NYJ,2024,17,7.0,0,0.301,Clete Blakeman
+JAX,2024,17,7.0,0,-0.213,Shawn Smith
+TEN,2024,17,7.0,1,-0.213,Shawn Smith
+SF,2024,17,8.0,0,0.042,Shawn Hochuli
+DET,2024,17,8.0,-3,0.042,Shawn Hochuli
+PIT,2024,18,10.0,0,-1.31,John Hussey
+CIN,2024,18,7.0,0,-1.31,John Hussey
+BAL,2024,18,10.0,0,-0.746,Scott Novak
+CLE,2024,18,6.0,0,-0.746,Scott Novak
+NE,2024,18,8.0,0,-1.331,Alan Eck
+BUF,2024,18,7.0,0,-1.331,Alan Eck
+ATL,2024,18,7.0,0,-0.655,Land Clark
+CAR,2024,18,7.0,0,-0.655,Land Clark
+GB,2024,18,7.0,0,-0.455,Clay Martin
+CHI,2024,18,10.0,0,-0.455,Clay Martin
+TEN,2024,18,7.0,0,-0.569,Brad Allen
+HOU,2024,18,11.0,0,-0.569,Brad Allen
+IND,2024,18,7.0,0,0.472,Alex Kemp
+JAX,2024,18,7.0,0,0.472,Alex Kemp
+DEN,2024,18,8.0,0,0.017,Shawn Hochuli
+KC,2024,18,11.0,-1,0.017,Shawn Hochuli
+LV,2024,18,7.0,0,-0.865,Carl Cheffers
+LAC,2024,18,8.0,0,-0.865,Carl Cheffers
+NYJ,2024,18,7.0,0,-0.092,Tra Blake
+MIA,2024,18,7.0,0,-0.092,Tra Blake
+DET,2024,18,6.0,0,0.145,Brad Rogers
+MIN,2024,18,7.0,1,0.145,Brad Rogers
+TB,2024,18,7.0,0,-0.31,Adrian Hill
+NO,2024,18,7.0,1,-0.31,Adrian Hill
+PHI,2024,18,7.0,0,0.308,Ron Torbert
+NYG,2024,18,7.0,0,0.308,Ron Torbert
+LA,2024,18,8.0,0,-1.364,Bill Vinovich
+SEA,2024,18,10.0,0,-1.364,Bill Vinovich
+ARI,2024,18,8.0,0,-0.215,Shawn Smith
+SF,2024,18,6.0,1,-0.215,Shawn Smith
+DAL,2024,18,7.0,0,0.49,Clete Blakeman
+WAS,2024,18,7.0,-1,0.49,Clete Blakeman
+PHI,2025,1,7.0,0,-0.18,Shawn Smith
+DAL,2025,1,7.0,1,-0.18,Shawn Smith
+LAC,2025,1,7.0,0,-0.892,Carl Cheffers
+KC,2025,1,7.0,-2,-0.892,Carl Cheffers
+NO,2025,1,7.0,0,-0.721,Scott Novak
+ARI,2025,1,7.0,1,-0.721,Scott Novak
+BUF,2025,1,7.0,0,-1.346,John Hussey
+BAL,2025,1,7.0,0,-1.346,John Hussey
+JAX,2025,1,7.0,0,0.0,Alex Moore
+CAR,2025,1,7.0,0,0.0,Alex Moore
+CLE,2025,1,7.0,0,-0.17,Adrian Hill
+CIN,2025,1,7.0,0,-0.17,Adrian Hill
+GB,2025,1,7.0,0,0.547,Clete Blakeman
+DET,2025,1,7.0,-1,0.547,Clete Blakeman
+LA,2025,1,7.0,0,-0.608,Craig Wrolstad
+HOU,2025,1,7.0,-2,-0.608,Craig Wrolstad
+NE,2025,1,7.0,0,0.208,Ron Torbert
+LV,2025,1,7.0,3,0.208,Ron Torbert
+IND,2025,1,7.0,0,-0.546,Brad Allen
+MIA,2025,1,7.0,0,-0.546,Brad Allen
+WAS,2025,1,7.0,0,-0.453,Clay Martin
+NYG,2025,1,7.0,0,-0.453,Clay Martin
+NYJ,2025,1,7.0,0,-1.471,Bill Vinovich
+PIT,2025,1,7.0,0,-1.471,Bill Vinovich
+SEA,2025,1,7.0,0,-0.06,Shawn Hochuli
+SF,2025,1,7.0,0,-0.06,Shawn Hochuli
+ATL,2025,1,7.0,0,-0.703,Land Clark
+TB,2025,1,7.0,0,-0.703,Land Clark
+DEN,2025,1,7.0,0,0.369,Alex Kemp
+TEN,2025,1,7.0,-1,0.369,Alex Kemp
+CHI,2025,1,7.0,0,-1.282,Alan Eck
+MIN,2025,1,7.0,0,-1.282,Alan Eck
+GB,2025,2,4.0,0,0.172,Brad Rogers
+WAS,2025,2,4.0,-1,0.172,Brad Rogers
+MIN,2025,2,6.0,0,-0.138,Adrian Hill
+ATL,2025,2,7.0,-1,-0.138,Adrian Hill
+NYJ,2025,2,7.0,0,0.514,Clete Blakeman
+BUF,2025,2,7.0,0,0.514,Clete Blakeman
+ARI,2025,2,7.0,0,0.286,Ron Torbert
+CAR,2025,2,7.0,-2,0.286,Ron Torbert
+DET,2025,2,7.0,0,-0.679,Land Clark
+CHI,2025,2,6.0,1,-0.679,Land Clark
+BAL,2025,2,7.0,0,-0.631,Brad Allen
+CLE,2025,2,7.0,0,-0.631,Brad Allen
+IND,2025,2,7.0,0,-0.5,Craig Wrolstad
+DEN,2025,2,7.0,2,-0.5,Craig Wrolstad
+CIN,2025,2,7.0,0,-1.069,Alan Eck
+JAX,2025,2,7.0,0,-1.069,Alan Eck
+TEN,2025,2,7.0,0,-1.328,John Hussey
+LA,2025,2,7.0,2,-1.328,John Hussey
+MIA,2025,2,7.0,0,0.298,Alex Moore
+NE,2025,2,7.0,0,0.298,Alex Moore
+DAL,2025,2,10.0,0,-1.468,Bill Vinovich
+NYG,2025,2,7.0,-1,-1.468,Bill Vinovich
+KC,2025,2,9.0,0,0.479,Alex Kemp
+PHI,2025,2,10.0,-1,0.479,Alex Kemp
+PIT,2025,2,7.0,0,-0.538,Scott Novak
+SEA,2025,2,7.0,3,-0.538,Scott Novak
+NO,2025,2,7.0,0,-0.164,Shawn Smith
+SF,2025,2,7.0,2,-0.164,Shawn Smith
+LV,2025,2,8.0,0,-0.345,Clay Martin
+LAC,2025,2,10.0,0,-0.345,Clay Martin
+HOU,2025,2,8.0,0,-0.047,Shawn Hochuli
+TB,2025,2,8.0,-1,-0.047,Shawn Hochuli
+BUF,2025,3,4.0,0,-1.121,Alan Eck
+MIA,2025,3,4.0,0,-1.121,Alan Eck
+SF,2025,3,7.0,0,-1.276,John Hussey
+ARI,2025,3,7.0,-1,-1.276,John Hussey
+CAR,2025,3,7.0,0,-0.395,Craig Wrolstad
+ATL,2025,3,7.0,0,-0.395,Craig Wrolstad
+MIN,2025,3,7.0,0,0.396,Ron Torbert
+CIN,2025,3,7.0,-1,0.396,Ron Torbert
+CHI,2025,3,7.0,0,-0.362,Clay Martin
+DAL,2025,3,7.0,0,-0.362,Clay Martin
+LAC,2025,3,6.0,0,-0.167,Shawn Smith
+DEN,2025,3,7.0,-1,-0.167,Shawn Smith
+CLE,2025,3,7.0,0,-0.81,Carl Cheffers
+GB,2025,3,10.0,1,-0.81,Carl Cheffers
+JAX,2025,3,7.0,0,0.465,Alex Kemp
+HOU,2025,3,6.0,1,0.465,Alex Kemp
+TEN,2025,3,7.0,0,-0.672,Scott Novak
+IND,2025,3,7.0,-1,-0.672,Scott Novak
+NYG,2025,3,7.0,0,-0.69,Land Clark
+KC,2025,3,7.0,1,-0.69,Land Clark
+PHI,2025,3,7.0,0,0.216,Brad Rogers
+LA,2025,3,7.0,3,0.216,Brad Rogers
+WAS,2025,3,10.0,0,-0.035,Shawn Hochuli
+LV,2025,3,6.0,3,-0.035,Shawn Hochuli
+SEA,2025,3,7.0,0,1.236,Alex Moore
+NO,2025,3,7.0,-2,1.236,Alex Moore
+TB,2025,3,6.0,0,-0.124,Adrian Hill
+NYJ,2025,3,7.0,0,-0.124,Adrian Hill
+NE,2025,3,7.0,0,0.483,Clete Blakeman
+PIT,2025,3,7.0,0,0.483,Clete Blakeman
+BAL,2025,3,8.0,0,-1.207,Bill Vinovich
+DET,2025,3,8.0,0,-1.207,Bill Vinovich
+ARI,2025,4,4.0,0,0.52,Alex Kemp
+SEA,2025,4,4.0,1,0.52,Alex Kemp
+KC,2025,4,7.0,0,-0.395,Clay Martin
+BAL,2025,4,6.0,-1,-0.395,Clay Martin
+NE,2025,4,7.0,0,-1.209,Bill Vinovich
+CAR,2025,4,7.0,0,-1.209,Bill Vinovich
+LV,2025,4,7.0,0,0.023,Adrian Hill
+CHI,2025,4,7.0,-2,0.023,Adrian Hill
+DET,2025,4,6.0,0,-0.152,Shawn Smith
+CLE,2025,4,7.0,0,-0.152,Shawn Smith
+DAL,2025,4,7.0,0,0.469,Ron Torbert
+GB,2025,4,7.0,0,0.469,Ron Torbert
+LA,2025,4,7.0,0,-0.626,Carl Cheffers
+IND,2025,4,7.0,-3,-0.626,Carl Cheffers
+SF,2025,4,7.0,0,0.52,Clete Blakeman
+JAX,2025,4,7.0,-3,0.52,Clete Blakeman
+NYG,2025,4,7.0,0,-0.022,Shawn Hochuli
+LAC,2025,4,7.0,3,-0.022,Shawn Hochuli
+PIT,2025,4,7.0,0,-0.626,Brad Allen
+MIN,2025,4,7.0,1,-0.626,Brad Allen
+BUF,2025,4,10.0,0,-0.633,Land Clark
+NO,2025,4,7.0,1,-0.633,Land Clark
+TB,2025,4,7.0,0,-1.171,Alan Eck
+PHI,2025,4,7.0,0,-1.171,Alan Eck
+HOU,2025,4,7.0,0,0.155,Brad Rogers
+TEN,2025,4,7.0,0,0.155,Brad Rogers
+ATL,2025,4,7.0,0,-0.666,Scott Novak
+WAS,2025,4,7.0,0,-0.666,Scott Novak
+DEN,2025,4,8.0,0,1.731,Alex Moore
+CIN,2025,4,8.0,-2,1.731,Alex Moore
+MIA,2025,4,11.0,0,-0.444,Craig Wrolstad
+NYJ,2025,4,8.0,0,-0.444,Craig Wrolstad
+LA,2025,5,4.0,0,-1.194,Bill Vinovich
+SF,2025,5,4.0,0,-1.194,Bill Vinovich
+NYJ,2025,5,6.0,0,2.06,Alex Moore
+DAL,2025,5,7.0,1,2.06,Alex Moore
+PHI,2025,5,7.0,0,0.033,Adrian Hill
+DEN,2025,5,6.0,2,0.033,Adrian Hill
+CIN,2025,5,6.0,0,-0.517,Carl Cheffers
+DET,2025,5,7.0,0,-0.517,Carl Cheffers
+BAL,2025,5,7.0,0,-0.577,Land Clark
+HOU,2025,5,7.0,1,-0.577,Land Clark
+IND,2025,5,7.0,0,0.523,Alex Kemp
+LV,2025,5,7.0,3,0.523,Alex Kemp
+CAR,2025,5,7.0,0,-0.411,Clay Martin
+MIA,2025,5,6.0,0,-0.411,Clay Martin
+CLE,2025,5,7.0,0,-0.677,Scott Novak
+MIN,2025,5,7.0,1,-0.677,Scott Novak
+BUF,2025,5,7.0,0,0.139,Shawn Hochuli
+NE,2025,5,7.0,0,0.139,Shawn Hochuli
+NO,2025,5,7.0,0,-1.13,Alan Eck
+NYG,2025,5,7.0,-1,-1.13,Alan Eck
+SEA,2025,5,10.0,0,-0.327,Craig Wrolstad
+TB,2025,5,7.0,-3,-0.327,Craig Wrolstad
+ARI,2025,5,10.0,0,-0.155,Shawn Smith
+TEN,2025,5,7.0,-1,-0.155,Shawn Smith
+LAC,2025,5,7.0,0,-1.294,John Hussey
+WAS,2025,5,7.0,-3,-1.294,John Hussey
+JAX,2025,5,8.0,0,0.113,Brad Rogers
+KC,2025,5,8.0,1,0.113,Brad Rogers
+NYG,2025,6,4.0,0,0.589,Clete Blakeman
+PHI,2025,6,4.0,0,0.589,Clete Blakeman
+IND,2025,6,7.0,0,0.247,Shawn Hochuli
+ARI,2025,6,7.0,2,0.247,Shawn Hochuli
+GB,2025,6,14.0,0,-0.604,Brad Allen
+CIN,2025,6,7.0,-1,-0.604,Brad Allen
+PIT,2025,6,14.0,0,0.556,Ron Torbert
+CLE,2025,6,7.0,0,0.556,Ron Torbert
+CAR,2025,6,7.0,0,-1.194,John Hussey
+DAL,2025,6,7.0,1,-1.194,John Hussey
+NYJ,2025,6,7.0,0,-0.557,Land Clark
+DEN,2025,6,7.0,2,-0.557,Land Clark
+KC,2025,6,6.0,0,-0.343,Craig Wrolstad
+DET,2025,6,7.0,-1,-0.343,Craig Wrolstad
+MIA,2025,6,7.0,0,-1.163,Bill Vinovich
+LAC,2025,6,7.0,3,-1.163,Bill Vinovich
+BAL,2025,6,7.0,0,0.542,Alex Kemp
+LA,2025,6,10.0,3,0.542,Alex Kemp
+NO,2025,6,7.0,0,0.173,Adrian Hill
+NE,2025,6,7.0,-1,0.173,Adrian Hill
+JAX,2025,6,6.0,0,-0.327,Clay Martin
+SEA,2025,6,7.0,3,-0.327,Clay Martin
+TB,2025,6,7.0,0,0.189,Brad Rogers
+SF,2025,6,10.0,3,0.189,Brad Rogers
+LV,2025,6,7.0,0,-0.48,Carl Cheffers
+TEN,2025,6,7.0,-2,-0.48,Carl Cheffers
+ATL,2025,6,15.0,0,-0.124,Shawn Smith
+BUF,2025,6,8.0,0,-0.124,Shawn Smith
+WAS,2025,6,8.0,0,2.569,Alex Moore
+CHI,2025,6,15.0,1,2.569,Alex Moore
+CIN,2025,7,4.0,0,-0.247,Clay Martin
+PIT,2025,7,4.0,0,-0.247,Clay Martin
+SF,2025,7,7.0,0,0.607,Ron Torbert
+ATL,2025,7,6.0,-3,0.607,Ron Torbert
+NYJ,2025,7,7.0,0,0.214,Brad Rogers
+CAR,2025,7,7.0,0,0.214,Brad Rogers
+ARI,2025,7,7.0,0,2.506,Alex Moore
+GB,2025,7,7.0,-1,2.506,Alex Moore
+LAC,2025,7,7.0,0,-1.047,Alan Eck
+IND,2025,7,7.0,-3,-1.047,Alan Eck
+JAX,2025,7,7.0,0,0.276,Adrian Hill
+LA,2025,7,7.0,3,0.276,Adrian Hill
+KC,2025,7,7.0,0,0.542,Clete Blakeman
+LV,2025,7,7.0,2,0.542,Clete Blakeman
+CLE,2025,7,7.0,0,0.237,Shawn Hochuli
+MIA,2025,7,7.0,0,0.237,Shawn Hochuli
+TEN,2025,7,7.0,0,-0.47,Craig Wrolstad
+NE,2025,7,7.0,-1,-0.47,Craig Wrolstad
+CHI,2025,7,6.0,0,-0.59,Scott Novak
+NO,2025,7,7.0,0,-0.59,Scott Novak
+DEN,2025,7,7.0,0,-0.666,Brad Allen
+NYG,2025,7,10.0,-2,-0.666,Brad Allen
+MIN,2025,7,14.0,0,-1.166,Bill Vinovich
+PHI,2025,7,10.0,-1,-1.166,Bill Vinovich
+DAL,2025,7,7.0,0,0.544,Alex Kemp
+WAS,2025,7,6.0,-1,0.544,Alex Kemp
+SEA,2025,7,8.0,0,-0.461,Carl Cheffers
+HOU,2025,7,15.0,-2,-0.461,Carl Cheffers
+DET,2025,7,8.0,0,-1.18,John Hussey
+TB,2025,7,8.0,0,-1.18,John Hussey
+LAC,2025,8,4.0,0,0.544,Clete Blakeman
+MIN,2025,8,4.0,-2,0.544,Clete Blakeman
+CAR,2025,8,7.0,0,-0.53,Craig Wrolstad
+BUF,2025,8,13.0,0,-0.53,Craig Wrolstad
+BAL,2025,8,14.0,0,-0.094,Shawn Smith
+CHI,2025,8,7.0,1,-0.094,Shawn Smith
+NE,2025,8,7.0,0,2.584,Alex Moore
+CLE,2025,8,7.0,0,2.584,Alex Moore
+DEN,2025,8,7.0,0,-0.294,Carl Cheffers
+DAL,2025,8,7.0,-1,-0.294,Carl Cheffers
+PIT,2025,8,10.0,0,0.292,Shawn Hochuli
+GB,2025,8,7.0,1,0.292,Shawn Hochuli
+ATL,2025,8,7.0,0,-1.166,John Hussey
+MIA,2025,8,7.0,0,-1.166,John Hussey
+PHI,2025,8,7.0,0,0.189,Brad Rogers
+NYG,2025,8,7.0,0,0.189,Brad Rogers
+CIN,2025,8,10.0,0,-0.537,Scott Novak
+NYJ,2025,8,7.0,0,-0.537,Scott Novak
+HOU,2025,8,6.0,0,-1.095,Alan Eck
+SF,2025,8,7.0,2,-1.095,Alan Eck
+NO,2025,8,7.0,0,0.544,Ron Torbert
+TB,2025,8,6.0,-1,0.544,Ron Torbert
+IND,2025,8,7.0,0,-0.617,Land Clark
+TEN,2025,8,7.0,1,-0.617,Land Clark
+KC,2025,8,8.0,0,-0.544,Brad Allen
+WAS,2025,8,8.0,-1,-0.544,Brad Allen
+MIA,2025,9,4.0,0,-0.629,Scott Novak
+BAL,2025,9,4.0,0,-0.629,Scott Novak
+NE,2025,9,7.0,0,-0.54,Brad Allen
+ATL,2025,9,7.0,0,-0.54,Brad Allen
+GB,2025,9,7.0,0,-0.708,Land Clark
+CAR,2025,9,7.0,-1,-0.708,Land Clark
+CIN,2025,9,7.0,0,0.594,Clete Blakeman
+CHI,2025,9,7.0,1,0.594,Clete Blakeman
+HOU,2025,9,7.0,0,0.53,Ron Torbert
+DEN,2025,9,7.0,1,0.53,Ron Torbert
+PIT,2025,9,7.0,0,-0.542,Craig Wrolstad
+IND,2025,9,7.0,0,-0.542,Craig Wrolstad
+LV,2025,9,14.0,0,-1.079,Alan Eck
+JAX,2025,9,14.0,-3,-1.079,Alan Eck
+BUF,2025,9,7.0,0,-0.23,Carl Cheffers
+KC,2025,9,6.0,1,-0.23,Carl Cheffers
+TEN,2025,9,7.0,0,0.673,Alex Kemp
+LAC,2025,9,10.0,2,0.673,Alex Kemp
+DET,2025,9,13.0,0,-0.264,Clay Martin
+MIN,2025,9,10.0,1,-0.264,Clay Martin
+LA,2025,9,14.0,0,-0.016,Shawn Smith
+NO,2025,9,7.0,-2,-0.016,Shawn Smith
+WAS,2025,9,6.0,0,-1.168,Bill Vinovich
+SEA,2025,9,13.0,3,-1.168,Bill Vinovich
+NYG,2025,9,7.0,0,-1.152,John Hussey
+SF,2025,9,7.0,3,-1.152,John Hussey
+DAL,2025,9,8.0,0,0.345,Adrian Hill
+ARI,2025,9,15.0,1,0.345,Adrian Hill
+DEN,2025,10,4.0,0,-1.139,Bill Vinovich
+LV,2025,10,4.0,1,-1.139,Bill Vinovich
+SEA,2025,10,7.0,0,-0.982,Alan Eck
+ARI,2025,10,6.0,-1,-0.982,Alan Eck
+IND,2025,10,7.0,0,0.611,Clete Blakeman
+ATL,2025,10,7.0,0,0.611,Clete Blakeman
+MIN,2025,10,7.0,0,0.267,Shawn Hochuli
+BAL,2025,10,10.0,-1,0.267,Shawn Hochuli
+MIA,2025,10,10.0,0,0.454,Ron Torbert
+BUF,2025,10,7.0,0,0.454,Ron Torbert
+NYJ,2025,10,14.0,0,-0.085,Shawn Smith
+CLE,2025,10,14.0,0,-0.085,Shawn Smith
+WAS,2025,10,7.0,0,-0.655,Scott Novak
+DET,2025,10,7.0,0,-0.655,Scott Novak
+HOU,2025,10,7.0,0,2.402,Alex Moore
+JAX,2025,10,7.0,-1,2.402,Alex Moore
+SF,2025,10,7.0,0,-0.702,Land Clark
+LA,2025,10,7.0,0,-0.702,Land Clark
+TB,2025,10,14.0,0,0.626,Alex Kemp
+NE,2025,10,7.0,0,0.626,Alex Kemp
+CAR,2025,10,7.0,0,-0.617,Brad Allen
+NO,2025,10,7.0,1,-0.617,Brad Allen
+CHI,2025,10,7.0,0,0.273,Adrian Hill
+NYG,2025,10,7.0,-1,0.273,Adrian Hill
+LAC,2025,10,7.0,0,0.181,Brad Rogers
+PIT,2025,10,7.0,-3,0.181,Brad Rogers
+GB,2025,10,8.0,0,-0.186,Clay Martin
+PHI,2025,10,15.0,-1,-0.186,Clay Martin
+NE,2025,11,4.0,0,-1.049,Alan Eck
+NYJ,2025,11,4.0,0,-1.049,Alan Eck
+CLE,2025,11,7.0,0,-0.773,Land Clark
+BAL,2025,11,7.0,0,-0.773,Land Clark
+ATL,2025,11,7.0,0,-0.204,Clay Martin
+CAR,2025,11,7.0,0,-0.204,Clay Martin
+MIN,2025,11,7.0,0,0.173,Brad Rogers
+CHI,2025,11,7.0,0,0.173,Brad Rogers
+PIT,2025,11,7.0,0,-0.973,Bill Vinovich
+CIN,2025,11,14.0,0,-0.973,Bill Vinovich
+PHI,2025,11,6.0,0,0.596,Alex Kemp
+DET,2025,11,7.0,0,0.596,Alex Kemp
+NYG,2025,11,7.0,0,-0.665,Scott Novak
+GB,2025,11,6.0,1,-0.665,Scott Novak
+TEN,2025,11,14.0,0,0.35,Shawn Hochuli
+HOU,2025,11,7.0,0,0.35,Shawn Hochuli
+DEN,2025,11,10.0,0,0.279,Adrian Hill
+KC,2025,11,14.0,-1,0.279,Adrian Hill
+JAX,2025,11,7.0,0,-0.524,Craig Wrolstad
+LAC,2025,11,7.0,3,-0.524,Craig Wrolstad
+LA,2025,11,7.0,0,-1.155,John Hussey
+SEA,2025,11,7.0,0,-1.155,John Hussey
+ARI,2025,11,7.0,0,-0.311,Carl Cheffers
+SF,2025,11,7.0,1,-0.311,Carl Cheffers
+BUF,2025,11,7.0,0,2.713,Alex Moore
+TB,2025,11,7.0,0,2.713,Alex Moore
+MIA,2025,11,7.0,0,-0.01,Shawn Smith
+WAS,2025,11,7.0,0,-0.01,Shawn Smith
+LV,2025,11,11.0,0,-0.692,Brad Allen
+DAL,2025,11,14.0,-2,-0.692,Brad Allen
+HOU,2025,12,4.0,0,0.39,Adrian Hill
+BUF,2025,12,4.0,-1,0.39,Adrian Hill
+NO,2025,12,14.0,0,0.104,Brad Rogers
+ATL,2025,12,7.0,-1,0.104,Brad Rogers
+LV,2025,12,6.0,0,0.37,Shawn Hochuli
+CLE,2025,12,7.0,-3,0.37,Shawn Hochuli
+KC,2025,12,7.0,0,2.378,Alex Moore
+IND,2025,12,14.0,-1,2.378,Alex Moore
+ARI,2025,12,7.0,0,-0.675,Scott Novak
+JAX,2025,12,7.0,-2,-0.675,Scott Novak
+GB,2025,12,7.0,0,-0.218,Carl Cheffers
+MIN,2025,12,7.0,0,-0.218,Carl Cheffers
+CIN,2025,12,7.0,0,-0.812,Land Clark
+NE,2025,12,10.0,0,-0.812,Land Clark
+DET,2025,12,7.0,0,-0.61,Craig Wrolstad
+NYG,2025,12,7.0,0,-0.61,Craig Wrolstad
+BAL,2025,12,7.0,0,0.565,Clete Blakeman
+NYJ,2025,12,10.0,0,0.565,Clete Blakeman
+DAL,2025,12,6.0,0,-0.902,Bill Vinovich
+PHI,2025,12,7.0,-1,-0.902,Bill Vinovich
+CHI,2025,12,7.0,0,-1.142,John Hussey
+PIT,2025,12,7.0,-1,-1.142,John Hussey
+TEN,2025,12,7.0,0,0.427,Ron Torbert
+SEA,2025,12,7.0,2,0.427,Ron Torbert
+LA,2025,12,7.0,0,-0.175,Clay Martin
+TB,2025,12,7.0,-3,-0.175,Clay Martin
+SF,2025,12,8.0,0,0.613,Alex Kemp
+CAR,2025,12,8.0,-3,0.613,Alex Kemp
+BAL,2025,13,4.0,0,-0.547,Craig Wrolstad
+CIN,2025,13,4.0,0,-0.547,Craig Wrolstad
+DET,2025,13,4.0,0,0.552,Ron Torbert
+GB,2025,13,4.0,1,0.552,Ron Torbert
+DAL,2025,13,4.0,0,-1.115,John Hussey
+KC,2025,13,4.0,0,-1.115,John Hussey
+PHI,2025,13,5.0,0,-0.342,Carl Cheffers
+CHI,2025,13,5.0,1,-0.342,Carl Cheffers
+TB,2025,13,7.0,0,-0.745,Bill Vinovich
+ARI,2025,13,7.0,2,-0.745,Bill Vinovich
+NYJ,2025,13,7.0,0,0.494,Shawn Hochuli
+ATL,2025,13,7.0,0,0.494,Shawn Hochuli
+PIT,2025,13,7.0,0,0.509,Alex Kemp
+BUF,2025,13,10.0,0,0.509,Alex Kemp
+WAS,2025,13,14.0,0,-0.834,Land Clark
+DEN,2025,13,14.0,2,-0.834,Land Clark
+IND,2025,13,7.0,0,-0.267,Clay Martin
+HOU,2025,13,10.0,1,-0.267,Clay Martin
+TEN,2025,13,7.0,0,0.113,Brad Rogers
+JAX,2025,13,7.0,-1,0.113,Brad Rogers
+CAR,2025,13,6.0,0,-0.64,Scott Novak
+LA,2025,13,7.0,3,-0.64,Scott Novak
+LAC,2025,13,14.0,0,2.552,Alex Moore
+LV,2025,13,7.0,0,2.552,Alex Moore
+SEA,2025,13,7.0,0,0.537,Clete Blakeman
+MIN,2025,13,7.0,-2,0.537,Clete Blakeman
+MIA,2025,13,14.0,0,-1.093,Alan Eck
+NO,2025,13,7.0,1,-1.093,Alan Eck
+CLE,2025,13,7.0,0,-0.686,Brad Allen
+SF,2025,13,6.0,3,-0.686,Brad Allen
+NE,2025,13,8.0,0,0.497,Alex Kemp
+NYG,2025,13,8.0,0,0.497,Alex Kemp
+DET,2025,14,7.0,0,0.453,Shawn Hochuli
+DAL,2025,14,7.0,1,0.453,Shawn Hochuli
+GB,2025,14,10.0,0,-0.529,Craig Wrolstad
+CHI,2025,14,9.0,0,-0.529,Craig Wrolstad
+BUF,2025,14,7.0,0,0.27,Brad Rogers
+CIN,2025,14,10.0,0,0.27,Brad Rogers
+LV,2025,14,7.0,0,-0.046,Shawn Smith
+DEN,2025,14,7.0,-1,-0.046,Shawn Smith
+KC,2025,14,10.0,0,-1.136,Alan Eck
+HOU,2025,14,7.0,0,-1.136,Alan Eck
+JAX,2025,14,7.0,0,-1.028,John Hussey
+IND,2025,14,7.0,0,-1.028,John Hussey
+ARI,2025,14,7.0,0,0.479,Ron Torbert
+LA,2025,14,7.0,1,0.479,Ron Torbert
+NYJ,2025,14,7.0,0,-0.782,Bill Vinovich
+MIA,2025,14,7.0,0,-0.782,Bill Vinovich
+TB,2025,14,7.0,0,0.554,Clete Blakeman
+NO,2025,14,7.0,1,0.554,Clete Blakeman
+BAL,2025,14,10.0,0,2.208,Alex Moore
+PIT,2025,14,7.0,0,2.208,Alex Moore
+ATL,2025,14,7.0,0,0.413,Alex Kemp
+SEA,2025,14,7.0,3,0.413,Alex Kemp
+CLE,2025,14,7.0,0,-0.357,Carl Cheffers
+TEN,2025,14,7.0,1,-0.357,Carl Cheffers
+MIN,2025,14,7.0,0,-0.758,Brad Allen
+WAS,2025,14,7.0,-1,-0.758,Brad Allen
+LAC,2025,14,8.0,0,-0.694,Scott Novak
+PHI,2025,14,10.0,-3,-0.694,Scott Novak
+TB,2025,15,4.0,0,-0.267,Carl Cheffers
+ATL,2025,15,4.0,0,-0.267,Carl Cheffers
+HOU,2025,15,7.0,0,0.615,Clete Blakeman
+ARI,2025,15,7.0,1,0.615,Clete Blakeman
+CIN,2025,15,7.0,0,-0.827,Brad Allen
+BAL,2025,15,7.0,0,-0.827,Brad Allen
+NE,2025,15,13.0,0,-1.003,John Hussey
+BUF,2025,15,7.0,0,-1.003,John Hussey
+NO,2025,15,7.0,0,2.088,Alex Moore
+CAR,2025,15,14.0,-1,2.088,Alex Moore
+CHI,2025,15,7.0,0,0.468,Ron Torbert
+CLE,2025,15,7.0,-1,0.468,Ron Torbert
+LA,2025,15,7.0,0,-1.102,Alan Eck
+DET,2025,15,10.0,-3,-1.102,Alan Eck
+DEN,2025,15,7.0,0,0.232,Brad Rogers
+GB,2025,15,7.0,-1,0.232,Brad Rogers
+SEA,2025,15,7.0,0,0.365,Adrian Hill
+IND,2025,15,7.0,-3,0.365,Adrian Hill
+KC,2025,15,7.0,0,0.485,Shawn Hochuli
+LAC,2025,15,6.0,2,0.485,Shawn Hochuli
+PHI,2025,15,6.0,0,-0.238,Clay Martin
+LV,2025,15,7.0,3,-0.238,Clay Martin
+DAL,2025,15,10.0,0,-0.674,Scott Novak
+MIN,2025,15,7.0,0,-0.674,Scott Novak
+JAX,2025,15,7.0,0,-0.065,Shawn Smith
+NYJ,2025,15,7.0,0,-0.065,Shawn Smith
+SF,2025,15,14.0,0,-0.555,Craig Wrolstad
+TEN,2025,15,7.0,-2,-0.555,Craig Wrolstad
+NYG,2025,15,13.0,0,-0.79,Bill Vinovich
+WAS,2025,15,7.0,0,-0.79,Bill Vinovich
+PIT,2025,15,8.0,0,-0.856,Land Clark
+MIA,2025,15,8.0,0,-0.856,Land Clark
+SEA,2025,16,4.0,0,-0.909,Brad Allen
+LA,2025,16,4.0,0,-0.909,Brad Allen
+CHI,2025,16,6.0,0,0.431,Alex Kemp
+GB,2025,16,6.0,0,0.431,Alex Kemp
+WAS,2025,16,6.0,0,-0.538,Craig Wrolstad
+PHI,2025,16,6.0,0,-0.538,Craig Wrolstad
+ARI,2025,16,7.0,0,-0.877,Land Clark
+ATL,2025,16,10.0,-2,-0.877,Land Clark
+CLE,2025,16,7.0,0,-0.712,Bill Vinovich
+BUF,2025,16,7.0,0,-0.712,Bill Vinovich
+MIA,2025,16,6.0,0,-1.037,John Hussey
+CIN,2025,16,7.0,0,-1.037,John Hussey
+DEN,2025,16,7.0,0,0.502,Shawn Hochuli
+JAX,2025,16,7.0,-2,0.502,Shawn Hochuli
+TEN,2025,16,7.0,0,0.529,Clete Blakeman
+KC,2025,16,7.0,0,0.529,Clete Blakeman
+DAL,2025,16,7.0,0,-1.199,Alan Eck
+LAC,2025,16,7.0,2,-1.199,Alan Eck
+HOU,2025,16,7.0,0,-0.698,Scott Novak
+LV,2025,16,7.0,2,-0.698,Scott Novak
+NYG,2025,16,7.0,0,2.342,Alex Moore
+MIN,2025,16,7.0,1,2.342,Alex Moore
+BAL,2025,16,7.0,0,0.282,Brad Rogers
+NE,2025,16,7.0,0,0.282,Brad Rogers
+NO,2025,16,7.0,0,-0.326,Clay Martin
+NYJ,2025,16,7.0,-1,-0.326,Clay Martin
+DET,2025,16,7.0,0,-0.106,Carl Cheffers
+PIT,2025,16,6.0,0,-0.106,Carl Cheffers
+CAR,2025,16,7.0,0,-0.084,Shawn Smith
+TB,2025,16,10.0,0,-0.084,Shawn Smith
+IND,2025,16,8.0,0,0.427,Ron Torbert
+SF,2025,16,8.0,3,0.427,Ron Torbert
+WAS,2025,17,5.0,0,0.274,Brad Rogers
+DAL,2025,17,4.0,1,0.274,Brad Rogers
+KC,2025,17,4.0,0,-0.735,Bill Vinovich
+DEN,2025,17,4.0,1,-0.735,Bill Vinovich
+MIN,2025,17,4.0,0,-0.073,Shawn Smith
+DET,2025,17,4.0,-1,-0.073,Shawn Smith
+GB,2025,17,7.0,0,-1.237,Alan Eck
+BAL,2025,17,6.0,-1,-1.237,Alan Eck
+LAC,2025,17,6.0,0,-0.562,Craig Wrolstad
+HOU,2025,17,6.0,-2,-0.562,Craig Wrolstad
+CIN,2025,17,7.0,0,-0.355,Clay Martin
+ARI,2025,17,7.0,2,-0.355,Clay Martin
+SF,2025,17,6.0,0,2.661,Alex Moore
+CHI,2025,17,8.0,-2,2.661,Alex Moore
+IND,2025,17,6.0,0,-0.885,Brad Allen
+JAX,2025,17,7.0,0,-0.885,Brad Allen
+NYJ,2025,17,7.0,0,0.448,Alex Kemp
+NE,2025,17,7.0,0,0.448,Alex Kemp
+TEN,2025,17,7.0,0,0.297,Adrian Hill
+NO,2025,17,7.0,0,0.297,Adrian Hill
+LV,2025,17,7.0,0,-0.912,Land Clark
+NYG,2025,17,7.0,-3,-0.912,Land Clark
+BUF,2025,17,7.0,0,0.359,Ron Torbert
+PHI,2025,17,8.0,0,0.359,Ron Torbert
+CLE,2025,17,7.0,0,-1.126,John Hussey
+PIT,2025,17,7.0,0,-1.126,John Hussey
+CAR,2025,17,7.0,0,-0.066,Carl Cheffers
+SEA,2025,17,10.0,3,-0.066,Carl Cheffers
+MIA,2025,17,7.0,0,-0.678,Scott Novak
+TB,2025,17,7.0,0,-0.678,Scott Novak
+ATL,2025,17,8.0,0,0.659,Clete Blakeman
+LA,2025,17,11.0,3,0.659,Clete Blakeman
+TB,2025,18,6.0,0,-0.892,Brad Allen
+CAR,2025,18,6.0,0,-0.892,Brad Allen
+SF,2025,18,6.0,0,-0.798,Bill Vinovich
+SEA,2025,18,6.0,0,-0.798,Bill Vinovich
+LA,2025,18,6.0,0,-0.141,Carl Cheffers
+ARI,2025,18,7.0,-1,-0.141,Carl Cheffers
+PIT,2025,18,7.0,0,-0.135,Shawn Smith
+BAL,2025,18,8.0,0,-0.135,Shawn Smith
+CIN,2025,18,7.0,0,0.368,Alex Kemp
+CLE,2025,18,7.0,0,0.368,Alex Kemp
+NYG,2025,18,7.0,0,0.259,Adrian Hill
+DAL,2025,18,10.0,1,0.259,Adrian Hill
+CHI,2025,18,7.0,0,0.392,Brad Rogers
+DET,2025,18,10.0,-1,0.392,Brad Rogers
+MIN,2025,18,10.0,0,-1.143,John Hussey
+GB,2025,18,8.0,0,-1.143,John Hussey
+HOU,2025,18,8.0,0,-0.89,Land Clark
+IND,2025,18,7.0,-1,-0.89,Land Clark
+LV,2025,18,7.0,0,-0.573,Craig Wrolstad
+KC,2025,18,10.0,-2,-0.573,Craig Wrolstad
+DEN,2025,18,10.0,0,0.631,Clete Blakeman
+LAC,2025,18,8.0,1,0.631,Clete Blakeman
+NE,2025,18,7.0,0,-0.369,Clay Martin
+MIA,2025,18,7.0,0,-0.369,Clay Martin
+ATL,2025,18,6.0,0,0.279,Ron Torbert
+NO,2025,18,7.0,1,0.279,Ron Torbert
+BUF,2025,18,7.0,0,-1.239,Alan Eck
+NYJ,2025,18,7.0,0,-1.239,Alan Eck
+JAX,2025,18,7.0,0,-0.632,Scott Novak
+TEN,2025,18,7.0,1,-0.632,Scott Novak
+PHI,2025,18,7.0,0,0.434,Shawn Hochuli
+WAS,2025,18,10.0,0,0.434,Shawn Hochuli
+SEA,2026,1,7.0,0,0.308,Adrian Hill
+NE,2026,1,7.0,-3,0.308,Adrian Hill
+LA,2026,1,7.0,0,0.331,Alex Kemp
+SF,2026,1,7.0,0,0.331,Alex Kemp
+LAC,2026,1,7.0,0,0.257,Ron Torbert
+ARI,2026,1,7.0,-1,0.257,Ron Torbert
+PIT,2026,1,7.0,0,0.354,Brad Rogers
+ATL,2026,1,7.0,0,0.354,Brad Rogers
+IND,2026,1,7.0,0,-0.682,Scott Novak
+BAL,2026,1,7.0,0,-0.682,Scott Novak
+HOU,2026,1,7.0,0,2.537,Alex Moore
+BUF,2026,1,7.0,-1,2.537,Alex Moore
+CAR,2026,1,7.0,0,-0.898,Brad Allen
+CHI,2026,1,7.0,1,-0.898,Brad Allen
+JAX,2026,1,7.0,0,-0.61,Craig Wrolstad
+CLE,2026,1,7.0,0,-0.61,Craig Wrolstad
+NYG,2026,1,7.0,0,-0.171,Carl Cheffers
+DAL,2026,1,7.0,1,-0.171,Carl Cheffers
+MIN,2026,1,7.0,0,0.438,Shawn Hochuli
+GB,2026,1,7.0,0,0.438,Shawn Hochuli
+LV,2026,1,7.0,0,0.535,Clete Blakeman
+MIA,2026,1,7.0,-3,0.535,Clete Blakeman
+DET,2026,1,7.0,0,-1.31,Alan Eck
+NO,2026,1,7.0,1,-1.31,Alan Eck
+TEN,2026,1,7.0,0,-0.854,Land Clark
+NYJ,2026,1,7.0,-1,-0.854,Land Clark
+CIN,2026,1,7.0,0,-1.215,John Hussey
+TB,2026,1,7.0,0,-1.215,John Hussey
+PHI,2026,1,7.0,0,-0.109,Shawn Smith
+WAS,2026,1,7.0,0,-0.109,Shawn Smith
+KC,2026,1,7.0,0,-0.382,Clay Martin
+DEN,2026,1,7.0,1,-0.382,Clay Martin
+BUF,2026,2,4.0,0,0.29,Ron Torbert
+DET,2026,2,4.0,0,0.29,Ron Torbert
+ATL,2026,2,7.0,0,2.622,Alex Moore
+CAR,2026,2,7.0,0,2.622,Alex Moore
+HOU,2026,2,7.0,0,0.368,Adrian Hill
+CIN,2026,2,7.0,-1,0.368,Adrian Hill
+TB,2026,2,7.0,0,0.4,Brad Rogers
+CLE,2026,2,7.0,0,0.4,Brad Rogers
+NYJ,2026,2,7.0,0,-0.65,Scott Novak
+GB,2026,2,7.0,1,-0.65,Scott Novak
+KC,2026,2,6.0,0,-0.566,Craig Wrolstad
+IND,2026,2,7.0,-1,-0.566,Craig Wrolstad
+DEN,2026,2,6.0,0,-1.162,John Hussey
+JAX,2026,2,7.0,-2,-1.162,John Hussey
+LAC,2026,2,7.0,0,-0.847,Bill Vinovich
+LV,2026,2,7.0,0,-0.847,Bill Vinovich
+SF,2026,2,10.0,0,-0.126,Shawn Smith
+MIA,2026,2,7.0,-3,-0.126,Shawn Smith
+CHI,2026,2,7.0,0,-0.847,Land Clark
+MIN,2026,2,7.0,0,-0.847,Land Clark
+BAL,2026,2,7.0,0,0.551,Clete Blakeman
+NO,2026,2,7.0,1,0.551,Clete Blakeman
+TEN,2026,2,7.0,0,-0.353,Clay Martin
+PHI,2026,2,7.0,-1,-0.353,Clay Martin
+NE,2026,2,11.0,0,-0.076,Carl Cheffers
+PIT,2026,2,7.0,0,-0.076,Carl Cheffers
+ARI,2026,2,7.0,0,-1.259,Alan Eck
+SEA,2026,2,11.0,1,-1.259,Alan Eck
+DAL,2026,2,7.0,0,0.468,Shawn Hochuli
+WAS,2026,2,7.0,-1,0.468,Shawn Hochuli
+LA,2026,2,11.0,0,-0.735,Brad Allen
+NYG,2026,2,8.0,-3,-0.735,Brad Allen
+GB,2026,3,4.0,0,-0.101,Shawn Smith
+ATL,2026,3,4.0,-1,-0.101,Shawn Smith
+SF,2026,3,7.0,0,-0.771,Brad Allen
+ARI,2026,3,7.0,-1,-0.771,Brad Allen
+DAL,2026,3,7.0,0,-1.137,John Hussey
+BAL,2026,3,7.0,-1,-1.137,John Hussey
+CLE,2026,3,7.0,0,-0.853,Land Clark
+CAR,2026,3,7.0,0,-0.853,Land Clark
+PIT,2026,3,7.0,0,-0.367,Clay Martin
+CIN,2026,3,7.0,0,-0.367,Clay Martin
+IND,2026,3,7.0,0,0.323,Ron Torbert
+HOU,2026,3,7.0,1,0.323,Ron Torbert
+MIA,2026,3,7.0,0,2.625,Alex Moore
+KC,2026,3,7.0,1,2.625,Alex Moore
+BUF,2026,3,10.0,0,0.539,Clete Blakeman
+LAC,2026,3,7.0,3,0.539,Clete Blakeman
+DEN,2026,3,7.0,0,-0.812,Bill Vinovich
+LA,2026,3,6.0,1,-0.812,Bill Vinovich
+NO,2026,3,7.0,0,0.482,Adrian Hill
+LV,2026,3,7.0,2,0.482,Adrian Hill
+TB,2026,3,7.0,0,-0.446,Scott Novak
+MIN,2026,3,7.0,1,-0.446,Scott Novak
+JAX,2026,3,7.0,0,0.242,Alex Kemp
+NE,2026,3,7.0,0,0.242,Alex Kemp
+DET,2026,3,10.0,0,0.39,Brad Rogers
+NYJ,2026,3,7.0,0,0.39,Brad Rogers
+WAS,2026,3,7.0,0,-0.093,Carl Cheffers
+SEA,2026,3,7.0,3,-0.093,Carl Cheffers
+NYG,2026,3,6.0,0,-1.294,Alan Eck
+TEN,2026,3,7.0,1,-1.294,Alan Eck
+CHI,2026,3,8.0,0,0.431,Shawn Hochuli
+PHI,2026,3,8.0,-1,0.431,Shawn Hochuli
+CLE,2026,4,4.0,0,0.594,Clete Blakeman
+PIT,2026,4,4.0,0,0.594,Clete Blakeman
+NYG,2026,4,7.0,0,-0.104,Shawn Smith
+ARI,2026,4,7.0,2,-0.104,Shawn Smith
+HOU,2026,4,7.0,0,-0.696,Brad Allen
+DAL,2026,4,7.0,0,-0.696,Brad Allen
+SF,2026,4,7.0,0,0.261,Ron Torbert
+DEN,2026,4,7.0,-1,0.261,Ron Torbert
+CAR,2026,4,7.0,0,-0.379,Clay Martin
+DET,2026,4,7.0,0,-0.379,Clay Martin
+TB,2026,4,7.0,0,0.287,Alex Kemp
+GB,2026,4,10.0,1,0.287,Alex Kemp
+WAS,2026,4,7.0,0,-1.194,Alan Eck
+IND,2026,4,7.0,0,-1.194,Alan Eck
+CIN,2026,4,7.0,0,2.664,Alex Moore
+JAX,2026,4,7.0,0,2.664,Alex Moore
+LV,2026,4,7.0,0,0.327,Brad Rogers
+KC,2026,4,7.0,-2,0.327,Brad Rogers
+SEA,2026,4,7.0,0,-0.378,Scott Novak
+LAC,2026,4,7.0,0,-0.378,Scott Novak
+PHI,2026,4,6.0,0,-0.55,Craig Wrolstad
+LA,2026,4,7.0,3,-0.55,Craig Wrolstad
+MIN,2026,4,7.0,0,0.485,Adrian Hill
+MIA,2026,4,7.0,-1,0.485,Adrian Hill
+BUF,2026,4,7.0,0,-0.726,Bill Vinovich
+NE,2026,4,7.0,0,-0.726,Bill Vinovich
+CHI,2026,4,6.0,0,-0.029,Carl Cheffers
+NYJ,2026,4,7.0,-1,-0.029,Carl Cheffers
+BAL,2026,4,7.0,0,0.461,Shawn Hochuli
+TEN,2026,4,7.0,1,0.461,Shawn Hochuli
+NO,2026,4,8.0,0,-0.753,Land Clark
+ATL,2026,4,11.0,-1,-0.753,Land Clark
+DAL,2026,5,4.0,0,2.986,Alex Moore
+TB,2026,5,4.0,-1,2.986,Alex Moore
+ATL,2026,5,6.0,0,0.0,
+BAL,2026,5,7.0,0,0.0,
+GB,2026,5,7.0,0,0.0,
+CHI,2026,5,7.0,0,0.0,
+MIA,2026,5,7.0,0,0.0,
+CIN,2026,5,7.0,0,0.0,
+NYJ,2026,5,7.0,0,0.0,
+CLE,2026,5,10.0,0,0.0,
+LAC,2026,5,7.0,0,0.0,
+DEN,2026,5,7.0,-1,0.0,
+ARI,2026,5,7.0,0,0.0,
+DET,2026,5,7.0,-2,0.0,
+TEN,2026,5,7.0,0,0.0,
+HOU,2026,5,7.0,0,0.0,
+PIT,2026,5,10.0,0,0.0,
+IND,2026,5,7.0,0,0.0,
+NE,2026,5,7.0,0,0.0,
+LV,2026,5,7.0,3,0.0,
+NO,2026,5,6.0,0,0.0,
+MIN,2026,5,7.0,0,0.0,
+WAS,2026,5,7.0,0,0.0,
+NYG,2026,5,7.0,0,0.0,
+JAX,2026,5,7.0,0,0.0,
+PHI,2026,5,7.0,0,0.0,
+SEA,2026,5,7.0,0,0.0,
+SF,2026,5,7.0,0,0.0,
+LA,2026,5,8.0,0,0.0,
+BUF,2026,5,8.0,-3,0.0,
+DEN,2026,6,4.0,0,0.0,
+SEA,2026,6,4.0,1,0.0,
+LA,2026,6,6.0,0,0.0,
+ARI,2026,6,7.0,-1,0.0,
+CLE,2026,6,7.0,0,0.0,
+BAL,2026,6,7.0,0,0.0,
+LV,2026,6,7.0,0,0.0,
+BUF,2026,6,6.0,-3,0.0,
+PHI,2026,6,7.0,0,0.0,
+CAR,2026,6,14.0,0,0.0,
+ATL,2026,6,7.0,0,0.0,
+CHI,2026,6,7.0,1,0.0,
+GB,2026,6,7.0,0,0.0,
+DAL,2026,6,10.0,0,0.0,
+JAX,2026,6,7.0,0,0.0,
+HOU,2026,6,7.0,1,0.0,
+KC,2026,6,14.0,0,0.0,
+LAC,2026,6,7.0,2,0.0,
+NYG,2026,6,7.0,0,0.0,
+NO,2026,6,7.0,1,0.0,
+NE,2026,6,7.0,0,0.0,
+NYJ,2026,6,7.0,0,0.0,
+TB,2026,6,10.0,0,0.0,
+PIT,2026,6,7.0,0,0.0,
+IND,2026,6,7.0,0,0.0,
+TEN,2026,6,7.0,1,0.0,
+SF,2026,6,8.0,0,0.0,
+WAS,2026,6,8.0,-3,0.0,
+CHI,2026,7,4.0,0,0.0,
+NE,2026,7,4.0,-1,0.0,
+BAL,2026,7,7.0,0,0.0,
+CIN,2026,7,14.0,0,0.0,
+TEN,2026,7,7.0,0,0.0,
+CLE,2026,7,7.0,-1,0.0,
+ARI,2026,7,7.0,0,0.0,
+DEN,2026,7,10.0,0,0.0,
+DET,2026,7,14.0,0,0.0,
+GB,2026,7,7.0,1,0.0,
+MIN,2026,7,14.0,0,0.0,
+IND,2026,7,7.0,-1,0.0,
+SEA,2026,7,10.0,0,0.0,
+KC,2026,7,7.0,-2,0.0,
+LV,2026,7,7.0,0,0.0,
+LA,2026,7,7.0,0,0.0,
+NYJ,2026,7,7.0,0,0.0,
+MIA,2026,7,14.0,0,0.0,
+HOU,2026,7,7.0,0,0.0,
+NYG,2026,7,7.0,-1,0.0,
+NO,2026,7,7.0,0,0.0,
+PIT,2026,7,7.0,-1,0.0,
+ATL,2026,7,7.0,0,0.0,
+SF,2026,7,6.0,3,0.0,
+CAR,2026,7,7.0,0,0.0,
+TB,2026,7,7.0,0,0.0,
+PHI,2026,7,8.0,0,0.0,
+DAL,2026,7,8.0,1,0.0,
+GB,2026,8,4.0,0,0.0,
+CAR,2026,8,4.0,-1,0.0,
+DAL,2026,8,6.0,0,0.0,
+ARI,2026,8,7.0,1,0.0,
+TB,2026,8,7.0,0,0.0,
+ATL,2026,8,7.0,0,0.0,
+BUF,2026,8,14.0,0,0.0,
+BAL,2026,8,7.0,0,0.0,
+PIT,2026,8,7.0,0,0.0,
+CLE,2026,8,7.0,0,0.0,
+JAX,2026,8,14.0,0,0.0,
+IND,2026,8,7.0,0,0.0,
+DEN,2026,8,7.0,0,0.0,
+KC,2026,8,7.0,-1,0.0,
+LA,2026,8,7.0,0,0.0,
+LAC,2026,8,14.0,0,0.0,
+NYJ,2026,8,7.0,0,0.0,
+LV,2026,8,7.0,3,0.0,
+DET,2026,8,7.0,0,0.0,
+MIN,2026,8,7.0,1,0.0,
+MIA,2026,8,7.0,0,0.0,
+NE,2026,8,10.0,0,0.0,
+WAS,2026,8,13.0,0,0.0,
+PHI,2026,8,6.0,0,0.0,
+CIN,2026,8,7.0,0,0.0,
+TEN,2026,8,7.0,1,0.0,
+SEA,2026,8,8.0,0,0.0,
+CHI,2026,8,11.0,-2,0.0,
+BAL,2026,9,4.0,0,0.0,
+JAX,2026,9,4.0,0,0.0,
+SEA,2026,9,6.0,0,0.0,
+ARI,2026,9,7.0,-1,0.0,
+ATL,2026,9,7.0,0,0.0,
+CIN,2026,9,7.0,0,0.0,
+NO,2026,9,14.0,0,0.0,
+CLE,2026,9,7.0,-1,0.0,
+IND,2026,9,7.0,0,0.0,
+DAL,2026,9,7.0,1,0.0,
+CAR,2026,9,10.0,0,0.0,
+DEN,2026,9,7.0,2,0.0,
+MIA,2026,9,7.0,0,0.0,
+DET,2026,9,7.0,0,0.0,
+NE,2026,9,7.0,0,0.0,
+GB,2026,9,10.0,1,0.0,
+LAC,2026,9,7.0,0,0.0,
+HOU,2026,9,14.0,-2,0.0,
+WAS,2026,9,7.0,0,0.0,
+LA,2026,9,7.0,3,0.0,
+SF,2026,9,14.0,0,0.0,
+LV,2026,9,7.0,0,0.0,
+PHI,2026,9,7.0,0,0.0,
+NYG,2026,9,14.0,0,0.0,
+KC,2026,9,7.0,0,0.0,
+NYJ,2026,9,7.0,-1,0.0,
+CHI,2026,9,6.0,0,0.0,
+TB,2026,9,7.0,-1,0.0,
+MIN,2026,9,8.0,0,0.0,
+BUF,2026,9,8.0,-1,0.0,
+NYG,2026,10,4.0,0,0.0,
+WAS,2026,10,4.0,0,0.0,
+NYJ,2026,10,7.0,0,0.0,
+BUF,2026,10,6.0,0,0.0,
+NO,2026,10,7.0,0,0.0,
+CAR,2026,10,7.0,-1,0.0,
+CLE,2026,10,7.0,0,0.0,
+HOU,2026,10,7.0,1,0.0,
+TEN,2026,10,14.0,0,0.0,
+JAX,2026,10,10.0,-1,0.0,
+ATL,2026,10,7.0,0,0.0,
+KC,2026,10,7.0,1,0.0,
+ARI,2026,10,7.0,0,0.0,
+LA,2026,10,7.0,1,0.0,
+IND,2026,10,7.0,0,0.0,
+MIA,2026,10,7.0,0,0.0,
+GB,2026,10,7.0,0,0.0,
+MIN,2026,10,6.0,0,0.0,
+DET,2026,10,7.0,0,0.0,
+NE,2026,10,7.0,0,0.0,
+CIN,2026,10,7.0,0,0.0,
+PIT,2026,10,14.0,0,0.0,
+LV,2026,10,7.0,0,0.0,
+SEA,2026,10,7.0,0,0.0,
+DAL,2026,10,7.0,0,0.0,
+SF,2026,10,7.0,2,0.0,
+BAL,2026,10,11.0,0,0.0,
+LAC,2026,10,8.0,3,0.0,
+HOU,2026,11,4.0,0,0.0,
+IND,2026,11,4.0,-1,0.0,
+KC,2026,11,7.0,0,0.0,
+ARI,2026,11,7.0,1,0.0,
+CAR,2026,11,7.0,0,0.0,
+BAL,2026,11,6.0,0,0.0,
+NYG,2026,11,10.0,0,0.0,
+JAX,2026,11,7.0,0,0.0,
+DEN,2026,11,14.0,0,0.0,
+LV,2026,11,7.0,1,0.0,
+BUF,2026,11,7.0,0,0.0,
+MIA,2026,11,7.0,0,0.0,
+SF,2026,11,7.0,0,0.0,
+MIN,2026,11,7.0,-2,0.0,
+CHI,2026,11,14.0,0,0.0,
+NO,2026,11,7.0,0,0.0,
+LAC,2026,11,6.0,0,0.0,
+NYJ,2026,11,7.0,-3,0.0,
+PHI,2026,11,14.0,0,0.0,
+PIT,2026,11,7.0,0,0.0,
+DET,2026,11,7.0,0,0.0,
+TB,2026,11,14.0,0,0.0,
+DAL,2026,11,7.0,0,0.0,
+TEN,2026,11,7.0,0,0.0,
+WAS,2026,11,11.0,0,0.0,
+CIN,2026,11,8.0,0,0.0,
+LA,2026,12,10.0,0,0.0,
+GB,2026,12,10.0,-2,0.0,
+DET,2026,12,4.0,0,0.0,
+CHI,2026,12,4.0,1,0.0,
+BUF,2026,12,4.0,0,0.0,
+KC,2026,12,4.0,1,0.0,
+DAL,2026,12,4.0,0,0.0,
+PHI,2026,12,4.0,-1,0.0,
+PIT,2026,12,5.0,0,0.0,
+DEN,2026,12,5.0,2,0.0,
+MIN,2026,12,7.0,0,0.0,
+ATL,2026,12,14.0,-1,0.0,
+HOU,2026,12,10.0,0,0.0,
+BAL,2026,12,7.0,-1,0.0,
+CLE,2026,12,14.0,0,0.0,
+LV,2026,12,7.0,3,0.0,
+LAC,2026,12,7.0,0,0.0,
+NE,2026,12,14.0,-3,0.0,
+CIN,2026,12,6.0,0,0.0,
+NO,2026,12,7.0,1,0.0,
+IND,2026,12,10.0,0,0.0,
+NYG,2026,12,7.0,0,0.0,
+MIA,2026,12,7.0,0,0.0,
+NYJ,2026,12,7.0,0,0.0,
+SF,2026,12,7.0,0,0.0,
+SEA,2026,12,14.0,0,0.0,
+JAX,2026,12,7.0,0,0.0,
+TEN,2026,12,7.0,1,0.0,
+ARI,2026,12,7.0,0,0.0,
+WAS,2026,12,6.0,-2,0.0,
+TB,2026,12,8.0,0,0.0,
+CAR,2026,12,8.0,0,0.0,
+LA,2026,13,8.0,0,0.0,
+KC,2026,13,7.0,-2,0.0,
+NE,2026,13,7.0,0,0.0,
+BUF,2026,13,10.0,0,0.0,
+MIN,2026,13,7.0,0,0.0,
+CAR,2026,13,6.0,-1,0.0,
+CLE,2026,13,7.0,0,0.0,
+CIN,2026,13,7.0,0,0.0,
+ATL,2026,13,7.0,0,0.0,
+DET,2026,13,10.0,0,0.0,
+NO,2026,13,7.0,0,0.0,
+GB,2026,13,11.0,0,0.0,
+PIT,2026,13,9.0,0,0.0,
+HOU,2026,13,7.0,1,0.0,
+CHI,2026,13,10.0,0,0.0,
+JAX,2026,13,7.0,-1,0.0,
+TB,2026,13,6.0,0,0.0,
+LAC,2026,13,7.0,3,0.0,
+DEN,2026,13,9.0,0,0.0,
+MIA,2026,13,7.0,-2,0.0,
+ARI,2026,13,7.0,0,0.0,
+PHI,2026,13,10.0,-2,0.0,
+NYG,2026,13,7.0,0,0.0,
+SF,2026,13,7.0,3,0.0,
+TEN,2026,13,7.0,0,0.0,
+WAS,2026,13,7.0,-1,0.0,
+SEA,2026,13,8.0,0,0.0,
+DAL,2026,13,11.0,-2,0.0,
+NE,2026,14,4.0,0,0.0,
+MIN,2026,14,4.0,1,0.0,
+CLE,2026,14,7.0,0,0.0,
+ATL,2026,14,7.0,0,0.0,
+GB,2026,14,7.0,0,0.0,
+BUF,2026,14,7.0,-1,0.0,
+MIA,2026,14,7.0,0,0.0,
+CHI,2026,14,7.0,1,0.0,
+NYJ,2026,14,14.0,0,0.0,
+DEN,2026,14,7.0,2,0.0,
+WAS,2026,14,7.0,0,0.0,
+HOU,2026,14,7.0,1,0.0,
+PHI,2026,14,7.0,0,0.0,
+IND,2026,14,14.0,0,0.0,
+CIN,2026,14,7.0,0,0.0,
+KC,2026,14,10.0,1,0.0,
+LV,2026,14,14.0,0,0.0,
+LAC,2026,14,7.0,0,0.0,
+SF,2026,14,7.0,0,0.0,
+LA,2026,14,10.0,0,0.0,
+CAR,2026,14,7.0,0,0.0,
+NO,2026,14,7.0,1,0.0,
+SEA,2026,14,6.0,0,0.0,
+NYG,2026,14,7.0,-3,0.0,
+BAL,2026,14,14.0,0,0.0,
+TB,2026,14,7.0,0,0.0,
+DET,2026,14,7.0,0,0.0,
+TEN,2026,14,7.0,1,0.0,
+JAX,2026,14,8.0,0,0.0,
+PIT,2026,14,8.0,0,0.0,
+LAC,2026,15,4.0,0,0.0,
+SF,2026,15,4.0,0,0.0,
+BUF,2026,15,6.0,0,0.0,
+CHI,2026,15,6.0,1,0.0,
+PHI,2026,15,6.0,0,0.0,
+SEA,2026,15,6.0,3,0.0,
+WAS,2026,15,7.0,0,0.0,
+ATL,2026,15,7.0,0,0.0,
+PIT,2026,15,6.0,0,0.0,
+BAL,2026,15,7.0,0,0.0,
+CAR,2026,15,7.0,0,0.0,
+CIN,2026,15,7.0,0,0.0,
+NYG,2026,15,7.0,0,0.0,
+CLE,2026,15,7.0,0,0.0,
+LA,2026,15,7.0,0,0.0,
+DAL,2026,15,13.0,-2,0.0,
+LV,2026,15,7.0,0,0.0,
+DEN,2026,15,7.0,-1,0.0,
+MIN,2026,15,10.0,0,0.0,
+DET,2026,15,7.0,-1,0.0,
+TEN,2026,15,7.0,0,0.0,
+IND,2026,15,7.0,-1,0.0,
+HOU,2026,15,7.0,0,0.0,
+JAX,2026,15,6.0,-1,0.0,
+GB,2026,15,7.0,0,0.0,
+MIA,2026,15,7.0,-1,0.0,
+TB,2026,15,7.0,0,0.0,
+NO,2026,15,7.0,1,0.0,
+ARI,2026,15,14.0,0,0.0,
+NYJ,2026,15,7.0,-2,0.0,
+KC,2026,15,8.0,0,0.0,
+NE,2026,15,11.0,-1,0.0,
+PHI,2026,16,5.0,0,0.0,
+HOU,2026,16,4.0,1,0.0,
+DEN,2026,16,5.0,0,0.0,
+BUF,2026,16,6.0,-2,0.0,
+CHI,2026,16,6.0,0,0.0,
+GB,2026,16,5.0,0,0.0,
+SEA,2026,16,6.0,0,0.0,
+LA,2026,16,5.0,0,0.0,
+NO,2026,16,7.0,0,0.0,
+ARI,2026,16,7.0,1,0.0,
+PIT,2026,16,7.0,0,0.0,
+CAR,2026,16,7.0,0,0.0,
+IND,2026,16,7.0,0,0.0,
+CIN,2026,16,7.0,0,0.0,
+BAL,2026,16,7.0,0,0.0,
+CLE,2026,16,7.0,0,0.0,
+DAL,2026,16,7.0,0,0.0,
+JAX,2026,16,7.0,-1,0.0,
+MIA,2026,16,7.0,0,0.0,
+LAC,2026,16,10.0,3,0.0,
+NYJ,2026,16,7.0,0,0.0,
+NE,2026,16,6.0,0,0.0,
+KC,2026,16,6.0,0,0.0,
+SF,2026,16,10.0,2,0.0,
+ATL,2026,16,7.0,0,0.0,
+TB,2026,16,7.0,0,0.0,
+LV,2026,16,7.0,0,0.0,
+TEN,2026,16,7.0,-2,0.0,
+MIN,2026,16,7.0,0,0.0,
+WAS,2026,16,7.0,-1,0.0,
+DET,2026,16,8.0,0,0.0,
+NYG,2026,16,8.0,0,0.0,
+CIN,2026,17,4.0,0,0.0,
+BAL,2026,17,4.0,0,0.0,
+MIA,2026,17,7.0,0,0.0,
+BUF,2026,17,9.0,0,0.0,
+NE,2026,17,7.0,0,0.0,
+DEN,2026,17,9.0,2,0.0,
+CHI,2026,17,9.0,0,0.0,
+DET,2026,17,6.0,-1,0.0,
+CLE,2026,17,7.0,0,0.0,
+IND,2026,17,7.0,0,0.0,
+LAC,2026,17,7.0,0,0.0,
+KC,2026,17,7.0,-2,0.0,
+TB,2026,17,7.0,0,0.0,
+LA,2026,17,9.0,3,0.0,
+ARI,2026,17,7.0,0,0.0,
+LV,2026,17,7.0,1,0.0,
+NYJ,2026,17,7.0,0,0.0,
+MIN,2026,17,7.0,1,0.0,
+ATL,2026,17,7.0,0,0.0,
+NO,2026,17,7.0,1,0.0,
+DAL,2026,17,7.0,0,0.0,
+NYG,2026,17,6.0,-1,0.0,
+SF,2026,17,7.0,0,0.0,
+PHI,2026,17,10.0,-3,0.0,
+TEN,2026,17,7.0,0,0.0,
+PIT,2026,17,7.0,-1,0.0,
+CAR,2026,17,7.0,0,0.0,
+SEA,2026,17,9.0,3,0.0,
+JAX,2026,17,7.0,0,0.0,
+WAS,2026,17,7.0,0,0.0,
+GB,2026,17,10.0,0,0.0,
+HOU,2026,17,11.0,0,0.0,
+CAR,2026,18,7.0,0,0.0,
+ATL,2026,18,7.0,0,0.0,
+MIN,2026,18,7.0,0,0.0,
+CHI,2026,18,7.0,0,0.0,
+CIN,2026,18,10.0,0,0.0,
+CLE,2026,18,7.0,0,0.0,
+WAS,2026,18,7.0,0,0.0,
+DAL,2026,18,7.0,1,0.0,
+GB,2026,18,6.0,0,0.0,
+DET,2026,18,7.0,-1,0.0,
+IND,2026,18,7.0,0,0.0,
+JAX,2026,18,7.0,0,0.0,
+DEN,2026,18,7.0,0,0.0,
+LAC,2026,18,7.0,1,0.0,
+KC,2026,18,7.0,0,0.0,
+LV,2026,18,7.0,2,0.0,
+NE,2026,18,7.0,0,0.0,
+MIA,2026,18,7.0,0,0.0,
+BUF,2026,18,7.0,0,0.0,
+NYJ,2026,18,7.0,0,0.0,
+NYG,2026,18,7.0,0,0.0,
+PHI,2026,18,7.0,0,0.0,
+BAL,2026,18,10.0,0,0.0,
+PIT,2026,18,7.0,0,0.0,
+LA,2026,18,7.0,0,0.0,
+SEA,2026,18,7.0,0,0.0,
+ARI,2026,18,7.0,0,0.0,
+SF,2026,18,7.0,1,0.0,
+NO,2026,18,7.0,0,0.0,
+TB,2026,18,7.0,-1,0.0,
+HOU,2026,18,6.0,0,0.0,
+TEN,2026,18,7.0,0,0.0,
