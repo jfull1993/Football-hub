@@ -17,9 +17,10 @@ a{color:var(--accent)}
 .chip{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;background:var(--gr-bg);color:var(--gr);margin:2px 4px 2px 0}
 .chip.q{background:var(--q-bg);color:var(--q)}.chip.ok{background:var(--ok-bg);color:var(--ok)}
 .controls{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
-select,button{font:inherit;padding:8px 10px;min-height:40px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+input,select,button{font:inherit;padding:8px 10px;min-height:40px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
 button{background:var(--accent);color:var(--bg);border-color:var(--accent);font-weight:600;cursor:pointer;padding:6px 12px;min-height:34px}
 button.alt{background:var(--card);color:var(--accent)}
+button.sm{padding:3px 8px;min-height:28px;font-size:12px}
 .tw{overflow-x:auto}
 table{border-collapse:collapse;width:100%;font-size:13.5px}
 th{text-align:left;font-size:12px;color:var(--muted);padding:6px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
@@ -51,11 +52,19 @@ details summary{cursor:pointer;color:var(--accent);font-weight:600;font-size:13p
       <label class="muted"><input type="checkbox" id="oBook" checked> only legs with a sportsbook line</label>
       <label class="muted"><input type="checkbox" id="oAgree" checked> every model must agree (each at least 55% on the same side)</label>
       <label class="muted"><input type="checkbox" id="oBp" checked> count Model B+ only on stats where it tested better than B</label>
+      <label class="muted"><input type="checkbox" id="oCal" checked> correct chances using the backtest (models have been overconfident before)</label>
     </div>
     <div class="muted" id="poolInfo"></div>
   </div>
 
   <div id="tickets"></div>
+
+  <div class="card">
+    <h2>My bet log</h2>
+    <div class="muted">Tap "Log this bet" on a parlay above, then mark it Won or Lost later. It is saved only in this browser, never in the repo. Clearing your browser data erases it.</div>
+    <div id="betSummary"></div>
+    <div class="tw" id="betLog"></div>
+  </div>
 
   <div class="card">
     <details><summary>All qualifying legs, best first</summary>
@@ -67,9 +76,9 @@ details summary{cursor:pointer;color:var(--accent);font-weight:600;font-size:13p
 <script>
 const FILES = {
   games: "data/games_upcoming.csv", props: "data/props.csv", book: "data/book_props.csv",
-  pb: "data/props_b.csv", bp: "data/props_bplus.csv", inj: "data/injuries_latest.csv"
+  pb: "data/props_b.csv", bp: "data/props_bplus.csv", inj: "data/injuries_latest.csv", cal: "data/backtest_calibration.csv"
 };
-let GAMES = [], PROPS = [], BOOK = {}, PB = {}, BP = {}, INJ = {}, ROWS = [];
+let GAMES = [], PROPS = [], BOOK = {}, PB = {}, BP = {}, INJ = {}, ROWS = [], CAL = {}, BETS = [];
 
 function parseCSV(text) {
   const rows = [];
@@ -107,6 +116,7 @@ function fairOdds(p) { if (p === null || p <= 0 || p >= 1) return "n/a"; return 
 function median(a) { const s = a.slice().sort((x, y) => x - y); const m = s.length >> 1; return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2; }
 function list(s) { return s ? s.split(";").map(Number) : []; }
 function lsSet(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+function lsGet(k) { try { return localStorage.getItem(k) || ""; } catch (e) { return ""; } }
 function isOut(s) { return /\b(out|ir|doubtful|inactive|suspended|sus|pup|nfi|reserve)\b/i.test(s || ""); }
 function fmtDay(d) { const dt = new Date(d + "T12:00:00"); return isNaN(dt) ? d : dt.toLocaleDateString(undefined, { weekday: "short", month: "short", day: "numeric" }); }
 
@@ -138,9 +148,25 @@ function pOverA(r, L) {
   return (a.filter(v => v > L).length + 0.5) / (a.length + 1);
 }
 
+/* Backtest correction: if a model said 70% but those calls only hit 62%, pull its chance down. Works on the Over chance. */
+function calAdj(model, stat, p) {
+  const pts = CAL[stat + "|" + model];
+  if (!pts || pts.length < 3 || p === null) return p;
+  let out;
+  if (p <= pts[0].x) out = p + (pts[0].y - pts[0].x);
+  else if (p >= pts[pts.length - 1].x) out = p + (pts[pts.length - 1].y - pts[pts.length - 1].x);
+  else {
+    out = p;
+    for (let i = 1; i < pts.length; i++) {
+      if (p <= pts[i].x) { const a = pts[i - 1], b = pts[i], f = b.x === a.x ? 0 : (p - a.x) / (b.x - a.x); out = a.y + f * (b.y - a.y); break; }
+    }
+  }
+  return Math.min(0.97, Math.max(0.03, out));
+}
+
 /* Build every possible leg (each player-stat, over and under) with the model chances on the same line. */
 function buildLegs() {
-  const useBp = $("oBp").checked, needBook = $("oBook").checked, agree = $("oAgree").checked, minP = +$("minP").value;
+  const useCal = $("oCal").checked, useBp = $("oBp").checked, needBook = $("oBook").checked, agree = $("oAgree").checked, minP = +$("minP").value;
   const legs = [];
   ROWS.forEach(r => {
     if (isOut(r.statusNow)) return;
@@ -150,7 +176,8 @@ function buildLegs() {
     if (!r.isTD && L === null) return;
     const atBook = !!(b && (r.isTD || b.line !== null));
     const m = [];
-    const pa = pOverA(r, L);
+    const adj = (nm, v) => useCal ? calAdj(nm, r.stat, v) : v;
+    const pa = adj("Model A", pOverA(r, L));
     if (pa !== null) m.push({ name: "A", p: pa });
     const pb = PB[r.id];
     if (pb) {
@@ -158,14 +185,14 @@ function buildLegs() {
       if (r.isTD) v = num(pb.b_p_over);
       else if (atBook) v = num(pb.b_p_at_book);
       else v = num(pb.b_p_at_a_line);
-      if (v !== null) m.push({ name: "B", p: v });
+      if (v !== null) m.push({ name: "B", p: adj("Model B", v) });
     }
     const pp = BP[r.id];
     if (pp && (!useBp || pp.bp_better === "Y")) {
       let v = null;
       if (r.isTD) v = num(pp.bp_p_over);
       else if (atBook) v = num(pp.bp_p_at_book);
-      if (v !== null) m.push({ name: "B+", p: v });
+      if (v !== null) m.push({ name: "B+", p: adj("Model B+", v) });
     }
     if (m.length < 2) return;
     (r.isTD ? ["over"] : ["over", "under"]).forEach(side => {
@@ -337,7 +364,7 @@ function ticketHTML(legs, idx) {
   return '<div class="card"><div class="controls" style="justify-content:space-between"><h3>Parlay ' + (idx + 1) + " · " + legs.length + " legs · " + games + (games === 1 ? " game" : " games") + '</h3><div>Model chance all hit: <span class="big">' + pctS(prod) + '</span> (' + oneIn(prod) + ") · fair odds " + esc(fairOdds(prod)) + "</div></div>" +
     '<div class="tw"><table><thead><tr><th>Leg</th><th>Model chance</th><th>Book chance</th><th>Best price</th><th>vs book</th></tr></thead><tbody>' + rows + "</tbody></table></div>" +
     money + '<div class="muted">' + esc(edgeTxt + link) + "</div>" +
-    '<div class="controls"><button data-send="' + idx + '">Send to my slip on the Betting View</button><button class="alt" data-copy="' + esc(txt) + '">Copy as text</button></div></div>';
+    '<div class="controls"><button data-send="' + idx + '">Send to my slip on the Betting View</button><button class="alt" data-copy="' + esc(txt) + '">Copy as text</button><button class="alt" data-log="' + idx + '">Log this bet</button></div></div>';
 }
 let TICKETS = [];
 function render() {
@@ -354,6 +381,42 @@ function render() {
     "<tr><td>" + esc(legText(l)) + '<div class="muted">' + esc(l.r.team) + " " + (l.r.home === "Y" ? "vs " : "@ ") + esc(l.r.opp) + "</div></td><td>" + pct(l.p) + "</td><td>" + esc(l.models.join(" · ")) + "</td><td>" + (l.pBook === null ? "n/a" : pct(l.pBook)) + "</td><td>" + (l.edge === null ? "n/a" : signed(Math.round(l.edge * 100)) + " pts") + "</td></tr>").join("") + "</tbody></table>" : '<div class="muted">None.</div>';
 }
 
+function saveBets() { lsSet("hubBets", JSON.stringify(BETS)); }
+function betProfit(b) {
+  const stake = num(b.stake), d = dec(b.odds);
+  if (stake === null) return null;
+  if (b.result === "won") return d === null ? null : stake * (d - 1);
+  if (b.result === "lost") return -stake;
+  return 0;
+}
+function renderBets() {
+  betSummary();
+  $("betLog").innerHTML = betTable();
+}
+function betSummary() {
+  let staked = 0, net = 0, w = 0, l = 0, unknown = 0;
+  BETS.forEach(b => {
+    if (b.result === "pending") return;
+    const p = betProfit(b);
+    if (num(b.stake) !== null) staked += num(b.stake);
+    if (p === null) unknown++; else net += p;
+    if (b.result === "won") w++; else l++;
+  });
+  $("betSummary").innerHTML = BETS.length ? "<div>Settled: <strong>" + w + " won, " + l + " lost</strong> · staked $" + staked.toFixed(2) + " · net <strong>" + (net >= 0 ? "+" : "-") + "$" + Math.abs(net).toFixed(2) + "</strong>" + (unknown ? " (" + unknown + " won without odds, not counted)" : "") + "</div>" : '<div class="muted">No bets logged yet.</div>';
+
+}
+
+function betTable() {
+  return BETS.length ? '<table><thead><tr><th>Bet</th><th>Model chance</th><th>Stake $</th><th>Odds</th><th>Result</th><th></th></tr></thead><tbody>' + BETS.slice().reverse().map(b => {
+    const i = BETS.indexOf(b);
+    return "<tr><td>" + esc(b.text) + '<div class="muted">' + esc(b.date) + " · " + b.n + " legs</div></td><td>" + esc(b.chance) + '</td>' +
+      '<td><input data-bstake="' + i + '" value="' + esc(b.stake) + '" inputmode="decimal" style="width:70px;min-height:32px"></td>' +
+      '<td><input data-bodds="' + i + '" value="' + esc(b.odds) + '" inputmode="text" style="width:90px;min-height:32px" placeholder="+1200"></td>' +
+      "<td>" + (b.result === "pending" ? '<button class="sm" data-bres="won:' + i + '">Won</button> <button class="alt sm" data-bres="lost:' + i + '">Lost</button>' : '<strong>' + esc(b.result) + '</strong> <button class="alt sm" data-bres="pending:' + i + '">Undo</button>') + "</td>" +
+      '<td><button class="alt sm" data-bdel="' + i + '">Delete</button></td></tr>';
+  }).join("") + "</tbody></table>" : "";
+}
+
 async function init() {
   const keys = Object.keys(FILES);
   const res = await Promise.allSettled(keys.map(k => loadCSV(FILES[k])));
@@ -363,6 +426,9 @@ async function init() {
   R.pb.forEach(r => { PB[r.gsis_id + "|" + r.stat] = r; });
   R.bp.forEach(r => { BP[r.gsis_id + "|" + r.stat] = r; });
   R.inj.forEach(r => { INJ[normName(r.player)] = r; });
+  R.cal.forEach(r => { if (+r.n >= 20 && num(r.avg_predicted) !== null && num(r.actual_rate) !== null) (CAL[r.stat + "|" + r.model] = CAL[r.stat + "|" + r.model] || []).push({ x: +r.avg_predicted, y: +r.actual_rate }); });
+  Object.keys(CAL).forEach(k => CAL[k].sort((a, b) => a.x - b.x));
+  try { BETS = JSON.parse(lsGet("hubBets") || "[]"); } catch (e) { BETS = []; }
   R.book.forEach(r => { const k = normName(r.player) + "|" + r.stat; (BOOK[k] = BOOK[k] || []).push({ book: r.book, line: r.line, over: r.over_price, under: r.under_price }); });
   ROWS = PROPS.map(r => {
     const x = Object.assign({}, r);
@@ -377,9 +443,10 @@ async function init() {
   const msgs = [];
   if (failed.includes("props.csv")) msgs.push("props.csv did not load, so there is nothing to build from.");
   if (failed.includes("props_b.csv")) msgs.push("Model B file is missing, so legs need at least two models and may not appear until it is built.");
+  if (failed.includes("backtest_calibration.csv")) { $("oCal").checked = false; msgs.push("No backtest results yet, so chances are not corrected."); }
   if (!Object.keys(BOOK).length) { $("oBook").checked = false; msgs.push("No sportsbook lines are loaded, so the book-line filter is off and legs use the model line."); }
   $("note").textContent = msgs.join(" ");
-  ["nLegs", "perGame", "minP", "rank", "oBook", "oAgree", "oBp"].forEach(id => $(id).addEventListener("change", render));
+  ["nLegs", "perGame", "minP", "rank", "oBook", "oAgree", "oBp", "oCal"].forEach(id => $(id).addEventListener("change", render));
   document.body.addEventListener("click", ev => {
     const t = ev.target;
     if (!(t instanceof HTMLElement)) return;
@@ -387,6 +454,17 @@ async function init() {
       const legs = TICKETS[+t.dataset.send] || [];
       lsSet("hubSlip", JSON.stringify(legs.map(l => ({ id: l.r.id, side: l.side }))));
       location.href = "bets.html";
+    } else if (t.dataset.log !== undefined) {
+      const legs = TICKETS[+t.dataset.log] || [];
+      if (!legs.length) return;
+      const payD = legs.every(l => l.d !== null) ? legs.reduce((a, l) => a * l.d, 1) : null;
+      BETS.push({ date: new Date().toLocaleString(), text: legs.map(legText).join(" + "), n: legs.length, chance: pctS(jointAll(legs)), stake: "10", odds: payD === null ? "" : amer(payD).replace(/,/g, ""), result: "pending" });
+      saveBets(); renderBets(); t.textContent = "Logged";
+    } else if (t.dataset.bres !== undefined) {
+      const [res, i] = t.dataset.bres.split(":");
+      if (BETS[+i]) { BETS[+i].result = res; saveBets(); renderBets(); }
+    } else if (t.dataset.bdel !== undefined) {
+      BETS.splice(+t.dataset.bdel, 1); saveBets(); renderBets();
     } else if (t.dataset.copy !== undefined) {
       const text = t.dataset.copy;
       const done = () => { t.textContent = "Copied"; };
@@ -394,6 +472,13 @@ async function init() {
       else t.textContent = "Copy not allowed here";
     }
   });
+  document.body.addEventListener("change", ev => {
+    const t = ev.target;
+    if (!t || !t.dataset) return;
+    if (t.dataset.bstake !== undefined && BETS[+t.dataset.bstake]) { BETS[+t.dataset.bstake].stake = t.value.trim(); saveBets(); betSummary(); }
+    else if (t.dataset.bodds !== undefined && BETS[+t.dataset.bodds]) { BETS[+t.dataset.bodds].odds = t.value.trim(); saveBets(); betSummary(); }
+  });
+  renderBets();
   render();
 }
 init();
