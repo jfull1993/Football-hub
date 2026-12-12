@@ -159,7 +159,11 @@ function ctxFlags(c) {
   if (!c || c.indoor === "Y") return [];
   const out = [], w = num(c.wind_mph), gu = num(c.gust_mph), rn = num(c.precip_prob), t = num(c.temp_f);
   if (w !== null && (w >= 15 || (gu !== null && gu >= 25))) out.push('<span class="chip q">Windy (gusts ' + Math.round(gu !== null ? gu : w) + ")</span>");
-  if (rn !== null && rn >= 50) out.push('<span class="chip q">Rain likely (' + Math.round(rn) + "%)</span>");
+  const snowWord = /snow|flurr|sleet|wintry/i.test(c.conditions || "");
+  if ((rn !== null && rn >= 50) || snowWord) {
+    const kind = snowWord || (t !== null && t <= 32) ? "Snow" : (t !== null && t <= 36 ? "Rain or snow" : "Rain");
+    out.push('<span class="chip q">' + kind + " likely" + (rn !== null ? " (" + Math.round(rn) + "%)" : "") + "</span>");
+  }
   if (t !== null && t <= 25) out.push('<span class="chip q">Very cold</span>');
   return out;
 }
@@ -183,7 +187,7 @@ function renderGames(games, hist, ctx) {
       if (num(g.temp_f) <= 32) flags.push('<span class="chip q">Freezing</span>');
       if (num(g.precip_pct) >= 50) { const tf = num(g.temp_f); flags.push('<span class="chip q">' + (tf <= 32 ? "Snow" : tf <= 36 ? "Rain or snow" : "Rain") + " likely (" + Math.round(num(g.precip_pct)) + "%)</span>"); }
     }
-    if (c) { const have = flags.join(""); ctxFlags(c).forEach(f => { const key = f.includes("Windy") ? "Windy" : f.includes("Rain") ? "Rain" : "Very cold"; if (!have.includes(key) && !(key === "Very cold" && have.includes("Freezing"))) flags.push(f); }); }
+    if (c) { const have = flags.join(""); ctxFlags(c).forEach(f => { const key = f.includes("Windy") ? "Windy" : f.includes("likely") ? "likely" : "Very cold"; if (!have.includes(key) && !(key === "Very cold" && have.includes("Freezing"))) flags.push(f); }); }
     let move = "";
     if (h.length > 1) {
       const a = h[0], b = h[h.length - 1];
