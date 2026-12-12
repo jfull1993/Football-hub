@@ -24,7 +24,7 @@ Arizona Cardinals,Zachary Carter,DT,Active,,,,2026-12-03T02:43Z,"The Cardinals a
 Arizona Cardinals,Budda Baker,S,Active,,,,2026-12-02T02:58Z,Baker logged 11 tackles (five solo) during the Cardinals' 27-17 loss to the Commanders on Sunday.
 Arizona Cardinals,Ke'Shawn Williams,WR,Active,,,,2026-12-01T21:22Z,The Cardinals signed Williams on Tuesday.
 Arizona Cardinals,Zay Jones,WR,Active,,,,2026-12-01T01:07Z,"Jones reverted to the Cardinals' practice squad Monday, per the NFL's transaction log."
-Atlanta Falcons,Samson Ebukam,DE,Questionable,Hamstring,Not Specified,2026-12-13,2026-12-12T21:46Z,questionable
+Atlanta Falcons,Samson Ebukam,DE,Questionable,Hamstring,Not Specified,2026-12-13,2026-12-12T23:18Z,"The Falcons activated Ebukam (hamstring) from injured reserve Saturday, but he remains questionable for Sunday's contest at Cleveland, Tori McElhaney of the team's official site reports."
 Atlanta Falcons,Daniel Jones,QB,Active,,,,2026-12-12T21:19Z,The Falcons elevated Jones from the practice squad to the active roster Saturday ahead of Sunday's game at Cleveland.
 Atlanta Falcons,Billy Bowman Jr.,CB,Out,Hamstring,Not Specified,2026-12-20,2026-12-11T20:33Z,"The Falcons ruled out Bowman (hamstring) for Sunday's matchup against the Browns, Will McFadden of the Falcons' official site reports."
 Atlanta Falcons,Gervon Dexter Sr.,DT,Questionable,Knee,Not Specified,2026-12-13,2026-12-11T20:24Z,"The Falcons list Dexter (knee) as questionable for Sunday's matchup versus the Browns, Will McFadden of the Falcons' official site reports."
@@ -249,7 +249,8 @@ Denver Broncos,Ja'Quan McMillian,CB,Active,,,,2026-12-03T19:28Z,"McMillian and t
 Denver Broncos,Adam Prentice,FB,Active,,,,2026-12-01T17:15Z,Prentice played nine of the Broncos' 71 snaps on offense and carried once for four yards in Friday's 27-5 loss to the Steelers.
 Denver Broncos,Gavin Ortega,OT,Active,,,,2026-11-30T16:40Z,
 Denver Broncos,Talanoa Hufanga,S,Active,,,,2026-11-29T04:01Z,Hufanga logged eight tackles (one solo) Friday in a loss to the Steelers.
-Detroit Lions,Penei Sewell,OT,Injured Reserve,Knee - MCL,Sprain,2027-01-10,2026-12-12T21:44Z,ir
+Detroit Lions,Penei Sewell,OT,Injured Reserve,Knee - MCL,Sprain,2027-01-10,2026-12-12T23:12Z,The Lions placed Sewell (knee) on injured reserve Saturday.
+Detroit Lions,Dominic Lovett,WR,Active,,,,2026-12-12T23:06Z,The Lions elevated Lovett from the practice squad to the active roster ahead of Sunday's game versus the Titans.
 Detroit Lions,Isiah Pacheco,RB,Questionable,Back,Not Specified,2026-12-13,2026-12-12T21:25Z,"The Lions activated Pacheco (back) from injured reserve Saturday, but he remains questionable for Sunday's game versus the Titans."
 Detroit Lions,DeAndre Carter,WR,Questionable,Abdomen,Not Specified,2026-12-13,2026-12-12T18:15Z,Carter was added to the injury report Saturday with an abdominal injury and is questionable for Sunday's game against the Titans.
 Detroit Lions,Tyler Lacy,DT,Out,Shoulder,Not Specified,2026-12-20,2026-12-12T02:09Z,Lacy (shoulder) has been ruled out ahead of Sunday's game against the Titans.
@@ -273,8 +274,9 @@ Detroit Lions,Amon-Ra St. Brown,WR,Active,,,,2026-12-06T21:43Z,St. Brown brought
 Detroit Lions,Tate Ratledge,G,Active,,,,2026-12-06T17:35Z,Ratledge (knee) is active for Sunday's game against the Falcons.
 Detroit Lions,DJ Wonnum,LB,Active,,,,2026-12-06T17:20Z,Wonnum (back) is  active for Sunday's game against the Falcons.
 Detroit Lions,Brian Branch,S,Active,,,,2026-12-06T16:50Z,Branch (shoulder) is officially active for Sunday's game against the Falcons.
-Detroit Lions,Malcolm Rodriguez,LB,Injured Reserve,Ankle,Not Specified,2027-01-03,2026-12-06T01:33Z,"Detroit placed Rodriguez (ankle) on injured reserve Saturday, Tim Twentyman of the Lions' official site reports."
-Green Bay Packers,Jacob Monk,C,Injured Reserve,Quadriceps,Not Specified,2026-12-13,2026-12-12T01:50Z,"Monk (quadriceps, IR) is listed as questionable for Sunday's game against the Bills, Wes Hodkiewicz of the Packers' official site reports."
+Green Bay Packers,Coleman Owen,WR,Active,,,,2026-12-12T23:00Z,The Packers elevated Owen from the practice squad to the active roster Saturday ahead of Sunday's game against the Bills.
+Green Bay Packers,Jonathan Ford,DT,Questionable,Calf,Not Specified,2026-12-13,2026-12-12T22:54Z,questionable
+Green Bay Packers,Jacob Monk,C,Questionable,Quadriceps,Not Specified,2026-12-13,2026-12-12T01:50Z,"Monk (quadriceps, IR) is listed as questionable for Sunday's game against the Bills, Wes Hodkiewicz of the Packers' official site reports."
 Green Bay Packers,Sean Rhyan,G,Questionable,Ankle,,2026-12-13,2026-12-12T01:46Z,"Rhyan (ankle) is listed as questionable for Sunday's game against the Bills, Wes Hodkiewicz of the Packers' official site reports."
 Green Bay Packers,Aaron Banks,G,Questionable,Elbow,Not Specified,2026-12-13,2026-12-12T01:42Z,"Banks (elbow) is listed as questionable for Sunday's game against the Bills, Wes Hodkiewicz of the Packers' official site reports."
 Green Bay Packers,Collin Oliver,DE,Injured Reserve,Calf,Not Specified,2026-12-20,2026-12-12T01:37Z,"Oliver (Achilles/calf, IR) has been ruled out ahead of Sunday's game against the Bills, Wes Hodkiewicz of the Packers' official site reports."
@@ -297,8 +299,6 @@ Green Bay Packers,Donovan Jennings,G,Active,,,,2026-12-07T16:19Z,
 Green Bay Packers,Benjamin St-Juste,CB,Active,,,,2026-12-07T16:19Z,
 Green Bay Packers,Tucker Kraft,TE,Active,,,,2026-12-07T01:15Z,Kraft caught both of his targets for 17 yards in Sunday's 33-20 win over New Orleans.
 Green Bay Packers,Jordan Love,QB,Active,,,,2026-12-07T00:17Z,Love completed 19 of 31 passes for 344 yards and three touchdowns with one interception in Sunday's 33-20 win over the Saints.
-Green Bay Packers,Bo Melton,WR,Active,,,,2026-12-06T23:51Z,Melton brought in one of three passes for a 15-yard touchdown during the Packers' 33-20 win over the Saints on Sunday.
-Green Bay Packers,Zaire Franklin,LB,Active,,,,2026-12-06T17:25Z,"Franklin (shin) is active for Sunday's game against the Saints, Mike Spofford of the Packers' official site reports."
 Houston Texans,Josh Kelly,WR,Active,,,,2026-12-12T18:11Z,Kelly was elevated from the practice squad Saturday for Sunday's game against the Commanders.
 Houston Texans,Jawhar Jordan,RB,Active,,,,2026-12-12T18:01Z,Jordan has been elevated from the Texans' practice squad ahead of Sunday's game against the Commanders.
 Houston Texans,Aireontae Ersery,OT,Out,Groin,Strain,2026-12-20,2026-12-12T01:55Z,Ersery (groin) has been ruled out ahead of Sunday's game against the Commanders.
@@ -424,9 +424,10 @@ Las Vegas Raiders,Patrick Johnson,DE,Active,,,,2026-11-30T00:25Z,Johnson (neck) 
 Las Vegas Raiders,Tim Keenan III,DT,Injured Reserve,Knee,Not Specified,2027-01-03,2026-11-29T01:46Z,The Raiders placed Keenan (knee) on injured reserve Saturday.
 Las Vegas Raiders,Carter Runyon,TE,Active,,,,2026-11-29T01:02Z,The Raiders signed Runyon from the practice squad Saturday.
 Las Vegas Raiders,Dareke Young,WR,Active,,,,2026-11-26T01:44Z,"Young (stinger) was a full participant in Wednesday's practice, Ryan McFadden of ESPN.com reports."
+Los Angeles Chargers,Luke Grimm,WR,Active,,,,2026-12-12T23:44Z,The Chargers elevated Grimm from the practice squad to the active roster Saturday ahead of Sunday's contest in Las Vegas.
+Los Angeles Chargers,Amar Johnson,RB,Active,,,,2026-12-12T23:40Z,The Chargers elevated Johnson from the practice squad to the active roster Saturday ahead of Sunday's game in Las Vegas.
 Los Angeles Chargers,Bud Dupree,LB,Active,,,,2026-12-12T02:18Z,Dupree (rest) does not have any injury designation ahead of Sunday's game against the Raiders.
 Los Angeles Chargers,Logan Taylor,G,Active,,,,2026-12-12T02:16Z,Taylor (concussion) does not have an injury designation for Sunday's game against the Raiders.
-Los Angeles Chargers,Theo Wease Jr.,WR,Questionable,Groin,Not Specified,2026-12-13,2026-12-11T23:54Z,Wease (groin) is listed as questionable for Sunday's game against the Raiders.
 Los Angeles Chargers,Daiyan Henley,LB,Out,Knee,Soreness,2026-12-17,2026-12-11T23:50Z,Henley (knee) has been ruled out for Sunday's game against Las Vegas.
 Los Angeles Chargers,Derius Davis,WR,Active,,,,2026-12-11T23:48Z,Davis (concussion) does not have an injury designation for Sunday's game against the Raiders.
 Los Angeles Chargers,Teair Tart,DT,Active,,,,2026-12-11T22:04Z,
@@ -448,7 +449,6 @@ Los Angeles Chargers,Tarheeb Still,CB,Active,,,,2026-12-06T16:57Z,Still (ankle) 
 Los Angeles Chargers,Brenen Thompson,WR,Injured Reserve,Hamstring,Not Specified,2027-01-03,2026-12-06T00:28Z,The Chargers placed Thompson (hamstring) on injured reserve Saturday.
 Los Angeles Chargers,Akheem Mesidor,LB,Active,,,,2026-12-05T00:08Z,"Mesidor (ankle) doesn't have an injury designation for Sunday's game against the Bucs, Noah Furtado of The Athletic reports."
 Los Angeles Chargers,Dalvin Tomlinson,DT,Active,,,,2026-12-04T19:20Z,
-Los Angeles Chargers,Tuli Tuipulotu,LB,Active,,,,2026-12-04T00:38Z,"Tuipulotu (ankle) was a full participant at practice Thursday, Omar Navarro of the Chargers' official site reports."
 Los Angeles Rams,Omar Speights,LB,Out,Knee - MCL,Sprain,2026-12-20,2026-12-12T00:40Z,"Speights (knee) has been ruled out for Sunday's game against the 49ers, Sarah Barshop of ESPN.com reports."
 Los Angeles Rams,Josh Wallace,CB,Doubtful,Hamstring,Not Specified,2026-12-13,2026-12-12T00:35Z,"Wallace (hamstring) is listed as doubtful for Sunday's game against the 49ers, Nate Atkins of The Athletic reports."
 Los Angeles Rams,Emmanuel Forbes Jr.,CB,Active,,,,2026-12-11T22:41Z,
@@ -474,6 +474,7 @@ Los Angeles Rams,Brandon McManus,PK,Active,,,,2026-12-05T01:56Z,McManus went 1-f
 Los Angeles Rams,Colby Parkinson,TE,Active,,,,2026-12-05T01:49Z,Parkinson hauled in all four of his targets for 29 yards in Thursday's loss to the Chiefs.
 Los Angeles Rams,Tyler Higbee,TE,Active,,,,2026-12-04T05:28Z,Higbee brought in two of three targets for 33 yards in the Rams' 17-10 loss to the Chiefs on Thursday.
 Los Angeles Rams,Blake Corum,RB,Active,,,,2026-12-04T04:29Z,Corum rushed 19 times for 107 yards and brought in both targets for three yards in the Rams' 17-10 loss to the Chiefs on Thursday.
+Miami Dolphins,Carlos Washington Jr.,RB,Active,,,,2026-12-12T23:24Z,The Dolphins elevated Washington from the practice squad to the active roster Saturday ahead of Sunday's game versus the Bears.
 Miami Dolphins,Malik Willis,QB,Injured Reserve,Groin,Not Specified,2026-12-20,2026-12-12T22:00Z,The Dolphins didn't activate Willis (groin) from injured reserve Saturday.
 Miami Dolphins,Kyle McCord,QB,Active,,,,2026-12-12T21:02Z,"McCord will start Sunday's contest against the Bears, Ian Rapoport of NFL Network reports."
 Miami Dolphins,Willie Gay Jr.,LB,Active,,,,2026-12-12T01:38Z,Gay (neck) is not listed on the Dolphins' injury report ahead of Sunday's game against the Bears.
@@ -498,7 +499,6 @@ Miami Dolphins,Seydou Traore,TE,Injured Reserve,Calf,Not Specified,2027-01-10,20
 Miami Dolphins,Chris Johnson,CB,Injured Reserve,Shoulder,Surgery,2027-02-15,2026-12-08T22:28Z,The Dolphins placed Johnson (shoulder) on injured reserve Tuesday.
 Miami Dolphins,Kevin Coleman Jr.,WR,Active,,,,2026-12-08T03:57Z,Coleman reeled in two of his three targets for 19 yards in Sunday's 41-10 loss to the Broncos.
 Miami Dolphins,Daniel Carlson,PK,Active,,,,2026-12-08T01:56Z,Carlson made his lone field-goal attempt and his only extra-point try during the Dolphins' 41-10 loss to the Broncos on Sunday.
-Miami Dolphins,Greg Dulcich,TE,Active,,,,2026-12-07T17:51Z,Dulcich caught two passes for 20 yards on two targets in Sunday's 41-10 loss to the Broncos.
 Minnesota Vikings,Eric Wilson,LB,Active,,,,2026-12-12T01:52Z,Wilson recorded two solo tackles and a pass defense during the Vikings' 10-9 win over the Patriots on Thursday.
 Minnesota Vikings,Jalen Redmond,DT,Active,,,,2026-12-12T01:50Z,"Redmond registered six tackles (four solo), including 0.5 sacks, and one pass defense during Minnesota's 10-9 win over New England on Thursday."
 Minnesota Vikings,Ivan Pace Jr.,LB,Active,,,,2026-12-12T01:48Z,Pace logged eight tackles (four solo) during the Vikings' 10-9 win over the Patriots on Thursday.
@@ -774,6 +774,7 @@ Tennessee Titans,Tony Pollard,RB,Active,,,,2026-12-06T22:07Z,Pollard carried the
 Tennessee Titans,Fernando Carmona,G,Active,,,,2026-12-06T01:52Z,"The Titans activated Carmona (ankle) from injured reserve Saturday, and he no longer carries an injury designation ahead of Sunday's game against the Commanders, Jim Wyatt of the Titans' official site reports."
 Tennessee Titans,Chimere Dike,WR,Injured Reserve,Shoulder,Not Specified,2027-02-15,2026-12-05T21:15Z,"The Titans placed Dike (shoulder) on injured reserve Saturday, Jim Wyatt of the Titans' official site reports."
 Tennessee Titans,Jackson Slater,G,Injured Reserve,Foot,Not Specified,2026-12-20,2026-12-05T02:15Z,"Slater (foot) is officially listed as out for Sunday's game versus the Commanders, Jim Wyatt of the Titans' official site reports."
+Washington Commanders,Jaden Bradley,WR,Active,,,,2026-12-12T22:50Z,The Commanders elevated Bradley from the practice squad to the active roster Saturday ahead of Sunday's game against the Titans.
 Washington Commanders,Luke McCaffrey,WR,Injured Reserve,Neck,Stinger,2027-01-10,2026-12-12T22:43Z,The Commanders placed McCaffrey (neck) on injured reserve Saturday.
 Washington Commanders,Brandon Aiyuk,WR,Active,,,,2026-12-12T15:34Z,"The Commanders won't elevate Aiyuk from their practice squad ahead of Sunday's game against the Texans, Adam Schefter of ESPN reports."
 Washington Commanders,Charles Omenihu,DE,Out,Calf,Not Specified,2026-12-20,2026-12-12T00:35Z,"Omenihu (calf) has been ruled out ahead of Sunday's game against the Texans, Zach Selby of the Commanders' official site reports."
@@ -798,4 +799,3 @@ Washington Commanders,Austin Ekeler,RB,Active,,,,2026-12-07T04:19Z,Ekeler rushed
 Washington Commanders,Chig Okonkwo,TE,Active,,,,2026-12-06T22:01Z,Okonkwo caught two of six targets for 12 yards in Sunday's 27-20 loss to the Titans.
 Washington Commanders,Treylon Burks,WR,Active,,,,2026-12-06T21:57Z,Burks caught two of three targets for 76 yards in Sunday's 27-20 loss to the Titans.
 Washington Commanders,Stefon Diggs,WR,Active,,,,2026-12-06T21:50Z,Diggs caught three of five targets for 30 yards in Sunday's 27-20 loss to the Titans.
-Washington Commanders,Jacory Croskey-Merritt,RB,Active,,,,2026-12-06T21:45Z,Croskey-Merritt carried the ball 14 times for 45 yards and a touchdown and caught his only target for four yards in Sunday's 27-20 loss to the Titans.
