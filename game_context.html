@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Game Context - Football Data Hub</title>
+<style>
+:root{--bg:#f4f6f2;--card:#fff;--ink:#14201a;--muted:#55605a;--line:#d9ded8;--accent:#1f6f4a;--out-bg:#fbe3e0;--out:#8a1f11;--q-bg:#fff0cc;--q:#6b4a00;--ok-bg:#ddf0e4;--ok:#14502f;--gr-bg:#e8ece7;--gr:#34403a}
+@media (prefers-color-scheme:dark){:root{--bg:#101612;--card:#18211b;--ink:#e8efe9;--muted:#a3b0a7;--line:#2c3a31;--accent:#6fcf9b;--out-bg:#4a1d18;--out:#ffb4a8;--q-bg:#4a3a10;--q:#ffd98a;--ok-bg:#173a27;--ok:#9be3b9;--gr-bg:#26322b;--gr:#c4d0c8}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.4}
+.wrap{max-width:1000px;margin:0 auto;padding:20px 16px 80px;display:flex;flex-direction:column;gap:20px}
+h1{margin:0;font-size:28px}h2{margin:0;font-size:18px}h3{margin:0;font-size:15px}
+a{color:var(--accent)}
+.muted{color:var(--muted);font-size:13px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:10px}
+.chip{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;background:var(--gr-bg);color:var(--gr);margin:2px 4px 2px 0;white-space:nowrap}
+.chip.q{background:var(--q-bg);color:var(--q)}.chip.out{background:var(--out-bg);color:var(--out)}.chip.ok{background:var(--ok-bg);color:var(--ok)}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th{text-align:left;font-size:12px;color:var(--muted);padding:6px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
+td{padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
+.banner{background:var(--q-bg);color:var(--q);border-radius:10px;padding:12px 16px;font-size:13.5px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px}
+.box{border:1px solid var(--line);border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;gap:4px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div>
+    <h1>Game Context</h1>
+    <div class="muted"><a href="index.html">&larr; Main dashboard</a> · <a href="bets.html">Betting view</a> · <a href="parlay.html">Parlay builder</a> · <a href="lineup.html">My lineup</a></div>
+  </div>
+
+  <div class="banner">For information, not advice. Spread and total are DraftKings numbers from ESPN. Weather is the forecast for kickoff. Lines move, so check the "updated" time.</div>
+  <div class="muted" id="note"></div>
+
+  <div class="card">
+    <h2>This week's games</h2>
+    <div class="tw"><table id="games"><thead><tr>
+      <th>Game</th><th>Kickoff (ET)</th><th>Favorite</th><th>Total</th><th>Expected score</th><th>Weather at kickoff</th><th>Flags</th>
+    </tr></thead><tbody></tbody></table></div>
+  </div>
+
+  <div class="card">
+    <h2>Game-day inactives</h2>
+    <div class="muted" id="inactNote"></div>
+    <div class="grid" id="inact"></div>
+  </div>
+</div>
+<script>
+function parseCSV(text) {
+  const rows = [];
+  let row = [], f = "", q = false;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (q) {
+      if (c === '"') { if (text[i + 1] === '"') { f += '"'; i++; } else { q = false; } } else { f += c; }
+    } else if (c === '"') { q = true; }
+    else if (c === ",") { row.push(f); f = ""; }
+    else if (c === "\n") { row.push(f); rows.push(row); row = []; f = ""; }
+    else if (c !== "\r") { f += c; }
+  }
+  if (f !== "" || row.length) { row.push(f); rows.push(row); }
+  const head = rows.shift() || [];
+  return rows.filter(r => r.length > 1 || r[0]).map(r => Object.fromEntries(head.map((h, i) => [h, r[i] === undefined ? "" : r[i]])));
+}
+async function loadCSV(path) {
+  const res = await fetch(path + "?t=" + Date.now(), { cache: "no-store" });
+  if (!res.ok) throw new Error(path + " not found (" + res.status + ")");
+  return parseCSV(await res.text());
+}
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const num = v => (v === "" || v === undefined || v === null ? null : (isNaN(Number(v)) ? null : Number(v)));
+const r1 = v => (v === null ? "?" : (Math.round(v * 10) / 10).toString());
+
+function kickoffET(iso) {
+  const d = new Date(iso);
+  if (isNaN(d)) return "?";
+  return d.toLocaleString("en-US", { timeZone: "America/New_York", weekday: "short", hour: "numeric", minute: "2-digit" });
+}
+
+function flags(g) {
+  const out = [];
+  const wind = num(g.wind_mph), gust = num(g.gust_mph), rain = num(g.precip_prob), temp = num(g.temp_f);
+  if (g.indoor === "Y") return [["Dome", "ok"]];
+  if (wind !== null && (wind >= 15 || (gust !== null && gust >= 25))) out.push(["Windy: hurts passing and kicking", "q"]);
+  if (rain !== null && rain >= 50) out.push(["Rain likely", "q"]);
+  if (temp !== null && temp <= 25) out.push(["Very cold", "q"]);
+  else if (temp !== null && temp <= 32) out.push(["Freezing", "q"]);
+  if (temp !== null && temp >= 85) out.push(["Hot", "q"]);
+  return out;
+}
+
+function renderGames(rows) {
+  const tb = document.querySelector("#games tbody");
+  tb.innerHTML = rows.map(g => {
+    const tot = num(g.total), sp = num(g.fav_spread);
+    let fav = "n/a", exp = "n/a";
+    if (g.fav_team && sp !== null) fav = esc(g.fav_team) + " -" + r1(sp);
+    else if (sp === 0) fav = "Pick'em";
+    if (tot !== null && sp !== null) {
+      const hi = tot / 2 + sp / 2, lo = tot / 2 - sp / 2;
+      const favIsHome = g.fav_team === g.home;
+      const homeS = sp === 0 ? tot / 2 : (favIsHome ? hi : lo), awayS = sp === 0 ? tot / 2 : (favIsHome ? lo : hi);
+      exp = esc(g.away) + " " + r1(awayS) + " – " + esc(g.home) + " " + r1(homeS);
+    }
+    const t = num(g.temp_f), w = num(g.wind_mph), gu = num(g.gust_mph), rn = num(g.precip_prob);
+    const wx = g.indoor === "Y" ? "Indoors" :
+      [t !== null ? Math.round(t) + "°F" : null, w !== null ? "wind " + Math.round(w) + (gu !== null ? " (gusts " + Math.round(gu) + ")" : "") + " mph" : null,
+       rn !== null ? "rain " + Math.round(rn) + "%" : null].filter(Boolean).join(", ") + (g.conditions ? " · " + esc(g.conditions) : "");
+    const fl = flags(g).map(f => `<span class="chip ${f[1]}">${esc(f[0])}</span>`).join("");
+    const done = (g.status || "").includes("FINAL") ? ' <span class="chip">Final</span>' : "";
+    return `<tr><td><b>${esc(g.game)}</b>${done}</td><td>${esc(kickoffET(g.kickoff_utc))}</td><td>${fav}</td><td>${tot !== null ? r1(tot) : "n/a"}</td><td>${exp}</td><td>${wx || "n/a"}</td><td>${fl}</td></tr>`;
+  }).join("") || '<tr><td colspan="7" class="muted">No games found.</td></tr>';
+}
+
+function renderInactives(rows, games) {
+  const box = $("inact");
+  if (!rows.length) {
+    $("inactNote").textContent = "No inactive lists are posted yet. The NFL names them about 90 minutes before kickoff, and this updates every 15 to 30 minutes on game days.";
+    box.innerHTML = "";
+    return;
+  }
+  $("inactNote").textContent = "Players ruled out for the game (names and injuries from ESPN). Updated " + (rows[0].fetched_at || "?") + " UTC.";
+  const by = {};
+  rows.forEach(r => { (by[r.game] = by[r.game] || {}); (by[r.game][r.team] = by[r.game][r.team] || []).push(r); });
+  const order = games.map(g => g.game);
+  const names = Object.keys(by).sort((a, b) => (order.indexOf(a) + 1 || 99) - (order.indexOf(b) + 1 || 99));
+  box.innerHTML = names.map(n => {
+    const teams = Object.keys(by[n]).map(t =>
+      `<div><b>${esc(t)}</b><div>${by[n][t].map(p => `<span class="chip ${p.injury ? "out" : ""}">${esc(p.player)} (${esc(p.position)}${p.injury ? ", " + esc(p.injury) : ", healthy scratch"})</span>`).join("")}</div></div>`).join("");
+    return `<div class="box"><h3>${esc(n)}</h3>${teams}</div>`;
+  }).join("");
+}
+
+(async function () {
+  let games = [];
+  try {
+    games = await loadCSV("data/game_context.csv");
+    renderGames(games);
+    $("note").textContent = games.length ? "Updated " + (games[0].fetched_at || "?") + " UTC. Spread and total are the sportsbook's, shown as the favorite's number." : "";
+  } catch (e) {
+    $("note").textContent = "Could not load data/game_context.csv: " + e.message + " (run the 'Fetch game context' workflow).";
+    renderGames([]);
+  }
+  try { renderInactives(await loadCSV("data/inactives_latest.csv"), games); }
+  catch (e) { renderInactives([], games); }
+})();
+</script>
+</body>
+</html>
