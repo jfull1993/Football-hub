@@ -11309,17 +11309,6 @@ gsis_id,season,week,gameday,team,opp,home,opp_hc,dc,roof,surface,temp,wind,team_
 00-0041116,2026,11,2026-11-23,CIN,WAS,N,Dan Quinn,Daronte Jones,outdoors,,,,20,22,0.0,0.0,0.0,0.0,0.0,0.0,5.0,4.0,33.0,0.0
 00-0041116,2026,12,2026-11-29,CIN,NO,Y,Kellen Moore,Brandon Staley,outdoors,,,,19,9,0.0,0.0,0.0,0.0,0.0,0.0,3.0,3.0,45.0,0.0
 00-0041116,2026,13,2026-12-06,CIN,CLE,N,Todd Monken,Mike Rutenberg,outdoors,,,,10,27,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,4.0,0.0
-00-0041125,2026,1,2026-09-13,IND,BAL,Y,Jesse Minter,Anthony Weaver,closed,fieldturf,,,23,41,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0
-00-0041125,2026,2,2026-09-20,IND,KC,N,Andy Reid,Steve Spagnuolo,outdoors,grass,71,10,30,33,0.0,0.0,0.0,0.0,2.0,0.0,0.0,0.0,0.0,0.0
-00-0041125,2026,3,2026-09-27,IND,HOU,Y,DeMeco Ryans,Matt Burke,open,fieldturf,,,19,17,0.0,0.0,0.0,0.0,4.0,14.0,0.0,0.0,0.0,0.0
-00-0041125,2026,4,2026-10-04,IND,WAS,N,Dan Quinn,Daronte Jones,outdoors,grass,70,7,30,13,0.0,0.0,0.0,0.0,6.0,31.0,2.0,1.0,7.0,0.0
-00-0041125,2026,5,2026-10-11,IND,PIT,N,Mike McCarthy,Patrick Graham,outdoors,,,,22,34,0.0,0.0,0.0,0.0,5.0,16.0,1.0,1.0,3.0,0.0
-00-0041125,2026,6,2026-10-18,IND,TEN,Y,Robert Saleh,Gus Bradley,open,,,,20,26,0.0,0.0,0.0,0.0,4.0,27.0,0.0,0.0,0.0,0.0
-00-0041125,2026,7,2026-10-25,IND,MIN,N,Kevin O'Connell,Brian Flores,dome,,,,10,16,0.0,0.0,0.0,0.0,11.0,46.0,1.0,1.0,2.0,0.0
-00-0041125,2026,8,2026-11-01,IND,JAX,N,Liam Coen,Anthony Campanile,outdoors,,,,7,42,0.0,0.0,0.0,0.0,5.0,29.0,0.0,0.0,0.0,0.0
-00-0041125,2026,9,2026-11-08,IND,DAL,Y,Brian Schottenheimer,Christian Parker,open,,,,23,27,0.0,0.0,0.0,0.0,6.0,45.0,1.0,1.0,-3.0,1.0
-00-0041125,2026,10,2026-11-15,IND,MIA,Y,Jeff Hafley,Sean Duggan,closed,,,,24,22,0.0,0.0,0.0,0.0,12.0,77.0,0.0,0.0,0.0,1.0
-00-0041125,2026,11,2026-11-19,IND,HOU,N,DeMeco Ryans,Matt Burke,open,,,,3,26,0.0,0.0,0.0,0.0,3.0,7.0,1.0,1.0,1.0,0.0
 00-0041368,2026,10,2026-11-15,ARI,LA,Y,Sean McVay,Chris Shula,open,,,,6,34,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,9.0,0.0
 00-0041368,2026,11,2026-11-22,ARI,KC,N,Andy Reid,Steve Spagnuolo,outdoors,,,,7,34,0.0,0.0,0.0,0.0,0.0,0.0,7.0,4.0,57.0,0.0
 00-0041368,2026,12,2026-11-29,ARI,WAS,Y,Dan Quinn,Daronte Jones,open,,,,17,27,0.0,0.0,0.0,0.0,0.0,0.0,5.0,3.0,29.0,0.0
