@@ -46,6 +46,12 @@ ul{margin:0;padding-left:18px;font-size:14px}li{padding:2px 0}
   </div>
 
   <div class="card">
+    <h2>Game-day inactives</h2>
+    <div class="muted" id="inactNote"></div>
+    <div class="grid" id="inact"></div>
+  </div>
+
+  <div class="card">
     <h2>Recent injury changes</h2>
     <div id="changes"></div>
   </div>
@@ -78,7 +84,9 @@ const FILES = {
   games: "data/games_upcoming.csv",
   hist: "data/line_history.csv",
   inj: "data/injuries_latest.csv",
-  chg: "data/injury_changes.csv"
+  chg: "data/injury_changes.csv",
+  ctx: "data/game_context.csv",
+  inact: "data/inactives_latest.csv"
 };
 
 function parseCSV(text) {
@@ -130,12 +138,40 @@ function spreadText(g, v) {
 const mlText = v => { const n = num(v); return n === null ? "n/a" : (n > 0 ? "+" + n : String(n)); };
 const totalText = v => (num(v) === null ? "n/a" : String(num(v)));
 
-function renderGames(games, hist) {
+const ALIAS = { WAS: "WSH", JAC: "JAX", LA: "LAR", OAK: "LV", SD: "LAC", STL: "LAR" };
+const ab = t => ALIAS[t] || t;
+const r1 = v => (Math.round(v * 10) / 10).toString();
+function ctxLine(c) {
+  if (!c) return "";
+  const tot = num(c.total), sp = num(c.fav_spread);
+  const parts = [];
+  if (c.fav_team && sp !== null) parts.push(esc(c.fav_team) + " -" + r1(sp));
+  if (tot !== null) parts.push("total " + r1(tot));
+  let html = parts.length ? '<span><b>Live line</b> (' + esc(c.odds_provider || "book") + "): " + parts.join(" · ") + "</span>" : "";
+  if (tot !== null && sp !== null && c.fav_team) {
+    const favHome = c.fav_team === c.home;
+    const hi = tot / 2 + sp / 2, lo = tot / 2 - sp / 2;
+    html += '<span class="muted">Expected score: ' + esc(c.away) + " " + r1(favHome ? lo : hi) + " – " + esc(c.home) + " " + r1(favHome ? hi : lo) + "</span>";
+  }
+  return html;
+}
+function ctxFlags(c) {
+  if (!c || c.indoor === "Y") return [];
+  const out = [], w = num(c.wind_mph), gu = num(c.gust_mph), rn = num(c.precip_prob), t = num(c.temp_f);
+  if (w !== null && (w >= 15 || (gu !== null && gu >= 25))) out.push('<span class="chip q">Windy (gusts ' + Math.round(gu !== null ? gu : w) + ")</span>");
+  if (rn !== null && rn >= 50) out.push('<span class="chip q">Rain likely (' + Math.round(rn) + "%)</span>");
+  if (t !== null && t <= 25) out.push('<span class="chip q">Very cold</span>');
+  return out;
+}
+
+function renderGames(games, hist, ctx) {
+  ctx = ctx || [];
   const el = document.getElementById("games");
   if (!games.length) { el.innerHTML = '<div class="muted">No games in the next 8 days.</div>'; return; }
   games.sort((a, b) => (a.gameday + a.gametime).localeCompare(b.gameday + b.gametime));
   el.innerHTML = games.map(g => {
     const h = hist.filter(r => r.game_id === g.game_id);
+    const c = ctx.find(x => ab(x.away) === ab(g.away_team) && ab(x.home) === ab(g.home_team));
     const indoors = (g.weather_note || "").includes("indoors");
     let weather;
     if (indoors) weather = "Indoors";
@@ -147,6 +183,7 @@ function renderGames(games, hist) {
       if (num(g.temp_f) <= 32) flags.push('<span class="chip q">Freezing</span>');
       if (num(g.precip_pct) >= 50) { const tf = num(g.temp_f); flags.push('<span class="chip q">' + (tf <= 32 ? "Snow" : tf <= 36 ? "Rain or snow" : "Rain") + " likely (" + Math.round(num(g.precip_pct)) + "%)</span>"); }
     }
+    if (c) { const have = flags.join(""); ctxFlags(c).forEach(f => { const key = f.includes("Windy") ? "Windy" : f.includes("Rain") ? "Rain" : "Very cold"; if (!have.includes(key) && !(key === "Very cold" && have.includes("Freezing"))) flags.push(f); }); }
     let move = "";
     if (h.length > 1) {
       const a = h[0], b = h[h.length - 1];
@@ -163,7 +200,7 @@ function renderGames(games, hist) {
       '<span class="muted">' + esc(fmtDay(g.gameday)) + ' · ' + esc(fmtTime(g.gametime)) + ' · ' + esc(g.stadium) + '</span>' +
       '<div class="chips"><span class="chip">' + esc(g.roof || "roof n/a") + '</span><span class="chip">' + esc(g.surface || "surface n/a") + '</span>' + flags.join("") + '</div>' +
       '<span>' + esc(weather) + '</span>' +
-      '<span>Spread: ' + esc(spreadText(g, g.spread_line)) + ' · Total: ' + esc(totalText(g.total_line)) + '</span>' +
+      '<span>Spread: ' + esc(spreadText(g, g.spread_line)) + ' · Total: ' + esc(totalText(g.total_line)) + '</span>' + ctxLine(c) +
       '<span>Moneyline: ' + esc(g.away_team) + ' ' + esc(mlText(g.away_moneyline)) + ' / ' + esc(g.home_team) + ' ' + esc(mlText(g.home_moneyline)) + '</span>' +
       move + '</div>';
   }).join("");
@@ -205,16 +242,36 @@ function renderChanges(rows) {
     esc(r.old_status) + " → <span class=\"chip " + chipClass(r.new_status) + "\">" + esc(r.new_status) + "</span></li>").join("") + "</ul>";
 }
 
+function renderInactives(rows, games) {
+  const box = document.getElementById("inact"), note = document.getElementById("inactNote");
+  if (!rows.length) {
+    note.textContent = "No inactive lists are posted yet. The NFL names them about 90 minutes before kickoff, and this updates every 15 to 30 minutes on game days.";
+    box.innerHTML = "";
+    return;
+  }
+  note.textContent = "Players ruled out for the game (names and injuries from ESPN). Updated " + (rows[0].fetched_at || "?") + " UTC.";
+  const by = {};
+  rows.forEach(r => { (by[r.game] = by[r.game] || {}); (by[r.game][r.team] = by[r.game][r.team] || []).push(r); });
+  const order = games.map(g => g.game);
+  const names = Object.keys(by).sort((a, b) => (order.indexOf(a) + 1 || 99) - (order.indexOf(b) + 1 || 99));
+  box.innerHTML = names.map(n => '<div class="game"><strong>' + esc(n) + "</strong>" +
+    Object.keys(by[n]).map(t => "<div><b>" + esc(t) + '</b><div class="chips">' + by[n][t].map(p =>
+      '<span class="chip ' + (p.injury ? "out" : "") + '">' + esc(p.player) + " (" + esc(p.position) + (p.injury ? ", " + esc(p.injury) : ", healthy scratch") + ")</span>").join("") + "</div></div>").join("") +
+    "</div>").join("");
+}
+
 function showError(id, e) {
   document.getElementById(id).innerHTML = '<div class="err">Could not load this section: ' + esc(e.message) + "</div>";
 }
 
 async function init() {
-  const [games, hist, inj, chg] = await Promise.allSettled([
-    load(FILES.games), load(FILES.hist), load(FILES.inj), load(FILES.chg)
+  const [games, hist, inj, chg, ctx, inact] = await Promise.allSettled([
+    load(FILES.games), load(FILES.hist), load(FILES.inj), load(FILES.chg), load(FILES.ctx), load(FILES.inact)
   ]);
-  if (games.status === "fulfilled") renderGames(games.value.rows, hist.status === "fulfilled" ? hist.value.rows : []);
+  const ctxRows = ctx.status === "fulfilled" ? ctx.value.rows : [];
+  if (games.status === "fulfilled") renderGames(games.value.rows, hist.status === "fulfilled" ? hist.value.rows : [], ctxRows);
   else showError("games", games.reason);
+  renderInactives(inact.status === "fulfilled" ? inact.value.rows : [], ctxRows);
   if (chg.status === "fulfilled") renderChanges(chg.value.rows); else showError("changes", chg.reason);
   if (inj.status === "fulfilled") {
     INJ = inj.value.rows.sort((a, b) => a.team.localeCompare(b.team) || a.player.localeCompare(b.player));
