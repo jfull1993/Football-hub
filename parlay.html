@@ -61,7 +61,7 @@ input.tl2{width:72px;min-height:38px}
     <h2>Settings</h2>
     <div class="controls">
       <label class="muted">Legs per parlay <select id="nLegs"><option>2</option><option selected>3</option><option>4</option><option>5</option><option>6</option><option>8</option><option>10</option><option>12</option><option>15</option><option>20</option><option>25</option><option>30</option></select></label>
-      <label class="muted adv">Most legs from one game <select id="perGame"><option value="1">1 (legs stay independent)</option><option value="2" selected>2</option><option value="3">3</option><option value="4">4</option><option value="6">6</option></select></label>
+      <label class="muted">Most legs from one game <select id="perGame"><option value="1">1 (legs stay independent)</option><option value="2" selected>2</option><option value="3">3</option><option value="4">4</option><option value="6">6</option><option value="8">8</option><option value="12">12</option><option value="99">No limit</option></select></label>
       <label class="muted">Each leg at least <select id="minP"><option value="0.4">40%</option><option value="0.45">45%</option><option value="0.5">50%</option><option value="0.55">55%</option><option value="0.6" selected>60%</option><option value="0.65">65%</option><option value="0.7">70%</option></select></label>
       <label class="muted adv">Rank legs by <select id="rank"><option value="chance" selected>highest chance</option><option value="value">biggest edge over the book</option></select></label>
     </div>
@@ -94,6 +94,7 @@ input.tl2{width:72px;min-height:38px}
 
   <div class="card" id="tSlipCard">
     <h2>Team slip</h2>
+    <div class="controls"><label class="muted">Auto-fill with the <select id="aN"><option>2</option><option selected>3</option><option>4</option><option>5</option><option>6</option><option>8</option></select> likeliest winners</label><button type="button" class="alt" data-tauto="1">Auto-fill slip</button></div>
     <div id="tSlip"><div class="muted">Tap bets above to build a parlay.</div></div>
   </div>
 
@@ -792,8 +793,14 @@ async function init() {
   document.body.addEventListener("click", ev => {
     const t = ev.target instanceof HTMLElement ? ev.target : null;
     if (!t) return;
-    const m = t.closest("[data-mode]"), tl = t.closest("[data-tleg]"), rm = t.closest("[data-trm]"), lg = t.closest("[data-tlog]"), cl = t.closest("[data-tclear]");
-    if (m) setMode(m.dataset.mode);
+    const au = t.closest("[data-tauto]"), m = t.closest("[data-mode]"), tl = t.closest("[data-tleg]"), rm = t.closest("[data-trm]"), lg = t.closest("[data-tlog]"), cl = t.closest("[data-tclear]");
+    if (au) {
+      const best = {};
+      winSides().forEach(x => { if (!best[x.gid] || x.p > best[x.gid].p) best[x.gid] = x; });
+      TSLIP = Object.values(best).sort((a, b) => b.p - a.p).slice(0, +$("aN").value).map(x => [x.gid, "ml", x.isHome ? "home" : "away", ""].join("|"));
+      saveTSlip(); renderTeam();
+    }
+    else if (m) setMode(m.dataset.mode);
     else if (tl) { const k = tl.dataset.tleg, i = TSLIP.indexOf(k); if (i >= 0) TSLIP.splice(i, 1); else TSLIP.push(k); saveTSlip(); renderTeam(); }
     else if (rm) { TSLIP = TSLIP.filter(k => k !== rm.dataset.trm); saveTSlip(); renderTeam(); }
     else if (cl) { TSLIP = []; saveTSlip(); renderTeam(); }
