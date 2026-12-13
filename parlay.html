@@ -191,11 +191,13 @@ function calAdj(model, stat, p) {
 }
 
 /* Build every possible leg (each player-stat, over and under) with the model chances on the same line. */
+function winOK(id) { return typeof hubOK !== "function" || hubOK(id); }
 function buildLegs() {
   const useCal = $("oCal").checked, useBp = $("oBp").checked, needBook = $("oBook").checked, agree = $("oAgree").checked, minP = +$("minP").value;
   const legs = [];
   ROWS.forEach(r => {
     if (isOut(r.statusNow)) return;
+    if (!winOK(r.game_id)) return;
     const b = bookInfo(r);
     if (needBook && !b) return;
     const L = r.isTD ? null : (b && b.line !== null ? b.line : num(r.line));
@@ -421,6 +423,7 @@ function winSides() {
   WCTX.forEach(c => { ctxBy[abbr(c.away) + "@" + abbr(c.home)] = c; });
   const out = [];
   WGAMES.forEach(g => {
+    if (!winOK(g.game_id)) return;
     const c = ctxBy[abbr(g.away_team) + "@" + abbr(g.home_team)];
     if (c && c.status && c.status.indexOf("SCHEDULED") < 0) return;
     let aml = c ? num(c.away_ml) : null, hml = c ? num(c.home_ml) : null;
@@ -592,6 +595,7 @@ async function init() {
   renderBets();
   render();
   renderWinners();
+  document.addEventListener("hubwindow", () => { render(); renderWinners(); });
 }
 init();
 </script>
