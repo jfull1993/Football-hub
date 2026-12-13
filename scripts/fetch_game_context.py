@@ -44,6 +44,12 @@ def num(x):
         return None
 
 
+def clean_cond(v):
+    """ESPN sometimes sends a bare code number (like 7) instead of words; treat that as blank."""
+    v = str(v or "").strip()
+    return "" if v.isdigit() else v
+
+
 def parse_odds(comp, home, away):
     """Returns favorite team, favorite's spread (positive), home spread (negative = home favored), total, provider."""
     odds = comp.get("odds") or []
@@ -160,7 +166,7 @@ def main():
                "gust_mph": 0 if indoor else wx.get("gust_mph", ""),
                "precip_prob": 0 if indoor else wx.get("precip_prob", ""),
                "precip_in": 0 if indoor else wx.get("precip_in", ""),
-               "conditions": "Indoors" if indoor else espn_w.get("displayValue", ""),
+               "conditions": "Indoors" if indoor else clean_cond(espn_w.get("displayValue", "")),
                "away_ml": aml, "home_ml": hml}
         rows.append(row)
         print(f"{row['game']:10} {status[7:]:10} fav {fav or '-':4} {mag if mag != '' else '-'} total {total if total != '' else '-'} "
