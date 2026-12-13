@@ -13,7 +13,7 @@ SCOREBOARD = "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scorebo
 OUT = "data/game_context.csv"
 FIELDS = ["fetched_at", "game_id", "game", "away", "home", "kickoff_utc", "status", "fav_team", "fav_spread",
           "home_spread", "total", "odds_provider", "indoor", "temp_f", "wind_mph", "gust_mph",
-          "precip_prob", "precip_in", "conditions"]
+          "precip_prob", "precip_in", "conditions", "away_ml", "home_ml"]
 
 # approximate stadium locations (home team abbreviation -> latitude, longitude)
 STADIUMS = {
@@ -68,6 +68,17 @@ def parse_odds(comp, home, away):
     return fav, mag, home_spread, ("" if total is None else total), provider
 
 
+def moneylines(comp):
+    """American moneylines for the away and home team, or blanks."""
+    odds = comp.get("odds") or []
+    if not odds:
+        return "", ""
+    o = odds[0] or {}
+    a = num((o.get("awayTeamOdds") or {}).get("moneyLine"))
+    h = num((o.get("homeTeamOdds") or {}).get("moneyLine"))
+    return ("" if a is None else int(a)), ("" if h is None else int(h))
+
+
 def weather_at(home, kickoff_iso):
     """Wind, gusts, rain chance and rain amount for the hour nearest kickoff (Open-Meteo)."""
     loc = STADIUMS.get(home)
@@ -105,6 +116,7 @@ def main():
         indoor = bool(venue.get("indoor"))
         kickoff = ev.get("date", "")
         fav, mag, hsp, total, provider = parse_odds(comp, home, away)
+        aml, hml = moneylines(comp)
         espn_w = ev.get("weather") or comp.get("weather") or {}
         wx = {} if indoor else weather_at(home, kickoff)
         status = ((ev.get("status") or {}).get("type") or {}).get("name", "")
@@ -116,10 +128,11 @@ def main():
                "gust_mph": 0 if indoor else wx.get("gust_mph", ""),
                "precip_prob": 0 if indoor else wx.get("precip_prob", ""),
                "precip_in": 0 if indoor else wx.get("precip_in", ""),
-               "conditions": "Indoors" if indoor else espn_w.get("displayValue", "")}
+               "conditions": "Indoors" if indoor else espn_w.get("displayValue", ""),
+               "away_ml": aml, "home_ml": hml}
         rows.append(row)
         print(f"{row['game']:10} {status[7:]:10} fav {fav or '-':4} {mag if mag != '' else '-'} total {total if total != '' else '-'} "
-              f"| indoor {row['indoor']} | {row['temp_f']}F wind {row['wind_mph']} gust {row['gust_mph']} rain {row['precip_prob']}% | {row['conditions']}")
+              f"| ML {aml if aml != '' else '-'}/{hml if hml != '' else '-'} | indoor {row['indoor']} | {row['temp_f']}F wind {row['wind_mph']} gust {row['gust_mph']} rain {row['precip_prob']}% | {row['conditions']}")
     if not rows:
         print("no games found; leaving the file as it was")
         return
