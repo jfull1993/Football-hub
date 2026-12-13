@@ -3,7 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Betting View - Football Data Hub</title>
+<title>Bets - Football Data Hub</title>
+<script src="hub.js" defer></script>
 <style>
 :root{--bg:#f4f6f2;--card:#fff;--ink:#14201a;--muted:#55605a;--line:#d9ded8;--accent:#1f6f4a;--out-bg:#fbe3e0;--out:#8a1f11;--q-bg:#fff0cc;--q:#6b4a00;--ok-bg:#ddf0e4;--ok:#14502f;--gr-bg:#e8ece7;--gr:#34403a}
 @media (prefers-color-scheme:dark){:root{--bg:#101612;--card:#18211b;--ink:#e8efe9;--muted:#a3b0a7;--line:#2c3a31;--accent:#6fcf9b;--out-bg:#4a1d18;--out:#ffb4a8;--q-bg:#4a3a10;--q:#ffd98a;--ok-bg:#173a27;--ok:#9be3b9;--gr-bg:#243029;--gr:#c4d0c8}}
@@ -37,24 +38,35 @@ details .in{padding:6px 0;font-size:12.5px}
 .slip{position:sticky;bottom:8px;border:2px solid var(--accent);max-height:75vh;overflow:auto}
 .big{font-size:20px;font-weight:700}
 .nowrap{white-space:nowrap}
+.bets{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:10px}
+.bet{border:1px solid var(--line);border-radius:10px;padding:12px;display:flex;flex-direction:column;gap:5px}
+.bet .top{display:flex;justify-content:space-between;gap:8px;align-items:center}
+.bet .what{font-weight:700;font-size:16px}
+.bet .acts{margin-top:4px}
 </style>
 </head>
 <body>
 <div class="wrap">
   <div>
-    <h1>Betting View</h1>
-    <div class="muted"><a href="index.html">&larr; Main dashboard</a> · <a href="lineup.html">My lineup</a> · <a href="parlay.html">Parlay builder</a></div>
+    <h1>Bets</h1>
+    <div class="muted">Start with the best bets below, or search any player further down. Tap "Details" at the top right to see the full model columns.</div>
   </div>
 
-  <div class="banner">This page is for information, not advice. "Model" lines are estimates built from past results, matchups, game script and weather. They have not been tested against real betting results, they can't see injury news or role changes that happened after the data was built, and small samples are noisy. Check every number before you bet, and only bet what you can afford to lose.</div>
+  <div class="banner">Information, not advice. Model numbers are estimates from past results, matchups, game script and weather. They can miss late injury news and role changes, and small samples are noisy. Check every number before you bet, and only bet what you can afford to lose.</div>
   <div class="miss" id="note"></div>
+
+  <div class="card">
+    <h2>Best bets right now</h2>
+    <div class="muted">Props where our models agree with each other and see a better chance than the sportsbook does. A lean is not a lock.</div>
+    <div class="bets" id="bestList"><div class="muted">Loading...</div></div>
+  </div>
 
   <div class="card">
     <h2>This week's games</h2>
     <div class="games" id="games"><div class="muted">Loading...</div></div>
   </div>
 
-  <div class="card">
+  <div class="card adv">
     <h2>Model scorecard</h2>
     <div class="muted">Model A is the hand-built formula. Model B learns from every past game. This is how each did on past games it had not seen (<span id="scSpan">no backtest yet</span>).</div>
     <div id="scBody"><div class="muted">Run the "Model B and backtest" workflow to fill this in.</div></div>
@@ -81,10 +93,10 @@ details .in{padding:6px 0;font-size:12.5px}
       </select>
       <label class="muted"><input type="checkbox" id="fBook"> only rows with a sportsbook line</label>
     </div>
-    <div class="tw"><table>
-      <thead><tr><th>Player</th><th>Stat</th><th>Model line</th><th>Model B</th><th>Model B+</th>
-      <th>Range</th><th>Book</th><th>Your line</th><th>Model chance at line</th><th>Gap</th><th>History</th><th>Slip</th></tr></thead>
-      <tbody id="props"><tr><td colspan="11" class="muted">Loading...</td></tr></tbody>
+    <div class="tw"><table class="stack">
+      <thead><tr><th>Player</th><th>Stat</th><th>Model line</th><th class="adv">Model B</th><th class="adv">Model B+</th>
+      <th class="adv">Range</th><th class="adv">Book</th><th>Your line</th><th>Chance</th><th>Verdict</th><th class="adv">History</th><th>Slip</th></tr></thead>
+      <tbody id="props"><tr><td colspan="12" class="muted">Loading...</td></tr></tbody>
     </table></div>
     <div class="muted">Range = typical low to high (middle half of recent games, adjusted for this matchup). "Model chance at line" is how often the Over would have hit in the player's last 10 games after adjusting for this matchup, with a small smoothing. Gap = model chance minus the sportsbook's no-vig chance; positive means the model likes the Over more than the book does.</div>
   </div>
@@ -267,7 +279,7 @@ function gamePropsHTML(g) {
   teams.forEach(t => {
     const rs = rows.filter(r => r.team === t).sort((a, b) => (order[a.pos] - order[b.pos]) || a.name.localeCompare(b.name) || (so.indexOf(a.stat) - so.indexOf(b.stat)));
     if (!rs.length) return;
-    body += '<tr><td colspan="7"><strong>' + esc(t) + "</strong></td></tr>";
+    body += '<tr><td colspan="8"><strong>' + esc(t) + "</strong></td></tr>";
     rs.forEach(r => {
       const e = evalRow(r);
       const slipOn = SLIP.some(s => s.id === r.id);
@@ -280,14 +292,14 @@ function gamePropsHTML(g) {
       body += "<tr><td>" + '<a href="player.html?id=' + encodeURIComponent(r.gsis_id) + '"><strong>' + esc(r.name) + "</strong></a>" + statusChip(r.status) +
         '<div class="muted">' + esc(r.pos) + " · " + esc(r.label) + "</div></td>" +
         '<td class="nowrap">' + (r.isTD ? "n/a" : "<strong>" + esc(r.line) + "</strong>") + "</td>" +
-        "<td>" + bCell(r) + "</td>" +
-        "<td>" + (e.b ? esc(e.b.text) : '<span class="muted">-</span>') + "</td>" +
+        '<td class="adv">' + bCell(r) + "</td>" +
+        '<td class="adv">' + (e.b ? esc(e.b.text) : '<span class="muted">-</span>') + "</td>" +
         '<td class="nowrap">' + (r.isTD ? "TD " + pct(e.p) : "Over " + pct(e.p)) + "</td><td>" + gapCell + "</td>" +
         '<td class="nowrap">' + (slipOn ? '<button class="alt sm" data-rm="' + esc(r.id) + '">Remove</button>'
           : '<button class="sm" data-add="' + esc(r.id) + '" data-side="over">Over</button> ' + (r.isTD ? "" : '<button class="alt sm" data-add="' + esc(r.id) + '" data-side="under">Under</button>')) + "</td></tr>";
     });
   });
-  return '<details data-k="' + esc(k) + '"' + open + "><summary>Player props (" + rows.length + ')</summary><div class="in"><div class="tw"><table><thead><tr><th>Player</th><th>Model line</th><th>Model B</th><th>Model B+</th><th>Book</th><th>Model chance</th><th>Vs book</th><th>Slip</th></tr></thead><tbody>' + body + "</tbody></table></div>" +
+  return '<details data-k="' + esc(k) + '"' + open + "><summary>Player props (" + rows.length + ')</summary><div class="in"><div class="tw"><table class="stack"><thead><tr><th>Player</th><th>Model line</th><th class="adv">Model B</th><th class="adv">Model B+</th><th class="adv">Book</th><th>Model chance</th><th>Vs book</th><th>Slip</th></tr></thead><tbody>' + body + "</tbody></table></div>" +
     '<div class="muted">Model chance is at your line, else the book line, else the model line. Click a name for the full player page.</div></div></details>';
 }
 function renderGames() {
@@ -302,9 +314,9 @@ function renderGames() {
       '<div class="muted">' + esc(fmtDay(g.gameday)) + " · " + esc(fmtTime(g.gametime)) + " · " + esc(g.stadium || "") + "</div>" +
       '<div class="row"><strong>Spread</strong> ' + esc(spreadText(g, g.spread_line)) + " · <strong>Total</strong> " + esc(tot === null ? "n/a" : tot) +
       " · <strong>ML</strong> " + esc(g.away_team) + " " + esc(mlText(g.away_moneyline)) + " / " + esc(g.home_team) + " " + esc(mlText(g.home_moneyline)) + "</div>" +
-      (imp ? '<div class="row muted">Implied scores: ' + esc(imp) + "</div>" : "") +
+      (imp ? '<div class="row muted adv">Implied scores: ' + esc(imp) + "</div>" : "") +
       '<div class="row muted">' + esc(w.line) + "</div><div>" + w.chips + "</div>" +
-      '<div class="row muted">' + moveText(g) + "</div>" +
+      '<div class="row muted adv">' + moveText(g) + "</div>" +
       '<details data-k="t|' + esc(g.game_id) + '"' + (OPEN.has("t|" + g.game_id) ? " open" : "") + '><summary>Teams, coaches and defenses</summary><div class="in">' +
       "<strong>" + esc(g.away_team) + "</strong>: " + trendText(g.away_team) + "<br>" + coordText(g.away_team, g.gameday) + "<br>Defense rank vs position (1 = allows most): " + esc(defText(g.away_team)) +
       "<br><br><strong>" + esc(g.home_team) + "</strong>: " + trendText(g.home_team) + "<br>" + coordText(g.home_team, g.gameday) + "<br>Defense rank vs position (1 = allows most): " + esc(defText(g.home_team)) +
@@ -408,11 +420,13 @@ function renderProps() {
   $("props").innerHTML = shown.length ? shown.map(e => {
     const r = e.r;
     const slipOn = SLIP.some(s => s.id === r.id);
-    let gapCell = '<span class="muted">n/a</span>';
+    let gapCell = '<span class="muted">No book line to compare</span>';
     if (e.gap !== null) {
       const cls = e.gap >= EDGE ? "ok" : e.gap <= -EDGE ? "q" : "";
-      const lab = e.gap >= EDGE ? "Model likes Over" : e.gap <= -EDGE ? "Model likes Under" : "Close to book";
-      gapCell = '<span class="chip ' + cls + '">' + lab + "</span><div class=\"muted\">" + signed(Math.round(e.gap * 100)) + " pts" + (e.b.vig ? " (book price includes vig)" : "") + "</div>";
+      const pbk = e.b.pBook, pm = e.gap + pbk;
+      const lab = e.gap >= EDGE ? (r.isTD ? "Leans Yes" : "Leans Over") : e.gap <= -EDGE ? "Leans Under" : "Too close to call";
+      const detail = e.gap >= EDGE ? "Model " + pct(pm) + " vs book " + pct(pbk) : e.gap <= -EDGE ? "Model says Under " + pct(1 - pm) + " vs book " + pct(1 - pbk) : "Model and book agree";
+      gapCell = '<span class="chip ' + cls + '">' + lab + "</span><div class=\"muted\">" + detail + (e.b.vig ? " (book price includes vig)" : "") + "</div>";
     }
     const chance = r.isTD ? "Model chance of a TD: <strong>" + pct(e.p) + "</strong><div class=\"muted\">fair odds " + esc(fairOdds(e.p)) + "</div>"
       : "Over " + (e.L === null ? "" : e.L) + ": <strong>" + pct(e.p) + "</strong><div class=\"muted\">Under " + pct(e.p === null ? null : 1 - e.p) + " · last 10 raw: Over hit " + e.hits + "/" + r.rawArr.length + "</div>";
@@ -421,18 +435,18 @@ function renderProps() {
       (r.thin === "Y" ? '<span class="chip q">thin sample</span>' : "") + "</td>" +
       "<td>" + esc(r.label) + "</td>" +
       '<td class="nowrap">' + (r.isTD ? "n/a" : "<strong>" + esc(r.line) + "</strong>") + '<div class="muted">avg ' + f1(r.mean, r.isTD ? 2 : 1) + "</div></td>" +
-      "<td>" + bCell(r) + "</td>" +
-      '<td class="nowrap">' + (r.isTD ? "" : f1(r.floor) + " to " + f1(r.ceiling)) + "</td>" +
-      "<td>" + (e.b ? esc(e.b.text) : '<span class="muted">none loaded</span>') + "</td>" +
+      '<td class="adv">' + bCell(r) + "</td>" +
+      '<td class="nowrap adv">' + (r.isTD ? "" : f1(r.floor) + " to " + f1(r.ceiling)) + "</td>" +
+      '<td class="adv">' + (e.b ? esc(e.b.text) : '<span class="muted">none loaded</span>') + "</td>" +
       "<td>" + (r.isTD ? '<span class="muted">n/a</span>' : '<input class="line" inputmode="decimal" data-line="' + esc(r.id) + '" value="' + esc(ENTERED[r.id] === undefined ? "" : ENTERED[r.id]) + '" placeholder="book line">') + "</td>" +
       "<td>" + chance + "</td><td>" + gapCell + "</td>" +
-      "<td>" + (history.length ? history.map(esc).join("<br>") : '<span class="muted">no history</span>') +
+      '<td class="adv">' + (history.length ? history.map(esc).join("<br>") : '<span class="muted">no history</span>') +
       '<details><summary>Details</summary><div class="in">Last 10 games: ' + esc(r.samples.split(";").join(", ")) + "<br>Season avg " + f1(r.season_avg) + " · last 5 avg " + f1(r.l5_avg) +
       " · weighted base " + f1(r.base) + "<br>Adjustments (1.00 = none): defense " + f1(r.def_factor, 2) + ", game script " + f1(r.script_factor, 2) + ", weather " + f1(r.weather_factor, 2) + ", history " + f1(r.history_factor, 2) + ", teammates " + f1(r.teammate_factor, 2) +
       (r.notes ? "<br>Notes: " + esc(r.notes) : "") + "</div></details></td>" +
       '<td class="nowrap">' + (slipOn ? '<button class="alt sm" data-rm="' + esc(r.id) + '">Remove</button>'
         : '<button class="sm" data-add="' + esc(r.id) + '" data-side="over">Over</button> ' + (r.isTD ? "" : '<button class="alt sm" data-add="' + esc(r.id) + '" data-side="under">Under</button>')) + "</td></tr>";
-  }).join("") : '<tr><td colspan="11" class="muted">No props match these filters (or props.csv has not been built yet).</td></tr>';
+  }).join("") : '<tr><td colspan="12" class="muted">No props match these filters (or props.csv has not been built yet).</td></tr>';
   $("propInfo").textContent = ROWS.length ? ROWS.length + " prop lines loaded. " + (Object.keys(BOOK).length ? "Sportsbook lines loaded for " + Object.keys(BOOK).length + " player-stat pairs." : "No sportsbook lines loaded yet, so type the book's line in 'Your line' to compare.") + (list_.length > 250 ? " Showing the first 250; narrow the filters to see more." : "") : "";
 }
 
@@ -804,7 +818,64 @@ function bpCell(r) {
   return "<strong>" + esc(b.bp_line) + '</strong><div class="muted">avg ' + f1(b.bp_mean) + " · Over " + pct(hasBook ? num(b.bp_p_at_book) : num(b.bp_p_over)) + (hasBook ? " at book" : "") + "</div>" + tag;
 }
 const _bCell = bCell;
-bCell = function (r) { return _bCell(r) + "</td><td>" + bpCell(r); };
+bCell = function (r) { return _bCell(r) + '</td><td class="adv">' + bpCell(r); };
+
+
+/* ---------- Best bets (same rules as the Home page) ---------- */
+function calAdj(CAL, model, stat, p) {
+  const pts = CAL[stat + "|" + model];
+  if (!pts || pts.length < 3 || p === null) return p;
+  let out;
+  if (p <= pts[0].x) out = p + (pts[0].y - pts[0].x);
+  else if (p >= pts[pts.length - 1].x) out = p + (pts[pts.length - 1].y - pts[pts.length - 1].x);
+  else { out = p; for (let i = 1; i < pts.length; i++) if (p <= pts[i].x) { const a = pts[i - 1], b = pts[i], f = b.x === a.x ? 0 : (p - a.x) / (b.x - a.x); out = a.y + f * (b.y - a.y); break; } }
+  return Math.min(0.97, Math.max(0.03, out));
+}
+function bestBets() {
+  const CAL = {};
+  CALIB.forEach(r => { if (+r.n >= 20 && num(r.avg_predicted) !== null && num(r.actual_rate) !== null) (CAL[r.stat + "|" + r.model] = CAL[r.stat + "|" + r.model] || []).push({ x: +r.avg_predicted, y: +r.actual_rate }); });
+  Object.keys(CAL).forEach(k => CAL[k].sort((a, b) => a.x - b.x));
+  const out = [];
+  ROWS.forEach(r => {
+    if (isOutStatus(r.statusNow)) return;
+    const bi = bookInfo(r);
+    if (!bi || bi.pBook === null) return;
+    const L = bi.line;
+    const m = [];
+    const pa = r.isTD ? num(r.p_over) : pOver(r, L);
+    if (pa !== null) m.push(calAdj(CAL, "Model A", r.stat, pa));
+    const b = PB[r.id];
+    if (b) { const v = r.isTD ? num(b.b_p_over) : num(b.b_p_at_book); if (v !== null) m.push(calAdj(CAL, "Model B", r.stat, v)); }
+    const bp = BP[r.id];
+    if (bp && bp.bp_better === "Y") { const v = r.isTD ? num(bp.bp_p_over) : num(bp.bp_p_at_book); if (v !== null) m.push(calAdj(CAL, "Model B+", r.stat, v)); }
+    if (m.length < 2) return;
+    (r.isTD ? ["over"] : ["over", "under"]).forEach(side => {
+      const ps = m.map(v => side === "over" ? v : 1 - v);
+      const p = ps.reduce((a, c) => a + c, 0) / ps.length;
+      const bk = side === "over" ? bi.pBook : 1 - bi.pBook;
+      if (Math.min.apply(null, ps) < 0.55 || p < 0.62 || p - bk < 0.04) return;
+      out.push({ r, side, L, p, bk, edge: p - bk });
+    });
+  });
+  const seen = new Set(), best = [];
+  out.sort((a, b) => b.edge - a.edge).forEach(x => { if (!seen.has(x.r.gsis_id)) { seen.add(x.r.gsis_id); best.push(x); } });
+  return best;
+}
+function drawBest() {
+  const el = $("bestList");
+  if (!el) return;
+  let list_ = [];
+  try { list_ = bestBets(); } catch (e) { list_ = []; }
+  if (!list_.length) { el.innerHTML = '<div class="muted">Nothing qualifies right now. That is normal early in the week, before sportsbook lines are posted, or when the models and the books agree.</div>'; return; }
+  el.innerHTML = list_.slice(0, 8).map(x => {
+    const r = x.r, on = SLIP.some(s => s.id === r.id);
+    const what = r.isTD ? "to score a touchdown" : (x.side === "over" ? "Over " : "Under ") + x.L + " " + String(r.label || r.stat).toLowerCase();
+    return '<div class="bet"><div class="top"><span class="what">' + esc(r.name) + '</span><span class="chip ok">+' + Math.round(x.edge * 100) + " pts vs book</span></div>" +
+      "<div>" + esc(what) + statusChip(r.status) + '</div><div class="muted">' + esc(r.team) + " " + (r.home === "Y" ? "vs " : "@ ") + esc(r.opp) + " · " + esc(fmtDay(r.gameday)) + "</div>" +
+      "<div>Our models: <b>" + pct(x.p) + "</b> · Sportsbook: " + pct(x.bk) + '</div><div class="acts">' +
+      (on ? '<button class="alt sm" data-rm="' + esc(r.id) + '">Remove from slip</button>' : '<button class="sm" data-add="' + esc(r.id) + '" data-side="' + x.side + '">Add to slip</button>') + "</div></div>";
+  }).join("");
+}
 
 /* ---------- Setup ---------- */
 function fillFilters() {
@@ -814,7 +885,7 @@ function fillFilters() {
   ROWS.forEach(r => { stats[r.stat] = r.label; });
   $("fStat").innerHTML = '<option value="">All stats</option>' + Object.keys(stats).map(k => '<option value="' + k + '">' + esc(stats[k]) + "</option>").join("");
 }
-function redraw() { renderProps(); renderSlip(); }
+function redraw() { renderProps(); renderSlip(); drawBest(); }
 function redrawAll() { renderGames(); redraw(); }
 
 async function init() {
