@@ -15,6 +15,11 @@
     ".hubnav button.hubref{flex:0 0 auto;min-height:34px;padding:4px 12px;font-size:13px;background:var(--card);color:var(--accent);border:1px solid var(--line);border-radius:999px;font-weight:600;cursor:pointer}",
     ".hubstamp{font-size:12.5px;color:var(--muted)}",
     ".hubstamp.old{color:var(--out)}",
+    ".hubwin{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px}",
+    ".hubwin .wl{font-size:13px;font-weight:600;color:var(--muted);margin-right:2px}",
+    ".hubwin button{min-height:34px;padding:4px 12px;font-size:13px;background:var(--card);color:var(--accent);border:1px solid var(--line);border-radius:999px;font-weight:600;cursor:pointer}",
+    ".hubwin button[aria-pressed=true]{background:var(--accent);color:var(--bg);border-color:var(--accent)}",
+    ".hubwin .wn{flex-basis:100%;font-size:12.5px;color:var(--muted)}",
     ".hubnote{padding:12px 14px;border-radius:10px;background:var(--q-bg);color:var(--q);font-size:14px;line-height:1.4}",
     "@media (max-width:640px){",
     "  .wrap{padding:12px 12px 56px !important;gap:14px !important}",
@@ -152,7 +157,7 @@
           }
         }, function () {}).then(function () {
           if (--pending === 0) {
-            stamp.textContent = parts.filter(Boolean).join(" \u00b7 ");
+            stamp.textContent = parts.filter(Boolean).join(" · ");
             if (old) stamp.classList.add("old");
             if (!stamp.textContent) stamp.remove();
           }
@@ -177,6 +182,69 @@
             if (!live) note("The games with lines have already started, so their lines are gone. New lines show up about 90 minutes before the next kickoff.");
           }
         });
+      }).catch(function () {});
+    }
+
+    /* ---- Game window picker: show only games in chosen kickoff slots (Eastern time) ---- */
+    var SLOT = {}, SLOTS = [], WSEL = [];
+    try { WSEL = JSON.parse(ls("hubWindow") || "[]"); if (!Array.isArray(WSEL)) WSEL = []; } catch (e) { WSEL = []; }
+    function winActive() {
+      if (!WSEL.length) return false;
+      for (var i = 0; i < WSEL.length; i++) if (SLOTS.some(function (s) { return s.key === WSEL[i]; })) return true;
+      return false;
+    }
+    window.hubOK = function (gid) {
+      if (!winActive()) return true;
+      var k = SLOT[gid];
+      return k === undefined ? true : WSEL.indexOf(k) >= 0;
+    };
+    function slotLabel(key) {
+      var p = key.split(" "), t = (p[1] || "").split(":"), h = +t[0], m = t[1] || "00";
+      if (isNaN(h)) return key;
+      return p[0] + " " + (h % 12 || 12) + ":" + m + " " + (h >= 12 ? "PM" : "AM");
+    }
+    if (host && (here === "index.html" || here === "bets.html" || here === "parlay.html")) {
+      getCsv("games_upcoming.csv").then(function (g) {
+        var hdr = g.rows[0] || [], gi = hdr.indexOf("game_id"), di = hdr.indexOf("gameday"), ti = hdr.indexOf("gametime"), seen = {}, i, r, d, key, wd;
+        var DAYS = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
+        if (gi < 0 || di < 0 || ti < 0) return;
+        for (i = 1; i < g.rows.length; i++) {
+          r = g.rows[i]; d = new Date(r[di] + "T12:00:00");
+          if (isNaN(d) || !r[ti]) continue;
+          wd = DAYS[d.getDay()]; key = wd + " " + r[ti].slice(0, 5);
+          SLOT[r[gi]] = key;
+          if (!seen[key]) { seen[key] = 1; SLOTS.push({ key: key, sort: r[di] + " " + r[ti] }); }
+        }
+        SLOTS.sort(function (a, b) { return a.sort < b.sort ? -1 : 1; });
+        if (SLOTS.length < 2) return;
+        var box = document.createElement("div");
+        box.className = "hubwin";
+        var h1 = host.querySelector("h1"), anchor = h1 ? (h1.nextElementSibling || h1) : host.firstChild;
+        anchor.parentNode.insertBefore(box, anchor.nextSibling);
+        function draw() {
+          var act = winActive(), html = '<span class="wl">Game window (ET):</span><button type="button" data-all aria-pressed="' + (!act) + '">All games</button>';
+          SLOTS.forEach(function (s) {
+            html += '<button type="button" data-k="' + s.key + '" aria-pressed="' + (act && WSEL.indexOf(s.key) >= 0) + '">' + slotLabel(s.key) + "</button>";
+          });
+          if (WSEL.length && !act) html += '<div class="wn">Your saved window has no games this week, so all games are showing.</div>';
+          else if (act) html += '<div class="wn">Showing only games in the selected kickoff windows. Tap more than one to combine them.</div>';
+          box.innerHTML = html;
+        }
+        box.addEventListener("click", function (ev) {
+          var t = ev.target;
+          if (!t || !t.tagName || t.tagName !== "BUTTON") return;
+          if (t.hasAttribute("data-all")) WSEL = [];
+          else {
+            var k = t.getAttribute("data-k"), at = WSEL.indexOf(k);
+            if (!winActive()) WSEL = [];
+            if (at >= 0 && winActive()) WSEL.splice(WSEL.indexOf(k), 1); else if (WSEL.indexOf(k) < 0) WSEL.push(k);
+          }
+          ls("hubWindow", JSON.stringify(WSEL));
+          draw();
+          document.dispatchEvent(new Event("hubwindow"));
+        });
+        draw();
+        if (winActive()) document.dispatchEvent(new Event("hubwindow"));
       }).catch(function () {});
     }
 
