@@ -1,5 +1,6 @@
 """Extra model inputs built from data/ctx_*.csv plus the game logs: usage, pace, protection and pass rush,
-rest and travel, referee tendency, and how the opponent defends the player's role (WR1, WR2, RB1 ...).
+rest and travel, referee tendency, how the opponent defends the player's role (WR1, WR2, RB1 ...), and efficiency:
+yards per target, catch rate, yards per carry, touchdown rate, and how well each team passes and each defense allows.
 Every value uses only games played before the game being predicted."""
 import bisect
 import os
@@ -9,7 +10,9 @@ from fetch_props import read_csv
 
 CTX_FEATURES = ["has_p", "snap4", "snap_trend", "tshare4", "ashare4", "rzt4", "rzc4", "glc4",
                 "t_pass", "t_neutral", "t_plays", "ol_sack", "opp_plays", "opp_sack", "opp_hit",
-                "rest", "opp_rest", "tz_shift", "short_wk", "ref_pen", "role_rel"]
+                "rest", "opp_rest", "tz_shift", "short_wk", "ref_pen", "role_rel",
+                "p_ypt", "p_catch", "p_ypc", "p_ypa", "p_cmp", "p_tdt", "p_ptd",
+                "t_ypa", "t_ypc", "o_ypa", "o_cmp", "o_ypc"]
 STAT_KEYS = ("pass_yds", "completions", "pass_tds", "rush_yds", "carries", "receptions", "rec_yds", "tds")
 P_FILE, T_FILE, G_FILE = "data/ctx_player_week.csv", "data/ctx_team_week.csv", "data/ctx_game_team.csv"
 
@@ -105,6 +108,7 @@ def prepare(c):
                 for k in STAT_KEYS:
                     per[(role, k)].append(v[k])
     c.lgrole = {k: (sum(v) / len(v)) for k, v in per.items() if v}
+    prepare_eff(c)
 
 
 def _team_before(c, team, key, n):
@@ -169,4 +173,72 @@ def features(c, pid, pos, stat, team, opp, key, i, gkey):
          "rest": rest, "opp_rest": go.get("rest") if go.get("rest") is not None else 7.0,
          "tz_shift": gt.get("tz", 0.0), "short_wk": 1.0 if rest <= 5 else 0.0, "ref_pen": gt.get("ref", 0.0),
          "role_rel": role_rel}
-    return [d[n] for n in CTX_FEATURES]
+    return [d[n] for n in CTX_FEATURES[:21]] + eff_features(c, pid, team, opp, key, i)
+
+
+# ---------------------------------------------------------------- efficiency (yards per play, per target, per carry)
+def _shrunk(num, den, prior, weight):
+    """A rate pulled toward the league rate until there is enough volume to trust it."""
+    return (num + prior * weight) / (den + weight)
+
+
+def prepare_eff(c):
+    """Per-team passing and rushing efficiency, offense and what each defense allows, game by game."""
+    off = defaultdict(lambda: defaultdict(lambda: defaultdict(float)))
+    dfn = defaultdict(lambda: defaultdict(lambda: defaultdict(float)))
+    tot = defaultdict(float)
+    for pid, gl in c.logs.items():
+        for g in gl:
+            k = (g["season"], g["week"])
+            for side in (off[g["team"]][k], dfn[g["opp"]][k]):
+                side["att"] += g["attempts"]
+                side["comp"] += g["completions"]
+                side["pyds"] += g["pass_yds"]
+                side["car"] += g["carries"]
+                side["ryds"] += g["rush_yds"]
+            for n, v in (("att", g["attempts"]), ("comp", g["completions"]), ("pyds", g["pass_yds"]),
+                         ("car", g["carries"]), ("ryds", g["rush_yds"]), ("tgt", g["targets"]), ("rec", g["receptions"]),
+                         ("recy", g["rec_yds"]), ("tds", g["tds"]), ("ptd", g["pass_tds"])):
+                tot[n] += v
+    c.eff_keys, c.eff_off, c.eff_def = {}, {}, {}
+    for team in set(off) | set(dfn):
+        ks = sorted(set(off[team]) | set(dfn[team]))
+        c.eff_keys[team] = ks
+        c.eff_off[team] = [dict(off[team][k]) for k in ks]
+        c.eff_def[team] = [dict(dfn[team][k]) for k in ks]
+    div = lambda a, b, d: tot[a] / tot[b] if tot[b] > 0 else d
+    c.leff = {"ypa": div("pyds", "att", 6.8), "cmp": div("comp", "att", 0.64), "ypc": div("ryds", "car", 4.3),
+              "ypt": div("recy", "tgt", 7.5), "catch": div("rec", "tgt", 0.65),
+              "tdt": div("tds", tot["car"] + tot["tgt"], 0.045), "ptd": div("ptd", "att", 0.045)}
+
+
+def _team_rate(c, table, team, key, n, num, den, prior, weight):
+    ks = c.eff_keys.get(team)
+    if not ks:
+        return prior
+    j = bisect.bisect_left(ks, key)
+    rows = table[team][max(0, j - n):j]
+    return _shrunk(sum(r.get(num, 0.0) for r in rows), sum(r.get(den, 0.0) for r in rows), prior, weight)
+
+
+def eff_features(c, pid, team, opp, key, i):
+    """Values for the efficiency features (same order as the tail of CTX_FEATURES)."""
+    if not hasattr(c, "leff"):
+        prepare_eff(c)
+    L = c.leff
+    gl = c.logs[pid][:i]
+    r8, r16 = gl[-8:], gl[-16:]
+    sm = lambda rows, k: sum(g[k] for g in rows)
+    ypt = _shrunk(sm(r8, "rec_yds"), sm(r8, "targets"), L["ypt"], 20.0)
+    catch = _shrunk(sm(r8, "receptions"), sm(r8, "targets"), L["catch"], 20.0)
+    ypc = _shrunk(sm(r8, "rush_yds"), sm(r8, "carries"), L["ypc"], 40.0)
+    ypa = _shrunk(sm(r8, "pass_yds"), sm(r8, "attempts"), L["ypa"], 80.0)
+    cmp_ = _shrunk(sm(r8, "completions"), sm(r8, "attempts"), L["cmp"], 80.0)
+    tdt = _shrunk(sm(r16, "tds"), sm(r16, "carries") + sm(r16, "targets"), L["tdt"], 40.0)
+    ptd = _shrunk(sm(r16, "pass_tds"), sm(r16, "attempts"), L["ptd"], 150.0)
+    t_ypa = _team_rate(c, c.eff_off, team, key, 6, "pyds", "att", L["ypa"], 60.0)
+    t_ypc = _team_rate(c, c.eff_off, team, key, 6, "ryds", "car", L["ypc"], 60.0)
+    o_ypa = _team_rate(c, c.eff_def, opp, key, 8, "pyds", "att", L["ypa"], 80.0)
+    o_cmp = _team_rate(c, c.eff_def, opp, key, 8, "comp", "att", L["cmp"], 80.0)
+    o_ypc = _team_rate(c, c.eff_def, opp, key, 8, "ryds", "car", L["ypc"], 80.0)
+    return [ypt, catch, ypc, ypa, cmp_, tdt, ptd, t_ypa, t_ypc, o_ypa, o_cmp, o_ypc]
