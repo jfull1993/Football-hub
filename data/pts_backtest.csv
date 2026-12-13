@@ -1,0 +1,10 @@
+model,target,n,rmse,mse_vs_market,std_error,verdict,beats_market,big_disagreements,hit_rate,tested
+Market,margin,3096,12.678,+0.0000,0.0000,baseline,N,0,,"2015-2026 seasons, 3096 games with betting lines"
+Market,total,3096,13.210,+0.0000,0.0000,baseline,N,0,,"2015-2026 seasons, 3096 games with betting lines"
+Market,team points,3096,9.155,+0.0000,0.0000,baseline,N,0,,"2015-2026 seasons, 3096 games with betting lines"
+Model P,margin,3096,12.977,+7.6713,1.3797,worse,N,1766,0.5074,"2015-2026 seasons, 3096 games with betting lines"
+Model P,total,3096,13.544,+8.9340,1.2383,worse,N,1685,0.4979,"2015-2026 seasons, 3096 games with betting lines"
+Model P,team points,3096,9.379,+4.1513,0.4660,worse,N,0,,"2015-2026 seasons, 3096 games with betting lines"
+Model P+,margin,3096,12.736,+1.4824,0.6358,worse,N,713,0.5133,"2015-2026 seasons, 3096 games with betting lines"
+Model P+,total,3096,13.263,+1.4135,0.4266,worse,N,211,0.4265,"2015-2026 seasons, 3096 games with betting lines"
+Model P+,team points,3096,9.194,+0.7240,0.1929,worse,N,0,,"2015-2026 seasons, 3096 games with betting lines"
