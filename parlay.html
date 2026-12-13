@@ -59,6 +59,17 @@ details summary{cursor:pointer;color:var(--accent);font-weight:600;font-size:13p
 
   <div id="tickets"></div>
 
+  <div class="card" id="winCard">
+    <h2>Team winner parlays</h2>
+    <div class="muted">Picks the teams most likely to win. These chances come from the betting market (moneyline and point spread with the sportsbook's margin removed), not from our own model, so they show what the market thinks. They can't find a mispriced game by themselves, and every extra leg adds the sportsbook's margin to what you pay.</div>
+    <div class="controls">
+      <label class="muted">Teams per parlay <select id="wLegs"><option>2</option><option selected>3</option><option>4</option><option>5</option><option>6</option><option>8</option><option>10</option><option>12</option><option>14</option><option>16</option></select></label>
+      <label class="muted">Each team at least <select id="wMin"><option value="0.5">50%</option><option value="0.55">55%</option><option value="0.6" selected>60%</option><option value="0.65">65%</option><option value="0.7">70%</option><option value="0.75">75%</option><option value="0.8">80%</option></select></label>
+    </div>
+    <div class="muted" id="wInfo"></div>
+    <div id="wTickets"></div>
+  </div>
+
   <div class="card">
     <h2>My bet log</h2>
     <div class="muted">Tap "Log this bet" on a parlay above, then mark it Won or Lost later. It is saved only in this browser, never in the repo. Clearing your browser data erases it.</div>
@@ -395,6 +406,78 @@ function render() {
     "<tr><td>" + esc(legText(l)) + '<div class="muted">' + esc(l.r.team) + " " + (l.r.home === "Y" ? "vs " : "@ ") + esc(l.r.opp) + "</div></td><td>" + pct(l.p) + "</td><td>" + esc(l.models.join(" · ")) + "</td><td>" + (l.pBook === null ? "n/a" : pct(l.pBook)) + "</td><td>" + (l.edge === null ? "n/a" : signed(Math.round(l.edge * 100)) + " pts") + "</td></tr>").join("") + "</tbody></table>" : '<div class="muted">None.</div>';
 }
 
+/* ---------- Team winner parlays (market chances) ---------- */
+let WGAMES = [], WCTX = [], WTICKETS = [];
+const abbr = t => ({ WAS: "WSH", JAC: "JAX", LA: "LAR", OAK: "LV", SD: "LAC", STL: "LAR" }[t] || t);
+function phi(x) {
+  const t = 1 / (1 + 0.2316419 * Math.abs(x)), d = 0.3989423 * Math.exp(-x * x / 2);
+  const q = d * t * (0.3193815 + t * (-0.3565638 + t * (1.781478 + t * (-1.821256 + t * 1.330274))));
+  return x > 0 ? 1 - q : q;
+}
+/* Every team's chance to win its game: the no-vig moneyline chance, averaged with the chance implied by the point spread. */
+function winSides() {
+  const ctxBy = {};
+  WCTX.forEach(c => { ctxBy[abbr(c.away) + "@" + abbr(c.home)] = c; });
+  const out = [];
+  WGAMES.forEach(g => {
+    const c = ctxBy[abbr(g.away_team) + "@" + abbr(g.home_team)];
+    if (c && c.status && c.status.indexOf("SCHEDULED") < 0) return;
+    let aml = c ? num(c.away_ml) : null, hml = c ? num(c.home_ml) : null;
+    if (aml === null || hml === null) { aml = num(g.away_moneyline); hml = num(g.home_moneyline); }
+    const probs = [];
+    if (aml !== null && hml !== null) { const a = implied(aml), h = implied(hml); if (a !== null && h !== null) probs.push(h / (a + h)); }
+    let margin = null;
+    if (c && num(c.home_spread) !== null) margin = -num(c.home_spread);
+    else if (num(g.spread_line) !== null) margin = num(g.spread_line);
+    if (margin !== null) probs.push(phi(margin / 13.5));
+    if (!probs.length) return;
+    const pHome = probs.reduce((a, b) => a + b, 0) / probs.length;
+    [["home", g.home_team, g.away_team, pHome, hml], ["away", g.away_team, g.home_team, 1 - pHome, aml]].forEach(s => {
+      out.push({ gid: g.game_id, team: s[1], opp: s[2], isHome: s[0] === "home", p: s[3], ml: s[4], d: dec(s[4]), day: g.gameday, time: g.gametime });
+    });
+  });
+  return out;
+}
+function winTickets(pool, n) {
+  const left = pool.slice(), tickets = [];
+  for (let t = 0; t < 3; t++) {
+    if (left.length < n) break;
+    const pick = left.slice(0, n);
+    tickets.push(pick);
+    pick.forEach(x => left.splice(left.indexOf(x), 1));
+  }
+  return tickets;
+}
+function winLegText(l) { return l.team + " to win (" + (l.isHome ? "vs " : "@ ") + l.opp + ")"; }
+function winTicketHTML(legs, idx) {
+  const prod = legs.reduce((a, l) => a * l.p, 1);
+  const allD = legs.every(l => l.d !== null);
+  const payD = allD ? legs.reduce((a, l) => a * l.d, 1) : null;
+  const rows = legs.map(l => "<tr><td><strong>" + esc(l.team) + "</strong> to win" + '<div class="muted">' + (l.isHome ? "vs " : "@ ") + esc(l.opp) + " · " + esc(fmtDay(l.day)) + "</div></td><td><strong>" + pct(l.p) + "</strong></td><td>" +
+    (l.ml === null ? "n/a" : esc(l.ml > 0 ? "+" + l.ml : String(l.ml))) + "</td></tr>").join("");
+  let money = '<div class="muted">Some games have no moneyline loaded, so the payout cannot be worked out.</div>';
+  if (payD !== null) {
+    const ev = prod * payD - 1;
+    money = "<div>Payout at these prices: <strong>" + esc(amer(payD)) + "</strong> (about $" + Math.round((payD - 1) * 10).toLocaleString() + " won on a $10 bet). On the market's chance, a $10 bet is worth about $" + (prod * payD * 10).toFixed(2) + " on average (" + (ev >= 0 ? "+" : "") + Math.round(ev * 100) + "% return; below 0% is the sportsbook's margin).</div>";
+  }
+  const txt = "Winners: " + legs.map(l => l.team + " ML").join(" + ");
+  return '<div class="card"><div class="controls" style="justify-content:space-between"><h3>Winners parlay ' + (idx + 1) + " · " + legs.length + ' teams</h3><div>Chance all win: <span class="big">' + pctS(prod) + "</span> (" + oneIn(prod) + ") · fair odds " + esc(fairOdds(prod)) + "</div></div>" +
+    '<div class="tw"><table><thead><tr><th>Pick</th><th>Win chance</th><th>Moneyline</th></tr></thead><tbody>' + rows + "</tbody></table></div>" + money +
+    '<div class="muted">Games are treated as independent. Upsets happen: even a 75% favorite loses one game in four.</div>' +
+    '<div class="controls"><button class="alt" data-copy="' + esc(txt) + '">Copy as text</button><button class="alt" data-wlog="' + idx + '">Log this bet</button></div></div>';
+}
+function renderWinners() {
+  const n = +$("wLegs").value, minP = +$("wMin").value;
+  const sides = winSides();
+  const best = {};
+  sides.forEach(s => { if (!best[s.gid] || s.p > best[s.gid].p) best[s.gid] = s; });
+  const pool = Object.values(best).filter(s => s.p >= minP).sort((a, b) => b.p - a.p);
+  $("wInfo").textContent = pool.length + " of " + Object.keys(best).length + " upcoming games have a team at " + Math.round(minP * 100) + "% or better." + (WCTX.length ? "" : " (Using the weekly line file; the live line file has not loaded.)");
+  WTICKETS = winTickets(pool, n);
+  $("wTickets").innerHTML = WTICKETS.length ? WTICKETS.map((t, i) => winTicketHTML(t, i)).join("") :
+    '<div class="muted">Not enough games for a ' + n + '-team parlay at this minimum. Lower the minimum chance or pick fewer teams.</div>';
+}
+
 function saveBets() { lsSet("hubBets", JSON.stringify(BETS)); }
 function betProfit(b) {
   const stake = num(b.stake), d = dec(b.odds);
@@ -437,6 +520,7 @@ async function init() {
   const R = {}, failed = [];
   keys.forEach((k, i) => { if (res[i].status === "fulfilled") R[k] = res[i].value; else { R[k] = []; failed.push(FILES[k].replace("data/", "")); } });
   GAMES = R.games; PROPS = R.props;
+  WGAMES = R.games; WCTX = R.ctx;
   R.pb.forEach(r => { PB[r.gsis_id + "|" + r.stat] = r; });
   R.bp.forEach(r => { BP[r.gsis_id + "|" + r.stat] = r; });
   R.inj.forEach(r => { INJ[normName(r.player)] = r; });
@@ -494,8 +578,19 @@ async function init() {
     if (t.dataset.bstake !== undefined && BETS[+t.dataset.bstake]) { BETS[+t.dataset.bstake].stake = t.value.trim(); saveBets(); betSummary(); }
     else if (t.dataset.bodds !== undefined && BETS[+t.dataset.bodds]) { BETS[+t.dataset.bodds].odds = t.value.trim(); saveBets(); betSummary(); }
   });
+  ["wLegs", "wMin"].forEach(id => $(id).addEventListener("change", renderWinners));
+  document.body.addEventListener("click", ev => {
+    const t = ev.target;
+    if (!(t instanceof HTMLElement) || t.dataset.wlog === undefined) return;
+    const legs = WTICKETS[+t.dataset.wlog] || [];
+    if (!legs.length) return;
+    const payD = legs.every(l => l.d !== null) ? legs.reduce((a, l) => a * l.d, 1) : null;
+    BETS.push({ date: new Date().toLocaleString(), text: "Winners: " + legs.map(l => l.team + " ML").join(" + "), n: legs.length, chance: pctS(legs.reduce((a, l) => a * l.p, 1)), stake: "10", odds: payD === null ? "" : amer(payD).replace(/,/g, ""), result: "pending" });
+    saveBets(); renderBets(); t.textContent = "Logged";
+  });
   renderBets();
   render();
+  renderWinners();
 }
 init();
 </script>
