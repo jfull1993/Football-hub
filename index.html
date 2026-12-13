@@ -308,6 +308,7 @@ function computeLeans(P) {
   P.book.forEach(r => { const k = normName(r.player) + "|" + r.stat; (BOOK[k] = BOOK[k] || []).push(r); });
   const out = [];
   P.props.forEach(r => {
+    if (typeof hubOK === "function" && !hubOK(r.game_id)) return;
     const inj = INJM[normName(r.name)];
     if (isOutStatus(inj && inj.status ? inj.status : r.status)) return;
     const entries = BOOK[normName(r.name) + "|" + r.stat];
@@ -415,15 +416,19 @@ async function init() {
     renderInjuries();
   } else showError("inj", inj.reason);
   let leans = [], leansLoaded = false;
-  try {
-    if (props.status === "fulfilled") {
-      leans = computeLeans({ props: rowsOf(props), pb: rowsOf(pb), bp: rowsOf(bp), book: rowsOf(book), cal: rowsOf(cal), inj: rowsOf(inj) });
-      leansLoaded = true;
-    }
-    renderLeans(leans);
-  } catch (e) { showError("bests", e); }
+  function doLeans() {
+    try {
+      if (props.status === "fulfilled") {
+        leans = computeLeans({ props: rowsOf(props), pb: rowsOf(pb), bp: rowsOf(bp), book: rowsOf(book), cal: rowsOf(cal), inj: rowsOf(inj) });
+        leansLoaded = true;
+      }
+      renderLeans(leans);
+    } catch (e) { showError("bests", e); }
+    try { renderGlance(rowsOf(games), ctxRows, rowsOf(chg), leans, leansLoaded); } catch (e) { showError("glance", e); }
+  }
+  doLeans();
   if (!leansLoaded) document.getElementById("betsCard").style.display = "none";
-  try { renderGlance(rowsOf(games), ctxRows, rowsOf(chg), leans, leansLoaded); } catch (e) { showError("glance", e); }
+  document.addEventListener("hubwindow", doLeans);
   const mod = inj.status === "fulfilled" && inj.value.modified ? new Date(inj.value.modified) : null;
   document.getElementById("updated").textContent = mod && !isNaN(mod) ? "Injury data updated " + mod.toLocaleString() : "Data updates on a schedule";
 }
