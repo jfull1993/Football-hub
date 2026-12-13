@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Football Data Hub</title>
+<script src="hub.js" defer></script>
 <style>
 :root{--bg:#f4f6f2;--card:#fff;--ink:#14201a;--muted:#55605a;--line:#d9ded8;--accent:#1f6f4a;--out-bg:#fbe3e0;--out:#8a1f11;--q-bg:#fff0cc;--q:#6b4a00;--ok-bg:#ddf0e4;--ok:#14502f;--gr-bg:#e8ece7;--gr:#34403a}
 @media (prefers-color-scheme:dark){:root{--bg:#101612;--card:#18211b;--ink:#e8efe9;--muted:#a3b0a7;--line:#2c3a31;--accent:#6fcf9b;--out-bg:#4a1d18;--out:#ffb4a8;--q-bg:#4a3a10;--q:#ffd98a;--ok-bg:#173a27;--ok:#9be3b9;--gr-bg:#243029;--gr:#c4d0c8}}
@@ -30,6 +31,11 @@ th{text-align:left;font-size:12px;color:var(--muted);padding:6px 8px;border-bott
 td{padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
 .err{color:var(--out);font-size:14px}
 ul{margin:0;padding-left:18px;font-size:14px}li{padding:2px 0}
+.glance li{padding:4px 0;font-size:15px}
+.bet{display:flex;flex-direction:column;gap:4px;border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.bet .top{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:baseline}
+.bet .what{font-size:16px;font-weight:700}
+a.btn{display:inline-block;padding:8px 14px;border-radius:8px;background:var(--accent);color:var(--bg);font-weight:600;text-decoration:none;font-size:14px}
 </style>
 </head>
 <body>
@@ -37,7 +43,18 @@ ul{margin:0;padding-left:18px;font-size:14px}li{padding:2px 0}
   <div>
     <h1>Football Data Hub</h1>
     <div class="muted" id="updated">Loading...</div>
-    <div style="margin-top:6px;font-size:15px;font-weight:600"><a style="color:var(--accent)" href="lineup.html">My lineup</a> · <a style="color:var(--accent)" href="bets.html">Betting view</a> · <a style="color:var(--accent)" href="player.html">Player props</a> · <a style="color:var(--accent)" href="parlay.html">Parlay builder</a></div>
+  </div>
+
+  <div class="card">
+    <h2>This week at a glance</h2>
+    <ul class="glance" id="glance"><li class="muted">Loading...</li></ul>
+  </div>
+
+  <div class="card" id="betsCard">
+    <h2>Best leans right now</h2>
+    <div class="muted" id="betsNote">Player props where our models agree and see a better chance than the sportsbook does. Not advice: a lean is a lean, not a lock.</div>
+    <div id="bests" class="grid"></div>
+    <div><a class="btn" href="parlay.html">Build a parlay</a> <a class="btn" href="bets.html" style="background:var(--card);color:var(--accent);border:1px solid var(--line)">See every prop</a></div>
   </div>
 
   <div class="card">
@@ -45,7 +62,7 @@ ul{margin:0;padding-left:18px;font-size:14px}li{padding:2px 0}
     <div id="games" class="grid"></div>
   </div>
 
-  <div class="card">
+  <div class="card" id="inactCard">
     <h2>Game-day inactives</h2>
     <div class="muted" id="inactNote"></div>
     <div class="grid" id="inact"></div>
@@ -72,7 +89,7 @@ ul{margin:0;padding-left:18px;font-size:14px}li{padding:2px 0}
       </select>
     </div>
     <div class="muted" id="count"></div>
-    <div class="tw"><table>
+    <div class="tw"><table class="stack">
       <thead><tr><th>Player</th><th>Status</th><th>Injury</th><th>Note</th></tr></thead>
       <tbody id="inj"></tbody>
     </table></div>
@@ -86,7 +103,8 @@ const FILES = {
   inj: "data/injuries_latest.csv",
   chg: "data/injury_changes.csv",
   ctx: "data/game_context.csv",
-  inact: "data/inactives_latest.csv"
+  inact: "data/inactives_latest.csv",
+  props: "data/props.csv", pb: "data/props_b.csv", bp: "data/props_bplus.csv", book: "data/book_props.csv", cal: "data/backtest_calibration.csv"
 };
 
 function parseCSV(text) {
@@ -235,7 +253,7 @@ function renderInjuries() {
     "<tr><td><strong>" + esc(r.player) + "</strong><div class=\"muted\">" + esc(r.team) + (r.position ? " · " + esc(r.position) : "") + "</div></td>" +
     '<td><span class="chip ' + chipClass(r.status) + '">' + esc(r.status) + "</span></td>" +
     "<td>" + esc([r.injury, r.detail].filter(Boolean).join(" · ")) + (r.return_date ? '<div class="muted">Return: ' + esc(r.return_date) + "</div>" : "") + "</td>" +
-    '<td class="muted">' + esc(r.comment) + "</td></tr>").join("");
+    '<td class="muted">' + esc(r.comment || "") + "</td></tr>").join("");
 }
 
 function renderChanges(rows) {
@@ -248,11 +266,9 @@ function renderChanges(rows) {
 
 function renderInactives(rows, games) {
   const box = document.getElementById("inact"), note = document.getElementById("inactNote");
-  if (!rows.length) {
-    note.textContent = "No inactive lists are posted yet. The NFL names them about 90 minutes before kickoff, and this updates every 15 to 30 minutes on game days.";
-    box.innerHTML = "";
-    return;
-  }
+  const card = document.getElementById("inactCard");
+  if (!rows.length) { card.style.display = "none"; box.innerHTML = ""; return; }
+  card.style.display = "";
   note.textContent = "Players ruled out for the game (names and injuries from ESPN). Updated " + (rows[0].fetched_at || "?") + " UTC.";
   const by = {};
   rows.forEach(r => { (by[r.game] = by[r.game] || {}); (by[r.game][r.team] = by[r.game][r.team] || []).push(r); });
@@ -264,14 +280,128 @@ function renderInactives(rows, games) {
     "</div>").join("");
 }
 
+/* ---------- Best leans and the at-a-glance summary ---------- */
+const normName = s => (s || "").toLowerCase().replace(/[^a-z ]/g, " ").replace(/\b(jr|sr|ii|iii|iv|v)\b/g, "").replace(/\s+/g, " ").trim();
+const impl = v => { const n = num(v); if (n === null || n === 0) return null; return n < 0 ? -n / (-n + 100) : 100 / (n + 100); };
+const med = a => { const s = a.slice().sort((x, y) => x - y), m = s.length >> 1; return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2; };
+const pc = p => Math.round(p * 100) + "%";
+function calAdj(CAL, model, stat, p) {
+  const pts = CAL[stat + "|" + model];
+  if (!pts || pts.length < 3 || p === null) return p;
+  let out;
+  if (p <= pts[0].x) out = p + (pts[0].y - pts[0].x);
+  else if (p >= pts[pts.length - 1].x) out = p + (pts[pts.length - 1].y - pts[pts.length - 1].x);
+  else { out = p; for (let i = 1; i < pts.length; i++) if (p <= pts[i].x) { const a = pts[i - 1], b = pts[i], f = b.x === a.x ? 0 : (p - a.x) / (b.x - a.x); out = a.y + f * (b.y - a.y); break; } }
+  return Math.min(0.97, Math.max(0.03, out));
+}
+function isOutStatus(s) { return /\b(out|ir|doubtful|inactive|suspended|sus|pup|nfi|reserve)\b/i.test(s || ""); }
+
+/* One lean per player: models must agree (each at least 55% on the same side), average at least 62%, and beat the book by 4+ points. */
+function computeLeans(P) {
+  const CAL = {};
+  P.cal.forEach(r => { if (+r.n >= 20 && num(r.avg_predicted) !== null && num(r.actual_rate) !== null) (CAL[r.stat + "|" + r.model] = CAL[r.stat + "|" + r.model] || []).push({ x: +r.avg_predicted, y: +r.actual_rate }); });
+  Object.keys(CAL).forEach(k => CAL[k].sort((a, b) => a.x - b.x));
+  const PB = {}, BP = {}, INJM = {}, BOOK = {};
+  P.pb.forEach(r => { PB[r.gsis_id + "|" + r.stat] = r; });
+  P.bp.forEach(r => { BP[r.gsis_id + "|" + r.stat] = r; });
+  P.inj.forEach(r => { INJM[normName(r.player)] = r; });
+  P.book.forEach(r => { const k = normName(r.player) + "|" + r.stat; (BOOK[k] = BOOK[k] || []).push(r); });
+  const out = [];
+  P.props.forEach(r => {
+    const inj = INJM[normName(r.name)];
+    if (isOutStatus(inj && inj.status ? inj.status : r.status)) return;
+    const entries = BOOK[normName(r.name) + "|" + r.stat];
+    if (!entries || !entries.length) return;
+    const isTD = r.stat === "anytime_td", id = r.gsis_id + "|" + r.stat;
+    let L = null, pBook = null;
+    if (isTD) {
+      const ps = entries.map(e => impl(e.over_price)).filter(v => v !== null);
+      if (!ps.length) return;
+      pBook = ps.reduce((a, b) => a + b, 0) / ps.length;
+    } else {
+      const lines = entries.map(e => num(e.line)).filter(v => v !== null);
+      if (!lines.length) return;
+      L = med(lines);
+      const ps = [];
+      entries.filter(e => num(e.line) === L).forEach(e => { const o = impl(e.over_price), u = impl(e.under_price); if (o !== null && u !== null) ps.push(o / (o + u)); else if (o !== null) ps.push(o); });
+      if (!ps.length) return;
+      pBook = ps.reduce((a, b) => a + b, 0) / ps.length;
+    }
+    const m = [];
+    if (!isTD) {
+      const sc = (r.scaled || "").split(";").filter(Boolean).map(Number);
+      if (sc.length) m.push(calAdj(CAL, "Model A", r.stat, (sc.filter(v => v > L).length + 0.5) / (sc.length + 1)));
+    } else if (num(r.p_over) !== null) m.push(calAdj(CAL, "Model A", r.stat, num(r.p_over)));
+    const b = PB[id];
+    if (b) { const v = isTD ? num(b.b_p_over) : num(b.b_p_at_book); if (v !== null) m.push(calAdj(CAL, "Model B", r.stat, v)); }
+    const bp = BP[id];
+    if (bp && bp.bp_better === "Y") { const v = isTD ? num(bp.bp_p_over) : num(bp.bp_p_at_book); if (v !== null) m.push(calAdj(CAL, "Model B+", r.stat, v)); }
+    if (m.length < 2) return;
+    (isTD ? ["over"] : ["over", "under"]).forEach(side => {
+      const ps = m.map(v => side === "over" ? v : 1 - v);
+      const p = ps.reduce((a, c) => a + c, 0) / ps.length;
+      const bk = side === "over" ? pBook : 1 - pBook;
+      if (Math.min.apply(null, ps) < 0.55 || p < 0.62 || p - bk < 0.04) return;
+      out.push({ r, side, L, p, bk, edge: p - bk, isTD });
+    });
+  });
+  const seen = new Set(), best = [];
+  out.sort((a, b) => b.edge - a.edge).forEach(x => { if (!seen.has(x.r.gsis_id)) { seen.add(x.r.gsis_id); best.push(x); } });
+  return best;
+}
+function renderLeans(list) {
+  const el = document.getElementById("bests"), note = document.getElementById("betsNote");
+  if (!list.length) {
+    el.innerHTML = '<div class="muted">Nothing qualifies right now. That is normal early in the week, before sportsbook lines are posted, or when the models and the books agree.</div>';
+    return;
+  }
+  el.innerHTML = list.slice(0, 6).map(x => {
+    const r = x.r, what = x.isTD ? "to score a touchdown" : (x.side === "over" ? "Over " : "Under ") + x.L + " " + (r.label || r.stat).toLowerCase();
+    return '<div class="bet"><div class="top"><span class="what">' + esc(r.name) + '</span><span class="chip ok">+' + Math.round(x.edge * 100) + ' pts vs book</span></div>' +
+      "<div>" + esc(what) + '</div><div class="muted">' + esc(r.team) + " " + (r.home === "Y" ? "vs " : "@ ") + esc(r.opp) + " · " + esc(fmtDay(r.gameday)) +
+      "</div><div>Our models: <b>" + pc(x.p) + "</b> · Sportsbook: " + pc(x.bk) + "</div></div>";
+  }).join("");
+}
+function weatherAlerts(games, ctx) {
+  const out = [];
+  games.forEach(g => {
+    const c = ctx.find(x => ab(x.away) === ab(g.away_team) && ab(x.home) === ab(g.home_team));
+    const tags = c ? ctxFlags(c).map(h => h.replace(/<[^>]+>/g, "")) : [];
+    if (!c && g.temp_f !== "" && !(g.weather_note || "").includes("indoors")) {
+      if (num(g.wind_mph) >= 15) tags.push("Windy");
+      if (num(g.temp_f) <= 25) tags.push("Very cold");
+      if (num(g.precip_pct) >= 50) tags.push("Rain or snow likely");
+    }
+    if (tags.length) out.push(g.away_team + " @ " + g.home_team + " (" + tags.join(", ") + ")");
+  });
+  return out;
+}
+function renderGlance(games, ctx, chg, leans, leansLoaded) {
+  const items = [];
+  if (games.length) {
+    const days = [...new Set(games.map(g => g.gameday))].sort();
+    items.push("<b>" + games.length + " games</b> coming up, " + (days.length > 1 ? esc(fmtDay(days[0])) + " to " + esc(fmtDay(days[days.length - 1])) : esc(fmtDay(days[0]))) + ".");
+  } else items.push("No games in the next 8 days.");
+  const wa = weatherAlerts(games, ctx);
+  items.push(wa.length ? "<b>Weather to watch:</b> " + wa.map(esc).join("; ") + "." : "<b>Weather:</b> nothing unusual in the forecast.");
+  const recent = chg.slice(-40);
+  const bad = recent.filter(r => /out|doubtful|reserve/i.test(r.new_status) && !/out|doubtful|reserve/i.test(r.old_status)).slice(-4).reverse();
+  if (bad.length) items.push("<b>Injury news:</b> " + bad.map(r => esc(r.player) + " (" + esc(r.team) + ") is now " + esc(r.new_status)).join("; ") + ".");
+  else items.push("<b>Injuries:</b> no new players ruled out or doubtful lately.");
+  if (leansLoaded) items.push(leans.length ? "<b>" + leans.length + " player-prop leans</b> where our models agree and beat the book by 4+ points (best ones below)." : "<b>Player props:</b> no strong leans right now.");
+  document.getElementById("glance").innerHTML = items.map(t => "<li>" + t + "</li>").join("");
+}
+
 function showError(id, e) {
   document.getElementById(id).innerHTML = '<div class="err">Could not load this section: ' + esc(e.message) + "</div>";
 }
 
 async function init() {
-  const [games, hist, inj, chg, ctx, inact] = await Promise.allSettled([
-    load(FILES.games), load(FILES.hist), load(FILES.inj), load(FILES.chg), load(FILES.ctx), load(FILES.inact)
+  const [games, hist, inj, chg, ctx, inact, props, pb, bp, book, cal] = await Promise.allSettled([
+    load(FILES.games), load(FILES.hist), load(FILES.inj), load(FILES.chg), load(FILES.ctx), load(FILES.inact),
+    load(FILES.props), load(FILES.pb), load(FILES.bp), load(FILES.book), load(FILES.cal)
   ]);
+  const rowsOf = r => (r.status === "fulfilled" ? r.value.rows : []);
   const ctxRows = ctx.status === "fulfilled" ? ctx.value.rows : [];
   if (games.status === "fulfilled") renderGames(games.value.rows, hist.status === "fulfilled" ? hist.value.rows : [], ctxRows);
   else showError("games", games.reason);
@@ -284,6 +414,16 @@ async function init() {
     ["q", "team", "status"].forEach(id => document.getElementById(id).addEventListener("input", renderInjuries));
     renderInjuries();
   } else showError("inj", inj.reason);
+  let leans = [], leansLoaded = false;
+  try {
+    if (props.status === "fulfilled") {
+      leans = computeLeans({ props: rowsOf(props), pb: rowsOf(pb), bp: rowsOf(bp), book: rowsOf(book), cal: rowsOf(cal), inj: rowsOf(inj) });
+      leansLoaded = true;
+    }
+    renderLeans(leans);
+  } catch (e) { showError("bests", e); }
+  if (!leansLoaded) document.getElementById("betsCard").style.display = "none";
+  try { renderGlance(rowsOf(games), ctxRows, rowsOf(chg), leans, leansLoaded); } catch (e) { showError("glance", e); }
   const mod = inj.status === "fulfilled" && inj.value.modified ? new Date(inj.value.modified) : null;
   document.getElementById("updated").textContent = mod && !isNaN(mod) ? "Injury data updated " + mod.toLocaleString() : "Data updates on a schedule";
 }
