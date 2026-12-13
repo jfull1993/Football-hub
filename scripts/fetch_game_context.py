@@ -68,15 +68,47 @@ def parse_odds(comp, home, away):
     return fav, mag, home_spread, ("" if total is None else total), provider
 
 
-def moneylines(comp):
-    """American moneylines for the away and home team, or blanks."""
-    odds = comp.get("odds") or []
-    if not odds:
-        return "", ""
-    o = odds[0] or {}
-    a = num((o.get("awayTeamOdds") or {}).get("moneyLine"))
-    h = num((o.get("homeTeamOdds") or {}).get("moneyLine"))
-    return ("" if a is None else int(a)), ("" if h is None else int(h))
+def _ml(x):
+    """An American moneyline from a number or text like '-142' or 'EVEN'."""
+    if isinstance(x, str) and x.strip().upper() in ("EVEN", "EV"):
+        return 100
+    v = num(x)
+    return None if v is None else int(v)
+
+
+def _from_odds(o):
+    """Try the several shapes ESPN uses for moneylines inside one odds block."""
+    o = o or {}
+    a = _ml((o.get("awayTeamOdds") or {}).get("moneyLine"))
+    h = _ml((o.get("homeTeamOdds") or {}).get("moneyLine"))
+    if a is None or h is None:
+        ml = o.get("moneyline") or {}
+        for key in ("close", "current", "open"):
+            a2 = _ml(((ml.get("away") or {}).get(key) or {}).get("odds"))
+            h2 = _ml(((ml.get("home") or {}).get(key) or {}).get("odds"))
+            if a2 is not None and h2 is not None:
+                a, h = a2, h2
+                break
+    return a, h
+
+
+def moneylines(comp, event_id=""):
+    """American moneylines for the away and home team, or blanks.
+    Reads the scoreboard first; if it has none, asks ESPN's per-game page (pickcenter)."""
+    for o in comp.get("odds") or []:
+        a, h = _from_odds(o)
+        if a is not None and h is not None:
+            return a, h
+    if event_id:
+        try:
+            d = get("https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=" + str(event_id))
+            for o in d.get("pickcenter") or []:
+                a, h = _from_odds(o)
+                if a is not None and h is not None:
+                    return a, h
+        except Exception as e:
+            print("  moneyline lookup failed for", event_id, e)
+    return "", ""
 
 
 def weather_at(home, kickoff_iso):
@@ -116,7 +148,7 @@ def main():
         indoor = bool(venue.get("indoor"))
         kickoff = ev.get("date", "")
         fav, mag, hsp, total, provider = parse_odds(comp, home, away)
-        aml, hml = moneylines(comp)
+        aml, hml = moneylines(comp, ev.get("id", ""))
         espn_w = ev.get("weather") or comp.get("weather") or {}
         wx = {} if indoor else weather_at(home, kickoff)
         status = ((ev.get("status") or {}).get("type") or {}).get("name", "")
