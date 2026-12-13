@@ -29,17 +29,33 @@ td{padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
 .banner{background:var(--q-bg);color:var(--q);border-radius:10px;padding:12px 16px;font-size:13.5px}
 .big{font-size:24px;font-weight:700}
 details summary{cursor:pointer;color:var(--accent);font-weight:600;font-size:13px}
+.view{display:flex;flex-direction:column;gap:20px}
+.view[hidden]{display:none}
+.seg{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;width:max-content;max-width:100%}
+.seg button{border:0;border-radius:0;background:var(--card);color:var(--accent);min-height:42px;padding:8px 20px;font-size:15px}
+.seg button[aria-pressed=true]{background:var(--accent);color:var(--bg)}
+.tgames{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,430px),1fr));gap:14px}
+.tgame{border:1px solid var(--line);border-radius:10px;padding:12px;display:flex;flex-direction:column;gap:8px}
+.trow{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.trow .tl{flex:0 0 100%;font-size:12px;font-weight:600;color:var(--muted)}
+button.tb{background:var(--card);color:var(--ink);border:1px solid var(--line);font-weight:600;font-size:13.5px;padding:6px 10px;min-height:38px}
+button.tb[aria-pressed=true]{background:var(--accent);color:var(--bg);border-color:var(--accent)}
+button.tb span{font-weight:400;font-size:11.5px;opacity:.8;margin-left:4px}
+input.tl2{width:72px;min-height:38px}
 </style>
 </head>
 <body>
 <div class="wrap">
   <div>
     <h1>Parlays</h1>
-    <div class="muted">Pick how many legs you want and the page stacks the most likely ones into ready-made parlays. Tap "Details" at the top right for more settings.</div>
+    <div class="muted">Use the switch below to flip between player props and team bets (spread, moneyline, totals). Tap "Details" at the top right for more settings.</div>
   </div>
 
-  <div class="banner">This page is for information, not advice. It ranks the legs the models are most sure about and stacks them into parlays, spread across as many games as possible. Legs from the same game are treated as linked. A high chance is not the same as a good bet: books price likely legs heavily, so a safe-looking parlay can still pay less than it should. The "vs book" column shows whether the model beats the book's own price. The models are not proven on real betting results yet. Only bet what you can afford to lose.</div>
+  <div class="seg" role="group" aria-label="Parlay type"><button type="button" data-mode="player" aria-pressed="true">Player props</button><button type="button" data-mode="team" aria-pressed="false">Team props</button></div>
   <div class="muted" id="note"></div>
+
+<div class="view" id="viewPlayer">
+  <div class="banner">This page is for information, not advice. It ranks the legs the models are most sure about and stacks them into parlays, spread across as many games as possible. Legs from the same game are treated as linked. A high chance is not the same as a good bet: books price likely legs heavily, so a safe-looking parlay can still pay less than it should. The "vs book" column shows whether the model beats the book's own price. The models are not proven on real betting results yet. Only bet what you can afford to lose.</div>
 
   <div class="card">
     <h2>Settings</h2>
@@ -60,6 +76,27 @@ details summary{cursor:pointer;color:var(--accent);font-weight:600;font-size:13p
 
   <div id="tickets"></div>
 
+  <div class="card adv">
+    <details><summary>All qualifying legs, best first</summary>
+      <div class="tw" id="pool" style="margin-top:8px"></div>
+    </details>
+  </div>
+</div>
+
+<div class="view" id="viewTeam" hidden>
+  <div class="banner">Information, not advice. Spread, total and team-total legs are priced here at a standard -110 (your book may differ). Their chances come from the betting market itself, so they sit near 50%: none of our models has beaten the market on game results. Use this to see the combined chance, what the sportsbook's margin costs you, and which legs move together. Team-total lines are estimated from the spread and total; type your book's line in the box and the chance updates.</div>
+
+  <div class="card">
+    <h2>Pick your legs</h2>
+    <div class="muted">Tap a bet to add it to the team slip below. Tap again to remove it. Moneyline chances are the market's win chances with the sportsbook's margin removed.</div>
+    <div class="tgames" id="tGames"><div class="muted">Loading...</div></div>
+  </div>
+
+  <div class="card" id="tSlipCard">
+    <h2>Team slip</h2>
+    <div id="tSlip"><div class="muted">Tap bets above to build a parlay.</div></div>
+  </div>
+
   <div class="card" id="winCard">
     <h2>Team winner parlays</h2>
     <div class="muted">Picks the teams most likely to win. These chances come from the betting market (moneyline and point spread with the sportsbook's margin removed), not from our own model, so they show what the market thinks. They can't find a mispriced game by themselves, and every extra leg adds the sportsbook's margin to what you pay.</div>
@@ -70,6 +107,7 @@ details summary{cursor:pointer;color:var(--accent);font-weight:600;font-size:13p
     <div class="muted" id="wInfo"></div>
     <div id="wTickets"></div>
   </div>
+</div>
 
   <div class="card">
     <h2>My bet log</h2>
@@ -78,11 +116,6 @@ details summary{cursor:pointer;color:var(--accent);font-weight:600;font-size:13p
     <div class="tw" id="betLog"></div>
   </div>
 
-  <div class="card adv">
-    <details><summary>All qualifying legs, best first</summary>
-      <div class="tw" id="pool" style="margin-top:8px"></div>
-    </details>
-  </div>
 </div>
 
 <script>
@@ -482,6 +515,166 @@ function renderWinners() {
     '<div class="muted">Not enough games for a ' + n + '-team parlay at this minimum. Lower the minimum chance or pick fewer teams.</div>';
 }
 
+/* ---------- Team props: spread, moneyline, game total, team total ---------- */
+const SD_M = 13.5, SD_T = 13.0, SD_TEAM = 9.5, STD_DEC = 1 + 100 / 110;
+let TSLIP = [], TT = {};
+const fmtSp = n => (n === 0 ? "PK" : (n > 0 ? "+" : "") + n);
+const fmtML = n => (n === null ? "n/a" : (n > 0 ? "+" + n : String(n)));
+function teamGames() {
+  const ctxBy = {};
+  WCTX.forEach(c => { ctxBy[abbr(c.away) + "@" + abbr(c.home)] = c; });
+  const out = [];
+  WGAMES.forEach(g => {
+    if (!winOK(g.game_id)) return;
+    const c = ctxBy[abbr(g.away_team) + "@" + abbr(g.home_team)];
+    if (c && c.status && c.status.indexOf("SCHEDULED") < 0) return;
+    let aml = c ? num(c.away_ml) : null, hml = c ? num(c.home_ml) : null;
+    if (aml === null || hml === null) { aml = num(g.away_moneyline); hml = num(g.home_moneyline); }
+    let hs = null;
+    if (c && num(c.home_spread) !== null) hs = num(c.home_spread);
+    else if (num(g.spread_line) !== null) hs = -num(g.spread_line);
+    const tot = c && num(c.total) !== null ? num(c.total) : num(g.total_line);
+    const probs = [];
+    if (aml !== null && hml !== null) { const a = implied(aml), h = implied(hml); if (a !== null && h !== null) probs.push(h / (a + h)); }
+    if (hs !== null) probs.push(phi(-hs / SD_M));
+    out.push({ id: g.game_id, g, hs, tot, aml, hml, pHome: probs.length ? probs.reduce((a, b) => a + b, 0) / probs.length : null });
+  });
+  return out;
+}
+function ttMean(tg, who) {
+  if (tg.hs === null || tg.tot === null) return null;
+  return who === "home" ? (tg.tot - tg.hs) / 2 : (tg.tot + tg.hs) / 2;
+}
+function ttLine(tg, who) {
+  const k = tg.id + "|" + who, mine = num(TT[k]);
+  if (mine !== null) return mine;
+  const m = ttMean(tg, who);
+  return m === null ? null : Math.round(m * 2) / 2;
+}
+function makeLeg(tg, kind, who, side) {
+  const g = tg.g, name = who === "home" ? g.home_team : g.away_team, key = [tg.id, kind, who || "", side || ""].join("|");
+  const base = { key, tg, kind, who, side };
+  if (kind === "ml") {
+    if (tg.pHome === null) return null;
+    const ml = who === "home" ? tg.hml : tg.aml;
+    return Object.assign(base, { p: who === "home" ? tg.pHome : 1 - tg.pHome, d: dec(ml), vec: [who === "home" ? 1 : -1, 0], text: name + " ML" + (ml !== null ? " (" + fmtML(ml) + ")" : ""), assumed: false });
+  }
+  if (kind === "sp") {
+    if (tg.hs === null) return null;
+    return Object.assign(base, { p: 0.5, d: STD_DEC, vec: [who === "home" ? 1 : -1, 0], text: name + " " + fmtSp(who === "home" ? tg.hs : -tg.hs), assumed: true });
+  }
+  if (kind === "tot") {
+    if (tg.tot === null) return null;
+    return Object.assign(base, { p: 0.5, d: STD_DEC, vec: [0, side === "over" ? 1 : -1], text: (side === "over" ? "Over " : "Under ") + tg.tot + " (" + g.away_team + " @ " + g.home_team + ")", assumed: true });
+  }
+  if (kind === "tt") {
+    const mean = ttMean(tg, who), line = ttLine(tg, who);
+    if (mean === null || line === null) return null;
+    const pOver = 1 - phi((line - mean) / SD_TEAM), s = side === "over" ? 1 : -1;
+    return Object.assign(base, { p: side === "over" ? pOver : 1 - pOver, d: STD_DEC, vec: [(who === "home" ? 0.5 : -0.5) * s, 0.5 * s], text: name + " " + (side === "over" ? "Over " : "Under ") + line + " team points", assumed: true });
+  }
+  return null;
+}
+function legFromKey(key) {
+  const [gid, kind, who, side] = key.split("|");
+  const tg = teamGames().find(x => x.id === gid);
+  return tg ? makeLeg(tg, kind, who, side) : null;
+}
+function rhoV(a, b) {
+  const x = [a.vec[0] * SD_M, a.vec[1] * SD_T], y = [b.vec[0] * SD_M, b.vec[1] * SD_T];
+  const n = Math.hypot(x[0], x[1]) * Math.hypot(y[0], y[1]);
+  return n ? Math.max(-0.97, Math.min(0.97, (x[0] * y[0] + x[1] * y[1]) / n)) : 0;
+}
+function jointTeamGame(legs, seedText) {
+  const ps = legs.map(l => l.p), n = legs.length;
+  if (n === 1) return ps[0];
+  let R = legs.map((a, i) => legs.map((b, j) => i === j ? 1 : rhoV(a, b)));
+  let L = chol(R), tries = 0;
+  while (!L && tries < 20) { R = R.map((row, i) => row.map((v, j) => i === j ? 1 : v * 0.85)); L = chol(R); tries++; }
+  if (!L) return ps.reduce((a, b) => a * b, 1);
+  let h = 7; for (let i = 0; i < seedText.length; i++) h = (Math.imul(h, 31) + seedText.charCodeAt(i)) | 0;
+  const rnd = seeded(h), thr = ps.map(p => qnorm(Math.min(0.995, Math.max(0.005, p))));
+  const N = 40000; let hits = 0;
+  const z = new Array(n);
+  for (let t = 0; t < N; t++) {
+    for (let i = 0; i < n; i += 2) {
+      const u = Math.sqrt(-2 * Math.log(rnd() || 1e-12)), v = 2 * Math.PI * rnd();
+      z[i] = u * Math.cos(v); if (i + 1 < n) z[i + 1] = u * Math.sin(v);
+    }
+    let ok = true;
+    for (let i = 0; i < n && ok; i++) { let x = 0; for (let k = 0; k <= i; k++) x += L[i][k] * z[k]; if (x >= thr[i]) ok = false; }
+    if (ok) hits++;
+  }
+  return hits / N;
+}
+function jointTeamAll(legs) {
+  const by = {};
+  legs.forEach(l => { (by[l.tg.id] = by[l.tg.id] || []).push(l); });
+  let p = 1;
+  Object.keys(by).forEach(g => { p *= jointTeamGame(by[g], g + by[g].map(l => l.key).sort().join(",")); });
+  return p;
+}
+function saveTSlip() { lsSet("hubTeamSlip", JSON.stringify(TSLIP)); }
+function tBtn(l, label) {
+  if (!l) return "";
+  const on = TSLIP.indexOf(l.key) >= 0;
+  return '<button type="button" class="tb" data-tleg="' + esc(l.key) + '" aria-pressed="' + on + '">' + esc(label) + "<span>" + pct(l.p) + "</span></button>";
+}
+function renderTeamGames() {
+  const el = $("tGames"), tgs = teamGames();
+  if (!tgs.length) { el.innerHTML = '<div class="muted">No upcoming games to show' + (WGAMES.length ? " in this game window." : ".") + "</div>"; return; }
+  el.innerHTML = tgs.map(tg => {
+    const g = tg.g;
+    const row = (label, html) => html ? '<div class="trow"><span class="tl">' + label + "</span>" + html + "</div>" : "";
+    const sp = row("Spread", tBtn(makeLeg(tg, "sp", "away"), g.away_team + " " + (tg.hs === null ? "" : fmtSp(-tg.hs))) + tBtn(makeLeg(tg, "sp", "home"), g.home_team + " " + (tg.hs === null ? "" : fmtSp(tg.hs))));
+    const ml = row("Moneyline", tBtn(makeLeg(tg, "ml", "away"), g.away_team + " ML " + fmtML(tg.aml)) + tBtn(makeLeg(tg, "ml", "home"), g.home_team + " ML " + fmtML(tg.hml)));
+    const tot = row("Game total", tBtn(makeLeg(tg, "tot", "", "over"), "Over " + tg.tot) + tBtn(makeLeg(tg, "tot", "", "under"), "Under " + tg.tot));
+    const teamRow = who => {
+      const name = who === "home" ? g.home_team : g.away_team, mean = ttMean(tg, who), line = ttLine(tg, who);
+      if (mean === null) return "";
+      return row(name + " team points (estimated average " + mean.toFixed(1) + ")",
+        tBtn(makeLeg(tg, "tt", who, "over"), "Over") + '<input class="tl2" inputmode="decimal" data-ttline="' + esc(tg.id + "|" + who) + '" value="' + esc(line) + '" aria-label="' + esc(name) + ' team total line">' + tBtn(makeLeg(tg, "tt", who, "under"), "Under"));
+    };
+    return '<div class="tgame"><h3>' + esc(g.away_team) + " @ " + esc(g.home_team) + '</h3><div class="muted">' + esc(fmtDay(g.gameday)) + " · " + esc(fmtTimeET(g.gametime)) + "</div>" + sp + ml + tot + teamRow("away") + teamRow("home") + "</div>";
+  }).join("");
+}
+function fmtTimeET(t) { if (!t) return ""; const [h, m] = t.split(":").map(Number); return ((h % 12) || 12) + ":" + String(m || 0).padStart(2, "0") + (h >= 12 ? " PM" : " AM") + " ET"; }
+let TLEGS = [];
+function renderTeamSlip() {
+  const legs = TSLIP.map(legFromKey).filter(Boolean);
+  TSLIP = legs.map(l => l.key);
+  TLEGS = legs;
+  const el = $("tSlip");
+  if (!legs.length) { el.innerHTML = '<div class="muted">Tap bets above to build a parlay.</div>'; return; }
+  const prodInd = legs.reduce((a, l) => a * l.p, 1), prod = jointTeamAll(legs);
+  const payD = legs.every(l => l.d !== null) ? legs.reduce((a, l) => a * l.d, 1) : null;
+  const games = new Set(legs.map(l => l.tg.id)).size;
+  let clash = false;
+  for (let i = 0; i < legs.length; i++) for (let j = i + 1; j < legs.length; j++) if (legs[i].tg.id === legs[j].tg.id && rhoV(legs[i], legs[j]) <= -0.9) clash = true;
+  const rows = legs.map(l => "<tr><td><strong>" + esc(l.text) + '</strong><div class="muted">' + esc(l.tg.g.away_team) + " @ " + esc(l.tg.g.home_team) + (l.assumed ? " · priced at -110" : "") + "</div></td><td>" + pct(l.p) + "</td><td>" + (l.d === null ? "n/a" : esc(amer(l.d))) + '</td><td><button class="alt sm" data-trm="' + esc(l.key) + '">Remove</button></td></tr>').join("");
+  let money = '<div class="muted">Some legs have no price loaded, so the payout cannot be worked out.</div>';
+  if (payD !== null) {
+    const ev = prod * payD - 1;
+    if (games < legs.length) money = "<div>Payout if each leg were priced on its own: <strong>" + esc(amer(payD)) + "</strong> (about $" + Math.round((payD - 1) * 10).toLocaleString() + " on a $10 bet). Legs in the same game are linked, and books pay less for linked legs, so your real payout will be smaller. Compare with your sportsbook's own same-game parlay price before trusting any return figure.</div>";
+    else money = "<div>Payout at these prices: <strong>" + esc(amer(payD)) + "</strong> (about $" + Math.round((payD - 1) * 10).toLocaleString() + " won on a $10 bet). On the market's chance, a $10 bet is worth about $" + (prod * payD * 10).toFixed(2) + " on average (" + (ev >= 0 ? "+" : "") + Math.round(ev * 100) + "% return; below 0% is the sportsbook's margin).</div>";
+  }
+  const linked = games < legs.length ? " Legs in the same game are linked, so the chance is " + (prod >= prodInd ? "higher" : "lower") + " than simply multiplying (" + pctS(prodInd) + "). Books often refuse or reprice same-game legs, so the real payout can differ." : " Each leg is from a different game.";
+  const txt = legs.map(l => l.text).join(" + ");
+  el.innerHTML = (clash ? '<div class="banner">Some legs in the same game work against each other (for example both teams to win), so this parlay can almost never hit.</div>' : "") +
+    '<div class="tw"><table class="stack"><thead><tr><th>Leg</th><th>Chance</th><th>Price</th><th></th></tr></thead><tbody>' + rows + "</tbody></table></div>" +
+    '<div class="controls" style="justify-content:space-between"><div>' + legs.length + " legs · " + games + (games === 1 ? " game" : " games") + ' · chance all hit: <span class="big">' + pctS(prod) + "</span> (" + oneIn(prod) + ") · fair odds " + esc(fairOdds(prod)) + "</div></div>" +
+    money + '<div class="muted">' + esc(linked.trim()) + "</div>" +
+    '<div class="controls"><button class="alt" data-copy="' + esc(txt) + '">Copy as text</button><button class="alt" data-tlog="1">Log this bet</button><button class="alt" data-tclear="1">Clear slip</button></div>';
+}
+function renderTeam() { renderTeamGames(); renderTeamSlip(); }
+function setMode(m) {
+  lsSet("hubParlayMode", m);
+  $("viewPlayer").hidden = m !== "player";
+  $("viewTeam").hidden = m !== "team";
+  document.querySelectorAll("[data-mode]").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.mode === m)));
+  if (m === "team") renderTeam();
+}
+
 function saveBets() { lsSet("hubBets", JSON.stringify(BETS)); }
 function betProfit(b) {
   const stake = num(b.stake), d = dec(b.odds);
@@ -595,7 +788,32 @@ async function init() {
   renderBets();
   render();
   renderWinners();
-  document.addEventListener("hubwindow", () => { render(); renderWinners(); });
+  try { TSLIP = JSON.parse(lsGet("hubTeamSlip") || "[]"); if (!Array.isArray(TSLIP)) TSLIP = []; } catch (e) { TSLIP = []; }
+  document.body.addEventListener("click", ev => {
+    const t = ev.target instanceof HTMLElement ? ev.target : null;
+    if (!t) return;
+    const m = t.closest("[data-mode]"), tl = t.closest("[data-tleg]"), rm = t.closest("[data-trm]"), lg = t.closest("[data-tlog]"), cl = t.closest("[data-tclear]");
+    if (m) setMode(m.dataset.mode);
+    else if (tl) { const k = tl.dataset.tleg, i = TSLIP.indexOf(k); if (i >= 0) TSLIP.splice(i, 1); else TSLIP.push(k); saveTSlip(); renderTeam(); }
+    else if (rm) { TSLIP = TSLIP.filter(k => k !== rm.dataset.trm); saveTSlip(); renderTeam(); }
+    else if (cl) { TSLIP = []; saveTSlip(); renderTeam(); }
+    else if (lg) {
+      if (!TLEGS.length) return;
+      const prod = jointTeamAll(TLEGS), payD = TLEGS.every(l => l.d !== null) ? TLEGS.reduce((a, l) => a * l.d, 1) : null;
+      BETS.push({ date: new Date().toLocaleString(), text: "Team: " + TLEGS.map(l => l.text).join(" + "), n: TLEGS.length, chance: pctS(prod), stake: "10", odds: payD === null ? "" : amer(payD).replace(/,/g, ""), result: "pending" });
+      saveBets(); renderBets(); lg.textContent = "Logged";
+    }
+  });
+  document.body.addEventListener("change", ev => {
+    const t = ev.target;
+    if (t && t.dataset && t.dataset.ttline !== undefined) {
+      const v = t.value.trim();
+      if (v === "" || num(v) === null) delete TT[t.dataset.ttline]; else TT[t.dataset.ttline] = v;
+      renderTeam();
+    }
+  });
+  setMode(lsGet("hubParlayMode") === "team" ? "team" : "player");
+  document.addEventListener("hubwindow", () => { render(); renderWinners(); renderTeam(); });
 }
 init();
 </script>
