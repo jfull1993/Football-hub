@@ -80,5 +80,44 @@
       requestAnimationFrame(function () { queued = false; refresh(); });
     }).observe(document.body, { childList: true, subtree: true });
     refresh();
+
+    /* ---- Installable phone app (PWA) ---- */
+    function addTag(tag, attrs) {
+      var el = document.createElement(tag);
+      for (var k in attrs) el.setAttribute(k, attrs[k]);
+      document.head.appendChild(el);
+      return el;
+    }
+    try {
+      if (!document.querySelector('link[rel="manifest"]')) addTag("link", { rel: "manifest", href: "manifest.webmanifest" });
+      addTag("meta", { name: "theme-color", content: "#1f6f4a" });
+      addTag("meta", { name: "apple-mobile-web-app-capable", content: "yes" });
+      addTag("meta", { name: "mobile-web-app-capable", content: "yes" });
+      addTag("meta", { name: "apple-mobile-web-app-title", content: "Football Hub" });
+      addTag("meta", { name: "apple-mobile-web-app-status-bar-style", content: "default" });
+      var cv = document.createElement("canvas");
+      cv.width = cv.height = 180;
+      var cx = cv.getContext("2d");
+      cx.fillStyle = "#1f6f4a"; cx.fillRect(0, 0, 180, 180);
+      cx.translate(90, 90); cx.rotate(-35 * Math.PI / 180);
+      cx.fillStyle = "#8a4b24"; cx.beginPath(); cx.ellipse(0, 0, 60, 37, 0, 0, 2 * Math.PI); cx.fill();
+      cx.strokeStyle = "#fff"; cx.lineWidth = 5; cx.lineCap = "round";
+      cx.beginPath(); cx.moveTo(0, -30); cx.lineTo(0, 30); cx.moveTo(-14, -18); cx.lineTo(14, -18); cx.moveTo(-14, 0); cx.lineTo(14, 0); cx.moveTo(-14, 18); cx.lineTo(14, 18); cx.stroke();
+      addTag("link", { rel: "apple-touch-icon", href: cv.toDataURL("image/png") });
+    } catch (e) {}
+    if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) {
+      navigator.serviceWorker.register("sw.js").catch(function () {});
+    }
+    var deferred = null;
+    window.addEventListener("beforeinstallprompt", function (ev) {
+      ev.preventDefault();
+      deferred = ev;
+      var b = document.createElement("button");
+      b.className = "hubadv";
+      b.type = "button";
+      b.textContent = "Install app";
+      b.addEventListener("click", function () { deferred.prompt(); b.remove(); });
+      nav.appendChild(b);
+    });
   });
 })();
