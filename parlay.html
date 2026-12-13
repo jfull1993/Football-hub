@@ -76,7 +76,8 @@ details summary{cursor:pointer;color:var(--accent);font-weight:600;font-size:13p
 <script>
 const FILES = {
   games: "data/games_upcoming.csv", props: "data/props.csv", book: "data/book_props.csv",
-  pb: "data/props_b.csv", bp: "data/props_bplus.csv", inj: "data/injuries_latest.csv", cal: "data/backtest_calibration.csv"
+  pb: "data/props_b.csv", bp: "data/props_bplus.csv", inj: "data/injuries_latest.csv", cal: "data/backtest_calibration.csv",
+  inact: "data/inactives_latest.csv", ctx: "data/game_context.csv"
 };
 let GAMES = [], PROPS = [], BOOK = {}, PB = {}, BP = {}, INJ = {}, ROWS = [], CAL = {}, BETS = [];
 
@@ -117,6 +118,19 @@ function median(a) { const s = a.slice().sort((x, y) => x - y); const m = s.leng
 function list(s) { return s ? s.split(";").map(Number) : []; }
 function lsSet(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
 function lsGet(k) { try { return localStorage.getItem(k) || ""; } catch (e) { return ""; } }
+/* Game-day inactives: counted only from 90 minutes before kickoff, when the NFL's list is official. */
+function inactiveMap(inactRows, ctxRows) {
+  const ko = {}, now = Date.now(), m = {};
+  (ctxRows || []).forEach(c => { ko[c.game] = c; });
+  (inactRows || []).forEach(r => {
+    const c = ko[r.game];
+    if (!c || (c.status || "").indexOf("FINAL") >= 0) return;
+    const t = Date.parse(c.kickoff_utc);
+    if (isNaN(t) || now < t - 90 * 60000) return;
+    m[normName(r.player)] = r;
+  });
+  return m;
+}
 function isOut(s) { return /\b(out|ir|doubtful|inactive|suspended|sus|pup|nfi|reserve)\b/i.test(s || ""); }
 function fmtDay(d) { const dt = new Date(d + "T12:00:00"); return isNaN(dt) ? d : dt.toLocaleDateString(undefined, { weekday: "short", month: "short", day: "numeric" }); }
 
@@ -426,6 +440,7 @@ async function init() {
   R.pb.forEach(r => { PB[r.gsis_id + "|" + r.stat] = r; });
   R.bp.forEach(r => { BP[r.gsis_id + "|" + r.stat] = r; });
   R.inj.forEach(r => { INJ[normName(r.player)] = r; });
+  const INACT = inactiveMap(R.inact, R.ctx);
   R.cal.forEach(r => { if (+r.n >= 20 && num(r.avg_predicted) !== null && num(r.actual_rate) !== null) (CAL[r.stat + "|" + r.model] = CAL[r.stat + "|" + r.model] || []).push({ x: +r.avg_predicted, y: +r.actual_rate }); });
   Object.keys(CAL).forEach(k => CAL[k].sort((a, b) => a.x - b.x));
   try { BETS = JSON.parse(lsGet("hubBets") || "[]"); } catch (e) { BETS = []; }
@@ -438,6 +453,7 @@ async function init() {
     x.key = normName(r.name) + "|" + r.stat;
     const i = INJ[normName(r.name)];
     x.statusNow = i && i.status ? i.status : (r.status || "");
+    if (INACT[normName(r.name)]) x.statusNow = "Inactive";
     return x;
   });
   const msgs = [];
