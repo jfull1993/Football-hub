@@ -402,6 +402,7 @@ function renderProps() {
   let list_ = ROWS.map(evalRow).filter(e => {
     const r = e.r;
     if (g && r.game_id !== g) return false;
+    if (!winOK(r.game_id)) return false;
     if (pos && r.pos !== pos) return false;
     if (st && r.stat !== st) return false;
     if (nm && !normName(r.name).includes(nm)) return false;
@@ -831,6 +832,7 @@ function calAdj(CAL, model, stat, p) {
   else { out = p; for (let i = 1; i < pts.length; i++) if (p <= pts[i].x) { const a = pts[i - 1], b = pts[i], f = b.x === a.x ? 0 : (p - a.x) / (b.x - a.x); out = a.y + f * (b.y - a.y); break; } }
   return Math.min(0.97, Math.max(0.03, out));
 }
+function winOK(id) { return typeof hubOK !== "function" || hubOK(id); }
 function bestBets() {
   const CAL = {};
   CALIB.forEach(r => { if (+r.n >= 20 && num(r.avg_predicted) !== null && num(r.actual_rate) !== null) (CAL[r.stat + "|" + r.model] = CAL[r.stat + "|" + r.model] || []).push({ x: +r.avg_predicted, y: +r.actual_rate }); });
@@ -838,6 +840,7 @@ function bestBets() {
   const out = [];
   ROWS.forEach(r => {
     if (isOutStatus(r.statusNow)) return;
+    if (!winOK(r.game_id)) return;
     const bi = bookInfo(r);
     if (!bi || bi.pBook === null) return;
     const L = bi.line;
@@ -914,6 +917,7 @@ async function init() {
   $("calStat").addEventListener("change", drawCal);
   ["fGame", "fPos", "fStat", "fSort", "fBook"].forEach(id => $(id).addEventListener("change", redraw));
   $("fName").addEventListener("input", redraw);
+  document.addEventListener("hubwindow", redraw);
   document.body.addEventListener("click", ev => {
     const t = ev.target;
     if (!(t instanceof HTMLElement)) return;
