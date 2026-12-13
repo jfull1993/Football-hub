@@ -2,7 +2,7 @@
 
 Reuses the ratings, EPA and quarterback tracking from the team winner model (fetch_model_win.py). Two models:
   Model P   ratings, recent scoring, rest, EPA and quarterbacks (no betting lines)
-  Model P+  Model P plus the betting line, to test whether our information adds anything to the market
+  Model P+  starts from the betting line and learns only the small correction our data supports (held close to the line)
 Every backtest prediction uses only games played before that game (2015 to now). Each model is compared with the
 market's own numbers (the point spread, the game total, and the team points they imply) and called better, same or
 worse once luck is accounted for. Writes:
@@ -32,6 +32,7 @@ warnings.filterwarnings("ignore")
 FIRST_SEASON, TEST_FROM = fw.FIRST_SEASON, fw.TEST_FROM
 MARGIN_PTS = 0.25      # squared points better than the market that is worth acting on
 Z_CUT = 1.64
+DAMP = 4000.0          # how strongly Model P+ is held to the betting line (bigger = stays closer to it)
 EDGE_PTS = 1.5         # how far the model must disagree with the line before we count its pick
 OUT_BACK, OUT_UP = "data/pts_backtest.csv", "data/pts_upcoming.csv"
 MODELS = ["Market", "Model P", "Model P+"]
@@ -148,8 +149,8 @@ def main():
         lt = [r for r in train if r["line"]]
         mpm = fit([r["x"] for r in train], [r["ym"] for r in train])
         mpt = fit([r["t"] for r in train], [r["yt"] for r in train])
-        mqm = fit([r["x"] + [r["g"]["spread"]] for r in lt], [r["ym"] for r in lt]) if len(lt) > 800 else None
-        mqt = fit([r["t"] + [r["g"]["total"]] for r in lt], [r["yt"] for r in lt]) if len(lt) > 800 else None
+        mqm = fit([r["x"] for r in lt], [r["ym"] - r["g"]["spread"] for r in lt], DAMP) if len(lt) > 800 else None
+        mqt = fit([r["t"] for r in lt], [r["yt"] - r["g"]["total"] for r in lt], DAMP) if len(lt) > 800 else None
         for i in blocks[key]:
             r = hist[i]
             if not r["line"]:
@@ -158,7 +159,7 @@ def main():
             row = {"season": g["season"], "y_margin": r["ym"], "y_total": r["yt"], "y_home": g["hs"], "y_away": g["as"],
                    "Market": (g["spread"], g["total"]),
                    "Model P": (pred(mpm, r["x"]), pred(mpt, r["t"])),
-                   "Model P+": (pred(mqm, r["x"] + [g["spread"]]), pred(mqt, r["t"] + [g["total"]])) if mqm and mqt else None}
+                   "Model P+": (g["spread"] + pred(mqm, r["x"]), g["total"] + pred(mqt, r["t"])) if mqm and mqt else None}
             scored.append(row)
     results = score(scored)
     os.makedirs("data", exist_ok=True)
@@ -189,8 +190,8 @@ def main():
     lt = [r for r in train if r["line"]]
     mpm = fit([r["x"] for r in train], [r["ym"] for r in train])
     mpt = fit([r["t"] for r in train], [r["yt"] for r in train])
-    mqm = fit([r["x"] + [r["g"]["spread"]] for r in lt], [r["ym"] for r in lt])
-    mqt = fit([r["t"] + [r["g"]["total"]] for r in lt], [r["yt"] for r in lt])
+    mqm = fit([r["x"] for r in lt], [r["ym"] - r["g"]["spread"] for r in lt], DAMP)
+    mqt = fit([r["t"] for r in lt], [r["yt"] - r["g"]["total"] for r in lt], DAMP)
     live = {}
     try:
         for c in csv.DictReader(open("data/game_context.csv", encoding="utf-8")):
@@ -216,7 +217,7 @@ def main():
                 total = ct
         pm, pt = pred(mpm, x), pred(mpt, t)
         if spread is not None and total is not None:
-            qm, qt = pred(mqm, x + [spread]), pred(mqt, t + [total])
+            qm, qt = spread + pred(mqm, x), total + pred(mqt, t)
         else:
             qm = qt = None
         um, ut = (qm, qt) if qm is not None else (pm, pt)
