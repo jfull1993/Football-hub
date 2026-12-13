@@ -657,11 +657,15 @@ function renderSlip() {
 }
 /* ---------- Freshness stamps, live injury flags, "both models agree" filter ---------- */
 FILES.inj = "data/injuries_latest.csv";
-let INJ_ROWS = [], BOOK_STAMP = "", BOOK_GAMES = 0;
+FILES.inact = "data/inactives_latest.csv";
+FILES.ctx = "data/game_context.csv";
+let INJ_ROWS = [], INACT_ROWS = [], CTX_ROWS = [], BOOK_STAMP = "", BOOK_GAMES = 0;
 const _loadCSV = loadCSV;
 loadCSV = async function (path) {
   const rows = await _loadCSV(path);
   if (path.indexOf("injuries_latest") >= 0) INJ_ROWS = rows;
+  if (path.indexOf("inactives_latest") >= 0) INACT_ROWS = rows;
+  if (path.indexOf("game_context") >= 0) CTX_ROWS = rows;
   if (path.indexOf("book_props") >= 0) {
     const g = {};
     rows.forEach(r => { if (/^\d{4}-\d\d-\d\d \d\d:\d\d/.test(r.fetched_at || "") && r.fetched_at > BOOK_STAMP) BOOK_STAMP = r.fetched_at; g[r.game] = 1; });
@@ -669,11 +673,24 @@ loadCSV = async function (path) {
   }
   return rows;
 };
+/* Game-day inactives: counted only from 90 minutes before kickoff, when the NFL's list is official. */
+function inactiveMap() {
+  const ko = {}, now = Date.now(), m = {};
+  CTX_ROWS.forEach(c => { ko[c.game] = c; });
+  INACT_ROWS.forEach(r => {
+    const c = ko[r.game];
+    if (!c || (c.status || "").indexOf("FINAL") >= 0) return;
+    const t = Date.parse(c.kickoff_utc);
+    if (isNaN(t) || now < t - 90 * 60000) return;
+    m[normName(r.player)] = r;
+  });
+  return m;
+}
 function isOutStatus(s) { return /\b(out|ir|doubtful|inactive|suspended|sus|pup|nfi|reserve)\b/i.test(s || ""); }
 const _prepare = prepare;
 prepare = function () {
   _prepare();
-  const inj = {};
+  const inj = {}, INACT = inactiveMap();
   INJ_ROWS.forEach(r => { inj[normName(r.player)] = r; });
   ROWS.forEach(r => {
     r.status0 = r.status || "";
@@ -683,6 +700,8 @@ prepare = function () {
       r.status = cur.toLowerCase() === r.status0.toLowerCase() ? cur : cur + (r.status0 ? " (was " + r.status0 + ")" : " (new)");
       r.statusNow = cur;
     } else { r.statusNow = r.status0; }
+    const ia = INACT[normName(r.name)];
+    if (ia) { r.statusNow = "Inactive"; r.status = "Inactive (game-day list)" + (r.status0 ? " (was " + r.status0 + ")" : ""); }
   });
 };
 statusChip = function (s) {
