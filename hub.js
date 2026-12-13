@@ -12,6 +12,10 @@
     ".hubnav button.hubadv[hidden]{display:none}",
     "body:not(.show-adv) .adv{display:none !important}",
     ".hubtip{font-size:13px;color:var(--muted)}",
+    ".hubnav button.hubref{flex:0 0 auto;min-height:34px;padding:4px 12px;font-size:13px;background:var(--card);color:var(--accent);border:1px solid var(--line);border-radius:999px;font-weight:600;cursor:pointer}",
+    ".hubstamp{font-size:12.5px;color:var(--muted)}",
+    ".hubstamp.old{color:var(--out)}",
+    ".hubnote{padding:12px 14px;border-radius:10px;background:var(--q-bg);color:var(--q);font-size:14px;line-height:1.4}",
     "@media (max-width:640px){",
     "  .wrap{padding:12px 12px 56px !important;gap:14px !important}",
     "  h1{font-size:24px !important}",
@@ -19,6 +23,10 @@
     "  button.sm{min-height:36px !important}",
     "  .controls{gap:8px !important}",
     "  .hubnav a{padding:10px 14px}",
+    "  .hubnav{flex-wrap:wrap;overflow-x:visible;row-gap:6px}",
+    "  .hubnav a{padding:10px 12px}",
+    "  .hubnav .hubsp{display:none}",
+    "  .hubnav button.hubref{margin-left:auto}",
     "  table.stack,table.stack tbody{display:block}",
     "  table.stack thead{display:none}",
     "  table.stack tr{display:block;border:1px solid var(--line);border-radius:10px;margin:0 0 10px;padding:6px 10px}",
@@ -45,7 +53,7 @@
     nav.setAttribute("aria-label", "Main menu");
     nav.innerHTML = PAGES.map(function (p) {
       return '<a href="' + p[0] + '"' + (p[0] === here ? ' class="here" aria-current="page"' : "") + ">" + p[1] + "</a>";
-    }).join("") + '<span class="hubsp"></span><button class="hubadv" hidden type="button"></button>';
+    }).join("") + '<span class="hubsp"></span><button class="hubref" type="button" title="Get the newest data">Refresh</button><button class="hubadv" hidden type="button"></button>';
     document.body.insertBefore(nav, document.body.firstChild);
 
     var btn = nav.querySelector(".hubadv");
@@ -80,6 +88,97 @@
       requestAnimationFrame(function () { queued = false; refresh(); });
     }).observe(document.body, { childList: true, subtree: true });
     refresh();
+
+    /* ---- Refresh button: clears saved copies and reloads ---- */
+    var rb = nav.querySelector(".hubref");
+    rb.addEventListener("click", function () {
+      rb.textContent = "Refreshing...";
+      rb.disabled = true;
+      var done = function () { location.reload(); };
+      var p = [];
+      try { if (window.caches) p.push(caches.keys().then(function (ks) { return Promise.all(ks.map(function (k) { return caches.delete(k); })); })); } catch (e) {}
+      try { if (navigator.serviceWorker) p.push(navigator.serviceWorker.getRegistrations().then(function (rs) { return Promise.all(rs.map(function (r) { return r.update(); })); })); } catch (e) {}
+      Promise.all(p).then(done, done);
+      setTimeout(done, 2500);
+    });
+
+    /* ---- "Data updated" stamp and plain "no data yet" notes ---- */
+    var KEY = {
+      "bets.html": [["Projections", "props.csv"], ["Sportsbook lines", "book_props.csv"]],
+      "parlay.html": [["Projections", "props.csv"], ["Sportsbook lines", "book_props.csv"]],
+      "player.html": [["Projections", "props.csv"], ["Sportsbook lines", "book_props.csv"]],
+      "lineup.html": [["Injuries", "injuries_latest.csv"], ["Schedule", "games_upcoming.csv"]]
+    };
+    function ago(d) {
+      var m = Math.round((Date.now() - d.getTime()) / 60000);
+      if (m < 2) return "just now";
+      if (m < 90) return m + " min ago";
+      var h = Math.round(m / 60);
+      if (h < 48) return h + " hr ago";
+      return Math.round(h / 24) + " days ago";
+    }
+    function csvRows(txt) {
+      var rows = [], row = [], cur = "", q = false, i, ch;
+      for (i = 0; i < txt.length; i++) {
+        ch = txt[i];
+        if (q) { if (ch === '"') { if (txt[i + 1] === '"') { cur += '"'; i++; } else q = false; } else cur += ch; }
+        else if (ch === '"') q = true;
+        else if (ch === ",") { row.push(cur); cur = ""; }
+        else if (ch === "\n") { row.push(cur); rows.push(row); row = []; cur = ""; }
+        else if (ch !== "\r") cur += ch;
+      }
+      if (cur || row.length) { row.push(cur); rows.push(row); }
+      return rows.filter(function (r) { return r.length > 1 || (r[0] || "").trim(); });
+    }
+    function getCsv(f) {
+      return fetch("data/" + f + "?t=" + Date.now(), { cache: "no-store" }).then(function (r) {
+        if (!r.ok) throw new Error("x");
+        var lm = r.headers.get("last-modified");
+        return r.text().then(function (t) { return { rows: csvRows(t), mod: lm ? new Date(lm) : null }; });
+      });
+    }
+    var host = document.querySelector(".wrap");
+    var list = KEY[here];
+    if (host && list) {
+      var stamp = document.createElement("div");
+      stamp.className = "hubstamp";
+      host.insertBefore(stamp, host.firstChild);
+      var parts = [], old = false, pending = list.length;
+      list.forEach(function (it, idx) {
+        getCsv(it[1]).then(function (d) {
+          if (d.mod && !isNaN(d.mod)) {
+            parts[idx] = it[0] + " updated " + ago(d.mod);
+            if (Date.now() - d.mod.getTime() > 36 * 3600000 && it[0] === "Sportsbook lines") old = true;
+          }
+        }, function () {}).then(function () {
+          if (--pending === 0) {
+            stamp.textContent = parts.filter(Boolean).join(" \u00b7 ");
+            if (old) stamp.classList.add("old");
+            if (!stamp.textContent) stamp.remove();
+          }
+        });
+      });
+    }
+    if (host && (here === "bets.html" || here === "parlay.html" || here === "player.html")) {
+      function note(msg) {
+        var n = document.createElement("div");
+        n.className = "hubnote";
+        n.textContent = msg;
+        var after = host.querySelector(".hubstamp");
+        host.insertBefore(n, after ? after.nextSibling : host.firstChild);
+      }
+      getCsv("games_upcoming.csv").then(function (g) {
+        if (g.rows.length < 2) { note("No upcoming games in the data right now. New games appear here once the schedule updates."); return null; }
+        return getCsv("book_props.csv").then(function (b) {
+          var hdr = b.rows[0] || [], ci = hdr.indexOf("commence_time"), live = 0, i, t;
+          if (b.rows.length < 2) { note("No sportsbook lines yet. Lines come out about 90 minutes before kickoff, so check back then. Projections still work without them."); return; }
+          if (ci >= 0) {
+            for (i = 1; i < b.rows.length; i++) { t = Date.parse(b.rows[i][ci]); if (isNaN(t) || t > Date.now()) live++; }
+            if (!live) note("The games with lines have already started, so their lines are gone. New lines show up about 90 minutes before the next kickoff.");
+          }
+        });
+      }).catch(function () {});
+    }
 
     /* ---- Installable phone app (PWA) ---- */
     function addTag(tag, attrs) {
