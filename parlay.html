@@ -84,7 +84,13 @@ input.tl2{width:72px;min-height:38px}
 </div>
 
 <div class="view" id="viewTeam" hidden>
-  <div class="banner">Information, not advice. Spread, total and team-total legs are priced here at a standard -110 (your book may differ). Their chances come from the betting market itself, so they sit near 50%: none of our models has beaten the market on game results. Use this to see the combined chance, what the sportsbook's margin costs you, and which legs move together. Team-total lines are estimated from the spread and total; type your book's line in the box and the chance updates.</div>
+  <div class="banner">Information, not advice. Spread, total and team-total legs are priced here at a standard -110 (your book may differ). Chances come from our team points model or, if you switch, from the betting market itself (about 50% on spread and total legs). The scorecard below says whether the model has actually beaten the betting lines in testing; until it has, its picks are leans, not edges. Team-total lines are estimated from the spread and total; type your book's line in the box and the chance updates.</div>
+
+  <div class="card" id="tModel">
+    <h2>Team points model</h2>
+    <div class="controls"><span class="muted">Chances from</span><div class="seg" role="group" aria-label="Chance source"><button type="button" data-tsrc="model" aria-pressed="true">Model</button><button type="button" data-tsrc="market" aria-pressed="false">Market</button></div></div>
+    <div id="tScore"><div class="muted">Loading...</div></div>
+  </div>
 
   <div class="card">
     <h2>Pick your legs</h2>
@@ -94,7 +100,8 @@ input.tl2{width:72px;min-height:38px}
 
   <div class="card" id="tSlipCard">
     <h2>Team slip</h2>
-    <div class="controls"><label class="muted">Auto-fill with the <select id="aN"><option>2</option><option selected>3</option><option>4</option><option>5</option><option>6</option><option>8</option></select> likeliest winners</label><button type="button" class="alt" data-tauto="1">Auto-fill slip</button></div>
+    <div class="controls"><label class="muted">Auto-fill with the best <select id="aN"><option>2</option><option selected>3</option><option>4</option><option>5</option><option>6</option><option>8</option></select> picks</label><label class="muted">at most <select id="aCap"><option value="1">1 per game</option><option value="2" selected>2 per game</option><option value="3">3 per game</option><option value="4">4 per game</option><option value="99">no limit</option></select></label><button type="button" class="alt" data-tauto="1">Auto-fill slip</button></div>
+    <div class="muted" id="aNote"></div>
     <div id="tSlip"><div class="muted">Tap bets above to build a parlay.</div></div>
   </div>
 
@@ -123,8 +130,10 @@ input.tl2{width:72px;min-height:38px}
 const FILES = {
   games: "data/games_upcoming.csv", props: "data/props.csv", book: "data/book_props.csv",
   pb: "data/props_b.csv", bp: "data/props_bplus.csv", inj: "data/injuries_latest.csv", cal: "data/backtest_calibration.csv",
-  inact: "data/inactives_latest.csv", ctx: "data/game_context.csv"
+  inact: "data/inactives_latest.csv", ctx: "data/game_context.csv",
+  pts: "data/pts_upcoming.csv", ptsb: "data/pts_backtest.csv"
 };
+let PTS = {}, PBACK = [], TSRC = "model";
 let GAMES = [], PROPS = [], BOOK = {}, PB = {}, BP = {}, INJ = {}, ROWS = [], CAL = {}, BETS = [];
 
 function parseCSV(text) {
@@ -538,7 +547,14 @@ function teamGames() {
     const probs = [];
     if (aml !== null && hml !== null) { const a = implied(aml), h = implied(hml); if (a !== null && h !== null) probs.push(h / (a + h)); }
     if (hs !== null) probs.push(phi(-hs / SD_M));
-    out.push({ id: g.game_id, g, hs, tot, aml, hml, pHome: probs.length ? probs.reduce((a, b) => a + b, 0) / probs.length : null });
+    const mp = TSRC === "model" ? PTS[g.game_id] : null;
+    if (mp && hs === null && mp.mkm !== null) hs = -mp.mkm;
+    let tot2 = tot;
+    if (mp && tot2 === null && mp.mkt !== null) tot2 = mp.mkt;
+    const tg = { id: g.game_id, g, hs, tot: tot2, aml, hml, pHome: probs.length ? probs.reduce((a, b) => a + b, 0) / probs.length : null,
+      mm: mp ? mp.mm : null, mt: mp ? mp.mt : null, hp: mp ? mp.hp : null, ap: mp ? mp.ap : null, sdm: mp ? mp.sdm : SD_M, sdt: mp ? mp.sdt : SD_T, sdte: mp ? mp.sdte : SD_TEAM };
+    if (tg.mm !== null) tg.pHome = phi(tg.mm / tg.sdm);
+    out.push(tg);
   });
   return out;
 }
@@ -562,16 +578,21 @@ function makeLeg(tg, kind, who, side) {
   }
   if (kind === "sp") {
     if (tg.hs === null) return null;
-    return Object.assign(base, { p: 0.5, d: STD_DEC, vec: [who === "home" ? 1 : -1, 0], text: name + " " + fmtSp(who === "home" ? tg.hs : -tg.hs), assumed: true });
+    let p = 0.5;
+    if (tg.mm !== null) { const ph = 1 - phi((-tg.hs - tg.mm) / tg.sdm); p = who === "home" ? ph : 1 - ph; }
+    return Object.assign(base, { p, d: STD_DEC, vec: [who === "home" ? 1 : -1, 0], text: name + " " + fmtSp(who === "home" ? tg.hs : -tg.hs), assumed: true });
   }
   if (kind === "tot") {
     if (tg.tot === null) return null;
-    return Object.assign(base, { p: 0.5, d: STD_DEC, vec: [0, side === "over" ? 1 : -1], text: (side === "over" ? "Over " : "Under ") + tg.tot + " (" + g.away_team + " @ " + g.home_team + ")", assumed: true });
+    let p = 0.5;
+    if (tg.mt !== null) { const po = 1 - phi((tg.tot - tg.mt) / tg.sdt); p = side === "over" ? po : 1 - po; }
+    return Object.assign(base, { p, d: STD_DEC, vec: [0, side === "over" ? 1 : -1], text: (side === "over" ? "Over " : "Under ") + tg.tot + " (" + g.away_team + " @ " + g.home_team + ")", assumed: true });
   }
   if (kind === "tt") {
-    const mean = ttMean(tg, who), line = ttLine(tg, who);
-    if (mean === null || line === null) return null;
-    const pOver = 1 - phi((line - mean) / SD_TEAM), s = side === "over" ? 1 : -1;
+    const mk = ttMean(tg, who), line = ttLine(tg, who);
+    if (mk === null || line === null) return null;
+    const mean = tg.hp !== null ? (who === "home" ? tg.hp : tg.ap) : mk;
+    const pOver = 1 - phi((line - mean) / tg.sdte), s = side === "over" ? 1 : -1;
     return Object.assign(base, { p: side === "over" ? pOver : 1 - pOver, d: STD_DEC, vec: [(who === "home" ? 0.5 : -0.5) * s, 0.5 * s], text: name + " " + (side === "over" ? "Over " : "Under ") + line + " team points", assumed: true });
   }
   return null;
@@ -633,7 +654,8 @@ function renderTeamGames() {
     const teamRow = who => {
       const name = who === "home" ? g.home_team : g.away_team, mean = ttMean(tg, who), line = ttLine(tg, who);
       if (mean === null) return "";
-      return row(name + " team points (estimated average " + mean.toFixed(1) + ")",
+      const mdl = tg.hp !== null ? (who === "home" ? tg.hp : tg.ap) : null;
+      return row(name + " team points (market average about " + mean.toFixed(1) + (mdl !== null ? ", model " + mdl.toFixed(1) : "") + ")",
         tBtn(makeLeg(tg, "tt", who, "over"), "Over") + '<input class="tl2" inputmode="decimal" data-ttline="' + esc(tg.id + "|" + who) + '" value="' + esc(line) + '" aria-label="' + esc(name) + ' team total line">' + tBtn(makeLeg(tg, "tt", who, "under"), "Under"));
     };
     return '<div class="tgame"><h3>' + esc(g.away_team) + " @ " + esc(g.home_team) + '</h3><div class="muted">' + esc(fmtDay(g.gameday)) + " · " + esc(fmtTimeET(g.gametime)) + "</div>" + sp + ml + tot + teamRow("away") + teamRow("home") + "</div>";
@@ -666,6 +688,57 @@ function renderTeamSlip() {
     '<div class="controls" style="justify-content:space-between"><div>' + legs.length + " legs · " + games + (games === 1 ? " game" : " games") + ' · chance all hit: <span class="big">' + pctS(prod) + "</span> (" + oneIn(prod) + ") · fair odds " + esc(fairOdds(prod)) + "</div></div>" +
     money + '<div class="muted">' + esc(linked.trim()) + "</div>" +
     '<div class="controls"><button class="alt" data-copy="' + esc(txt) + '">Copy as text</button><button class="alt" data-tlog="1">Log this bet</button><button class="alt" data-tclear="1">Clear slip</button></div>';
+}
+function verdictLine() {
+  const better = PBACK.filter(r => r.model === "Model P+" && r.beats_market === "Y");
+  if (!PBACK.length) return "No model results yet, so there is nothing to judge it by.";
+  return better.length ? "In testing, the model beat the betting lines on: " + better.map(r => r.target).join(", ") + "." : "In testing, the model has not beaten the betting lines, so treat its picks as leans (small edges are mostly noise).";
+}
+function renderScore() {
+  const el = $("tScore");
+  if (!PBACK.length) { el.innerHTML = '<div class="muted">The team points model has not run yet, so chances fall back to the betting market. Run the "Team points model" workflow in GitHub (Actions) to build it.</div>'; return; }
+  const get = (m, t) => PBACK.find(r => r.model === m && r.target === t);
+  const names = { "margin": "Game margin (spread, moneyline)", "total": "Game total points", "team points": "Each team's points" };
+  const vtxt = { better: "Beats the market", same: "Same as the market", worse: "Worse than the market", baseline: "" };
+  const rows = ["margin", "total", "team points"].map(t => {
+    const p = get("Model P+", t), mk = get("Market", t);
+    if (!p || !mk) return "";
+    const hit = p.hit_rate !== "" && num(p.hit_rate) !== null ? Math.round(num(p.hit_rate) * 100) + "% of " + p.big_disagreements + " games" : "n/a";
+    return "<tr><td><strong>" + esc(names[t]) + "</strong></td><td>" + esc(p.rmse) + " pts</td><td>" + esc(mk.rmse) + " pts</td><td><span class=\"chip " + (p.verdict === "better" ? "ok" : p.verdict === "worse" ? "q" : "") + "\">" + esc(vtxt[p.verdict] || p.verdict) + "</span></td><td>" + hit + "</td></tr>";
+  }).join("");
+  const n = PBACK[0] ? PBACK[0].tested : "";
+  el.innerHTML = '<div class="tw"><table class="stack"><thead><tr><th>What it predicts</th><th>Model typical miss</th><th>Market typical miss</th><th>Verdict</th><th>Right when it disagreed by 1.5+ pts</th></tr></thead><tbody>' + rows + "</tbody></table></div>" +
+    '<div class="muted">' + esc(verdictLine()) + " Tested on games it had not seen (" + esc(n) + "). A smaller miss than the market is what counts; a model that only matches the market adds nothing.</div>";
+}
+function autoFill() {
+  const n = +$("aN").value, cap = +$("aCap").value, tgs = teamGames();
+  const useModel = TSRC === "model" && tgs.some(t => t.mm !== null);
+  let c = [];
+  tgs.forEach(tg => {
+    c.push(makeLeg(tg, "ml", "away"), makeLeg(tg, "ml", "home"));
+    if (useModel) c.push(makeLeg(tg, "sp", "away"), makeLeg(tg, "sp", "home"), makeLeg(tg, "tot", "", "over"), makeLeg(tg, "tot", "", "under"),
+      makeLeg(tg, "tt", "away", "over"), makeLeg(tg, "tt", "away", "under"), makeLeg(tg, "tt", "home", "over"), makeLeg(tg, "tt", "home", "under"));
+  });
+  c = c.filter(Boolean);
+  const sc = l => useModel ? (l.d === null ? -9 : l.p * l.d - 1) : l.p;
+  c.sort((a, b) => sc(b) - sc(a));
+  const chosen = [], per = {};
+  for (const l of c) {
+    if (chosen.length >= n) break;
+    const g = l.tg.id;
+    if ((per[g] || 0) >= cap) continue;
+    if (chosen.some(x => x.tg.id === g && (rhoV(x, l) < -0.5 || rhoV(x, l) > 0.9))) continue;
+    chosen.push(l); per[g] = (per[g] || 0) + 1;
+  }
+  TSLIP = chosen.map(l => l.key); saveTSlip(); renderTeam();
+  $("aNote").textContent = !chosen.length ? "Nothing to pick: no upcoming games with lines in this game window." :
+    (useModel ? "Picked the legs where the model's chance beats the sportsbook's price by the most. " + verdictLine() + " Team-total lines are estimates, so enter your book's line." : "Picked the likeliest winners from the betting market (the model is off or has not run).");
+}
+function setSrc(s) {
+  TSRC = s === "market" ? "market" : "model";
+  lsSet("hubTeamSrc", TSRC);
+  document.querySelectorAll("[data-tsrc]").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.tsrc === TSRC)));
+  renderTeam();
 }
 function renderTeam() { renderTeamGames(); renderTeamSlip(); }
 function setMode(m) {
@@ -723,6 +796,12 @@ async function init() {
   R.inj.forEach(r => { INJ[normName(r.player)] = r; });
   const INACT = inactiveMap(R.inact, R.ctx);
   WGAMES = R.games; WCTX = R.ctx;
+  R.pts.forEach(r => {
+    const mm = num(r.pplus_margin) !== null ? num(r.pplus_margin) : num(r.p_margin), mt = num(r.pplus_total) !== null ? num(r.pplus_total) : num(r.p_total);
+    if (mm !== null && mt !== null) PTS[r.game_id] = { mm, mt, hp: (mt + mm) / 2, ap: (mt - mm) / 2, sdm: num(r.sd_margin) || SD_M, sdt: num(r.sd_total) || SD_T, sdte: num(r.sd_team) || SD_TEAM, mkm: num(r.market_margin), mkt: num(r.market_total) };
+  });
+  PBACK = R.ptsb;
+  TSRC = lsGet("hubTeamSrc") === "market" ? "market" : "model";
   R.cal.forEach(r => { if (+r.n >= 20 && num(r.avg_predicted) !== null && num(r.actual_rate) !== null) (CAL[r.stat + "|" + r.model] = CAL[r.stat + "|" + r.model] || []).push({ x: +r.avg_predicted, y: +r.actual_rate }); });
   Object.keys(CAL).forEach(k => CAL[k].sort((a, b) => a.x - b.x));
   try { BETS = JSON.parse(lsGet("hubBets") || "[]"); } catch (e) { BETS = []; }
@@ -793,13 +872,9 @@ async function init() {
   document.body.addEventListener("click", ev => {
     const t = ev.target instanceof HTMLElement ? ev.target : null;
     if (!t) return;
-    const au = t.closest("[data-tauto]"), m = t.closest("[data-mode]"), tl = t.closest("[data-tleg]"), rm = t.closest("[data-trm]"), lg = t.closest("[data-tlog]"), cl = t.closest("[data-tclear]");
-    if (au) {
-      const best = {};
-      winSides().forEach(x => { if (!best[x.gid] || x.p > best[x.gid].p) best[x.gid] = x; });
-      TSLIP = Object.values(best).sort((a, b) => b.p - a.p).slice(0, +$("aN").value).map(x => [x.gid, "ml", x.isHome ? "home" : "away", ""].join("|"));
-      saveTSlip(); renderTeam();
-    }
+    const sr = t.closest("[data-tsrc]"), au = t.closest("[data-tauto]"), m = t.closest("[data-mode]"), tl = t.closest("[data-tleg]"), rm = t.closest("[data-trm]"), lg = t.closest("[data-tlog]"), cl = t.closest("[data-tclear]");
+    if (sr) setSrc(sr.dataset.tsrc);
+    else if (au) autoFill();
     else if (m) setMode(m.dataset.mode);
     else if (tl) { const k = tl.dataset.tleg, i = TSLIP.indexOf(k); if (i >= 0) TSLIP.splice(i, 1); else TSLIP.push(k); saveTSlip(); renderTeam(); }
     else if (rm) { TSLIP = TSLIP.filter(k => k !== rm.dataset.trm); saveTSlip(); renderTeam(); }
@@ -819,6 +894,8 @@ async function init() {
       renderTeam();
     }
   });
+  renderScore();
+  document.querySelectorAll("[data-tsrc]").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.tsrc === TSRC)));
   setMode(lsGet("hubParlayMode") === "team" ? "team" : "player");
   document.addEventListener("hubwindow", () => { render(); renderWinners(); renderTeam(); });
 }
