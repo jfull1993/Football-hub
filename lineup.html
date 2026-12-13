@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>My Lineup - Football Data Hub</title>
+<script src="hub.js" defer></script>
 <style>
 :root{--bg:#f4f6f2;--card:#fff;--ink:#14201a;--muted:#55605a;--line:#d9ded8;--accent:#1f6f4a;--out-bg:#fbe3e0;--out:#8a1f11;--q-bg:#fff0cc;--q:#6b4a00;--ok-bg:#ddf0e4;--ok:#14502f;--gr-bg:#e8ece7;--gr:#34403a}
 @media (prefers-color-scheme:dark){:root{--bg:#101612;--card:#18211b;--ink:#e8efe9;--muted:#a3b0a7;--line:#2c3a31;--accent:#6fcf9b;--out-bg:#4a1d18;--out:#ffb4a8;--q-bg:#4a3a10;--q:#ffd98a;--ok-bg:#173a27;--ok:#9be3b9;--gr-bg:#243029;--gr:#c4d0c8}}
@@ -33,13 +34,14 @@ details.hist{margin-top:6px;font-size:13px;min-width:260px}
 details.hist summary{cursor:pointer;color:var(--accent);font-weight:600;min-height:24px}
 details.hist .sec{padding:6px 0;border-top:1px solid var(--line);margin-top:6px}
 details.hist ul{margin:4px 0 0;padding-left:18px}
+@media (max-width:640px){table.stack td{display:block !important;text-align:left !important}table.stack td::before{display:block;margin-bottom:2px}details.hist{min-width:0}}
 </style>
 </head>
 <body>
 <div class="wrap">
   <div>
     <h1>My Lineup</h1>
-    <div class="muted"><a href="index.html">&larr; Back to the main dashboard</a> · <a href="bets.html">Betting view</a> · <a href="player.html">Player props</a></div>
+    <div class="muted">Load your team once and see who is starting, who is hurt, and the matchup for each player.</div>
   </div>
 
   <div class="card">
@@ -83,7 +85,7 @@ details.hist ul{margin:4px 0 0;padding-left:18px}
 
   <div class="card">
     <h2 id="starTitle">Starters</h2>
-    <div class="tw"><table>
+    <div class="tw"><table class="stack">
       <thead><tr><th>Slot</th><th>Player</th><th>Status</th><th>Matchup</th><th>Line</th><th>Proj</th></tr></thead>
       <tbody id="starters"><tr><td colspan="6" class="muted">Load your team to see it here.</td></tr></tbody>
     </table></div>
@@ -91,7 +93,7 @@ details.hist ul{margin:4px 0 0;padding-left:18px}
 
   <div class="card" id="benchCard">
     <h2>Bench</h2>
-    <div class="tw"><table>
+    <div class="tw"><table class="stack">
       <thead><tr><th>Slot</th><th>Player</th><th>Status</th><th>Matchup</th><th>Line</th><th>Proj</th></tr></thead>
       <tbody id="bench"></tbody>
     </table></div>
@@ -110,7 +112,10 @@ const FILES = {
   opp: "data/player_vs_opp.csv",
   coach: "data/player_vs_coach.csv",
   spl: "data/player_splits.csv",
-  stad: "data/player_stadium.csv"
+  stad: "data/player_stadium.csv",
+  stints: "data/coordinators.csv",
+  vsc: "data/player_vs_coordinator.csv",
+  crec: "data/coordinator_record.csv"
 };
 const SLOT_ORDER = ["QB", "RB", "WR", "TE", "K", "DEF"];
 const SRC_NAMES = { sleeper: "Sleeper", yahoo: "Yahoo", espn: "ESPN" };
@@ -118,7 +123,7 @@ const NICKS = [["cardinals","ARI"],["falcons","ATL"],["ravens","BAL"],["bills","
 const COND_LABELS = { indoor: "Indoors", outdoor: "Outdoors", cold: "Cold (40°F or below)", warm: "Warm (60°F+)", windy: "Windy (15+ mph)", grass: "Grass", turf: "Turf", home: "Home", away: "Away" };
 let GAMES = [], INJMAP = {}, P = {}, IDX = null, LEAGUES = [], USER = null, SEASON = String(new Date().getFullYear());
 let PROJ = {}, PROJ_STATE = "none", WEEK = "", SCORING = "ppr", LAST = null;
-let DEF = {}, LOG = [], OPP = {}, COACH = {}, STAD = {}, SPL_ID = {}, SPL_NAME = {}, COACHES = {};
+let DEF = {}, LOG = [], OPP = {}, COACH = {}, STAD = {}, SPL_ID = {}, SPL_NAME = {}, COACHES = {}, STINTS = [], VSC = {}, CREC = {};
 
 function parseCSV(text) {
   const rows = [];
@@ -238,13 +243,16 @@ function projHTML(d) {
 }
 
 /* ---------- Matchup history (from the data folder) ---------- */
-function indexHistory(def, log, opp, coach, stad, spl, season) {
+function indexHistory(def, log, opp, coach, stad, spl, season, stints, vsc, crec) {
   def.forEach(r => { DEF[r.team] = r; });
   LOG = log;
   opp.forEach(r => { OPP[r.gsis_id + "|" + r.opponent] = r; });
   coach.forEach(r => { COACH[r.gsis_id + "|" + r.opp_head_coach] = r; });
   stad.forEach(r => { STAD[r.gsis_id + "|" + r.stadium] = r; });
   spl.forEach(r => { SPL_ID[r.gsis_id] = r; SPL_NAME[normName(r.name) + "|" + r.position] = r; });
+  STINTS = stints || [];
+  (vsc || []).forEach(r => { VSC[r.gsis_id + "|" + r.opp_coordinator] = r; });
+  (crec || []).forEach(r => { CREC[r.side + "|" + r.team + "|" + r.name] = r; });
   season.forEach(r => { COACHES[r.game_id] = { home: r.home_coach || "", away: r.away_coach || "" }; });
 }
 function gsisOf(d) {
@@ -276,6 +284,47 @@ function logStat(r, pos) {
   if (pos === "QB") return fnum(r.pass_yds, 0) + " pass yds, " + fnum(r.pass_td, 0) + " TD, " + fnum(r.int, 0) + " INT";
   if (pos === "RB") return fnum(r.rush_yds, 0) + " rush yds, " + fnum(r.rec_yds, 0) + " rec yds";
   return fnum(r.rec, 0) + " rec, " + fnum(r.rec_yds, 0) + " yds, " + fnum(r.rec_td, 0) + " TD";
+}
+function callerOn(team, side, day) {
+  let best = null;
+  STINTS.forEach(s => {
+    if (s.team !== team || s.side !== side || s.calls_plays !== "Y") return;
+    if (day < s.start_date || (s.end_date && day > s.end_date)) return;
+    if (!best || s.start_date > best.start_date) best = s;
+  });
+  return best;
+}
+function vsLg(v) { const n = num(v); return n === null ? "" : " (" + (n >= 0 ? "+" : "") + n.toFixed(1) + " vs league)"; }
+function coordHTML(d, g, gs, base, opp, home) {
+  const day = g.gameday || "";
+  const out = [];
+  const dc = callerOn(opp, "DEF", day);
+  if (dc) {
+    const k = d.pos.toLowerCase();
+    const nt = dc.note ? " <span class=\"muted\">(" + esc(dc.note) + ")</span>" : "";
+    let t = "<strong>Against defensive coordinator " + esc(dc.name) + ":</strong>" + nt + " ";
+    const v = gs ? VSC[gs + "|" + dc.name] : null;
+    if (v) { const n = num(v.games); t += fnum(v.avg_ppr) + " avg PPR in " + gamesWord(n) + smallChip(n) + vsBase(num(v.avg_ppr), base); }
+    else t += "no games on record against his defenses";
+    const r = CREC["DEF|" + opp + "|" + dc.name];
+    let more = "";
+    if (r && r[k + "_ppg"] !== undefined && r[k + "_ppg"] !== "") {
+      more = esc(dc.name) + "'s " + esc(opp) + " defenses allow " + fnum(r[k + "_ppg"]) + " PPR/game to " + esc(d.pos) + "s" + vsLg(r[k + "_vs_league"]) +
+        ", " + fnum(r.points_pg) + " points/game (league " + fnum(r.league_points_pg) + "), " + fnum(r.pass_yds_pg, 0) + " pass yds and " + fnum(r.rush_yds_pg, 0) +
+        " rush yds per game (league " + fnum(r.league_pass_yds_pg, 0) + " / " + fnum(r.league_rush_yds_pg, 0) + "), " + gamesWord(num(r.games)) + " with " + esc(opp) + smallChip(num(r.games));
+    }
+    out.push("<div class=\"sec\">" + t + (more ? "<div class=\"muted\">" + more + "</div>" : "") + "</div>");
+  }
+  const oc = callerOn(d.team, "OFF", day);
+  if (oc) {
+    const r = CREC["OFF|" + d.team + "|" + oc.name];
+    let t = "<strong>" + esc(d.team) + " play-caller " + esc(oc.name) + ":</strong> ";
+    if (r) t += fnum(r.points_pg) + " points/game (league " + fnum(r.league_points_pg) + "), " + fnum(r.pass_yds_pg, 0) + " pass yds and " + fnum(r.rush_yds_pg, 0) + " rush yds per game (league " + fnum(r.league_pass_yds_pg, 0) + " / " + fnum(r.league_rush_yds_pg, 0) + "), " + gamesWord(num(r.games)) + smallChip(num(r.games));
+    else t += "no games on record";
+    if (oc.note) t += " <span class=\"muted\">(" + esc(oc.note) + ")</span>";
+    out.push("<div class=\"sec\">" + t + "</div>");
+  }
+  return out;
 }
 function detailsHTML(d) {
   const g = d.game;
@@ -320,8 +369,10 @@ function detailsHTML(d) {
       let t = "<strong>Against head coach " + esc(coach) + ":</strong> ";
       if (c) { const n = num(c.games); t += fnum(c.avg_ppr) + " avg PPR in " + gamesWord(n) + smallChip(n) + vsBase(num(c.avg_ppr), base); }
       else t += "no games on record";
-      sec.push("<div class=\"sec\">" + t + "<div class=\"muted\">Head coach only for now. Coordinators and play-callers aren't included yet.</div></div>");
+      sec.push("<div class=\"sec\">" + t + "</div>");
     }
+    if (STINTS.length) coordHTML(d, g, gs, base, opp, home).forEach(h => sec.push(h));
+    else sec.push('<div class="sec muted">Coordinator data (coordinators.csv) did not load.</div>');
 
     const sp = SPL_ID[gs];
     if (sp) {
@@ -386,7 +437,7 @@ function matchupHTML(d) {
     w = Math.round(g.temp_f) + "°F · wind " + Math.round(g.wind_mph) + " mph · precip " + g.precip_pct + "%";
     if (num(g.wind_mph) >= 15) chips += '<span class="chip q">Windy</span>';
     if (num(g.temp_f) <= 32) chips += '<span class="chip q">Freezing</span>';
-    if (num(g.precip_pct) >= 50) { const tf = num(g.temp_f); chips += '<span class="chip q">' + (tf !== null && tf <= 32 ? "Snow" : tf !== null && tf <= 36 ? "Rain or snow" : "Rain") + " likely (" + Math.round(num(g.precip_pct)) + "%)</span>"; }
+    if (num(g.precip_pct) >= 50) chips += '<span class="chip q">Rain/snow likely</span>';
   } else w = g.weather_note || "Weather not available";
   return "<strong>" + (home ? "vs " : "@ ") + esc(opp) + "</strong><div class=\"muted\">" + esc(fmtDay(g.gameday)) + " · " +
     esc(fmtTime(g.gametime)) + " · " + esc(w) + "</div>" + chips + detailsHTML(d);
@@ -576,7 +627,7 @@ function applySource() {
 }
 
 async function init() {
-  const keys = ["games", "inj", "season", "def", "log", "opp", "coach", "spl", "stad"];
+  const keys = ["games", "inj", "season", "def", "log", "opp", "coach", "spl", "stad", "stints", "vsc", "crec"];
   const res = await Promise.allSettled(keys.map(k => loadCSV(FILES[k])));
   const R = {};
   const failed = [];
@@ -589,7 +640,7 @@ async function init() {
     const old = INJMAP[k];
     if (!old || (old.status.toLowerCase().includes("reserve") && !r.status.toLowerCase().includes("reserve"))) INJMAP[k] = r;
   });
-  indexHistory(R.def, R.log, R.opp, R.coach, R.stad, R.spl, R.season);
+  indexHistory(R.def, R.log, R.opp, R.coach, R.stad, R.spl, R.season, R.stints, R.vsc, R.crec);
   if (failed.length) $("histNote").textContent = "Some data files didn't load, so parts of the page may be empty: " + failed.join(", ");
   $("go").addEventListener("click", loadTeam);
   $("user").addEventListener("keydown", e => { if (e.key === "Enter") loadTeam(); });
@@ -618,7 +669,5 @@ async function init() {
 }
 init();
 </script>
-<script src="coord.js"></script>
-<script src="startsit.js"></script>
 </body>
 </html>
