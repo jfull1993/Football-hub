@@ -842,3 +842,44 @@ detected_at,team,player,position,old_status,new_status,detail,comment
 2026-12-13 23:52 UTC,Las Vegas Raiders,Ashton Jeanty,RB,Active,REMOVED,,
 2026-12-13 23:52 UTC,Tennessee Titans,Joey Slye,PK,Active,REMOVED,,
 2026-12-13 23:57 UTC,Green Bay Packers,Josh Jacobs,RB,Questionable,Active,,"Jacobs (finger/ankle) is ""good to go"" for Sunday's matchup with the Bills, Tom Pelissero of Netflix reports."
+2026-12-14 01:50 UTC,Buffalo Bills,Landon Jackson,DE,NEW,Out,Not Specified,inactive
+2026-12-14 01:50 UTC,Buffalo Bills,Jalon Kilgore,S,Active,Out,Not Specified,inactive
+2026-12-14 01:50 UTC,Buffalo Bills,Skyler Bell,WR,Active,Out,Not Specified,inactive
+2026-12-14 01:50 UTC,Buffalo Bills,Jude Bowry,OT,Active,Out,Not Specified,inactive
+2026-12-14 01:50 UTC,Carolina Panthers,Jonathon Brooks,RB,NEW,Active,,Brooks rushed eight times for 35 yards and caught both of his targets for 34 yards and a touchdown during Sunday's 52-35 win over the Saints.
+2026-12-14 01:50 UTC,Chicago Bears,Rome Odunze,WR,NEW,Active,,Odunze brought in four of six targets for 63 yards in the Bears' 29-23 win over the Dolphins on Sunday.
+2026-12-14 01:50 UTC,Green Bay Packers,Brandon Cisse,CB,NEW,Questionable,,Cisse (ankle) is questionable to return to Sunday's game against Buffalo.
+2026-12-14 01:50 UTC,Green Bay Packers,Jacob Monk,C,Questionable,Active,,Monk (quadriceps) is active for Sunday night's matchup versus the Bills.
+2026-12-14 01:50 UTC,Green Bay Packers,Aaron Banks,G,Questionable,Out,Not Specified,Banks (elbow) is inactive for Sunday Night Football against the Bills.
+2026-12-14 01:50 UTC,Green Bay Packers,Sean Rhyan,G,Questionable,Active,,Rhyan (ankle) is active for Sunday night's contest against Buffalo.
+2026-12-14 01:50 UTC,Green Bay Packers,Jonathan Ford,DT,Questionable,Active,,Ford (calf) is active for Sunday night's matchup with the Bills.
+2026-12-14 01:50 UTC,Green Bay Packers,MarShawn Lloyd,RB,NEW,Out,Not Specified,Lloyd (coach's decision) is listed as inactive Sunday versus the Bills.
+2026-12-14 01:50 UTC,Green Bay Packers,Benjamin St-Juste,CB,Active,Out,Not Specified,inactive
+2026-12-14 01:50 UTC,Green Bay Packers,Donovan Jennings,G,Active,Out,Not Specified,inactive
+2026-12-14 01:50 UTC,Green Bay Packers,Jager Burton,C,NEW,Out,Not Specified,inactive
+2026-12-14 01:50 UTC,Green Bay Packers,Anthony Campbell,DT,NEW,Out,Not Specified,inactive
+2026-12-14 01:50 UTC,Houston Texans,C.J. Stroud,QB,NEW,Active,,Stroud completed 32 of 50 targets for 254 yards and one touchdown with one interception in Sunday's 22-19 overtime loss to the Commanders. He added 11 rushing yards on two carries.
+2026-12-14 01:50 UTC,Houston Texans,Nico Collins,WR,NEW,Active,,Collins caught seven of nine targets for 83 yards in Sunday's 22-19 overtime loss to the Commanders.
+2026-12-14 01:50 UTC,Las Vegas Raiders,Jack Bech,WR,Active,Questionable,,"Bech suffered a concussion during Sunday's 41-18 loss to the Chargers, Sam Warren of The Athletic reports."
+2026-12-14 01:50 UTC,Miami Dolphins,Kevin Coleman Jr.,WR,NEW,Active,,Coleman caught three of four passes for 70 yards during the Dolphins' 29-23 loss to the Bears on Sunday.
+2026-12-14 01:50 UTC,New York Giants,Darnell Mooney,WR,Active,Questionable,,"Mooney suffered a knee injury during Sunday's 38-10 loss to the Seahawks, Art Stapleton of The Bergen Record reports."
+2026-12-14 01:50 UTC,New York Jets,Braelon Allen,RB,NEW,Active,,Allen rushed 16 times for 62 yards and caught one of three targets for 11 yards in Sunday's 24-22 loss to the Broncos.
+2026-12-14 01:50 UTC,Seattle Seahawks,Ty Okada,S,NEW,Questionable,,Okada (knee) has been ruled out for the remainder of Sunday's contest against the Giants.
+2026-12-14 01:50 UTC,Tennessee Titans,Cam Ward,QB,NEW,Active,,Ward completed 29 of 40 passes for 256 yards with two touchdowns and no interceptions and rushed five times for 33 yards in the Titans' 31-24 loss to the Lions on Sunday. He also fumbled once but recovered.
+2026-12-14 01:50 UTC,Washington Commanders,Stefon Diggs,WR,NEW,Active,,Diggs caught four of five targets for 48 yards in Sunday's 22-19 overtime win over the Texans.
+2026-12-14 01:50 UTC,Washington Commanders,Jacory Croskey-Merritt,RB,NEW,Active,,Croskey-Merritt carried the ball 17 times for 130 yards and caught his only target for four yards in Sunday's 22-19 overtime win over the Texans.
+2026-12-14 01:50 UTC,Buffalo Bills,Keleki Latu,TE,Active,REMOVED,,
+2026-12-14 01:50 UTC,Carolina Panthers,Aaron Hall,DT,Active,REMOVED,,
+2026-12-14 01:50 UTC,Chicago Bears,Jahdae Walker,WR,Active,REMOVED,,
+2026-12-14 01:50 UTC,Green Bay Packers,Trey Smack,PK,Active,REMOVED,,
+2026-12-14 01:50 UTC,Green Bay Packers,Kaleb Johnson,RB,Active,REMOVED,,
+2026-12-14 01:50 UTC,Green Bay Packers,Tucker Kraft,TE,Active,REMOVED,,
+2026-12-14 01:50 UTC,Green Bay Packers,Jordan Love,QB,Active,REMOVED,,
+2026-12-14 01:50 UTC,Houston Texans,Braden Smith,OT,Active,REMOVED,,
+2026-12-14 01:50 UTC,Houston Texans,Marvin Harrison Jr.,WR,Active,REMOVED,,
+2026-12-14 01:50 UTC,Miami Dolphins,Justin Joly,TE,Active,REMOVED,,
+2026-12-14 01:50 UTC,New York Jets,Adonai Mitchell,WR,Active,REMOVED,,
+2026-12-14 01:50 UTC,Seattle Seahawks,Leonard Williams,DT,Active,REMOVED,,
+2026-12-14 01:50 UTC,Tennessee Titans,Gunnar Helm,TE,Active,REMOVED,,
+2026-12-14 01:50 UTC,Washington Commanders,Rachaad White,RB,Active,REMOVED,,
+2026-12-14 01:50 UTC,Washington Commanders,Drew Stevens,PK,Active,REMOVED,,

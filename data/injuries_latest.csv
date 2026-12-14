@@ -24,7 +24,8 @@ Arizona Cardinals,Zachary Carter,DT,Active,,,,2026-12-03T02:43Z,"The Cardinals a
 Arizona Cardinals,Budda Baker,S,Active,,,,2026-12-02T02:58Z,Baker logged 11 tackles (five solo) during the Cardinals' 27-17 loss to the Commanders on Sunday.
 Arizona Cardinals,Ke'Shawn Williams,WR,Active,,,,2026-12-01T21:22Z,The Cardinals signed Williams on Tuesday.
 Arizona Cardinals,Zay Jones,WR,Active,,,,2026-12-01T01:07Z,"Jones reverted to the Cardinals' practice squad Monday, per the NFL's transaction log."
-Atlanta Falcons,Andy Dalton,QB,Active,,,,2026-12-13T21:53Z,"Head coach Kevin Stefanski said after Sunday's 27-13 loss to the Browns that he expects Dalton to remain the Falcons' starting quarterback for the team's Week 15 game versus the Commanders, Marc Raimondi of ESPN.com reports."
+Atlanta Falcons,Kyle Pitts Sr.,TE,Active,,,,2026-12-13T23:53Z,Pitts (foot) caught four of seven targets for 28 yards in Sunday's 27-13 loss to the Browns.
+Atlanta Falcons,Andy Dalton,QB,Active,,,,2026-12-13T23:53Z,Dalton completed 23 of 41 passes for 250 yards and two touchdowns in Sunday's 27-13 loss to the Browns.
 Atlanta Falcons,Drake London,WR,Active,,,,2026-12-13T21:51Z,London caught eight of 12 targets for 126 yards and a touchdown in Sunday's 27-13 loss to the Browns.
 Atlanta Falcons,Bijan Robinson,RB,Active,,,,2026-12-13T21:48Z,Robinson rushed eight times for 31 yards while catching three of four targets for 23 yards and a touchdown in Sunday's 27-13 loss to the Browns.
 Atlanta Falcons,Samson Ebukam,DE,Active,,,,2026-12-13T18:06Z,"Ebukam (hamstring) is active for Sunday's game against the Browns, Will McFadden of the Falcons' official site reports."
@@ -32,7 +33,6 @@ Atlanta Falcons,Cameron Williams,OL,Out,Illness,Not Specified,2026-12-20,2026-12
 Atlanta Falcons,Jack Strand,QB,Out,Coach's Decision,Not Specified,2026-12-20,2026-12-13T17:39Z,"Strand (coach's decision) is inactive for Sunday's game against the Browns, Will McFadden of the Falcons' official site reports."
 Atlanta Falcons,Sydney Brown,S,Active,,,,2026-12-13T17:10Z,Brown (calf) is active for Sunday's game against the Browns.
 Atlanta Falcons,Gervon Dexter Sr.,DT,Active,,,,2026-12-13T17:06Z,Dexter (knee) is listed as active for Sunday's matchup against the Browns.
-Atlanta Falcons,Kyle Pitts Sr.,TE,Active,,,,2026-12-13T16:37Z,Pitts (foot) is listed as active for Sunday's game against the Browns.
 Atlanta Falcons,LaCale London,DE,Out,Hip,Not Specified,2026-12-20,2026-12-13T16:35Z,inactive
 Atlanta Falcons,Robert Longerbeam,CB,Out,Coach's Decision,Not Specified,2026-12-20,2026-12-13T16:35Z,inactive
 Atlanta Falcons,Beaux Collins,WR,Out,Concussion,Concussion,2026-12-20,2026-12-13T16:35Z,inactive
@@ -49,6 +49,8 @@ Atlanta Falcons,Michael Penix Jr.,QB,Injured Reserve,Shoulder - AC Joint,Sprain,
 Atlanta Falcons,Xavier Watts,S,Active,,,,2026-12-10T03:34Z,Watts recorded 10 tackles (seven solo) and a pass defensed during Sunday's 20-12 loss versus the Lions.
 Atlanta Falcons,Austin Hooper,TE,Active,,,,2026-12-10T00:20Z,"Hooper (head) was not listed on Wednesday's injury report, Tori McElhaney of the Falcons' official site reports."
 Atlanta Falcons,Brian Robinson Jr.,RB,Injured Reserve,Hamstring,Not Specified,2026-12-20,2026-12-09T18:27Z,"Head coach Kevin Stefanski said Wednesday that Robinson (hamstring) won't be activated from injured reserve in Week 14 but should return before the end of the season, Tori McElhaney of the Falcons' official site reports."
+Baltimore Ravens,Ja'Kobi Lane,WR,Active,,,,2026-12-14T01:26Z,Lane caught three of four targets for 80 yards during the Ravens' 33-32 loss to the Buccaneers on Sunday.
+Baltimore Ravens,Josh Cuevas,TE,Active,,,,2026-12-14T01:13Z,Cuevas brought in all four of his targets for 25 yards and two touchdowns during the Ravens' 33-32 loss to the Buccaneers on Sunday.
 Baltimore Ravens,Derrick Henry,RB,Active,,,,2026-12-13T22:45Z,Henry rushed 15 times for 26 yards and a touchdown and failed to bring in his only target in the Ravens' 33-32 loss to the Buccaneers on Sunday.
 Baltimore Ravens,Zay Flowers,WR,Active,,,,2026-12-13T22:34Z,Flowers brought in four of nine targets for 104 yards and a touchdown and rushed once for four yards in the Ravens' 33-32 loss to the Buccaneers on Sunday.
 Baltimore Ravens,Keyon Martin,CB,Questionable,Concussion,Concussion,2026-12-20,2026-12-13T21:02Z,Martin is being evaluated for a concussion and is questionable to return to Sunday's game against the Buccaneers.
@@ -72,9 +74,11 @@ Baltimore Ravens,Roquan Smith,LB,Active,,,,2026-12-01T18:07Z,"Smith recorded nin
 Baltimore Ravens,T.J. Tampa,CB,Active,,,,2026-12-01T18:05Z,Tampa recorded 11 tackles (five solo) and two pass breakups in Sunday's 26-23 overtime loss to the Texans.
 Baltimore Ravens,Ethan Burke,LB,Active,,,,2026-12-01T18:01Z,"Burke recorded six tackles (two solo), including 2.5 sacks, in Sunday's 26-23 overtimes loss to the Texans."
 Baltimore Ravens,Mike Green,LB,Active,,,,2026-12-01T17:40Z,"Green recorded seven tackles (three solo), including 2.5 sacks, in Sunday's 26-23 overtime loss to the Texans."
-Baltimore Ravens,Josh Cuevas,TE,Active,,,,2026-12-01T02:58Z,Cuevas didn't garner any targets during Baltimore's overtime loss to the Texans on Sunday.
-Baltimore Ravens,Ja'Kobi Lane,WR,Active,,,,2026-12-01T02:49Z,Lane wasn't targeted during Baltimore's overtime loss to the Texans on Sunday.
-Buffalo Bills,Greg Rousseau,LB,Out,Knee,Not Specified,2026-12-19,2026-12-11T19:06Z,"Bills head coach Joe Brady said Friday that Rousseau (knee) won't play Sunday against the Packers, Mike Garafolo of NFL Network reports."
+Buffalo Bills,Greg Rousseau,LB,Out,Knee,Not Specified,2026-12-19,2026-12-13T23:56Z,inactive
+Buffalo Bills,Landon Jackson,DE,Out,Coach's Decision,Not Specified,2026-12-19,2026-12-13T23:56Z,inactive
+Buffalo Bills,Jalon Kilgore,S,Out,Coach's Decision,Not Specified,2026-12-19,2026-12-13T23:56Z,inactive
+Buffalo Bills,Skyler Bell,WR,Out,Coach's Decision,Not Specified,2026-12-19,2026-12-13T23:56Z,inactive
+Buffalo Bills,Jude Bowry,OT,Out,Coach's Decision,Not Specified,2026-12-19,2026-12-13T23:56Z,inactive
 Buffalo Bills,Ed Oliver,DT,Active,,,,2026-12-10T04:05Z,"Oliver recorded six tackles (three solo), including 1.5 sacks, in Sunday's loss to the Patriots."
 Buffalo Bills,Terrel Bernard,LB,Active,,,,2026-12-10T00:56Z,Bernard (hip) was not listed on Wednesday's injury report.
 Buffalo Bills,T.J. Sanders,DT,Active,,,,2026-12-10T00:54Z,Sanders (shoulder) was a full participant at the Bills' practice Wednesday.
@@ -86,8 +90,6 @@ Buffalo Bills,Ray Davis,RB,Active,,,,2026-12-08T02:31Z,Davis didn't record any s
 Buffalo Bills,Ty Johnson,RB,Active,,,,2026-12-08T02:24Z,Johnson rushed twice for six yards and caught one of two targets for 11 yards during Sunday's 26-24 loss to the Patriots.
 Buffalo Bills,Tyler Bass,PK,Active,,,,2026-12-08T02:00Z,Bass made his only field-goal attempt and made all three of his PATs during Sunday's 26-24 loss to the Patriots.
 Buffalo Bills,Mike Danna,DE,Active,,,,2026-12-07T16:09Z,
-Buffalo Bills,Jude Bowry,OT,Active,,,,2026-12-07T16:09Z,
-Buffalo Bills,Jalon Kilgore,S,Active,,,,2026-12-07T16:09Z,
 Buffalo Bills,Keon Coleman,WR,Active,,,,2026-12-07T01:29Z,"Head coach Joe Brady said after Sunday's 26-24 loss to the Patriots that Coleman will be active for the Bills' Week 14 matchup with the Packers, Lance Lysowski of The Buffalo News reports."
 Buffalo Bills,DJ Moore,WR,Active,,,,2026-12-07T01:12Z,Moore caught four of five targets for 35 yards during the Bills' 26-24 loss to the Patriots on Sunday.
 Buffalo Bills,Dalton Kincaid,TE,Active,,,,2026-12-07T01:04Z,Kincaid caught four of seven passes for 41 yards and a touchdown during Buffalo's 26-24 loss to New England on Sunday.
@@ -95,10 +97,11 @@ Buffalo Bills,Khalil Shakir,WR,Active,,,,2026-12-07T00:58Z,Shakir caught five of
 Buffalo Bills,James Cook III,RB,Active,,,,2026-12-07T00:44Z,Cook turned 15 carries into 53 yards and a touchdown and caught both of his targets for 10 yards during the Bills' 26-24 loss to the Patriots on Sunday.
 Buffalo Bills,Josh Allen,QB,Active,,,,2026-12-07T00:35Z,"Allen completed 18 of 31 passes for 217 yards, two touchdowns and one interception and turned eight carries into 70 yards during the Bills' 26-24 loss to the Patriots on Sunday."
 Buffalo Bills,Christian Benford,CB,Active,,,,2026-12-06T20:21Z,Benford (groin) is active for Sunday's game against the Patriots.
-Buffalo Bills,Skyler Bell,WR,Active,,,,2026-11-30T16:10Z,
 Buffalo Bills,Greg Gaines,DT,Active,,,,2026-11-30T16:10Z,
 Buffalo Bills,Amani Hooker,S,Active,,,,2026-11-29T18:12Z,Hooker logged one solo tackle and one pass defensed over 53 defensive snaps in the Bills' 13-10 win over the Chiefs on Thursday night.
-Buffalo Bills,Keleki Latu,TE,Active,,,,2026-11-28T05:09Z,"Latu played 18 snaps (seven on offense, 11 on special teams) but didn't show up in the box score otherwise during Thursday's 13-10 win over Kansas City."
+Carolina Panthers,Jonathon Brooks,RB,Active,,,,2026-12-14T01:23Z,Brooks rushed eight times for 35 yards and caught both of his targets for 34 yards and a touchdown during Sunday's 52-35 win over the Saints.
+Carolina Panthers,Jalen Coker,WR,Active,,,,2026-12-13T23:50Z,Coker caught eight of nine targets for 90 yards in Sunday's 52-35 win over the Saints.
+Carolina Panthers,Tommy Tremble,TE,Active,,,,2026-12-13T23:47Z,Tremble caught five of seven targets for 87 yards and two touchdowns in Sunday's 52-35 win over the Saints.
 Carolina Panthers,Tetairoa McMillan,WR,Active,,,,2026-12-13T23:41Z,McMillan caught five of six targets for 71 yards and a touchdown in Sunday's 52-35 win over the Saints.
 Carolina Panthers,Chuba Hubbard,RB,Active,,,,2026-12-13T23:36Z,Hubbard carried the ball 31 times for 174 yards and three touchdowns in Sunday's 52-35 win over New Orleans. He also caught both his targets for 21 yards.
 Carolina Panthers,Bryce Young,QB,Active,,,,2026-12-13T23:31Z,Young completed 23 of 30 passes for 312 yards and four touchdowns in Sunday's 52-35 win over the Saints.
@@ -111,7 +114,6 @@ Carolina Panthers,Patrick Jones II,LB,Out,Ankle,Not Specified,2026-12-20,2026-12
 Carolina Panthers,TeRah Edwards,DT,Out,Coach's Decision,Not Specified,2026-12-20,2026-12-13T16:43Z,inactive
 Carolina Panthers,Sam Hecht,C,Out,Coach's Decision,Not Specified,2026-12-20,2026-12-13T16:43Z,inactive
 Carolina Panthers,Ikem Ekwonu,OT,Out,Knee,Surgery,2026-12-20,2026-12-13T01:41Z,"The Panthers didn't activate Ekwonu (knee) from the reserve/PUP list Saturday, per the NFL's transaction log."
-Carolina Panthers,Tommy Tremble,TE,Active,,,,2026-12-11T19:33Z,"Tremble (knee) doesn't have an injury designation for Sunday's game against the Saints, Alex Zietlow of The Charlotte Observer reports."
 Carolina Panthers,Robert Hunt,G,Active,,,,2026-12-11T17:38Z,
 Carolina Panthers,Damien Lewis,G,Active,,,,2026-12-11T17:38Z,
 Carolina Panthers,Will Lee III,CB,Active,,,,2026-12-10T03:06Z,Lee recorded 10 tackles (seven solo) and two passes defensed during Sunday's 30-17 loss at Minnesota.
@@ -122,8 +124,9 @@ Carolina Panthers,Trevor Etienne,RB,Active,,,,2026-12-09T02:24Z,Etienne returned
 Carolina Panthers,Brycen Tremayne,WR,Active,,,,2026-12-08T16:22Z,Tremayne failed to haul in his lone target while playing four of the Panthers' 58 snaps on offense in Sunday's 30-17 loss to the Vikings.
 Carolina Panthers,Mitchell Evans,TE,Active,,,,2026-12-08T04:30Z,Evans caught both of his targets for 27 yards Sunday in the loss to Minnesota.
 Carolina Panthers,Ryan Fitzgerald,PK,Active,,,,2026-12-08T02:15Z,Fitzgerald made his only field-goal try and didn't attempt an extra point during Sunday's 30-17 loss to the Vikings.
-Carolina Panthers,Aaron Hall,DT,Active,,,,2026-12-07T16:09Z,
-Carolina Panthers,Jalen Coker,WR,Active,,,,2026-12-07T03:23Z,Coker caught one of five targets for 10 yards during Sunday's 30-17 loss to Minnesota.
+Chicago Bears,Kalif Raymond,WR,Active,,,,2026-12-14T01:31Z,Raymond caught four of seven targets for 55 yards and a touchdown during the Bears' 29-23 win over the Dolphins on Sunday.
+Chicago Bears,Caleb Williams,QB,Active,,,,2026-12-14T01:28Z,Williams completed 13 of 25 passes for 222 yards with two touchdowns and one interception and rushed five times for 20 yards in the Bears' 29-23 win over the Dolphins on Sunday.
+Chicago Bears,Rome Odunze,WR,Active,,,,2026-12-14T01:23Z,Odunze brought in four of six targets for 63 yards in the Bears' 29-23 win over the Dolphins on Sunday.
 Chicago Bears,Luther Burden III,WR,Active,,,,2026-12-13T23:30Z,Burden brought in two of five targets for 61 yards and a touchdown in the Bears' 29-23 win over the Dolphins on Sunday.
 Chicago Bears,Devin Bush,LB,Questionable,Knee,Not Specified,2026-12-19,2026-12-13T22:37Z,"Bush (knee) is on crutches with a wrapped knee following the Bears' 29-23 win over the Dolphins on Sunday, Adam Jahns of AllCHGO.com reports."
 Chicago Bears,Kyle Monangai,RB,Active,,,,2026-12-13T22:27Z,Monangai rushed 21 times for 82 yards and a touchdown and brought in one of two targets for 10 yards in the Bears' 29-23 win over the Dolphins on Sunday.
@@ -144,11 +147,8 @@ Chicago Bears,Dillon Thieneman,S,Active,,,,2026-12-10T03:28Z,Thieneman recorded 
 Chicago Bears,T.J. Edwards,LB,Active,,,,2026-12-10T03:26Z,Edwards recorded 11 tackles (six solo) in Sunday's 27-9 win over the Jaguars.
 Chicago Bears,Jeffery Simmons,DT,Active,,,,2026-12-10T03:22Z,Simmons recorded 1.0 sacks and a forced fumble in Sunday's 27-9 win over the Jaguars.
 Chicago Bears,Kyler Gordon,CB,Active,,,,2026-12-10T01:17Z,Gordon (shoulder) was not listed on Wednesday's injury report.
-Chicago Bears,Caleb Williams,QB,Active,,,,2026-12-09T22:30Z,Williams (finger) didn't appear on the Bears' initial Week 14 injury report posted Wednesday.
 Chicago Bears,Jaylon Johnson,CB,Active,,,,2026-12-09T22:07Z,"Johnson recorded three tackles, three passes defensed, two interceptions and a sack in Sunday's 27-9 win over the Jaguars."
 Chicago Bears,Roschon Johnson,RB,Active,,,,2026-12-09T01:49Z,Johnson didn't log any offensive snaps in Sunday' 27-9 win over the Jaguars.
-Chicago Bears,Kalif Raymond,WR,Active,,,,2026-12-09T01:46Z,Raymond caught two passes for eight yards on four targets in Sunday's 27-9 win over the Jaguars.
-Chicago Bears,Jahdae Walker,WR,Active,,,,2026-12-08T16:27Z,Walker wasn't targeted while taking the field for six of the Bears' 64 snaps on offense in Sunday's 27-9 win over the Jaguars.
 Cincinnati Bengals,Tee Higgins,WR,Active,,,,2026-12-13T23:25Z,Higgins secured three of six targets for 46 yards in the Bengals' 30-20 win over the Chiefs on Sunday.
 Cincinnati Bengals,Chase Brown,RB,Active,,,,2026-12-13T23:13Z,Brown rushed 17 times for 80 yards and a touchdown and brought in four of five targets for 30 yards in the Bengals' 30-20 win over the Chiefs on Sunday.
 Cincinnati Bengals,Joe Burrow,QB,Active,,,,2026-12-13T22:20Z,Burrow completed 20 of 31 passes for 217 yards with no touchdowns or interceptions and added six carries for 20 yards and a touchdown in the Bengals' 30-20 win over the Chiefs on Sunday. He also lost a fumble.
@@ -228,7 +228,7 @@ Denver Broncos,Pat Bryant,WR,Active,,,,2026-12-13T23:11Z,Bryant caught four of s
 Denver Broncos,Jaylen Waddle,WR,Active,,,,2026-12-13T23:10Z,Waddle caught all four of his targets for 57 yards in Sunday's 24-22 win over the Jets.
 Denver Broncos,RJ Harvey,RB,Active,,,,2026-12-13T23:09Z,Harvey rushed twice for 15 yards and caught all seven of his targets for 66 yards in Sunday's 24-22 win over the Jets.
 Denver Broncos,Jonah Coleman,RB,Active,,,,2026-12-13T22:47Z,Coleman rushed 14 times for 39 yards and a touchdown while catching his only target for no gain in Sunday's 24-22 win over the Jets.
-Denver Broncos,Bo Nix,QB,Active,,,,2026-12-13T22:45Z,"Nix completed 24 of 37 passes for 314 yards, one touchdown and one interception in Sunday's 24-22 win over the Jets. He added five rushing attempts for six yards."
+Denver Broncos,Bo Nix,QB,Active,,,,2026-12-13T22:45Z,"Nix completed 24 of 37 passes for 314 yards, one touchdown and one interception in Sunday's 24-22 win over the Jets. He added five rushing attempts for six yards and threw a two-point conversion."
 Denver Broncos,Jonathon Cooper,LB,Questionable,Ankle,Not Specified,2026-12-20,2026-12-13T20:35Z,"Cooper (ankle) is questionable to return to Sunday's game against the Jets, Sam Jane of The Denver Post reports."
 Denver Broncos,Justin Strnad,LB,Active,,,,2026-12-13T19:53Z,"Strnad (shoulder) has returned to Sunday's game against the Jets, Parker Gabriel of The Denver Post reports."
 Denver Broncos,Luke Wattenberg,C,Active,,,,2026-12-13T18:53Z,"Wattenberg (elbow) has returned to Sunday's game against the Jets, Parker Gabriel of The Denver Post reports."
@@ -249,6 +249,8 @@ Denver Broncos,Troy Franklin,WR,Active,,,,2026-12-08T03:08Z,Franklin caught one 
 Denver Broncos,Wil Lutz,PK,Active,,,,2026-12-08T01:05Z,Lutz made both of his field-goal tries and went 5-for-5 on PATs during Sunday's 41-10 win over the Dolphins.
 Denver Broncos,Courtland Sutton,WR,Active,,,,2026-12-07T02:56Z,Sutton didn't garner a target during Sunday's 41-10 win over the Dolphins.
 Denver Broncos,Nate Adkins,TE,Active,,,,2026-12-06T21:55Z,
+Detroit Lions,Sam LaPorta,TE,Active,,,,2026-12-14T01:17Z,LaPorta brought in three of four targets for 28 yards in the Lions' 31-24 win over the Titans on Sunday.
+Detroit Lions,Isiah Pacheco,RB,Active,,,,2026-12-14T00:05Z,Pacheco rushed 15 times for 57 yards and brought in his only target for 20 yards in the Lions' 31-24 win over the Titans on Sunday.
 Detroit Lions,Jared Goff,QB,Active,,,,2026-12-13T23:06Z,Goff competed 24 of 33 passes for 286 yards with two touchdowns and no interceptions while adding six rushes for four yards and another score in the Lions' 31-24 win over the Titans on Sunday.
 Detroit Lions,Jameson Williams,WR,Active,,,,2026-12-13T23:00Z,Williams brought in six of 10 targets for 132 yards and a touchdown and rushed once for three yards and another score in the Lions' 31-24 win over the Titans on Sunday.
 Detroit Lions,Blake Miller,OT,Questionable,Knee,Not Specified,2026-12-20,2026-12-13T22:16Z,"Miller is dealing with knee pain from an injury he suffered in Sunday's 31-24 win over the Titans, Colton Pouncy of The Athletic reports."
@@ -262,11 +264,9 @@ Detroit Lions,Derrick Moore,DE,Active,,,,2026-12-13T17:29Z,Moore (ankle) is acti
 Detroit Lions,DeAndre Carter,WR,Out,Abdomen,Not Specified,2026-12-20,2026-12-13T17:27Z,Carter (abdomen) is inactive for Sunday's game against the Titans.
 Detroit Lions,Tyler Lacy,DT,Out,Shoulder,Not Specified,2026-12-20,2026-12-13T16:45Z,inactive
 Detroit Lions,Keith Abney II,CB,Out,Coach's Decision,Not Specified,2026-12-20,2026-12-13T16:45Z,inactive
-Detroit Lions,Isiah Pacheco,RB,Active,,,,2026-12-13T16:40Z,"Pacheco (back) is active for Sunday's game against the Titans, and with Jahmyr Gibbs (ankle) inactive, the Lions may go with the hot hand between Pacheco and Sione Vaki, according to Tom Pelissero of Netflix."
 Detroit Lions,Joe Bachie,LB,Injured Reserve,Knee,Not Specified,2027-01-10,2026-12-13T00:31Z,The Lions placed Bachie (knee) on injured reserve Saturday.
 Detroit Lions,Penei Sewell,OT,Injured Reserve,Knee - MCL,Sprain,2027-01-10,2026-12-12T23:12Z,The Lions placed Sewell (knee) on injured reserve Saturday.
 Detroit Lions,Dominic Lovett,WR,Active,,,,2026-12-12T23:06Z,The Lions elevated Lovett from the practice squad to the active roster Saturday ahead of Sunday's game versus the Titans.
-Detroit Lions,Sam LaPorta,TE,Active,,,,2026-12-11T20:43Z,"LaPorta and Detroit have agreed to a four-year, $76 million extension with $37 million guaranteed at signing, Jeremy Fowler of ESPN reports."
 Detroit Lions,Bobby Wagner,LB,Active,,,,2026-12-11T18:53Z,"Lions head coach Dan Campbell said Friday that Wagner will make his team debut Sunday against the Titans, Richard Silva of The Detroit News reports."
 Detroit Lions,Devin White,LB,Active,,,,2026-12-10T03:39Z,"White recorded seven tackles (five solo), including 1.0 sacks, and an interception in Sunday's 20-12 win over the Falcons."
 Detroit Lions,Jacob Saylors,RB,Active,,,,2026-12-09T01:32Z,Saylors played two offensive snaps and didn't touch the ball in Sunday's 20-12 win over the Falcons.
@@ -274,16 +274,22 @@ Detroit Lions,Tay Martin,WR,Active,,,,2026-12-08T17:17Z,Martin went without a ta
 Detroit Lions,Jake Bates,PK,Active,,,,2026-12-08T01:46Z,Bates went 2-for-3 on field-goal tries and made both of his extra-point attempts during Sunday's 20-12 win over the Falcons.
 Detroit Lions,Isaac TeSlaa,WR,Active,,,,2026-12-06T23:25Z,TeSlaa caught his only target for a 38-yard touchdown during Sunday's 20-12 win over Atlanta.
 Detroit Lions,Tate Ratledge,G,Active,,,,2026-12-06T17:35Z,Ratledge (knee) is active for Sunday's game against the Falcons.
-Green Bay Packers,Josh Jacobs,RB,Active,,,,2026-12-13T12:06Z,"Jacobs (finger/ankle) is ""good to go"" for Sunday's matchup with the Bills, Tom Pelissero of Netflix reports."
-Green Bay Packers,Jacob Monk,C,Questionable,Quadriceps,Not Specified,2026-12-13,2026-12-13T00:59Z,"The Packers activated Monk (quadriceps) from injured reserve Saturday, but he remains questionable for Sunday's game versus the Bills."
-Green Bay Packers,Jonathan Ford,DT,Questionable,Calf,Not Specified,2026-12-13,2026-12-13T00:55Z,"The Packers activated Ford (calf) from injured reserve Saturday, but he remains questionable for Sunday's game against the Bills."
+Green Bay Packers,Brandon Cisse,CB,Questionable,Ankle,,2026-12-13,2026-12-14T01:35Z,Cisse (ankle) is questionable to return to Sunday's game against Buffalo.
+Green Bay Packers,Jacob Monk,C,Active,,,,2026-12-14T00:14Z,Monk (quadriceps) is active for Sunday night's matchup versus the Bills.
+Green Bay Packers,Aaron Banks,G,Out,Elbow,Not Specified,2026-12-20,2026-12-14T00:10Z,Banks (elbow) is inactive for Sunday Night Football against the Bills.
+Green Bay Packers,Sean Rhyan,G,Active,,,,2026-12-14T00:07Z,Rhyan (ankle) is active for Sunday night's contest against Buffalo.
+Green Bay Packers,Jonathan Ford,DT,Active,,,,2026-12-14T00:06Z,Ford (calf) is active for Sunday night's matchup with the Bills.
+Green Bay Packers,MarShawn Lloyd,RB,Out,Coach's Decision,Not Specified,2026-12-20,2026-12-14T00:00Z,Lloyd (coach's decision) is listed as inactive Sunday versus the Bills.
+Green Bay Packers,Skyy Moore,WR,Out,Ribs,Not Specified,2026-12-20,2026-12-13T23:55Z,inactive
+Green Bay Packers,Benjamin St-Juste,CB,Out,Coach's Decision,Not Specified,2026-12-20,2026-12-13T23:55Z,inactive
+Green Bay Packers,Donovan Jennings,G,Out,Coach's Decision,Not Specified,2026-12-20,2026-12-13T23:55Z,inactive
+Green Bay Packers,Jager Burton,C,Out,Coach's Decision,Not Specified,2026-12-20,2026-12-13T23:55Z,inactive
+Green Bay Packers,Anthony Campbell,DT,Out,Coach's Decision,Not Specified,2026-12-20,2026-12-13T23:55Z,inactive
+Green Bay Packers,Josh Jacobs,RB,Active,,,,2026-12-13T23:52Z,Jacobs (finger/ankle) is active for Sunday's contest against the Bills.
 Green Bay Packers,Coleman Owen,WR,Active,,,,2026-12-12T23:00Z,The Packers elevated Owen from the practice squad to the active roster Saturday ahead of Sunday's game against the Bills.
-Green Bay Packers,Sean Rhyan,G,Questionable,Ankle,,2026-12-13,2026-12-12T01:46Z,"Rhyan (ankle) is listed as questionable for Sunday's game against the Bills, Wes Hodkiewicz of the Packers' official site reports."
-Green Bay Packers,Aaron Banks,G,Questionable,Elbow,Not Specified,2026-12-13,2026-12-12T01:42Z,"Banks (elbow) is listed as questionable for Sunday's game against the Bills, Wes Hodkiewicz of the Packers' official site reports."
 Green Bay Packers,Collin Oliver,DE,Injured Reserve,Calf,Not Specified,2026-12-20,2026-12-12T01:37Z,"Oliver (Achilles/calf, IR) has been ruled out ahead of Sunday's game against the Bills, Wes Hodkiewicz of the Packers' official site reports."
 Green Bay Packers,Lukas Van Ness,DE,Active,,,,2026-12-11T23:12Z,"Van Ness (biceps/toe) does not have an injury designation for Sunday's game against the Bills, Wes Hodkiewicz of the Packers' official site reports."
 Green Bay Packers,Micah Parsons,DE,Active,,,,2026-12-11T23:10Z,"Parsons (knee) does not carry an injury designation into Sunday's game against the Bills, Wes Hodkiewicz of the Packers' official site reports."
-Green Bay Packers,Skyy Moore,WR,Out,Ribs,Not Specified,2026-12-20,2026-12-11T23:04Z,"Moore (ribs) has been ruled out for Sunday's game against the Bills, Wes Hodkiewicz of the Packers' official site reports."
 Green Bay Packers,Matthew Golden,WR,Active,,,,2026-12-11T20:50Z,Golden (ankle) doesn't have an injury designation for Sunday's game against the Bills.
 Green Bay Packers,Christian Watson,WR,Active,,,,2026-12-11T20:48Z,"Watson (ribs) doesn't have an injury designation for Sunday's game against the Bills, according to the Packers' official injury report."
 Green Bay Packers,Xavier McKinney,S,Active,,,,2026-12-10T03:37Z,McKinney recorded five total tackles (four solo) and an interception during Sunday's 33-20 win over the Saints.
@@ -293,12 +299,11 @@ Green Bay Packers,Kevin Zeitler,G,Active,,,,2026-12-10T01:59Z,Zeitler (back) log
 Green Bay Packers,J. Michael Sturdivant,WR,Active,,,,2026-12-09T01:58Z,Sturdivant didn't record a target or touch and returned a fumble for 25 yards in Sunday's 33-20 win over the Saints.
 Green Bay Packers,Savion Williams,WR,Active,,,,2026-12-08T04:11Z,Williams gained two yards on one run and caught his only target for 19 yards in Sunday's 33-20 win over the Saints.
 Green Bay Packers,Chris Brooks,RB,Active,,,,2026-12-08T04:03Z,Brooks carried twice for seven yards and caught one pass for 29 yards on two targets Sunday in the 33-20 win over New Orleans.
-Green Bay Packers,Trey Smack,PK,Active,,,,2026-12-08T00:41Z,Smack made all four of his field-goal attempts and each of his three extra-point tries during the Packers' 33-20 win over the Saints on Sunday.
-Green Bay Packers,Kaleb Johnson,RB,Active,,,,2026-12-07T17:13Z,Johnson rushed five times for 12 yards in Sunday's 33-20 win over the Saints.
-Green Bay Packers,Donovan Jennings,G,Active,,,,2026-12-07T16:19Z,
-Green Bay Packers,Benjamin St-Juste,CB,Active,,,,2026-12-07T16:19Z,
-Green Bay Packers,Tucker Kraft,TE,Active,,,,2026-12-07T01:15Z,Kraft caught both of his targets for 17 yards in Sunday's 33-20 win over New Orleans.
-Green Bay Packers,Jordan Love,QB,Active,,,,2026-12-07T00:17Z,Love completed 19 of 31 passes for 344 yards and three touchdowns with one interception in Sunday's 33-20 win over the Saints.
+Houston Texans,Xavier Hutchinson,WR,Active,,,,2026-12-14T00:24Z,Hutchinson caught six of 10 targets for 47 yards and a touchdown in Sunday's 22-19 overtime loss to the Commanders.
+Houston Texans,Jawhar Jordan,RB,Active,,,,2026-12-14T00:20Z,Jordan carried the ball 12 times for 29 yards and caught all three of his targets for seven yards in Sunday's 22-19 overtime loss to the Commanders.
+Houston Texans,Woody Marks,RB,Active,,,,2026-12-14T00:16Z,Marks carried the ball 13 times for 40 yards and caught three of five targets for 15 yards in Sunday's 22-19 overtime loss to the Commanders.
+Houston Texans,C.J. Stroud,QB,Active,,,,2026-12-14T00:01Z,Stroud completed 32 of 50 targets for 254 yards and one touchdown with one interception in Sunday's 22-19 overtime loss to the Commanders. He added 11 rushing yards on two carries.
+Houston Texans,Nico Collins,WR,Active,,,,2026-12-13T23:56Z,Collins caught seven of nine targets for 83 yards in Sunday's 22-19 overtime loss to the Commanders.
 Houston Texans,Blake Fisher,OT,Questionable,Hamstring,Not Specified,2026-12-20,2026-12-13T21:08Z,Fisher (hamstring) is questionable to return to Sunday's game against the Commanders.
 Houston Texans,Ed Ingram,G,Questionable,Ankle,Not Specified,2026-12-20,2026-12-13T20:45Z,Ingram suffered an ankle injury during Sunday's game at Washington.
 Houston Texans,Marlin Klein,TE,Questionable,Concussion,Concussion,2026-12-20,2026-12-13T19:40Z,Klein is being evaluated for a concussion and is questionable to return to Sunday's game against the Commanders.
@@ -310,20 +315,15 @@ Houston Texans,Jake Hansen,LB,Out,Back,Not Specified,2026-12-20,2026-12-13T16:33
 Houston Texans,Kayshon Boutte,WR,Out,Hip,Not Specified,2026-12-20,2026-12-13T16:33Z,inactive
 Houston Texans,Trent Brown,OT,Out,Finger,Surgery,2026-12-20,2026-12-13T16:33Z,inactive
 Houston Texans,Josh Kelly,WR,Out,Coach's Decision,Not Specified,2026-12-20,2026-12-12T18:11Z,Kelly was elevated from the practice squad Saturday for Sunday's game against the Commanders.
-Houston Texans,Jawhar Jordan,RB,Active,,,,2026-12-12T18:01Z,Jordan has been elevated from the Texans' practice squad ahead of Sunday's game against the Commanders.
 Houston Texans,Nikko Remigio,WR,Active,,,,2026-12-11T23:19Z,Remigio (concussion) does not carry an injury designation into Sunday's game against Washington.
 Houston Texans,Danielle Hunter,DE,Active,,,,2026-12-11T23:01Z,Hunter (hamstring) does not have an injury designation for Sunday's game against the Commanders.
 Houston Texans,Kayden McDonald,DT,Active,,,,2026-12-11T16:38Z,
 Houston Texans,Kamari Lassiter,CB,Active,,,,2026-12-10T03:18Z,Lassiter recorded seven tackles (four solo) and had one pass defensed for an interception in the Texans' 13-10 loss to the Steelers on Sunday.
 Houston Texans,Will Anderson Jr.,DE,Active,,,,2026-12-10T03:11Z,"Anderson posted two solo tackles, including one tackle for loss, in the Texans' 13-10 loss to the Steelers on Sunday."
-Houston Texans,Woody Marks,RB,Active,,,,2026-12-09T17:58Z,"Marks is in line to serve as the Texans' lead back for Sunday's game against the Commanders and beyond after David Montgomery was placed on injured reserve Wednesday with what Adam Schefter of ESPN relays is a season-ending foot injury, DJ Bien-Aime of ESPN.com reports."
 Houston Texans,David Montgomery,RB,Injured Reserve,Foot,Not Specified,2027-02-15,2026-12-09T16:55Z,Montgomery (foot) was placed on injured reserve by the Texans on Wednesday.
 Houston Texans,Emari Demercado,RB,Active,,,,2026-12-08T21:13Z,Demercado logged three special teams and one offensive snap in Houston's 13-10 loss to the Steelers on Sunday.
 Houston Texans,Ka'imi Fairbairn,PK,Active,,,,2026-12-08T01:53Z,Fairbairn went 1-for-2 on field-goal attempts and made his lone extra-point try during Sunday's 13-10 loss to the Steelers.
 Houston Texans,Dalton Schultz,TE,Active,,,,2026-12-07T18:27Z,Schultz caught one pass for five yards on two targets in Sunday night's 13-10 loss to the Steelers.
-Houston Texans,Braden Smith,OT,Active,,,,2026-12-07T16:21Z,
-Houston Texans,Xavier Hutchinson,WR,Active,,,,2026-12-07T05:04Z,Hutchinson caught four of seven targets for 83 yards during Sunday night's 13-10 loss to the Steelers.
-Houston Texans,Marvin Harrison Jr.,WR,Active,,,,2026-12-07T04:47Z,Harrison caught four of six targets for 48 yards during Sunday night's 13-10 loss to the Steelers.
 Indianapolis Colts,Laquon Treadwell,WR,Active,,,,2026-12-13T21:41Z,Treadwell caught five of seven targets for 56 yards in Sunday's 27-0 win over the Eagles.
 Indianapolis Colts,Tyler Warren,TE,Active,,,,2026-12-13T21:37Z,Warren caught three of six targets for 34 yards in Sunday's 27-0 rout of the Eagles.
 Indianapolis Colts,Anthony Richardson Sr.,QB,Active,,,,2026-12-13T21:33Z,Richardson completed 19 of 31 passes for 210 yards and three touchdowns in Sunday's 27-0 win over the Eagles. He added 61 rushing yards on nine carries.
@@ -399,8 +399,9 @@ Kansas City Chiefs,George Karlaftis,DE,Active,,,,2026-12-05T04:00Z,"Karlaftis ma
 Kansas City Chiefs,Chris Jones,DT,Active,,,,2026-12-05T03:57Z,"Jones logged three tackles (two solo), including 2.0 sacks, in the Chiefs' 17-10 win over the Rams on Thursday night."
 Kansas City Chiefs,Jaydn Ott,RB,Active,,,,2026-12-05T02:22Z,Ott played three snaps on special teams and didn't show up in the box score otherwise during the Chiefs' 17-10 win over the Rams on Thursday.
 Kansas City Chiefs,Cyrus Allen,WR,Active,,,,2026-12-05T02:16Z,Allen notched two catches for 15 yards on four targets in Thursday's 17-10 victory versus the Rams.
-Las Vegas Raiders,Spencer Burford,G,Questionable,Head,,2026-12-13,2026-12-13T23:44Z,questionable
-Las Vegas Raiders,Brock Bowers,TE,Active,,,,2026-12-13T19:40Z,"Bowers (ankle) is listed as active for Sunday's game against the Chargers, Ryan McFadden of ESPN.com reports."
+Las Vegas Raiders,Brock Bowers,TE,Active,,,,2026-12-14T00:54Z,Bowers posted three catches (on seven targets) for 55 yards during Sunday's 41-18 loss to the Chargers.
+Las Vegas Raiders,Jack Bech,WR,Questionable,Concussion,,2026-12-20,2026-12-14T00:32Z,"Bech suffered a concussion during Sunday's 41-18 loss to the Chargers, Sam Warren of The Athletic reports."
+Las Vegas Raiders,Spencer Burford,G,Questionable,Head,,2026-12-13,2026-12-13T23:49Z,Burford (head) is questionable to return to Sunday's game against the Chargers.
 Las Vegas Raiders,Carter Runyon,TE,Out,Coach's Decision,Not Specified,2026-12-20,2026-12-13T19:39Z,inactive
 Las Vegas Raiders,Dont'e Thornton Jr.,WR,Out,Coach's Decision,Not Specified,2026-12-20,2026-12-13T19:39Z,inactive
 Las Vegas Raiders,Dalton Johnson,S,Out,Coach's Decision,Not Specified,2026-12-20,2026-12-13T19:39Z,inactive
@@ -416,7 +417,6 @@ Las Vegas Raiders,Tonka Hemingway,DT,Active,,,,2026-12-10T01:32Z,"Hemingway (sti
 Las Vegas Raiders,Ian Thomas,TE,Active,,,,2026-12-10T01:26Z,"Thomas (ankle) was not listed on the Raiders' injury report Wednesday, Paul Gutierrez of the team's official site reports."
 Las Vegas Raiders,Nakobe Dean,LB,Active,,,,2026-12-02T03:38Z,Dean finished Sunday's 16-13 win over the Browns with 10 tackles (five solo) and a pass defense.
 Las Vegas Raiders,Connor Heyward,FB,Active,,,,2026-12-01T17:20Z,Heyward gained two yards on his lone carry and recorded an eight-yard reception across two targets in Sunday's 16-13 win over the Browns.
-Las Vegas Raiders,Jack Bech,WR,Active,,,,2026-12-01T02:50Z,Bech caught his sole target for three yards in the Raiders' 16-13 win over the Browns on Sunday.
 Las Vegas Raiders,Jalen Nailor,WR,Active,,,,2026-12-01T02:46Z,Nailor played 39 of 55 offensive snaps (70.9 percent) but didn't show up in the box score otherwise during the Raiders' 16-13 win over the Browns on Sunday.
 Las Vegas Raiders,Mike Washington Jr.,RB,Active,,,,2026-12-01T02:44Z,Washington rushed nine times for 19 yards and failed to catch his only target during Sunday night's 16-13 win over the Browns.
 Las Vegas Raiders,Tre Tucker,WR,Active,,,,2026-12-01T02:37Z,Tucker caught one of two targets for 24 yards during Sunday's 16-13 win at Cleveland.
@@ -424,6 +424,10 @@ Las Vegas Raiders,Matt Gay,PK,Active,,,,2026-12-01T01:52Z,Gay went 3-for-3 on fi
 Las Vegas Raiders,Jackson Powers-Johnson,G,Injured Reserve,Achilles,Surgery,2027-02-15,2026-12-01T01:51Z,"Powers-Johnson suffered a ruptured Achilles at practice Friday and will miss the rest of the season, Sam Warren of The Athletic reports."
 Las Vegas Raiders,Michael Mayer,TE,Active,,,,2026-11-30T05:37Z,Mayer caught all five of his targets for 73 yards and a touchdown in Sunday's 16-13 win over the Browns.
 Las Vegas Raiders,Fernando Mendoza,QB,Active,,,,2026-11-30T05:35Z,Mendoza completed 11 of 15 passes for 174 yards and one touchdown while rushing eight times for 10 yards in Sunday's 16-13 win over the Browns.
+Los Angeles Chargers,Justin Herbert,QB,Active,,,,2026-12-14T01:08Z,"Herbert completed 18 of 26 passes for 272 yards, three touchdowns and one interception in Sunday's 41-18 win over the Raiders. He also rushed nine times for 57 yards and a touchdown."
+Los Angeles Chargers,Omarion Hampton,RB,Active,,,,2026-12-14T01:07Z,Hampton rushed 16 times for 52 yards and a touchdown while catching his lone target for seven yards in Sunday's 41-18 win over the Raiders.
+Los Angeles Chargers,Ladd McConkey,WR,Active,,,,2026-12-14T01:06Z,McConkey caught six of seven targets for 60 yards and a touchdown in Sunday's 41-18 win over the Raiders.
+Los Angeles Chargers,Quentin Johnston,WR,Active,,,,2026-12-14T01:01Z,Johnston caught five of eight targets for 136 yards and a touchdown in Sunday's 41-18 win over the Raiders.
 Los Angeles Chargers,Bud Dupree,LB,Out,Coach's Decision,Not Specified,2026-12-17,2026-12-13T20:03Z,Dupree (coach's decision) is inactive for Sunday's game against the Raiders.
 Los Angeles Chargers,Jaleel McLaughlin,RB,Out,Coach's Decision,Not Specified,2026-12-17,2026-12-13T19:57Z,McLaughlin (coach's decision) is inactive for Sunday's game against the Raiders.
 Los Angeles Chargers,Jake Browning,QB,Out,Coach's Decision,Not Specified,2026-12-17,2026-12-13T19:46Z,Browning (coach's decision) is inactive but will operate as the Chargers' emergency third quarterback against the Raiders on Sunday.
@@ -442,10 +446,6 @@ Los Angeles Chargers,Charlie Kolar,TE,Active,,,,2026-12-09T01:43Z,Kolar caught h
 Los Angeles Chargers,Oronde Gadsden,TE,Active,,,,2026-12-09T01:28Z,Gadsden failed to haul in his lone target and recorded a tackle during the Chargers' 20-12 loss to the Buccaneers on Sunday.
 Los Angeles Chargers,Cameron Dicker,PK,Active,,,,2026-12-08T00:59Z,Dicker went 4-for-4 on field-goal attempts during Sunday's 20-12 loss to the Buccaneers.
 Los Angeles Chargers,Keaton Mitchell,RB,Active,,,,2026-12-07T16:55Z,Mitchel rushed three times for three yards and caught one pass for five yards on four targets in Sunday's 20-12 loss to the Bucs.
-Los Angeles Chargers,Quentin Johnston,WR,Active,,,,2026-12-06T23:59Z,Johnston caught two of four passes for 19 yards during the Chargers' 20-12 loss to the Buccaneers on Sunday.
-Los Angeles Chargers,Justin Herbert,QB,Active,,,,2026-12-06T22:59Z,Herbert completed 17 of 28 passes for 189 yards with two interceptions in Sunday's 20-12 loss to the Buccaneers. He added 14 rushing yards on three carries.
-Los Angeles Chargers,Ladd McConkey,WR,Active,,,,2026-12-06T22:51Z,McConkey caught six of nine targets for 112 yards in Sunday's 20-12 loss to the Buccaneers.
-Los Angeles Chargers,Omarion Hampton,RB,Active,,,,2026-12-06T22:47Z,Hampton carried the ball 16 times for 49 yards in Sunday's 20-12 loss to Tampa Bay.
 Los Angeles Chargers,Tarheeb Still,CB,Active,,,,2026-12-06T16:57Z,Still (ankle) is active for Sunday's game against the Buccaneers.
 Los Angeles Chargers,Brenen Thompson,WR,Injured Reserve,Hamstring,Not Specified,2027-01-03,2026-12-06T00:28Z,The Chargers placed Thompson (hamstring) on injured reserve Saturday.
 Los Angeles Chargers,Akheem Mesidor,LB,Active,,,,2026-12-05T00:08Z,"Mesidor (ankle) doesn't have an injury designation for Sunday's game against the Bucs, Noah Furtado of The Athletic reports."
@@ -474,6 +474,8 @@ Los Angeles Rams,CJ Daniels,WR,Active,,,,2026-12-05T02:16Z,Daniels failed to bri
 Los Angeles Rams,Xavier Smith,WR,Active,,,,2026-12-05T02:11Z,Smith failed to haul in his lone target and turned one carry into three yards during the Rams' 17-10 loss to the Chiefs on Thursday.
 Los Angeles Rams,Brandon McManus,PK,Active,,,,2026-12-05T01:56Z,McManus went 1-for-2 on field-goal attempts and made his only extra-point try during the Rams' 17-10 loss to the Chiefs on Thursday.
 Los Angeles Rams,Colby Parkinson,TE,Active,,,,2026-12-05T01:49Z,Parkinson hauled in all four of his targets for 29 yards in Thursday's loss to the Chiefs.
+Miami Dolphins,Kevin Coleman Jr.,WR,Active,,,,2026-12-14T01:41Z,Coleman caught three of four passes for 70 yards during the Dolphins' 29-23 loss to the Bears on Sunday.
+Miami Dolphins,Kyle McCord,QB,Active,,,,2026-12-14T01:36Z,"McCord completed 24 of 44 passes for 315 yards with a touchdown and no interceptions and rushed four times for 15 yards in the Dolphins' 29-23 loss to the Bears on Sunday. He also committed two fumbles, both which remained with Miami, including one he recovered."
 Miami Dolphins,Caleb Douglas,WR,Questionable,Quadriceps,Not Specified,2026-12-20,2026-12-13T22:08Z,"Dolphins head coach Jeff Hafley said after Sunday's 29-23 loss to the Bears that he had no update on the status of Douglas, who exited in the third quarter with a quadriceps injury, Marcel Louis-Jacques of ESPN.com reports."
 Miami Dolphins,Will Kacmarek,TE,Questionable,Ankle,Not Specified,2026-12-20,2026-12-13T21:00Z,Kacmarek (ankle) is questionable to return to Sunday's game against the Bears.
 Miami Dolphins,Jaylin Simpson,S,Questionable,Illness,Cramps,2026-12-20,2026-12-13T20:44Z,Simpson (illness) is questionable to return to Sunday's game against the Bears.
@@ -488,7 +490,6 @@ Miami Dolphins,Marcellas Dial Jr.,CB,Out,Coach's Decision,Not Specified,2026-12-
 Miami Dolphins,Christian Haynes,G,Out,Coach's Decision,Not Specified,2026-12-20,2026-12-13T16:34Z,inactive
 Miami Dolphins,Carlos Washington Jr.,RB,Active,,,,2026-12-12T23:24Z,The Dolphins elevated Washington from the practice squad to the active roster Saturday ahead of Sunday's game versus the Bears.
 Miami Dolphins,Malik Willis,QB,Injured Reserve,Groin,Not Specified,2026-12-20,2026-12-12T22:00Z,The Dolphins didn't activate Willis (groin) from injured reserve Saturday.
-Miami Dolphins,Kyle McCord,QB,Active,,,,2026-12-12T21:02Z,"McCord will start Sunday's contest against the Bears, Ian Rapoport of NFL Network reports."
 Miami Dolphins,Willie Gay Jr.,LB,Active,,,,2026-12-12T01:38Z,Gay (neck) is not listed on the Dolphins' injury report ahead of Sunday's game against the Bears.
 Miami Dolphins,JuJu Brents,CB,Active,,,,2026-12-11T22:38Z,"Brents (neck/shoulder) does not carry an injury designation into Sunday's game against the Bears, David Furones of the South Florida Sun Sentinel reports."
 Miami Dolphins,Jackson Woodard,LB,Active,,,,2026-12-11T20:17Z,
@@ -498,7 +499,6 @@ Miami Dolphins,Jacob Rodriguez,LB,Active,,,,2026-12-10T02:35Z,"Rodriguez recorde
 Miami Dolphins,Jordyn Brooks,LB,Active,,,,2026-12-10T02:31Z,Brooks recorded eight tackles (three solo) and one pass defensed in the Dolphins' 41-10 loss to the Broncos on Sunday.
 Miami Dolphins,Trey Moore,LB,Injured Reserve,Ankle,Surgery,2026-12-20,2026-12-10T02:10Z,"The Dolphins designated Moore (ankle) to return from injured reserve Wednesday, per the NFL's transaction log."
 Miami Dolphins,Jalen Tolbert,WR,Active,,,,2026-12-09T02:14Z,Tolbert caught one of two targets for 12 yards during Miami's loss to the Broncos on Sunday.
-Miami Dolphins,Justin Joly,TE,Active,,,,2026-12-09T02:09Z,Joly (coach's decision) was inactive for Sunday's 41-10 loss to the Broncos.
 Minnesota Vikings,Eric Wilson,LB,Active,,,,2026-12-12T01:52Z,Wilson recorded two solo tackles and a pass defense during the Vikings' 10-9 win over the Patriots on Thursday.
 Minnesota Vikings,Jalen Redmond,DT,Active,,,,2026-12-12T01:50Z,"Redmond registered six tackles (four solo), including 0.5 sacks, and one pass defense during Minnesota's 10-9 win over New England on Thursday."
 Minnesota Vikings,Ivan Pace Jr.,LB,Active,,,,2026-12-12T01:48Z,Pace logged eight tackles (four solo) during the Vikings' 10-9 win over the Patriots on Thursday.
@@ -549,7 +549,7 @@ New England Patriots,Kyle Williams,WR,Out,Coach's Decision,Not Specified,2026-12
 New England Patriots,Drake Maye,QB,Out,Lower Leg,Fracture,2027-01-03,2026-12-10T23:51Z,inactive
 New England Patriots,Marcus Bryant,OT,Out,Coach's Decision,Not Specified,2026-12-21,2026-12-10T23:51Z,inactive
 New England Patriots,Channing Canada,CB,Out,Coach's Decision,Not Specified,2026-12-21,2026-12-10T23:51Z,inactive
-New Orleans Saints,Jalen Moreno-Cropper,WR,Questionable,Concussion,Concussion,2026-12-20,2026-12-13T23:56Z,questionable
+New Orleans Saints,Jalen Moreno-Cropper,WR,Questionable,Concussion,Concussion,2026-12-20,2026-12-14T01:36Z,questionable
 New Orleans Saints,Juwan Johnson,TE,Active,,,,2026-12-13T23:25Z,Johnson caught six of eight targets for 70 yards in Sunday's 52-35 loss to the Panthers.
 New Orleans Saints,Jordyn Tyson,WR,Active,,,,2026-12-13T23:20Z,Tyson caught three of five targets for 26 yards and a touchdown in Sunday's 52-35 loss to the Panthers.
 New Orleans Saints,Travis Etienne Jr.,RB,Active,,,,2026-12-13T23:13Z,Etienne carried the ball 10 times for 22 yards and a touchdown and caught all three of his targets for 37 yards in Sunday's 52-35 loss to the Panthers.
@@ -574,6 +574,8 @@ New Orleans Saints,Kaden Elliss,LB,Active,,,,2026-12-10T03:13Z,Elliss recorded f
 New Orleans Saints,Alvin Kamara,RB,Active,,,,2026-12-08T02:55Z,Kamara rushed once for a loss of three yards and caught his only target for eight yards during Sunday's 33-20 loss to the Packers.
 New Orleans Saints,Jaylan Ford,LB,Active,,,,2026-12-07T16:41Z,
 New Orleans Saints,Audric Estime,RB,Active,,,,2026-12-07T01:40Z,Estime carried the ball 19 times for 106 yards in Sunday's 33-20 loss to the Packers.
+New York Giants,Dominic Zvada,PK,Active,,,,2026-12-14T01:07Z,"Zvada may soon have competition for the Giants' starting kicker role, Art Stapleton of The Bergen Record reports."
+New York Giants,Darnell Mooney,WR,Questionable,Knee,,2026-12-13,2026-12-14T00:34Z,"Mooney suffered a knee injury during Sunday's 38-10 loss to the Seahawks, Art Stapleton of The Bergen Record reports."
 New York Giants,Theo Johnson,TE,Out,Coach's Decision,Not Specified,2026-12-20,2026-12-13T20:21Z,"Johnson (coach's decision) is inactive for Sunday's game against the Seahawks, Dan Salomone of the Giants' official site reports."
 New York Giants,Tyrone Tracy Jr.,RB,Active,,,,2026-12-13T20:07Z,"Tracy (hamstring) is active for Sunday's Week 14 matchup against the Seahawks, Dan Salomone of the team's official site reports."
 New York Giants,CJ Okoye,DT,Out,Coach's Decision,Not Specified,2026-12-20,2026-12-13T20:03Z,inactive
@@ -592,13 +594,13 @@ New York Giants,Francis Mauigoa,OT,Active,,,,2026-12-11T02:00Z,"Mauigoa (neck) w
 New York Giants,Micah McFadden,LB,Active,,,,2026-12-10T02:40Z,McFadden recorded nine total tackles (four solo) during Sunday's 33-23 loss to San Francisco.
 New York Giants,Arvell Reese,LB,Active,,,,2026-12-10T02:32Z,Reese recorded eight total tackles (five solo) and two passes defensed during Sunday's 33-23 loss to the 49ers.
 New York Giants,Jalin Hyatt,WR,Active,,,,2026-12-09T16:13Z,Hyatt went without a target while playing three of the Giants' 63 snaps on offense in Sunday's 33-23 loss to the 49ers.
-New York Giants,Dominic Zvada,PK,Active,,,,2026-12-08T02:21Z,Zvada made his sole field-goal attempt and two of his three PATs in the Giants' 33-23 loss to the 49ers on Sunday.
 New York Giants,Jameis Winston,QB,Active,,,,2026-12-07T16:32Z,Winston rushed two times for three yards and a touchdown in the Giants' 33-23 loss to the 49ers on Sunday.
 New York Giants,Malachi Fields,WR,Active,,,,2026-12-07T16:19Z,Fields caught just two of seven targets for 24 yards in Sunday's 33-23 loss to the 49ers.
-New York Giants,Darnell Mooney,WR,Active,,,,2026-12-06T23:12Z,Mooney brought in three of five targets for 106 yards during the Giants' 33-23 loss to the 49ers on Sunday.
 New York Giants,J.J. McCarthy,QB,Active,,,,2026-12-06T22:36Z,"McCarthy completed 19 of 34 passes for 238 yards, two touchdowns and two interceptions in Sunday's 33-23 loss to the 49ers. He also rushed twice for five yards."
 New York Giants,Isaiah Likely,TE,Active,,,,2026-12-06T22:26Z,Likely caught seven of 11 targets for 57 yards and a touchdown in Sunday's 33-23 loss to the 49ers.
 New York Giants,Dru Phillips,CB,Active,,,,2026-12-06T20:48Z,"Phillips (head) was cleared to return to Sunday's game against the 49ers, Dan Duggan of The Athletic reports."
+New York Jets,Geno Smith,QB,Active,,,,2026-12-14T00:15Z,Smith completed 20 of 39 passes for 171 yards and a touchdown in Sunday's 24-22 loss to the Broncos. He also rushed three times for 26 yards.
+New York Jets,Braelon Allen,RB,Active,,,,2026-12-14T00:13Z,Allen rushed 16 times for 62 yards and caught one of three targets for 11 yards in Sunday's 24-22 loss to the Broncos.
 New York Jets,Garrett Wilson,WR,Active,,,,2026-12-13T22:28Z,Wilson caught five of eight targets for 46 yards in Sunday's 24-22 loss to the Broncos.
 New York Jets,Breece Hall,RB,Active,,,,2026-12-13T22:28Z,Hall rushed 11 times for 41 yards while catching three of seven targets for 15 yards in Sunday's 24-22 loss to the Broncos.
 New York Jets,Jamien Sherwood,LB,Active,,,,2026-12-13T17:01Z,Sherwood (toe) is active for Sunday's game against the Broncos.
@@ -614,7 +616,6 @@ New York Jets,Omar Cooper Jr.,WR,Active,,,,2026-12-11T21:36Z,Cooper (ankle/groin
 New York Jets,Harrison Phillips,DT,Active,,,,2026-12-11T21:30Z,
 New York Jets,David Bailey,LB,Active,,,,2026-12-10T00:47Z,Bailey (knee) was not listed on the Jets' injury report Wednesday.
 New York Jets,David Onyemata,DT,Active,,,,2026-12-08T19:26Z,"The Jets activated Onyemata (abdomen) off injured reserve Tuesday, Amanda Vogt of the Jets' official site reports."
-New York Jets,Geno Smith,QB,Active,,,,2026-12-07T19:21Z,"When asked Monday if Cade Klubnik would get playing time over the final five weeks of the season, Jets coach Aaron Glenn said Smith will remain the starting quarterback for as long as he's healthy, Rich Cimini of ESPN.com reports."
 New York Jets,Isaiah Davis,RB,Active,,,,2026-12-02T02:04Z,Davis returned his lone kickoff for 93 yards and returned five punts for 53 yards during the Jets' 23-12 win over the Dolphins on Sunday. He also added two tackles on special teams.
 New York Jets,Brandon Stephens,CB,Active,,,,2026-12-01T19:07Z,Stephens recorded six tackles (five solo) and an interception on two pass breakups in Sunday's 23-12 win over the Dolphins.
 New York Jets,Minkah Fitzpatrick,S,Active,,,,2026-12-01T19:04Z,Fitzpatrick recorded eight tackles (five solo) and an interception on two pass breakups in Sunday's 23-12 win over the Dolphins.
@@ -623,7 +624,6 @@ New York Jets,Andrew Beck,FB,Active,,,,2026-12-01T02:31Z,Beck carried the ball t
 New York Jets,Jason Sanders,PK,Active,,,,2026-12-01T01:54Z,Sanders made three of four field-goal tries and both PATs in Sunday's 23-12 win over the Dolphins.
 New York Jets,Mason Taylor,TE,Active,,,,2026-11-30T05:47Z,Taylor caught all three targets for 50 yards in Sunday's 23-12 win over the Dolphins.
 New York Jets,Kenyon Sadiq,TE,Active,,,,2026-11-30T05:40Z,Sadiq caught two passes for nine yards on two targets in Sunday's 23-12 win over the Dolphins.
-New York Jets,Adonai Mitchell,WR,Active,,,,2026-11-29T23:58Z,Mitchell caught three of four targets for 65 yards and a touchdown in Sunday's 23-12 win over the Dolphins.
 Philadelphia Eagles,Makai Lemon,WR,Active,,,,2026-12-13T22:07Z,Lemon caught four of five targets for 47 yards in Sunday's 27-0 loss to the Colts.
 Philadelphia Eagles,Joe Milton III,QB,Active,,,,2026-12-13T22:01Z,Milton completed 10 of 18 targets for 69 yards and an interception in Sunday's 27-0 loss to the Colts. He added 12 yards on two carries.
 Philadelphia Eagles,DeVonta Smith,WR,Active,,,,2026-12-13T21:52Z,Smith failed to catch any of his four targets in Sunday's 27-0 loss to the Colts.
@@ -699,6 +699,10 @@ San Francisco 49ers,Eddy Pineiro,PK,Active,,,,2026-12-08T01:42Z,Pineiro made bot
 San Francisco 49ers,Jordan Watkins,WR,Active,,,,2026-12-07T01:56Z,Watkins caught all three of his targets for 30 yards and rushed once for nine yards while also adding 49 yards as a kick returner during Sunday's 33-23 win over the Giants.
 San Francisco 49ers,Luke Farrell,TE,Active,,,,2026-12-06T23:47Z,Farrell caught both of his targets for 18 yards and a touchdown during Sunday's 33-23 win over the Giants.
 San Francisco 49ers,George Kittle,TE,Active,,,,2026-12-06T22:34Z,Kittle caught three of five targets for 58 yards and a touchdown in Sunday's 33-23 win over the Giants.
+Seattle Seahawks,Sam Darnold,QB,Active,,,,2026-12-14T01:30Z,"Darnold completed 14 of 18 passes for 234 yards, five touchdowns and no interceptions during Sunday's 38-10 win versus the Giants."
+Seattle Seahawks,Zach Charbonnet,RB,Active,,,,2026-12-14T01:00Z,Charbonnet racked up 18 carries for 65 yards and secured both of his targets for 24 yards and one touchdown
+Seattle Seahawks,Jaxon Smith-Njigba,WR,Active,,,,2026-12-14T00:45Z,Smith-Njigba hauled in seven of nine targets for 171 yards and three touchdowns during Sunday's 38-10 win against the Giants.
+Seattle Seahawks,Ty Okada,S,Questionable,Knee,,2026-12-19,2026-12-14T00:17Z,Okada (knee) has been ruled out for the remainder of Sunday's contest against the Giants.
 Seattle Seahawks,Irv Charles,WR,Questionable,Concussion,Concussion,2026-12-19,2026-12-13T22:32Z,"Charles (concussion) has been ruled out for the remainder of Sunday's game against the Giants, Corbin K. Smith of EmeraldCitySpectrum.com reports."
 Seattle Seahawks,Quenton Nelson,G,Active,,,,2026-12-13T20:39Z,Nelson (knee) is active for Sunday's game against the Giants.
 Seattle Seahawks,Nick Mullens,QB,Out,Coach's Decision,Not Specified,2026-12-19,2026-12-13T20:20Z,Mullens (coach's decision) is inactive for Sunday's game against the Giants but will serve as the emergency quarterback.
@@ -717,13 +721,10 @@ Seattle Seahawks,Tory Horton,WR,Active,,,,2026-12-09T01:39Z,Horton did not log a
 Seattle Seahawks,Rashid Shaheed,WR,Active,,,,2026-12-09T00:10Z,Shaheed caught two passes for 22 yards on three targets in Monday night's 36-10 win over the Cowboys.
 Seattle Seahawks,Cooper Kupp,WR,Active,,,,2026-12-09T00:04Z,Kupp brought in his lone target for 12 yards during the Seahawks' 36-10 win over the Cowboys on Monday.
 Seattle Seahawks,AJ Barner,TE,Active,,,,2026-12-08T05:34Z,Barner brought in one of two targets for 34 yards and rushed three times for two yards and two touchdowns in the Seahawks' 36-10 win over the Cowboys on Monday night.
-Seattle Seahawks,Sam Darnold,QB,Active,,,,2026-12-08T05:23Z,Darnold completed 10 of 14 passes for 137 yards with no touchdowns or interceptions and rushed once for eight yards in the Seahawks' 36-10 win over the Cowboys on Monday night.
 Seattle Seahawks,Jason Myers,PK,Active,,,,2026-12-08T04:58Z,Myers made all three of his field-goal attempts and went 3-for-4 on point-after tries Monday in the 36-10 win over Dallas.
-Seattle Seahawks,Zach Charbonnet,RB,Active,,,,2026-12-08T04:54Z,Charbonnet rushed 23 times for 111 yards and two touchdowns and brought in both targets for 14 yards in the Seahawks' 36-10 win over the Cowboys on Monday night. He also committed a fumble that stayed with Seattle.
-Seattle Seahawks,Jaxon Smith-Njigba,WR,Active,,,,2026-12-08T04:39Z,Smith-Njigba brought in two of three targets for 32 yards in the Seahawks' 36-10 win over the Cowboys on Monday night.
 Seattle Seahawks,Uchenna Nwosu,LB,Active,,,,2026-12-06T01:02Z,"Nwosu (ankle) does not have an injury designation for Monday's game against the Cowboys, John Boyle of the Seahawks' official site reports."
 Seattle Seahawks,DeMarcus Lawrence,LB,Active,,,,2026-12-06T00:59Z,"Lawrence (shoulder) does not have an injury designation ahead of Monday's game against the Cowboys, John Boyle of the Seahawks' official site reports."
-Seattle Seahawks,Leonard Williams,DT,Active,,,,2026-12-05T21:39Z,
+Tampa Bay Buccaneers,Jalen McMillan,WR,Active,,,,2026-12-14T01:19Z,McMillan caught three of four targets for 22 yards during the Buccaneers' 33-32 win over the Ravens on Sunday.
 Tampa Bay Buccaneers,Bucky Irving,RB,Active,,,,2026-12-13T22:49Z,Irving rushed 17 times for 48 yards and brought in all four targets for 10 yards in the Buccaneers' 33-32 win over the Ravens on Sunday.
 Tampa Bay Buccaneers,Baker Mayfield,QB,Active,,,,2026-12-13T22:39Z,Mayfield completed 35 of 47 passes for 306 yards with four touchdowns and no interceptions in the Buccaneers' 33-32 win over the Ravens on Sunday.
 Tampa Bay Buccaneers,Cody Mauch,G,Active,,,,2026-12-13T17:48Z,"Mauch (knee/hamstring) is active for Sunday's game versus Baltimore, Scott Smith of the Buccaneers' official site reports."
@@ -741,7 +742,6 @@ Tampa Bay Buccaneers,Chase McLaughlin,PK,Active,,,,2026-12-08T01:27Z,McLaughlin 
 Tampa Bay Buccaneers,Elijah Roberts,DE,Active,,,,2026-12-07T16:47Z,
 Tampa Bay Buccaneers,JJ Roberts,S,Active,,,,2026-12-07T16:47Z,
 Tampa Bay Buccaneers,Billy Schrauth,G,Active,,,,2026-12-07T16:47Z,
-Tampa Bay Buccaneers,Jalen McMillan,WR,Active,,,,2026-12-07T16:39Z,McMillan failed to catch either of his two targets in Sunday's 20-12 win over the Chargers.
 Tampa Bay Buccaneers,Ted Hurst III,WR,Active,,,,2026-12-07T16:36Z,Hurst caught two of three targets for 37 yards in Sunday's 20-12 win over the Chargers.
 Tampa Bay Buccaneers,Cade Otton,TE,Active,,,,2026-12-07T00:08Z,Otton caught all four of his targets for 58 yards in Sunday's 20-12 win over the Chargers.
 Tampa Bay Buccaneers,Emeka Egbuka,WR,Active,,,,2026-12-06T23:57Z,Egbuka caught five of seven targets for 57 yards in Sunday's 20-12 win over the Chargers.
@@ -749,6 +749,7 @@ Tampa Bay Buccaneers,SirVocea Dennis,LB,Active,,,,2026-12-04T01:12Z,Dennis (back
 Tampa Bay Buccaneers,Kenny Gainwell,RB,Injured Reserve,Shoulder,Not Specified,2027-01-03,2026-12-02T21:06Z,"Gainwell (shoulder) was placed on injured reserve by the Buccaneers on Thursday, Greg Auman of Fox Sports reports."
 Tampa Bay Buccaneers,Bauer Sharp,TE,Active,,,,2026-12-02T02:03Z,Sharp caught three of four targets for 36 yards Monday in a Week 12 loss to the Panthers.
 Tampa Bay Buccaneers,Tez Johnson,WR,Active,,,,2026-12-02T01:48Z,Johnson caught one of three targets for 23 yards in Monday's loss to Carolina. He added 17 yards on two punt returns.
+Tennessee Titans,Cam Ward,QB,Active,,,,2026-12-14T00:15Z,Ward completed 29 of 40 passes for 256 yards with two touchdowns and no interceptions and rushed five times for 33 yards in the Titans' 31-24 loss to the Lions on Sunday. He also fumbled once but recovered.
 Tennessee Titans,Tony Pollard,RB,Active,,,,2026-12-13T22:55Z,Pollard rushed 18 times for 62 yards and a touchdown and brought in all five targets for 16 yards and another score in the Titans' 31-24 loss to the Lions on Sunday.
 Tennessee Titans,Carnell Tate,WR,Active,,,,2026-12-13T22:05Z,Tate brought in six of 11 targets for 112 yards and a touchdown in the Titans' 31-24 loss to the Lions on Sunday.
 Tennessee Titans,JC Latham,OT,Questionable,Shoulder - AC Joint,Sprain,2026-12-20,2026-12-13T21:30Z,"Latham (shoulder) sustained an AC Joint sprain in Sunday's 31-24 loss to the Lions, Turron Davenport of ESPN.com reports."
@@ -773,7 +774,9 @@ Tennessee Titans,Alontae Taylor,CB,Active,,,,2026-12-10T00:24Z,"Taylor (neck) wa
 Tennessee Titans,Nicholas Singleton,RB,Active,,,,2026-12-08T02:51Z,Singleton turned his lone carry into four yards during the Titans' 27-20 win over the Commanders on Sunday.
 Tennessee Titans,Daniel Bellinger,TE,Active,,,,2026-12-08T02:45Z,Bellinger caught three of four passes for 23 yards during the Titans' 27-20 win over the Commanders on Sunday.
 Tennessee Titans,Calvin Ridley,WR,Active,,,,2026-12-08T02:35Z,Ridley played 24 offensive snaps but didn't show up in the box score otherwise during the Titans' 27-20 win over the Commanders.
-Tennessee Titans,Gunnar Helm,TE,Active,,,,2026-12-08T02:26Z,Helm failed to haul in his lone target during the Titans' 27-20 win over the Commanders on Sunday.
+Washington Commanders,Stefon Diggs,WR,Active,,,,2026-12-14T00:40Z,Diggs caught four of five targets for 48 yards in Sunday's 22-19 overtime win over the Texans.
+Washington Commanders,Jayden Daniels,QB,Active,,,,2026-12-14T00:34Z,Daniels completed 12 of 17 passes for 79 yards and a touchdown and added 75 rushing yards on nine carries in Sunday's 22-19 overtime win over the Texans.
+Washington Commanders,Jacory Croskey-Merritt,RB,Active,,,,2026-12-14T00:29Z,Croskey-Merritt carried the ball 17 times for 130 yards and caught his only target for four yards in Sunday's 22-19 overtime win over the Texans.
 Washington Commanders,Sam Cosmi,G,Questionable,Ankle,Not Specified,2026-12-20,2026-12-13T21:54Z,"Cosmi (ankle) was seen in a walking boot after Sunday's 22-19 overtime win over the Texans, Tashan Reed of The Washington Post reports."
 Washington Commanders,Dyami Brown,WR,Questionable,Knee,Not Specified,2026-12-20,2026-12-13T19:37Z,Brown (knee) won't return to Sunday's game versus the Texans.
 Washington Commanders,Treylon Burks,WR,Active,,,,2026-12-13T16:50Z,Burks is set to operate as the Commanders' No. 2 receiver again in Sunday's Week 14 matchup against the Texans due to Antonio Williams (knee) being listed as inactive for the contest.
@@ -790,12 +793,9 @@ Washington Commanders,Luke McCaffrey,WR,Injured Reserve,Neck,Stinger,2027-01-10,
 Washington Commanders,Brandon Aiyuk,WR,Active,,,,2026-12-12T15:34Z,"The Commanders won't elevate Aiyuk from their practice squad ahead of Sunday's game against the Texans, Adam Schefter of ESPN reports."
 Washington Commanders,Amik Robertson,CB,Active,,,,2026-12-12T00:29Z,"Robertson (ankle) does not have any injury designation ahead of Sunday's game against the Texans, Zach Selby of the Commanders' official site reports."
 Washington Commanders,Frankie Luvu,LB,Active,,,,2026-12-12T00:23Z,"Luvu (illness) does not have any injury designation ahead of Sunday's game against the Texans, Zach Selby of the Commanders' official site reports."
-Washington Commanders,Jayden Daniels,QB,Active,,,,2026-12-10T21:41Z,Daniels (ankle/hand/elbow) was listed as a full participant in Thursday's practice.
 Washington Commanders,Lucas Patrick,G,Active,,,,2026-12-10T21:38Z,
 Washington Commanders,Jeremy Reaves,S,Active,,,,2026-12-10T02:47Z,Reaves recorded 13 tackles (nine solo) during Sunday's 27-20 loss at Tennessee.
 Washington Commanders,Sonny Styles,LB,Active,,,,2026-12-10T02:42Z,Styles recorded 13 tackles (seven solo) and a pass defensed during Sunday's 27-20 loss at Tennessee.
 Washington Commanders,Laremy Tunsil,OT,Injured Reserve,Triceps,Surgery,2027-01-16,2026-12-09T19:44Z,"Commanders head coach Dan Quinn confirmed Wednesday that Tunsil (triceps) won't be activated from injured reserve before the end of the regular season, Tashan Reed of The Washington Post reports."
 Washington Commanders,Ben Sinnott,TE,Active,,,,2026-12-09T02:04Z,Sinnott caught both of his passes for 29 yards during the Commanders' 27-20 loss to the Titans on Sunday.
 Washington Commanders,Van Jefferson,WR,Active,,,,2026-12-09T01:58Z,Jefferson caught one of four passes for 27 yards during the Commanders' 27-20 loss to the Titans on Sunday.
-Washington Commanders,Rachaad White,RB,Active,,,,2026-12-08T02:13Z,White returned one kickoff for 22 yards during the Commanders' 27-20 loss to the Titans on Sunday.
-Washington Commanders,Drew Stevens,PK,Active,,,,2026-12-08T01:28Z,Stevens made both of his field-goal attempts and each of his two extra-point tries during the Commanders' 27-20 loss to the Titans on Sunday.
