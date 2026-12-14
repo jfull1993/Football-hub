@@ -11,6 +11,10 @@ from datetime import datetime, timedelta, timezone
 API = "https://api.the-odds-api.com/v4/sports/americanfootball_nfl"
 OUT = "data/book_props.csv"
 DAYS_AHEAD = 6
+# Optional, set by the "Refresh game lines" workflow so one game (or tonight's games) can be pulled on demand for a few credits:
+#   HOURS = only games starting within this many hours      GAME = one game like PHI@NYG, or one team like PHI
+HOURS = os.environ.get("HOURS", "").strip()
+GAME = os.environ.get("GAME", "").strip().upper().replace(" ", "")
 REGION = "us"
 # Each market costs 1 credit per game per pull. Remove a line to spend fewer credits.
 MARKETS = {
@@ -87,16 +91,23 @@ def main():
         print(f"Could not list games: HTTP {e.code}. Check the API key.")
         sys.exit(1)
     now = datetime.now(timezone.utc)
-    soon = now + timedelta(days=DAYS_AHEAD)
+    try:
+        soon = now + (timedelta(hours=float(HOURS)) if HOURS else timedelta(days=DAYS_AHEAD))
+    except ValueError:
+        soon = now + timedelta(days=DAYS_AHEAD)
+    partial = bool(HOURS or GAME)
     todo = []
     for ev in events:
         try:
             t = datetime.fromisoformat(ev["commence_time"].replace("Z", "+00:00"))
         except Exception:
             continue
-        if now <= t <= soon:
+        gk = "%s@%s" % (TEAMS.get(ev.get("away_team"), ev.get("away_team")), TEAMS.get(ev.get("home_team"), ev.get("home_team")))
+        if GAME and GAME != gk and GAME not in gk.split("@"):
+            continue
+        if now <= t <= soon or (GAME and not HOURS and t >= now - timedelta(hours=6) and t <= now + timedelta(days=DAYS_AHEAD)):
             todo.append(ev)
-    print(f"{len(todo)} games in the next {DAYS_AHEAD} days. Credits left before pulling: {left}. "
+    print(f"{len(todo)} games to pull" + (f" (game {GAME})" if GAME else "") + (f" starting within {HOURS} hours" if HOURS else f" in the next {DAYS_AHEAD} days") + f". Credits left before pulling: {left}. "
           f"This pull will cost about {len(todo) * len(MARKETS)}.")
     fetched_at = now.strftime("%Y-%m-%d %H:%M UTC")
     rows = []
@@ -118,6 +129,17 @@ def main():
         print("No prop lines came back; leaving the existing file untouched.")
         sys.exit(1)
     os.makedirs("data", exist_ok=True)
+    if partial and os.path.exists(OUT):
+        # a quick pull: swap in the new lines for these games and keep every other game's lines as they were
+        pulled = {r["game"] for r in rows}
+        cutoff = (now - timedelta(days=3)).strftime("%Y-%m-%dT%H:%M")
+        try:
+            with open(OUT, encoding="utf-8") as f:
+                old = [r for r in csv.DictReader(f) if r.get("game") not in pulled and (r.get("commence_time") or "9") >= cutoff]
+        except Exception:
+            old = []
+        print(f"Keeping {len(old)} lines for other games.")
+        rows = old + rows
     with open(OUT, "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=FIELDS)
         w.writeheader()
