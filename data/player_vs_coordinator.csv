@@ -21,7 +21,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0039793,AJ Barner,TE,Chris Shula,4,13.3
 00-0039793,AJ Barner,TE,Christian Parker,1,16.6
 00-0039793,AJ Barner,TE,Daronte Jones,1,11.9
-00-0039793,AJ Barner,TE,Dennard Wilson,1,3.8
+00-0039793,AJ Barner,TE,Dennard Wilson,2,2.9
 00-0039793,AJ Barner,TE,Dennis Allen,1,4.3
 00-0039793,AJ Barner,TE,Ejiro Evero,1,13.3
 00-0039793,AJ Barner,TE,Jeff Ulbrich,2,7.55
@@ -70,6 +70,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0033293,Aaron Jones,RB,Todd Wash,1,16.8
 00-0033293,Aaron Jones,RB,Vance Joseph,1,8.7
 00-0033293,Aaron Jones,RB,Vic Fangio,1,5.4
+00-0033293,Aaron Jones,RB,Zak Kuhr,1,9.7
 00-0023459,Aaron Rodgers,QB,Aden Durde,2,12.21
 00-0023459,Aaron Rodgers,QB,Al Golden,4,17.57
 00-0023459,Aaron Rodgers,QB,Anthony Weaver,3,19.83
@@ -108,6 +109,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0036422,Adam Trautman,TE,Al Golden,1,5.2
 00-0036422,Adam Trautman,TE,Anthony Campanile,1,3.4
 00-0036422,Adam Trautman,TE,Brandon Staley,1,9.9
+00-0036422,Adam Trautman,TE,Brian Duker,1,5.9
 00-0036422,Adam Trautman,TE,Brian Flores,1,5.3
 00-0036422,Adam Trautman,TE,Dennard Wilson,1,1.5
 00-0036422,Adam Trautman,TE,Ejiro Evero,1,18.5
@@ -140,9 +142,10 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0039890,Adonai Mitchell,WR,Rob Leonard,1,27.2
 00-0039890,Adonai Mitchell,WR,Sean Duggan,2,7.75
 00-0039890,Adonai Mitchell,WR,Steve Spagnuolo,1,0.0
-00-0039890,Adonai Mitchell,WR,Vance Joseph,2,0.5
+00-0039890,Adonai Mitchell,WR,Vance Joseph,3,2.7
 00-0038579,Aidan O'Connell,QB,Brandon Staley,2,17.87
 00-0038579,Aidan O'Connell,QB,Brian Flores,1,5.04
+00-0038579,Aidan O'Connell,QB,Chris O'Leary,1,7.68
 00-0038579,Aidan O'Connell,QB,Chris Shula,1,2.08
 00-0038579,Aidan O'Connell,QB,Ejiro Evero,1,7.28
 00-0038579,Aidan O'Connell,QB,Gus Bradley,1,20.26
@@ -219,10 +222,11 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0033906,Alvin Kamara,RB,Rob Leonard,1,5.1
 00-0033906,Alvin Kamara,RB,Steve Spagnuolo,1,12.6
 00-0033906,Alvin Kamara,RB,Todd Bowles,5,11.58
-00-0033906,Alvin Kamara,RB,Todd Wash,1,16.4
+00-0033906,Alvin Kamara,RB,Todd Wash,2,8.95
 00-0033906,Alvin Kamara,RB,Vance Joseph,2,12.95
 00-0033906,Alvin Kamara,RB,Vic Fangio,1,15.7
 00-0040039,Amar Johnson,RB,Anthony Campanile,1,0.8
+00-0040039,Amar Johnson,RB,Rob Leonard,1,0.0
 00-0040039,Amar Johnson,RB,Todd Bowles,1,0.0
 00-0032104,Ameer Abdullah,RB,Aden Durde,1,9.7
 00-0032104,Ameer Abdullah,RB,Al Golden,1,0.0
@@ -239,6 +243,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0032104,Ameer Abdullah,RB,Matt Burke,3,1.5
 00-0032104,Ameer Abdullah,RB,Mike Rutenberg,1,4.2
 00-0032104,Ameer Abdullah,RB,Nick Rallis,1,2.6
+00-0032104,Ameer Abdullah,RB,Patrick Graham,1,0.0
 00-0032104,Ameer Abdullah,RB,Raheem Morris,1,3.7
 00-0032104,Ameer Abdullah,RB,Steve Spagnuolo,7,2.27
 00-0032104,Ameer Abdullah,RB,Todd Bowles,1,0.8
@@ -254,7 +259,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0036963,Amon-Ra St. Brown,WR,Dennard Wilson,1,8.7
 00-0036963,Amon-Ra St. Brown,WR,Dennis Allen,3,28.57
 00-0036963,Amon-Ra St. Brown,WR,Ejiro Evero,1,15.5
-00-0036963,Amon-Ra St. Brown,WR,Gus Bradley,1,12.2
+00-0036963,Amon-Ra St. Brown,WR,Gus Bradley,2,18.7
 00-0036963,Amon-Ra St. Brown,WR,Jeff Ulbrich,2,13.65
 00-0036963,Amon-Ra St. Brown,WR,Jim Leonhard,1,35.2
 00-0036963,Amon-Ra St. Brown,WR,Jonathan Gannon,2,22.3
@@ -289,6 +294,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0038619,Andrei Iosivas,WR,Vance Joseph,2,6.3
 00-0038619,Andrei Iosivas,WR,Vic Fangio,1,0.0
 00-0040298,Andrew Armstrong,WR,Aden Durde,1,1.3
+00-0040298,Andrew Armstrong,WR,Al Golden,1,2.3
 00-0040298,Andrew Armstrong,WR,Brian Duker,1,0.0
 00-0040298,Andrew Armstrong,WR,Chris O'Leary,1,2.3
 00-0040298,Andrew Armstrong,WR,Chris Shula,1,0.0
@@ -311,11 +317,13 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0037292,Andrew Ogletree,TE,Sean Duggan,1,1.5
 00-0037292,Andrew Ogletree,TE,Steve Spagnuolo,2,4.4
 00-0037292,Andrew Ogletree,TE,Vance Joseph,1,0.0
+00-0037292,Andrew Ogletree,TE,Vic Fangio,1,0.0
 00-0027973,Andy Dalton,QB,Dennis Allen,1,-2.0
 00-0027973,Andy Dalton,QB,Jeff Ulbrich,1,-0.1
 00-0027973,Andy Dalton,QB,Jonathan Gannon,1,6.0
 00-0027973,Andy Dalton,QB,Kelvin Sheppard,1,10.42
 00-0027973,Andy Dalton,QB,Lou Anarumo,2,13.09
+00-0027973,Andy Dalton,QB,Mike Rutenberg,1,18.0
 00-0027973,Andy Dalton,QB,Patrick Graham,1,17.16
 00-0027973,Andy Dalton,QB,Raheem Morris,1,22.2
 00-0027973,Andy Dalton,QB,Todd Bowles,1,13.26
@@ -337,6 +345,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0039816,Anthony Gould,WR,Sean Duggan,1,4.8
 00-0039816,Anthony Gould,WR,Steve Spagnuolo,2,0.0
 00-0039816,Anthony Gould,WR,Vance Joseph,2,1.65
+00-0039816,Anthony Gould,WR,Vic Fangio,1,11.4
 00-0039164,Anthony Richardson,QB,Anthony Campanile,1,0.72
 00-0039164,Anthony Richardson,QB,Anthony Weaver,1,8.76
 00-0039164,Anthony Richardson,QB,Dennard Wilson,3,12.52
@@ -344,8 +353,9 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0039164,Anthony Richardson,QB,Matt Burke,4,13.88
 00-0039164,Anthony Richardson,QB,Raheem Morris,1,29.6
 00-0039164,Anthony Richardson,QB,Vance Joseph,1,14.38
+00-0039164,Anthony Richardson,QB,Vic Fangio,1,26.5
 00-0040394,Anthony Tyus III,RB,Anthony Weaver,1,0.0
-00-0040394,Anthony Tyus III,RB,Brandon Staley,1,0.0
+00-0040394,Anthony Tyus III,RB,Brandon Staley,2,0.0
 00-0040394,Anthony Tyus III,RB,Brian Flores,1,0.0
 00-0040394,Anthony Tyus III,RB,Jonathan Gannon,1,0.0
 00-0040394,Anthony Tyus III,RB,Kelvin Sheppard,1,0.0
@@ -397,11 +407,12 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0035021,Ashton Dulin,WR,Sean Duggan,1,4.0
 00-0035021,Ashton Dulin,WR,Steve Spagnuolo,2,3.75
 00-0035021,Ashton Dulin,WR,Vance Joseph,1,0.0
+00-0035021,Ashton Dulin,WR,Vic Fangio,1,3.8
 00-0040122,Ashton Jeanty,RB,Aden Durde,1,10.4
 00-0040122,Ashton Jeanty,RB,Anthony Campanile,1,19.9
 00-0040122,Ashton Jeanty,RB,Brandon Staley,1,12.3
 00-0040122,Ashton Jeanty,RB,Brian Duker,1,10.3
-00-0040122,Ashton Jeanty,RB,Chris O'Leary,1,10.3
+00-0040122,Ashton Jeanty,RB,Chris O'Leary,2,11.4
 00-0040122,Ashton Jeanty,RB,Chris Shula,1,21.6
 00-0040122,Ashton Jeanty,RB,Dennard Wilson,1,16.6
 00-0040122,Ashton Jeanty,RB,Dennis Allen,1,33.5
@@ -428,7 +439,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0039373,Audric Estime,RB,Mike Rutenberg,1,14.7
 00-0039373,Audric Estime,RB,Steve Spagnuolo,2,7.35
 00-0039373,Audric Estime,RB,Todd Bowles,1,1.1
-00-0039373,Audric Estime,RB,Todd Wash,1,2.1
+00-0039373,Audric Estime,RB,Todd Wash,2,1.45
 00-0033699,Austin Ekeler,RB,Al Golden,1,6.4
 00-0033699,Austin Ekeler,RB,Chris Shula,1,5.4
 00-0033699,Austin Ekeler,RB,Dennard Wilson,2,5.8
@@ -436,6 +447,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0033699,Austin Ekeler,RB,Gus Bradley,1,5.2
 00-0033699,Austin Ekeler,RB,Jeff Ulbrich,1,21.0
 00-0033699,Austin Ekeler,RB,Lou Anarumo,2,9.35
+00-0033699,Austin Ekeler,RB,Matt Burke,1,9.8
 00-0033699,Austin Ekeler,RB,Patrick Graham,3,10.73
 00-0033699,Austin Ekeler,RB,Raheem Morris,2,17.4
 00-0033699,Austin Ekeler,RB,Steve Spagnuolo,4,13.47
@@ -458,6 +470,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0032392,Austin Hooper,TE,Kelvin Sheppard,1,1.6
 00-0032392,Austin Hooper,TE,Lou Anarumo,2,5.55
 00-0032392,Austin Hooper,TE,Matt Burke,1,-0.5
+00-0032392,Austin Hooper,TE,Mike Rutenberg,1,0.0
 00-0032392,Austin Hooper,TE,Nick Rallis,1,6.8
 00-0032392,Austin Hooper,TE,Patrick Graham,1,3.9
 00-0032392,Austin Hooper,TE,Raheem Morris,1,4.1
@@ -469,7 +482,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0036841,Austin Trammell,WR,Lou Anarumo,1,0.0
 00-0036841,Austin Trammell,WR,Matt Burke,1,5.3
 00-0036841,Austin Trammell,WR,Nick Rallis,3,0.0
-00-0036841,Austin Trammell,WR,Patrick Graham,1,1.5
+00-0036841,Austin Trammell,WR,Patrick Graham,2,0.75
 00-0036841,Austin Trammell,WR,Vic Fangio,1,6.0
 00-0036950,Avery Williams,RB,Aden Durde,1,0.0
 00-0036950,Avery Williams,RB,Brandon Staley,1,1.2
@@ -483,7 +496,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0036950,Avery Williams,RB,Vic Fangio,1,0.0
 00-0034855,Baker Mayfield,QB,Aden Durde,1,26.66
 00-0034855,Baker Mayfield,QB,Al Golden,1,11.64
-00-0034855,Baker Mayfield,QB,Anthony Weaver,1,17.44
+00-0034855,Baker Mayfield,QB,Anthony Weaver,2,22.84
 00-0034855,Baker Mayfield,QB,Brandon Staley,3,6.41
 00-0034855,Baker Mayfield,QB,Brian Flores,2,13.65
 00-0034855,Baker Mayfield,QB,Chris O'Leary,1,19.36
@@ -528,6 +541,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0041099,Barion Brown,WR,Patrick Graham,1,8.7
 00-0041099,Barion Brown,WR,Todd Wash,1,0.0
 00-0041094,Bauer Sharp,TE,Al Golden,1,0.0
+00-0041094,Bauer Sharp,TE,Anthony Weaver,1,4.8
 00-0041094,Bauer Sharp,TE,Brian Flores,1,0.0
 00-0041094,Bauer Sharp,TE,Chris O'Leary,1,2.5
 00-0041094,Bauer Sharp,TE,Christian Parker,1,0.0
@@ -589,6 +603,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0040509,Ben Yurosek,TE,Jim Leonhard,1,0.0
 00-0040509,Ben Yurosek,TE,Jonathan Gannon,1,1.7
 00-0040509,Ben Yurosek,TE,Kelvin Sheppard,2,1.7
+00-0040509,Ben Yurosek,TE,Zak Kuhr,1,5.8
 00-0040719,Bhayshul Tuten,RB,Aden Durde,1,4.8
 00-0040719,Bhayshul Tuten,RB,Al Golden,2,13.25
 00-0040719,Bhayshul Tuten,RB,Anthony Weaver,1,8.9
@@ -600,6 +615,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0040719,Bhayshul Tuten,RB,Matt Burke,3,11.6
 00-0040719,Bhayshul Tuten,RB,Mike Rutenberg,1,9.8
 00-0040719,Bhayshul Tuten,RB,Nick Rallis,1,1.7
+00-0040719,Bhayshul Tuten,RB,Patrick Graham,1,13.9
 00-0040719,Bhayshul Tuten,RB,Steve Spagnuolo,1,2.1
 00-0040719,Bhayshul Tuten,RB,Vance Joseph,1,14.2
 00-0040719,Bhayshul Tuten,RB,Vic Fangio,1,11.6
@@ -618,6 +634,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0038542,Bijan Robinson,RB,Kelvin Sheppard,1,15.2
 00-0038542,Bijan Robinson,RB,Lou Anarumo,1,10.8
 00-0038542,Bijan Robinson,RB,Matt Burke,1,11.8
+00-0038542,Bijan Robinson,RB,Mike Rutenberg,1,14.4
 00-0038542,Bijan Robinson,RB,Nick Rallis,2,23.7
 00-0038542,Bijan Robinson,RB,Patrick Graham,1,31.3
 00-0038542,Bijan Robinson,RB,Raheem Morris,1,17.2
@@ -641,7 +658,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0039738,Blake Corum,RB,Lou Anarumo,1,3.6
 00-0039738,Blake Corum,RB,Matt Burke,1,2.6
 00-0039738,Blake Corum,RB,Nick Rallis,6,11.88
-00-0039738,Blake Corum,RB,Raheem Morris,1,5.4
+00-0039738,Blake Corum,RB,Raheem Morris,2,8.75
 00-0039738,Blake Corum,RB,Rob Leonard,1,17.1
 00-0039738,Blake Corum,RB,Steve Spagnuolo,1,13.0
 00-0039738,Blake Corum,RB,Todd Bowles,1,2.4
@@ -652,6 +669,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0038710,Blake Whiteheart,TE,Anthony Weaver,3,1.67
 00-0038710,Blake Whiteheart,TE,Brandon Staley,1,0.0
 00-0038710,Blake Whiteheart,TE,Dennard Wilson,1,0.0
+00-0038710,Blake Whiteheart,TE,Jeff Ulbrich,1,0.0
 00-0038710,Blake Whiteheart,TE,Kelvin Sheppard,1,0.0
 00-0038710,Blake Whiteheart,TE,Matt Burke,1,0.0
 00-0038710,Blake Whiteheart,TE,Patrick Graham,2,0.95
@@ -670,6 +688,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0037091,Bo Melton,WR,Ejiro Evero,2,4.55
 00-0037091,Bo Melton,WR,Gus Bradley,1,0.8
 00-0037091,Bo Melton,WR,Jeff Ulbrich,1,0.0
+00-0037091,Bo Melton,WR,Jim Leonhard,1,2.5
 00-0037091,Bo Melton,WR,Kelvin Sheppard,3,0.97
 00-0037091,Bo Melton,WR,Matt Burke,1,1.7
 00-0037091,Bo Melton,WR,Nick Rallis,2,2.15
@@ -680,6 +699,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0039732,Bo Nix,QB,Aden Durde,2,7.75
 00-0039732,Bo Nix,QB,Al Golden,1,25.74
 00-0039732,Bo Nix,QB,Anthony Campanile,2,14.65
+00-0039732,Bo Nix,QB,Brian Duker,1,17.16
 00-0039732,Bo Nix,QB,Chris O'Leary,1,7.92
 00-0039732,Bo Nix,QB,Chris Shula,1,24.14
 00-0039732,Bo Nix,QB,Dennard Wilson,1,6.84
@@ -706,7 +726,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0038488,Brady Russell,RB,Chris Shula,3,0.0
 00-0038488,Brady Russell,RB,Christian Parker,1,0.0
 00-0038488,Brady Russell,RB,Daronte Jones,1,3.0
-00-0038488,Brady Russell,RB,Dennard Wilson,1,0.0
+00-0038488,Brady Russell,RB,Dennard Wilson,2,0.0
 00-0038488,Brady Russell,RB,Dennis Allen,1,0.0
 00-0038488,Brady Russell,RB,Ejiro Evero,1,0.0
 00-0038488,Brady Russell,RB,Jeff Ulbrich,1,0.0
@@ -735,7 +755,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0039794,Braelon Allen,RB,Sean Duggan,2,13.9
 00-0039794,Braelon Allen,RB,Steve Spagnuolo,1,5.4
 00-0039794,Braelon Allen,RB,Todd Bowles,1,6.7
-00-0039794,Braelon Allen,RB,Vance Joseph,1,5.6
+00-0039794,Braelon Allen,RB,Vance Joseph,2,6.95
 00-0039794,Braelon Allen,RB,Zak Kuhr,1,12.4
 00-0031236,Brandin Cooks,WR,Aden Durde,2,6.55
 00-0031236,Brandin Cooks,WR,Brandon Staley,2,16.85
@@ -790,7 +810,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0038643,Brayden Willis,TE,Anthony Weaver,1,0.0
 00-0038643,Brayden Willis,TE,Brandon Staley,1,0.0
 00-0038643,Brayden Willis,TE,Brian Flores,1,0.0
-00-0038643,Brayden Willis,TE,Chris Shula,2,0.0
+00-0038643,Brayden Willis,TE,Chris Shula,3,0.0
 00-0038643,Brayden Willis,TE,Christian Parker,1,0.0
 00-0038643,Brayden Willis,TE,Dennard Wilson,1,0.0
 00-0038643,Brayden Willis,TE,Dennis Allen,1,0.0
@@ -821,7 +841,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0038120,Breece Hall,RB,Sean Duggan,1,2.3
 00-0038120,Breece Hall,RB,Steve Spagnuolo,2,10.8
 00-0038120,Breece Hall,RB,Todd Bowles,1,9.2
-00-0038120,Breece Hall,RB,Vance Joseph,3,12.7
+00-0038120,Breece Hall,RB,Vance Joseph,4,11.67
 00-0038120,Breece Hall,RB,Vic Fangio,1,27.7
 00-0039458,Brenden Bates,TE,Al Golden,1,1.6
 00-0039458,Brenden Bates,TE,Dennis Allen,1,0.0
@@ -839,6 +859,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0038935,Brenton Strange,TE,Matt Burke,5,6.3
 00-0038935,Brenton Strange,TE,Mike Rutenberg,1,10.3
 00-0038935,Brenton Strange,TE,Nick Rallis,1,14.3
+00-0038935,Brenton Strange,TE,Patrick Graham,1,0.0
 00-0038935,Brenton Strange,TE,Steve Spagnuolo,1,3.2
 00-0038935,Brenton Strange,TE,Vance Joseph,2,9.3
 00-0038935,Brenton Strange,TE,Vic Fangio,1,13.8
@@ -906,6 +927,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0039893,Brian Thomas Jr.,WR,Lou Anarumo,3,9.27
 00-0039893,Brian Thomas Jr.,WR,Matt Burke,4,12.02
 00-0039893,Brian Thomas Jr.,WR,Mike Rutenberg,1,7.0
+00-0039893,Brian Thomas Jr.,WR,Patrick Graham,1,2.0
 00-0039893,Brian Thomas Jr.,WR,Steve Spagnuolo,1,12.0
 00-0039893,Brian Thomas Jr.,WR,Vance Joseph,2,5.4
 00-0039893,Brian Thomas Jr.,WR,Vic Fangio,2,3.1
@@ -919,6 +941,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0037132,Britain Covey,WR,Ejiro Evero,1,0.0
 00-0037132,Britain Covey,WR,Gus Bradley,1,0.0
 00-0037132,Britain Covey,WR,Jeff Ulbrich,1,0.0
+00-0037132,Britain Covey,WR,Lou Anarumo,1,3.2
 00-0037132,Britain Covey,WR,Patrick Graham,1,0.0
 00-0037132,Britain Covey,WR,Raheem Morris,1,0.0
 00-0037132,Britain Covey,WR,Steve Spagnuolo,1,0.0
@@ -938,6 +961,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0039338,Brock Bowers,TE,Anthony Weaver,1,31.3
 00-0039338,Brock Bowers,TE,Brandon Staley,1,27.6
 00-0039338,Brock Bowers,TE,Brian Duker,1,28.2
+00-0039338,Brock Bowers,TE,Chris O'Leary,1,8.5
 00-0039338,Brock Bowers,TE,Chris Shula,2,16.3
 00-0039338,Brock Bowers,TE,Dennis Allen,1,9.6
 00-0039338,Brock Bowers,TE,Ejiro Evero,1,7.1
@@ -954,7 +978,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0037834,Brock Purdy,QB,Anthony Campanile,1,17.66
 00-0037834,Brock Purdy,QB,Anthony Weaver,1,21.12
 00-0037834,Brock Purdy,QB,Brian Flores,3,16.31
-00-0037834,Brock Purdy,QB,Chris Shula,3,16.95
+00-0037834,Brock Purdy,QB,Chris Shula,4,17.59
 00-0037834,Brock Purdy,QB,Christian Parker,1,31.66
 00-0037834,Brock Purdy,QB,Daronte Jones,1,17.36
 00-0037834,Brock Purdy,QB,Dennard Wilson,2,27.76
@@ -1008,7 +1032,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0039150,Bryce Young,QB,Aden Durde,1,8.86
 00-0039150,Bryce Young,QB,Anthony Campanile,1,8.16
 00-0039150,Bryce Young,QB,Anthony Weaver,2,13.99
-00-0039150,Bryce Young,QB,Brandon Staley,3,8.36
+00-0039150,Bryce Young,QB,Brandon Staley,4,13.31
 00-0039150,Bryce Young,QB,Brian Flores,2,13.68
 00-0039150,Bryce Young,QB,Chris Shula,1,22.54
 00-0039150,Bryce Young,QB,Dennis Allen,1,31.44
@@ -1026,7 +1050,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0038840,Brycen Tremayne,WR,Aden Durde,1,0.0
 00-0038840,Brycen Tremayne,WR,Anthony Campanile,1,0.0
 00-0038840,Brycen Tremayne,WR,Anthony Weaver,2,1.75
-00-0038840,Brycen Tremayne,WR,Brandon Staley,2,0.0
+00-0038840,Brycen Tremayne,WR,Brandon Staley,3,0.0
 00-0038840,Brycen Tremayne,WR,Brian Flores,1,0.0
 00-0038840,Brycen Tremayne,WR,Chris Shula,1,0.0
 00-0038840,Brycen Tremayne,WR,Dennis Allen,1,0.0
@@ -1039,7 +1063,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0038840,Brycen Tremayne,WR,Vance Joseph,1,0.0
 00-0038840,Brycen Tremayne,WR,Vic Fangio,1,0.0
 00-0039361,Bucky Irving,RB,Al Golden,1,20.3
-00-0039361,Bucky Irving,RB,Anthony Weaver,1,8.3
+00-0039361,Bucky Irving,RB,Anthony Weaver,2,9.05
 00-0039361,Bucky Irving,RB,Brandon Staley,1,16.1
 00-0039361,Bucky Irving,RB,Brian Flores,1,7.8
 00-0039361,Bucky Irving,RB,Chris O'Leary,1,20.8
@@ -1065,6 +1089,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0039163,C.J. Stroud,QB,Chris O'Leary,1,35.36
 00-0039163,C.J. Stroud,QB,Chris Shula,1,8.72
 00-0039163,C.J. Stroud,QB,Christian Parker,1,23.08
+00-0039163,C.J. Stroud,QB,Daronte Jones,1,13.26
 00-0039163,C.J. Stroud,QB,Dennard Wilson,4,14.16
 00-0039163,C.J. Stroud,QB,Ejiro Evero,1,12.9
 00-0039163,C.J. Stroud,QB,Gus Bradley,5,18.8
@@ -1080,6 +1105,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0041106,C.J. Williams,WR,Dennis Allen,1,0.0
 00-0041106,C.J. Williams,WR,Gus Bradley,1,2.1
 00-0041399,CJ Daniels,WR,Nick Rallis,1,3.2
+00-0041399,CJ Daniels,WR,Raheem Morris,1,3.0
 00-0041399,CJ Daniels,WR,Steve Spagnuolo,1,0.0
 00-0041326,CJ Donaldson,RB,Anthony Weaver,1,0.2
 00-0041326,CJ Donaldson,RB,Brian Flores,1,3.0
@@ -1091,7 +1117,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0041056,Cade Klubnik,QB,Jim Leonhard,1,6.08
 00-0038129,Cade Otton,TE,Aden Durde,1,12.1
 00-0038129,Cade Otton,TE,Al Golden,1,5.6
-00-0038129,Cade Otton,TE,Anthony Weaver,1,7.3
+00-0038129,Cade Otton,TE,Anthony Weaver,2,14.4
 00-0038129,Cade Otton,TE,Brandon Staley,2,6.45
 00-0038129,Cade Otton,TE,Brian Flores,2,6.25
 00-0038129,Cade Otton,TE,Chris O'Leary,1,9.8
@@ -1118,6 +1144,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0039359,Cade Stover,TE,Brian Flores,1,0.0
 00-0039359,Cade Stover,TE,Chris Shula,1,6.2
 00-0039359,Cade Stover,TE,Christian Parker,1,3.0
+00-0039359,Cade Stover,TE,Daronte Jones,1,0.0
 00-0039359,Cade Stover,TE,Dennard Wilson,3,4.83
 00-0039359,Cade Stover,TE,Gus Bradley,2,1.95
 00-0039359,Cade Stover,TE,Jeff Ulbrich,1,0.0
@@ -1127,6 +1154,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0039359,Cade Stover,TE,Nick Rallis,1,5.2
 00-0039359,Cade Stover,TE,Patrick Graham,1,0.0
 00-0041523,Caleb Douglas,WR,Brian Duker,2,14.45
+00-0041523,Caleb Douglas,WR,Dennis Allen,1,12.4
 00-0041523,Caleb Douglas,WR,Jim Leonhard,1,5.0
 00-0041523,Caleb Douglas,WR,Kelvin Sheppard,1,13.0
 00-0041523,Caleb Douglas,WR,Lou Anarumo,1,10.1
@@ -1147,6 +1175,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0039918,Caleb Williams,QB,Kelvin Sheppard,3,19.62
 00-0039918,Caleb Williams,QB,Matt Burke,1,7.36
 00-0039918,Caleb Williams,QB,Nick Rallis,1,9.18
+00-0039918,Caleb Williams,QB,Sean Duggan,1,16.88
 00-0039918,Caleb Williams,QB,Todd Bowles,1,12.76
 00-0039918,Caleb Williams,QB,Vic Fangio,1,9.46
 00-0039918,Caleb Williams,QB,Zak Kuhr,1,22.12
@@ -1176,6 +1205,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0034837,Calvin Ridley,WR,Ejiro Evero,1,7.9
 00-0034837,Calvin Ridley,WR,Gus Bradley,4,12.1
 00-0034837,Calvin Ridley,WR,Jeff Ulbrich,1,24.7
+00-0034837,Calvin Ridley,WR,Kelvin Sheppard,1,0.0
 00-0034837,Calvin Ridley,WR,Lou Anarumo,4,5.0
 00-0034837,Calvin Ridley,WR,Matt Burke,7,9.44
 00-0034837,Calvin Ridley,WR,Nick Rallis,1,18.1
@@ -1199,6 +1229,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0039631,Cam Grandy,TE,Brian Flores,1,1.6
 00-0039631,Cam Grandy,TE,Dennard Wilson,1,3.2
 00-0039631,Cam Grandy,TE,Vance Joseph,1,1.7
+00-0040715,Cam Skattebo,RB,Aden Durde,1,6.2
 00-0040715,Cam Skattebo,RB,Anthony Campanile,1,5.8
 00-0040715,Cam Skattebo,RB,Brandon Staley,1,14.4
 00-0040715,Cam Skattebo,RB,Chris Shula,1,9.5
@@ -1221,6 +1252,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0040676,Cam Ward,QB,Christian Parker,1,22.22
 00-0040676,Cam Ward,QB,Daronte Jones,1,26.1
 00-0040676,Cam Ward,QB,Dennard Wilson,1,9.44
+00-0040676,Cam Ward,QB,Kelvin Sheppard,1,21.54
 00-0040676,Cam Ward,QB,Lou Anarumo,3,10.5
 00-0040676,Cam Ward,QB,Matt Burke,3,7.53
 00-0040676,Cam Ward,QB,Mike Rutenberg,1,5.74
@@ -1234,7 +1266,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0040930,Camden Brown,WR,Vic Fangio,1,2.9
 00-0038564,Cameron Latu,TE,Anthony Campanile,1,0.0
 00-0038564,Cameron Latu,TE,Brian Duker,1,0.0
-00-0038564,Cameron Latu,TE,Brian Flores,1,0.0
+00-0038564,Cameron Latu,TE,Brian Flores,2,0.0
 00-0038564,Cameron Latu,TE,Dennis Allen,1,0.0
 00-0038564,Cameron Latu,TE,Jim Leonhard,2,0.0
 00-0038564,Cameron Latu,TE,Kelvin Sheppard,1,0.0
@@ -1242,6 +1274,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0038564,Cameron Latu,TE,Rob Leonard,1,0.0
 00-0038564,Cameron Latu,TE,Todd Bowles,1,0.0
 00-0038564,Cameron Latu,TE,Vance Joseph,1,0.0
+00-0038930,Carlos Washington,RB,Dennis Allen,1,1.7
 00-0038930,Carlos Washington,RB,Kelvin Sheppard,1,1.8
 00-0041438,Carnell Tate,WR,Anthony Campanile,1,22.1
 00-0041438,Carnell Tate,WR,Anthony Weaver,1,21.5
@@ -1249,6 +1282,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0041438,Carnell Tate,WR,Christian Parker,1,13.8
 00-0041438,Carnell Tate,WR,Daronte Jones,1,30.7
 00-0041438,Carnell Tate,WR,Dennard Wilson,1,11.8
+00-0041438,Carnell Tate,WR,Kelvin Sheppard,1,23.2
 00-0041438,Carnell Tate,WR,Lou Anarumo,1,19.0
 00-0041438,Carnell Tate,WR,Matt Burke,1,1.6
 00-0041438,Carnell Tate,WR,Mike Rutenberg,1,9.9
@@ -1256,6 +1290,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0041131,Carsen Ryan,TE,Al Golden,1,0.0
 00-0041131,Carsen Ryan,TE,Anthony Campanile,1,0.0
 00-0041131,Carsen Ryan,TE,Ejiro Evero,1,0.0
+00-0041131,Carsen Ryan,TE,Jeff Ulbrich,1,2.8
 00-0041561,Carson Beck,QB,Chris Shula,1,0.42
 00-0039325,Carson Steele,RB,Anthony Campanile,1,0.0
 00-0039325,Carson Steele,RB,Ejiro Evero,2,1.85
@@ -1342,7 +1377,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0038046,Charlie Kolar,TE,Matt Burke,3,2.8
 00-0038046,Charlie Kolar,TE,Nick Rallis,1,0.0
 00-0038046,Charlie Kolar,TE,Raheem Morris,1,0.0
-00-0038046,Charlie Kolar,TE,Rob Leonard,1,5.1
+00-0038046,Charlie Kolar,TE,Rob Leonard,2,3.45
 00-0038046,Charlie Kolar,TE,Steve Spagnuolo,1,5.0
 00-0038046,Charlie Kolar,TE,Todd Bowles,2,2.0
 00-0038046,Charlie Kolar,TE,Vance Joseph,1,4.7
@@ -1356,6 +1391,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0036429,Charlie Woerner,TE,Ejiro Evero,4,0.12
 00-0036429,Charlie Woerner,TE,Kelvin Sheppard,1,0.0
 00-0036429,Charlie Woerner,TE,Lou Anarumo,2,1.2
+00-0036429,Charlie Woerner,TE,Mike Rutenberg,1,2.5
 00-0036429,Charlie Woerner,TE,Nick Rallis,1,1.3
 00-0036429,Charlie Woerner,TE,Raheem Morris,4,1.3
 00-0036429,Charlie Woerner,TE,Steve Spagnuolo,1,0.0
@@ -1377,7 +1413,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0038597,Chase Brown,RB,Patrick Graham,2,18.6
 00-0038597,Chase Brown,RB,Raheem Morris,1,0.0
 00-0038597,Chase Brown,RB,Sean Duggan,1,7.0
-00-0038597,Chase Brown,RB,Steve Spagnuolo,2,3.95
+00-0038597,Chase Brown,RB,Steve Spagnuolo,3,9.63
 00-0038597,Chase Brown,RB,Todd Bowles,1,18.8
 00-0038597,Chase Brown,RB,Vance Joseph,2,11.6
 00-0038597,Chase Brown,RB,Vic Fangio,1,11.4
@@ -1405,7 +1441,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0037809,Chig Okonkwo,TE,Jeff Ulbrich,1,4.6
 00-0037809,Chig Okonkwo,TE,Jonathan Gannon,1,10.8
 00-0037809,Chig Okonkwo,TE,Lou Anarumo,6,8.28
-00-0037809,Chig Okonkwo,TE,Matt Burke,5,7.4
+00-0037809,Chig Okonkwo,TE,Matt Burke,6,6.87
 00-0037809,Chig Okonkwo,TE,Nick Rallis,1,8.8
 00-0037809,Chig Okonkwo,TE,Raheem Morris,1,13.9
 00-0037809,Chig Okonkwo,TE,Steve Spagnuolo,2,11.1
@@ -1432,6 +1468,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0041525,Chris Bell,WR,Al Golden,1,2.6
 00-0041525,Chris Bell,WR,Brian Duker,2,5.45
 00-0041525,Chris Bell,WR,Brian Flores,1,0.0
+00-0041525,Chris Bell,WR,Dennis Allen,1,6.1
 00-0041525,Chris Bell,WR,Jim Leonhard,1,1.8
 00-0041525,Chris Bell,WR,Kelvin Sheppard,1,0.0
 00-0041525,Chris Bell,WR,Raheem Morris,1,0.0
@@ -1460,6 +1497,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0038685,Chris Brooks,RB,Dennis Allen,2,1.0
 00-0038685,Chris Brooks,RB,Ejiro Evero,2,3.6
 00-0038685,Chris Brooks,RB,Jeff Ulbrich,1,1.4
+00-0038685,Chris Brooks,RB,Jim Leonhard,1,4.8
 00-0038685,Chris Brooks,RB,Kelvin Sheppard,2,2.1
 00-0038685,Chris Brooks,RB,Nick Rallis,2,1.05
 00-0038685,Chris Brooks,RB,Todd Bowles,1,4.5
@@ -1539,7 +1577,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0037239,Chris Olave,WR,Rob Leonard,1,19.7
 00-0037239,Chris Olave,WR,Steve Spagnuolo,1,3.0
 00-0037239,Chris Olave,WR,Todd Bowles,7,6.86
-00-0037239,Chris Olave,WR,Todd Wash,1,6.0
+00-0037239,Chris Olave,WR,Todd Wash,2,16.8
 00-0037239,Chris Olave,WR,Vance Joseph,1,17.6
 00-0037239,Chris Olave,WR,Vic Fangio,1,20.6
 00-0038611,Chris Rodriguez Jr.,RB,Aden Durde,1,12.5
@@ -1576,7 +1614,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0033280,Christian McCaffrey,RB,Anthony Campanile,1,26.1
 00-0033280,Christian McCaffrey,RB,Brandon Staley,2,20.2
 00-0033280,Christian McCaffrey,RB,Brian Flores,2,18.4
-00-0033280,Christian McCaffrey,RB,Chris Shula,3,19.77
+00-0033280,Christian McCaffrey,RB,Chris Shula,4,18.22
 00-0033280,Christian McCaffrey,RB,Christian Parker,1,46.3
 00-0033280,Christian McCaffrey,RB,Daronte Jones,1,30.7
 00-0033280,Christian McCaffrey,RB,Dennard Wilson,2,20.25
@@ -1605,6 +1643,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0038124,Christian Watson,WR,Dennis Allen,3,20.3
 00-0038124,Christian Watson,WR,Ejiro Evero,2,12.55
 00-0038124,Christian Watson,WR,Jeff Ulbrich,1,22.6
+00-0038124,Christian Watson,WR,Jim Leonhard,1,16.8
 00-0038124,Christian Watson,WR,Jonathan Gannon,1,21.0
 00-0038124,Christian Watson,WR,Kelvin Sheppard,2,14.5
 00-0038124,Christian Watson,WR,Matt Burke,1,1.5
@@ -1619,7 +1658,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0036555,Chuba Hubbard,RB,Aden Durde,1,2.8
 00-0036555,Chuba Hubbard,RB,Anthony Campanile,1,17.9
 00-0036555,Chuba Hubbard,RB,Anthony Weaver,1,26.0
-00-0036555,Chuba Hubbard,RB,Brandon Staley,3,13.83
+00-0036555,Chuba Hubbard,RB,Brandon Staley,4,20.25
 00-0036555,Chuba Hubbard,RB,Brian Flores,2,10.25
 00-0036555,Chuba Hubbard,RB,Chris Shula,1,20.4
 00-0036555,Chuba Hubbard,RB,Dennis Allen,1,23.7
@@ -1665,12 +1704,13 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0035891,Cody White,WR,Steve Spagnuolo,1,7.6
 00-0035891,Cody White,WR,Todd Wash,1,0.0
 00-0035891,Cody White,WR,Vance Joseph,1,0.0
-00-0035891,Cody White,WR,Zak Kuhr,1,6.4
+00-0035891,Cody White,WR,Zak Kuhr,2,3.2
 00-0041069,Colbie Young,WR,Brandon Staley,1,7.1
 00-0041069,Colbie Young,WR,Daronte Jones,1,7.4
 00-0041069,Colbie Young,WR,Matt Burke,1,1.7
 00-0041069,Colbie Young,WR,Mike Rutenberg,1,3.3
 00-0041069,Colbie Young,WR,Patrick Graham,1,1.2
+00-0041069,Colbie Young,WR,Steve Spagnuolo,1,1.1
 00-0036244,Colby Parkinson,TE,Aden Durde,4,3.77
 00-0036244,Colby Parkinson,TE,Anthony Campanile,1,7.7
 00-0036244,Colby Parkinson,TE,Brandon Staley,2,3.4
@@ -1685,7 +1725,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0036244,Colby Parkinson,TE,Lou Anarumo,2,4.3
 00-0036244,Colby Parkinson,TE,Matt Burke,1,-0.6
 00-0036244,Colby Parkinson,TE,Nick Rallis,8,7.45
-00-0036244,Colby Parkinson,TE,Raheem Morris,5,2.46
+00-0036244,Colby Parkinson,TE,Raheem Morris,6,3.43
 00-0036244,Colby Parkinson,TE,Rob Leonard,1,9.8
 00-0036244,Colby Parkinson,TE,Steve Spagnuolo,2,7.2
 00-0036244,Colby Parkinson,TE,Todd Bowles,2,7.9
@@ -1714,6 +1754,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0040352,Coleman Owen,WR,Aden Durde,1,0.0
 00-0040352,Coleman Owen,WR,Christian Parker,1,0.0
 00-0040352,Coleman Owen,WR,Ejiro Evero,1,0.0
+00-0040352,Coleman Owen,WR,Jim Leonhard,1,3.3
 00-0040352,Coleman Owen,WR,Kelvin Sheppard,1,0.0
 00-0040352,Coleman Owen,WR,Zak Kuhr,1,0.0
 00-0039686,Colson Yankoff,TE,Aden Durde,1,1.2
@@ -1728,6 +1769,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0039686,Colson Yankoff,TE,Gus Bradley,1,0.0
 00-0039686,Colson Yankoff,TE,Jeff Ulbrich,1,0.0
 00-0039686,Colson Yankoff,TE,Lou Anarumo,1,0.0
+00-0039686,Colson Yankoff,TE,Matt Burke,1,0.0
 00-0039686,Colson Yankoff,TE,Nick Rallis,1,0.0
 00-0039686,Colson Yankoff,TE,Raheem Morris,1,0.0
 00-0039686,Colson Yankoff,TE,Teryl Austin,1,0.0
@@ -1754,7 +1796,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0033908,Cooper Kupp,WR,Chris Shula,2,6.1
 00-0033908,Cooper Kupp,WR,Christian Parker,1,2.2
 00-0033908,Cooper Kupp,WR,Daronte Jones,1,14.6
-00-0033908,Cooper Kupp,WR,Dennard Wilson,1,4.4
+00-0033908,Cooper Kupp,WR,Dennard Wilson,2,5.8
 00-0033908,Cooper Kupp,WR,Dennis Allen,1,7.7
 00-0033908,Cooper Kupp,WR,Ejiro Evero,1,1.6
 00-0033908,Cooper Kupp,WR,Jeff Ulbrich,2,8.45
@@ -1782,6 +1824,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0040556,Corey Kiner,RB,Al Golden,1,0.2
 00-0040556,Corey Kiner,RB,Anthony Campanile,1,3.7
 00-0040556,Corey Kiner,RB,Brian Duker,1,5.7
+00-0040556,Corey Kiner,RB,Brian Flores,1,1.1
 00-0040556,Corey Kiner,RB,Chris O'Leary,1,2.8
 00-0040556,Corey Kiner,RB,Chris Shula,1,4.8
 00-0040556,Corey Kiner,RB,Dennis Allen,1,1.3
@@ -1797,6 +1840,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0034348,Courtland Sutton,WR,Al Golden,1,19.1
 00-0034348,Courtland Sutton,WR,Anthony Campanile,2,13.05
 00-0034348,Courtland Sutton,WR,Brandon Staley,3,10.3
+00-0034348,Courtland Sutton,WR,Brian Duker,1,5.5
 00-0034348,Courtland Sutton,WR,Brian Flores,1,16.6
 00-0034348,Courtland Sutton,WR,Chris O'Leary,1,9.8
 00-0034348,Courtland Sutton,WR,Chris Shula,1,7.6
@@ -1841,6 +1885,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0033282,Curtis Samuel,WR,Todd Bowles,1,3.9
 00-0033282,Curtis Samuel,WR,Vance Joseph,1,6.2
 00-0040890,Cyrus Allen,WR,Aden Durde,1,2.8
+00-0040890,Cyrus Allen,WR,Al Golden,1,10.8
 00-0040890,Cyrus Allen,WR,Brian Duker,1,0.0
 00-0040890,Cyrus Allen,WR,Chris O'Leary,1,4.7
 00-0040890,Cyrus Allen,WR,Chris Shula,1,3.5
@@ -1881,7 +1926,9 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0040179,DJ Giddens,RB,Dennard Wilson,2,0.25
 00-0040179,DJ Giddens,RB,Matt Burke,2,2.8
 00-0040179,DJ Giddens,RB,Vance Joseph,1,0.0
+00-0040179,DJ Giddens,RB,Vic Fangio,1,1.8
 00-0041436,DJ Herman,RB,Brian Duker,1,3.8
+00-0041436,DJ Herman,RB,Dennis Allen,1,0.0
 00-0041436,DJ Herman,RB,Jim Leonhard,1,1.7
 00-0041436,DJ Herman,RB,Lou Anarumo,1,2.0
 00-0041436,DJ Herman,RB,Raheem Morris,1,2.8
@@ -1898,6 +1945,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0034827,DJ Moore,WR,Dennard Wilson,1,10.0
 00-0034827,DJ Moore,WR,Ejiro Evero,2,19.2
 00-0034827,DJ Moore,WR,Gus Bradley,1,15.2
+00-0034827,DJ Moore,WR,Jonathan Gannon,1,20.0
 00-0034827,DJ Moore,WR,Kelvin Sheppard,3,3.87
 00-0034827,DJ Moore,WR,Lou Anarumo,1,4.4
 00-0034827,DJ Moore,WR,Matt Burke,2,16.15
@@ -1923,6 +1971,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0040464,DJ Uiagalelei,QB,Zak Kuhr,1,3.7
 00-0035640,DK Metcalf,WR,Aden Durde,1,11.0
 00-0035640,DK Metcalf,WR,Al Golden,4,11.35
+00-0035640,DK Metcalf,WR,Anthony Campanile,1,12.1
 00-0035640,DK Metcalf,WR,Anthony Weaver,2,17.45
 00-0035640,DK Metcalf,WR,Brandon Staley,2,4.9
 00-0035640,DK Metcalf,WR,Brian Flores,2,19.15
@@ -1992,6 +2041,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0038933,Dalton Kincaid,TE,Ejiro Evero,1,3.3
 00-0038933,Dalton Kincaid,TE,Gus Bradley,1,4.4
 00-0038933,Dalton Kincaid,TE,Jeff Ulbrich,4,8.17
+00-0038933,Dalton Kincaid,TE,Jonathan Gannon,1,7.8
 00-0038933,Dalton Kincaid,TE,Kelvin Sheppard,1,22.5
 00-0038933,Dalton Kincaid,TE,Lou Anarumo,1,16.1
 00-0038933,Dalton Kincaid,TE,Matt Burke,2,11.7
@@ -2010,6 +2060,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0034383,Dalton Schultz,TE,Chris O'Leary,1,6.2
 00-0034383,Dalton Schultz,TE,Chris Shula,1,5.8
 00-0034383,Dalton Schultz,TE,Christian Parker,1,2.9
+00-0034383,Dalton Schultz,TE,Daronte Jones,1,6.1
 00-0034383,Dalton Schultz,TE,Dennard Wilson,5,7.7
 00-0034383,Dalton Schultz,TE,Ejiro Evero,1,2.5
 00-0034383,Dalton Schultz,TE,Gus Bradley,5,7.28
@@ -2050,7 +2101,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0038115,Daniel Bellinger,TE,Gus Bradley,1,0.0
 00-0038115,Daniel Bellinger,TE,Jeff Ulbrich,1,0.0
 00-0038115,Daniel Bellinger,TE,Jonathan Gannon,1,4.9
-00-0038115,Daniel Bellinger,TE,Kelvin Sheppard,1,0.0
+00-0038115,Daniel Bellinger,TE,Kelvin Sheppard,2,0.65
 00-0038115,Daniel Bellinger,TE,Lou Anarumo,2,0.0
 00-0038115,Daniel Bellinger,TE,Matt Burke,1,1.5
 00-0038115,Daniel Bellinger,TE,Mike Rutenberg,1,1.4
@@ -2113,7 +2164,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0037093,Dareke Young,WR,Brandon Staley,2,1.1
 00-0037093,Dareke Young,WR,Brian Duker,1,0.0
 00-0037093,Dareke Young,WR,Brian Flores,1,0.0
-00-0037093,Dareke Young,WR,Chris O'Leary,1,3.7
+00-0037093,Dareke Young,WR,Chris O'Leary,2,1.85
 00-0037093,Dareke Young,WR,Chris Shula,1,0.0
 00-0037093,Dareke Young,WR,Ejiro Evero,1,0.0
 00-0037093,Dareke Young,WR,Jeff Ulbrich,1,0.0
@@ -2135,6 +2186,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0040024,Darius Cooper,WR,Ejiro Evero,1,1.9
 00-0040024,Darius Cooper,WR,Gus Bradley,1,10.6
 00-0040024,Darius Cooper,WR,Kelvin Sheppard,1,0.0
+00-0040024,Darius Cooper,WR,Lou Anarumo,1,2.2
 00-0040024,Darius Cooper,WR,Patrick Graham,1,9.9
 00-0040024,Darius Cooper,WR,Teryl Austin,1,11.0
 00-0035535,Darius Slayton,WR,Aden Durde,1,26.2
@@ -2152,7 +2204,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0035535,Darius Slayton,WR,Steve Spagnuolo,1,7.0
 00-0035535,Darius Slayton,WR,Todd Bowles,1,0.0
 00-0035535,Darius Slayton,WR,Vic Fangio,3,2.23
-00-0036309,Darnell Mooney,WR,Aden Durde,2,5.6
+00-0036309,Darnell Mooney,WR,Aden Durde,3,3.73
 00-0036309,Darnell Mooney,WR,Anthony Campanile,1,0.0
 00-0036309,Darnell Mooney,WR,Anthony Weaver,1,2.1
 00-0036309,Darnell Mooney,WR,Brandon Staley,4,7.2
@@ -2173,6 +2225,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0036309,Darnell Mooney,WR,Vic Fangio,3,14.43
 00-0038558,Darnell Washington,TE,Aden Durde,1,2.0
 00-0038558,Darnell Washington,TE,Al Golden,4,7.77
+00-0038558,Darnell Washington,TE,Anthony Campanile,1,1.6
 00-0038558,Darnell Washington,TE,Anthony Weaver,1,5.5
 00-0038558,Darnell Washington,TE,Brandon Staley,1,7.4
 00-0038558,Darnell Washington,TE,Brian Flores,1,5.0
@@ -2228,6 +2281,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0039648,David Martin-Robinson,TE,Anthony Campanile,2,1.2
 00-0039648,David Martin-Robinson,TE,Brandon Staley,1,1.9
 00-0039648,David Martin-Robinson,TE,Gus Bradley,1,1.6
+00-0039648,David Martin-Robinson,TE,Kelvin Sheppard,1,0.0
 00-0039648,David Martin-Robinson,TE,Lou Anarumo,1,0.0
 00-0039648,David Martin-Robinson,TE,Matt Burke,2,0.0
 00-0039648,David Martin-Robinson,TE,Steve Spagnuolo,1,0.0
@@ -2278,7 +2332,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0033885,David Njoku,TE,Matt Burke,1,16.4
 00-0033885,David Njoku,TE,Nick Rallis,2,11.7
 00-0033885,David Njoku,TE,Raheem Morris,1,3.7
-00-0033885,David Njoku,TE,Rob Leonard,1,1.9
+00-0033885,David Njoku,TE,Rob Leonard,2,3.15
 00-0033885,David Njoku,TE,Todd Bowles,2,11.35
 00-0033885,David Njoku,TE,Vance Joseph,2,19.05
 00-0033885,David Njoku,TE,Vic Fangio,1,8.1
@@ -2335,6 +2389,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0035689,Dawson Knox,TE,Ejiro Evero,1,2.5
 00-0035689,Dawson Knox,TE,Gus Bradley,1,6.0
 00-0035689,Dawson Knox,TE,Jeff Ulbrich,6,7.27
+00-0035689,Dawson Knox,TE,Jonathan Gannon,1,2.6
 00-0035689,Dawson Knox,TE,Kelvin Sheppard,1,8.5
 00-0035689,Dawson Knox,TE,Matt Burke,2,3.2
 00-0035689,Dawson Knox,TE,Nick Rallis,1,3.3
@@ -2406,6 +2461,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0038621,DeMario Douglas,WR,Anthony Weaver,3,8.33
 00-0038621,DeMario Douglas,WR,Brandon Staley,1,16.1
 00-0038621,DeMario Douglas,WR,Brian Duker,1,19.6
+00-0038621,DeMario Douglas,WR,Brian Flores,1,8.1
 00-0038621,DeMario Douglas,WR,Chris O'Leary,1,4.0
 00-0038621,DeMario Douglas,WR,Chris Shula,1,9.9
 00-0038621,DeMario Douglas,WR,Dennard Wilson,2,7.6
@@ -2433,7 +2489,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0036912,DeVonta Smith,WR,Gus Bradley,1,27.7
 00-0036912,DeVonta Smith,WR,Jeff Ulbrich,1,9.4
 00-0036912,DeVonta Smith,WR,Kelvin Sheppard,1,1.8
-00-0036912,DeVonta Smith,WR,Lou Anarumo,1,20.5
+00-0036912,DeVonta Smith,WR,Lou Anarumo,2,10.25
 00-0036912,DeVonta Smith,WR,Nick Rallis,1,6.0
 00-0036912,DeVonta Smith,WR,Patrick Graham,1,9.1
 00-0036912,DeVonta Smith,WR,Raheem Morris,1,1.6
@@ -2473,11 +2529,12 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0036425,DeeJay Dallas,RB,Todd Bowles,2,0.1
 00-0036425,DeeJay Dallas,RB,Todd Wash,1,1.9
 00-0036425,DeeJay Dallas,RB,Vance Joseph,3,0.17
+00-0036425,DeeJay Dallas,RB,Zak Kuhr,1,2.2
 00-0035719,Deebo Samuel Sr.,WR,Aden Durde,5,11.12
 00-0035719,Deebo Samuel Sr.,WR,Anthony Weaver,2,22.9
 00-0035719,Deebo Samuel Sr.,WR,Brandon Staley,1,7.1
 00-0035719,Deebo Samuel Sr.,WR,Brian Flores,3,10.8
-00-0035719,Deebo Samuel Sr.,WR,Chris Shula,2,11.45
+00-0035719,Deebo Samuel Sr.,WR,Chris Shula,3,12.37
 00-0035719,Deebo Samuel Sr.,WR,Christian Parker,1,25.9
 00-0035719,Deebo Samuel Sr.,WR,Dennis Allen,1,5.4
 00-0035719,Deebo Samuel Sr.,WR,Jeff Ulbrich,2,19.4
@@ -2499,11 +2556,12 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0041132,Deion Burks,WR,Patrick Graham,1,0.0
 00-0041132,Deion Burks,WR,Sean Duggan,1,0.0
 00-0041132,Deion Burks,WR,Steve Spagnuolo,1,1.4
+00-0041132,Deion Burks,WR,Vic Fangio,1,0.3
 00-0032775,Demarcus Robinson,WR,Aden Durde,3,14.33
 00-0032775,Demarcus Robinson,WR,Anthony Campanile,1,3.0
 00-0032775,Demarcus Robinson,WR,Anthony Weaver,1,3.3
 00-0032775,Demarcus Robinson,WR,Brian Flores,1,17.5
-00-0032775,Demarcus Robinson,WR,Chris Shula,3,8.77
+00-0032775,Demarcus Robinson,WR,Chris Shula,4,7.23
 00-0032775,Demarcus Robinson,WR,Dennard Wilson,1,5.6
 00-0032775,Demarcus Robinson,WR,Dennis Allen,1,5.0
 00-0032775,Demarcus Robinson,WR,Ejiro Evero,1,1.8
@@ -2526,6 +2584,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0041037,Denzel Boston,WR,Brian Duker,1,13.6
 00-0041037,Denzel Boston,WR,Ejiro Evero,1,8.1
 00-0041037,Denzel Boston,WR,Gus Bradley,1,5.7
+00-0041037,Denzel Boston,WR,Jeff Ulbrich,1,3.2
 00-0041037,Denzel Boston,WR,Matt Burke,1,2.6
 00-0041037,Denzel Boston,WR,Patrick Graham,2,11.3
 00-0041037,Denzel Boston,WR,Todd Bowles,1,20.5
@@ -2543,7 +2602,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0038573,Derius Davis,WR,Matt Burke,1,8.5
 00-0038573,Derius Davis,WR,Nick Rallis,1,0.0
 00-0038573,Derius Davis,WR,Patrick Graham,2,4.75
-00-0038573,Derius Davis,WR,Rob Leonard,1,0.0
+00-0038573,Derius Davis,WR,Rob Leonard,2,1.2
 00-0038573,Derius Davis,WR,Steve Spagnuolo,6,1.78
 00-0038573,Derius Davis,WR,Todd Bowles,1,0.0
 00-0038573,Derius Davis,WR,Vance Joseph,7,2.3
@@ -2569,7 +2628,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0032764,Derrick Henry,RB,Mike Rutenberg,1,5.0
 00-0032764,Derrick Henry,RB,Patrick Graham,1,25.3
 00-0032764,Derrick Henry,RB,Steve Spagnuolo,3,13.97
-00-0032764,Derrick Henry,RB,Todd Bowles,2,14.1
+00-0032764,Derrick Henry,RB,Todd Bowles,3,12.27
 00-0032764,Derrick Henry,RB,Todd Wash,1,19.1
 00-0032764,Derrick Henry,RB,Vance Joseph,1,26.3
 00-0032764,Derrick Henry,RB,Vic Fangio,1,14.1
@@ -2603,10 +2662,11 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0039424,Devaughn Vele,WR,Rob Leonard,1,6.9
 00-0039424,Devaughn Vele,WR,Steve Spagnuolo,2,14.45
 00-0039424,Devaughn Vele,WR,Todd Bowles,2,4.5
-00-0039424,Devaughn Vele,WR,Todd Wash,1,3.4
+00-0039424,Devaughn Vele,WR,Todd Wash,2,4.75
 00-0037487,Deven Thompkins,WR,Aden Durde,1,1.4
 00-0037487,Deven Thompkins,WR,Brandon Staley,1,0.0
 00-0037487,Deven Thompkins,WR,Brian Flores,1,3.0
+00-0037487,Deven Thompkins,WR,Chris O'Leary,1,4.3
 00-0037487,Deven Thompkins,WR,Chris Shula,1,0.0
 00-0037487,Deven Thompkins,WR,Ejiro Evero,2,1.6
 00-0037487,Deven Thompkins,WR,Gus Bradley,1,0.0
@@ -2650,6 +2710,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0040202,Devin Neal,RB,Jeff Ulbrich,1,11.1
 00-0040202,Devin Neal,RB,Nick Rallis,1,0.9
 00-0040202,Devin Neal,RB,Todd Bowles,2,9.75
+00-0035250,Devin Singletary,RB,Aden Durde,1,1.3
 00-0035250,Devin Singletary,RB,Anthony Campanile,1,2.0
 00-0035250,Devin Singletary,RB,Brandon Staley,2,3.85
 00-0035250,Devin Singletary,RB,Brian Flores,2,7.4
@@ -2678,7 +2739,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0039792,Devontez Walker,WR,Matt Burke,3,2.23
 00-0039792,Devontez Walker,WR,Mike Rutenberg,1,0.0
 00-0039792,Devontez Walker,WR,Steve Spagnuolo,1,0.0
-00-0039792,Devontez Walker,WR,Todd Bowles,1,0.0
+00-0039792,Devontez Walker,WR,Todd Bowles,2,1.2
 00-0039792,Devontez Walker,WR,Todd Wash,1,10.4
 00-0040704,Dillon Gabriel,QB,Anthony Weaver,1,5.84
 00-0040704,Dillon Gabriel,QB,Brian Flores,1,16.1
@@ -2693,7 +2754,9 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0040785,Dohnte Meyers,WR,Mike Rutenberg,1,2.4
 00-0040785,Dohnte Meyers,WR,Patrick Graham,2,7.95
 00-0040785,Dohnte Meyers,WR,Sean Duggan,1,3.2
+00-0040785,Dohnte Meyers,WR,Steve Spagnuolo,1,1.6
 00-0040785,Dohnte Meyers,WR,Todd Bowles,1,3.8
+00-0040241,Dominic Lovett,WR,Gus Bradley,1,0.0
 00-0040241,Dominic Lovett,WR,Steve Spagnuolo,1,0.0
 00-0040581,Dont'e Thornton Jr.,WR,Dennis Allen,1,0.0
 00-0040581,Dont'e Thornton Jr.,WR,Lou Anarumo,1,0.0
@@ -2735,6 +2798,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0037238,Drake London,WR,Kelvin Sheppard,1,22.8
 00-0037238,Drake London,WR,Lou Anarumo,2,13.15
 00-0037238,Drake London,WR,Matt Burke,1,14.68
+00-0037238,Drake London,WR,Mike Rutenberg,1,26.6
 00-0037238,Drake London,WR,Nick Rallis,2,6.15
 00-0037238,Drake London,WR,Patrick Graham,1,5.5
 00-0037238,Drake London,WR,Raheem Morris,2,22.1
@@ -2827,7 +2891,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0039407,Dylan Laube,RB,Anthony Campanile,1,0.0
 00-0039407,Dylan Laube,RB,Brandon Staley,1,0.0
 00-0039407,Dylan Laube,RB,Brian Duker,1,6.0
-00-0039407,Dylan Laube,RB,Chris O'Leary,1,0.0
+00-0039407,Dylan Laube,RB,Chris O'Leary,2,0.9
 00-0039407,Dylan Laube,RB,Chris Shula,1,0.0
 00-0039407,Dylan Laube,RB,Dennard Wilson,1,0.0
 00-0039407,Dylan Laube,RB,Dennis Allen,1,0.0
@@ -2848,6 +2912,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0040162,Dylan Sampson,RB,Brian Flores,1,1.2
 00-0040162,Dylan Sampson,RB,Dennard Wilson,1,9.8
 00-0040162,Dylan Sampson,RB,Gus Bradley,1,10.7
+00-0040162,Dylan Sampson,RB,Jeff Ulbrich,1,16.1
 00-0040162,Dylan Sampson,RB,Kelvin Sheppard,1,-0.2
 00-0040162,Dylan Sampson,RB,Matt Burke,1,7.7
 00-0040162,Dylan Sampson,RB,Patrick Graham,1,12.9
@@ -2859,6 +2924,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0040563,Efton Chism III,WR,Anthony Campanile,1,1.74
 00-0040563,Efton Chism III,WR,Brandon Staley,1,0.0
 00-0040563,Efton Chism III,WR,Brian Duker,1,0.0
+00-0040563,Efton Chism III,WR,Brian Flores,1,0.0
 00-0040563,Efton Chism III,WR,Dennard Wilson,1,0.0
 00-0040563,Efton Chism III,WR,Dennis Allen,1,2.6
 00-0040563,Efton Chism III,WR,Jeff Ulbrich,1,0.0
@@ -2884,6 +2950,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0041483,Eli Stowers,TE,Christian Parker,1,0.0
 00-0041483,Eli Stowers,TE,Daronte Jones,1,8.3
 00-0041483,Eli Stowers,TE,Dennard Wilson,1,0.0
+00-0041483,Eli Stowers,TE,Lou Anarumo,1,0.0
 00-0041483,Eli Stowers,TE,Teryl Austin,1,4.7
 00-0040170,Elic Ayomanor,WR,Al Golden,1,6.4
 00-0040170,Elic Ayomanor,WR,Anthony Campanile,4,8.3
@@ -2894,6 +2961,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0040170,Elic Ayomanor,WR,Christian Parker,1,5.7
 00-0040170,Elic Ayomanor,WR,Daronte Jones,1,10.4
 00-0040170,Elic Ayomanor,WR,Dennard Wilson,1,2.1
+00-0040170,Elic Ayomanor,WR,Kelvin Sheppard,1,7.9
 00-0040170,Elic Ayomanor,WR,Lou Anarumo,3,8.1
 00-0040170,Elic Ayomanor,WR,Matt Burke,3,4.07
 00-0040170,Elic Ayomanor,WR,Mike Rutenberg,1,7.4
@@ -2947,7 +3015,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0036980,Elijah Moore,WR,Ejiro Evero,2,1.9
 00-0036980,Elijah Moore,WR,Gus Bradley,1,9.9
 00-0036980,Elijah Moore,WR,Jeff Ulbrich,2,8.55
-00-0036980,Elijah Moore,WR,Lou Anarumo,4,8.08
+00-0036980,Elijah Moore,WR,Lou Anarumo,5,6.38
 00-0036980,Elijah Moore,WR,Matt Burke,2,2.3
 00-0036980,Elijah Moore,WR,Nick Rallis,1,3.4
 00-0036980,Elijah Moore,WR,Raheem Morris,1,12.3
@@ -2955,6 +3023,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0036980,Elijah Moore,WR,Vance Joseph,2,12.3
 00-0036980,Elijah Moore,WR,Vic Fangio,3,1.83
 00-0040876,Elijah Sarratt,WR,Gus Bradley,1,2.3
+00-0040876,Elijah Sarratt,WR,Todd Bowles,1,0.0
 00-0038797,Emanuel Wilson,RB,Aden Durde,1,0.9
 00-0038797,Emanuel Wilson,RB,Al Golden,1,1.7
 00-0038797,Emanuel Wilson,RB,Anthony Weaver,1,2.0
@@ -2964,7 +3033,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0038797,Emanuel Wilson,RB,Chris Shula,1,2.5
 00-0038797,Emanuel Wilson,RB,Christian Parker,1,11.2
 00-0038797,Emanuel Wilson,RB,Daronte Jones,1,1.4
-00-0038797,Emanuel Wilson,RB,Dennard Wilson,1,16.5
+00-0038797,Emanuel Wilson,RB,Dennard Wilson,2,11.85
 00-0038797,Emanuel Wilson,RB,Dennis Allen,2,4.6
 00-0038797,Emanuel Wilson,RB,Ejiro Evero,1,2.7
 00-0038797,Emanuel Wilson,RB,Gus Bradley,1,0.9
@@ -2992,7 +3061,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0038705,Emari Demercado,RB,Raheem Morris,2,2.1
 00-0040129,Emeka Egbuka,WR,Aden Durde,1,31.3
 00-0040129,Emeka Egbuka,WR,Al Golden,1,11.3
-00-0040129,Emeka Egbuka,WR,Anthony Weaver,1,5.0
+00-0040129,Emeka Egbuka,WR,Anthony Weaver,2,6.95
 00-0040129,Emeka Egbuka,WR,Brandon Staley,2,5.0
 00-0040129,Emeka Egbuka,WR,Brian Flores,1,11.2
 00-0040129,Emeka Egbuka,WR,Chris O'Leary,1,10.7
@@ -3010,6 +3079,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0040129,Emeka Egbuka,WR,Todd Wash,1,20.4
 00-0040129,Emeka Egbuka,WR,Vic Fangio,1,20.1
 00-0041013,Emmett Johnson,RB,Aden Durde,1,3.7
+00-0041013,Emmett Johnson,RB,Al Golden,1,0.4
 00-0041013,Emmett Johnson,RB,Brian Duker,1,9.4
 00-0041013,Emmett Johnson,RB,Chris O'Leary,1,4.4
 00-0041013,Emmett Johnson,RB,Chris Shula,1,6.0
@@ -3037,6 +3107,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0033576,Eric Saubert,TE,Chris O'Leary,1,0.0
 00-0033576,Eric Saubert,TE,Chris Shula,3,2.7
 00-0033576,Eric Saubert,TE,Daronte Jones,1,8.3
+00-0033576,Eric Saubert,TE,Dennard Wilson,1,2.0
 00-0033576,Eric Saubert,TE,Ejiro Evero,1,0.0
 00-0033576,Eric Saubert,TE,Gus Bradley,1,1.5
 00-0033576,Eric Saubert,TE,Jeff Ulbrich,2,0.0
@@ -3059,6 +3130,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0033881,Evan Engram,TE,Anthony Campanile,2,4.15
 00-0033881,Evan Engram,TE,Anthony Weaver,1,1.5
 00-0033881,Evan Engram,TE,Brandon Staley,1,3.9
+00-0033881,Evan Engram,TE,Brian Duker,1,3.7
 00-0033881,Evan Engram,TE,Brian Flores,1,10.0
 00-0033881,Evan Engram,TE,Chris O'Leary,1,9.5
 00-0033881,Evan Engram,TE,Chris Shula,1,0.0
@@ -3088,7 +3160,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0038397,Evan Hull,RB,Vic Fangio,1,1.4
 00-0036825,Feleipe Franks,TE,Aden Durde,1,0.0
 00-0036825,Feleipe Franks,TE,Anthony Weaver,2,0.0
-00-0036825,Feleipe Franks,TE,Brandon Staley,3,0.07
+00-0036825,Feleipe Franks,TE,Brandon Staley,4,0.05
 00-0036825,Feleipe Franks,TE,Dennis Allen,1,0.0
 00-0036825,Feleipe Franks,TE,Ejiro Evero,1,0.0
 00-0036825,Feleipe Franks,TE,Jeff Ulbrich,1,0.0
@@ -3099,6 +3171,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0036825,Feleipe Franks,TE,Todd Bowles,3,0.0
 00-0036825,Feleipe Franks,TE,Vic Fangio,1,0.0
 00-0041562,Fernando Mendoza,QB,Aden Durde,1,13.92
+00-0041562,Fernando Mendoza,QB,Chris O'Leary,1,10.34
 00-0041562,Fernando Mendoza,QB,Mike Rutenberg,1,11.96
 00-0041562,Fernando Mendoza,QB,Vance Joseph,1,22.88
 00-0041562,Fernando Mendoza,QB,Zak Kuhr,1,2.22
@@ -3141,6 +3214,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0040259,Gage Larvadain,WR,Dennard Wilson,1,3.8
 00-0040259,Gage Larvadain,WR,Dennis Allen,1,1.8
 00-0040259,Gage Larvadain,WR,Matt Burke,1,0.0
+00-0040259,Gage Larvadain,WR,Todd Bowles,1,0.0
 00-0035289,Gardner Minshew,QB,Aden Durde,1,7.04
 00-0035289,Gardner Minshew,QB,Anthony Weaver,1,17.98
 00-0035289,Gardner Minshew,QB,Chris Shula,1,-1.64
@@ -3174,7 +3248,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0037740,Garrett Wilson,WR,Sean Duggan,2,8.0
 00-0037740,Garrett Wilson,WR,Steve Spagnuolo,1,15.0
 00-0037740,Garrett Wilson,WR,Todd Bowles,1,24.4
-00-0037740,Garrett Wilson,WR,Vance Joseph,3,6.6
+00-0037740,Garrett Wilson,WR,Vance Joseph,4,7.35
 00-0037740,Garrett Wilson,WR,Vic Fangio,2,11.8
 00-0037740,Garrett Wilson,WR,Zak Kuhr,1,8.4
 00-0036569,Gary Brightwell,RB,Jonathan Gannon,2,6.7
@@ -3209,7 +3283,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0030565,Geno Smith,QB,Sean Duggan,2,18.5
 00-0030565,Geno Smith,QB,Steve Spagnuolo,3,7.46
 00-0030565,Geno Smith,QB,Todd Bowles,1,19.2
-00-0030565,Geno Smith,QB,Vance Joseph,5,12.96
+00-0030565,Geno Smith,QB,Vance Joseph,6,13.04
 00-0030565,Geno Smith,QB,Zak Kuhr,1,11.98
 00-0039299,George Holani,RB,Anthony Campanile,1,0.0
 00-0039299,George Holani,RB,Brandon Staley,1,4.2
@@ -3228,7 +3302,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0033288,George Kittle,TE,Anthony Weaver,1,18.6
 00-0033288,George Kittle,TE,Brandon Staley,1,3.1
 00-0033288,George Kittle,TE,Brian Flores,3,17.33
-00-0033288,George Kittle,TE,Chris Shula,3,12.23
+00-0033288,George Kittle,TE,Chris Shula,4,11.93
 00-0033288,George Kittle,TE,Christian Parker,1,13.4
 00-0033288,George Kittle,TE,Daronte Jones,1,17.9
 00-0033288,George Kittle,TE,Dennard Wilson,2,18.8
@@ -3266,6 +3340,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0037247,George Pickens,WR,Vance Joseph,2,9.85
 00-0037247,George Pickens,WR,Vic Fangio,5,16.22
 00-0041489,Germie Bernard,WR,Al Golden,2,1.7
+00-0041489,Germie Bernard,WR,Anthony Campanile,1,5.6
 00-0041489,Germie Bernard,WR,Brandon Staley,1,5.7
 00-0041489,Germie Bernard,WR,Lou Anarumo,1,14.4
 00-0041489,Germie Bernard,WR,Matt Burke,1,1.3
@@ -3282,7 +3357,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0037086,Grant Calcaterra,TE,Chris Shula,2,0.0
 00-0037086,Grant Calcaterra,TE,Dennard Wilson,1,0.0
 00-0037086,Grant Calcaterra,TE,Ejiro Evero,1,10.6
-00-0037086,Grant Calcaterra,TE,Lou Anarumo,1,8.8
+00-0037086,Grant Calcaterra,TE,Lou Anarumo,2,5.2
 00-0037086,Grant Calcaterra,TE,Steve Spagnuolo,1,1.6
 00-0037086,Grant Calcaterra,TE,Teryl Austin,1,0.0
 00-0037086,Grant Calcaterra,TE,Todd Bowles,2,3.1
@@ -3298,7 +3373,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0035500,Greg Dortch,WR,Dennard Wilson,1,3.2
 00-0035500,Greg Dortch,WR,Ejiro Evero,2,2.9
 00-0035500,Greg Dortch,WR,Jeff Ulbrich,1,0.9
-00-0035500,Greg Dortch,WR,Jonathan Gannon,1,0.0
+00-0035500,Greg Dortch,WR,Jonathan Gannon,2,0.0
 00-0035500,Greg Dortch,WR,Kelvin Sheppard,1,0.0
 00-0035500,Greg Dortch,WR,Lou Anarumo,2,4.95
 00-0035500,Greg Dortch,WR,Matt Burke,2,6.8
@@ -3313,6 +3388,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0037252,Greg Dulcich,TE,Al Golden,2,7.65
 00-0037252,Greg Dulcich,TE,Brandon Staley,2,8.4
 00-0037252,Greg Dulcich,TE,Brian Duker,2,15.7
+00-0037252,Greg Dulcich,TE,Dennis Allen,1,7.4
 00-0037252,Greg Dulcich,TE,Jeff Ulbrich,2,5.55
 00-0037252,Greg Dulcich,TE,Jim Leonhard,1,3.2
 00-0037252,Greg Dulcich,TE,Kelvin Sheppard,1,3.4
@@ -3338,6 +3414,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0040584,Gunnar Helm,TE,Christian Parker,1,3.4
 00-0040584,Gunnar Helm,TE,Daronte Jones,1,0.0
 00-0040584,Gunnar Helm,TE,Dennard Wilson,1,3.4
+00-0040584,Gunnar Helm,TE,Kelvin Sheppard,1,14.3
 00-0040584,Gunnar Helm,TE,Lou Anarumo,2,8.0
 00-0040584,Gunnar Helm,TE,Matt Burke,3,3.03
 00-0040584,Gunnar Helm,TE,Mike Rutenberg,1,5.4
@@ -3368,6 +3445,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0040663,Harold Fannin Jr.,TE,Dennis Allen,1,12.0
 00-0040663,Harold Fannin Jr.,TE,Ejiro Evero,1,24.1
 00-0040663,Harold Fannin Jr.,TE,Gus Bradley,1,13.1
+00-0040663,Harold Fannin Jr.,TE,Jeff Ulbrich,1,16.5
 00-0040663,Harold Fannin Jr.,TE,Kelvin Sheppard,1,4.5
 00-0040663,Harold Fannin Jr.,TE,Matt Burke,1,16.1
 00-0040663,Harold Fannin Jr.,TE,Patrick Graham,2,17.55
@@ -3411,6 +3489,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0033090,Hunter Henry,TE,Anthony Weaver,3,5.5
 00-0033090,Hunter Henry,TE,Brandon Staley,2,4.6
 00-0033090,Hunter Henry,TE,Brian Duker,1,14.8
+00-0033090,Hunter Henry,TE,Brian Flores,1,7.3
 00-0033090,Hunter Henry,TE,Chris O'Leary,1,8.8
 00-0033090,Hunter Henry,TE,Chris Shula,1,12.3
 00-0033090,Hunter Henry,TE,Dennard Wilson,2,9.95
@@ -3471,7 +3550,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0034365,Ian Thomas,TE,Aden Durde,1,2.3
 00-0034365,Ian Thomas,TE,Anthony Campanile,1,1.9
 00-0034365,Ian Thomas,TE,Brian Flores,1,0.0
-00-0034365,Ian Thomas,TE,Chris O'Leary,1,2.1
+00-0034365,Ian Thomas,TE,Chris O'Leary,2,2.7
 00-0034365,Ian Thomas,TE,Chris Shula,1,1.8
 00-0034365,Ian Thomas,TE,Dennard Wilson,1,1.4
 00-0034365,Ian Thomas,TE,Dennis Allen,1,0.0
@@ -3482,7 +3561,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0034365,Ian Thomas,TE,Vance Joseph,3,4.73
 00-0034365,Ian Thomas,TE,Zak Kuhr,1,1.9
 00-0037156,Irvin Charles,WR,Aden Durde,1,0.0
-00-0037156,Irvin Charles,WR,Dennard Wilson,1,0.0
+00-0037156,Irvin Charles,WR,Dennard Wilson,2,0.0
 00-0037156,Irvin Charles,WR,Dennis Allen,1,0.0
 00-0037156,Irvin Charles,WR,Gus Bradley,1,0.0
 00-0037156,Irvin Charles,WR,Matt Burke,1,0.0
@@ -3505,6 +3584,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0040669,Isaac TeSlaa,WR,Chris Shula,1,0.0
 00-0040669,Isaac TeSlaa,WR,Dennis Allen,3,2.23
 00-0040669,Isaac TeSlaa,WR,Ejiro Evero,1,13.5
+00-0040669,Isaac TeSlaa,WR,Gus Bradley,1,1.2
 00-0040669,Isaac TeSlaa,WR,Jeff Ulbrich,1,10.8
 00-0040669,Isaac TeSlaa,WR,Jim Leonhard,1,4.6
 00-0040669,Isaac TeSlaa,WR,Jonathan Gannon,1,2.0
@@ -3545,7 +3625,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0039798,Isaiah Davis,RB,Sean Duggan,2,4.2
 00-0039798,Isaiah Davis,RB,Steve Spagnuolo,1,0.0
 00-0039798,Isaiah Davis,RB,Todd Bowles,1,0.0
-00-0039798,Isaiah Davis,RB,Vance Joseph,1,1.1
+00-0039798,Isaiah Davis,RB,Vance Joseph,2,0.55
 00-0039798,Isaiah Davis,RB,Zak Kuhr,1,3.6
 00-0036165,Isaiah Hodgins,WR,Ejiro Evero,1,1.7
 00-0036165,Isaiah Hodgins,WR,Jonathan Gannon,1,15.8
@@ -3554,6 +3634,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0036165,Isaiah Hodgins,WR,Nick Rallis,1,14.0
 00-0036165,Isaiah Hodgins,WR,Patrick Graham,1,0.0
 00-0036165,Isaiah Hodgins,WR,Raheem Morris,1,2.8
+00-0037838,Isaiah Likely,TE,Aden Durde,1,19.6
 00-0037838,Isaiah Likely,TE,Al Golden,1,12.5
 00-0037838,Isaiah Likely,TE,Anthony Campanile,1,4.5
 00-0037838,Isaiah Likely,TE,Anthony Weaver,1,9.0
@@ -3590,12 +3671,13 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0039451,Isaiah Williams,WR,Sean Duggan,2,0.6
 00-0039451,Isaiah Williams,WR,Steve Spagnuolo,1,0.4
 00-0039451,Isaiah Williams,WR,Todd Bowles,1,0.0
-00-0039451,Isaiah Williams,WR,Vance Joseph,2,0.0
+00-0039451,Isaiah Williams,WR,Vance Joseph,3,0.0
 00-0039451,Isaiah Williams,WR,Zak Kuhr,1,0.4
 00-0037197,Isiah Pacheco,RB,Anthony Campanile,1,8.6
 00-0037197,Isiah Pacheco,RB,Brandon Staley,3,9.1
 00-0037197,Isiah Pacheco,RB,Brian Flores,1,13.4
 00-0037197,Isiah Pacheco,RB,Dennard Wilson,1,13.5
+00-0037197,Isiah Pacheco,RB,Gus Bradley,1,8.7
 00-0037197,Isiah Pacheco,RB,Jeff Ulbrich,1,24.8
 00-0037197,Isiah Pacheco,RB,Kelvin Sheppard,1,6.1
 00-0037197,Isiah Pacheco,RB,Lou Anarumo,3,20.6
@@ -3615,9 +3697,11 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0040948,J. Michael Sturdivant,WR,Dennis Allen,1,0.0
 00-0040948,J. Michael Sturdivant,WR,Ejiro Evero,1,2.6
 00-0040948,J. Michael Sturdivant,WR,Jeff Ulbrich,1,5.2
+00-0040948,J. Michael Sturdivant,WR,Jim Leonhard,1,0.0
 00-0040948,J. Michael Sturdivant,WR,Kelvin Sheppard,1,0.0
 00-0040948,J. Michael Sturdivant,WR,Todd Bowles,1,0.0
 00-0040948,J. Michael Sturdivant,WR,Zak Kuhr,1,0.0
+00-0039923,J.J. McCarthy,QB,Aden Durde,1,12.14
 00-0039923,J.J. McCarthy,QB,Anthony Campanile,1,14.22
 00-0039923,J.J. McCarthy,QB,Brandon Staley,1,16.32
 00-0039923,J.J. McCarthy,QB,Daronte Jones,2,8.66
@@ -3638,6 +3722,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0036158,J.K. Dobbins,RB,Lou Anarumo,3,12.93
 00-0036158,J.K. Dobbins,RB,Matt Burke,2,9.3
 00-0036158,J.K. Dobbins,RB,Nick Rallis,2,8.95
+00-0036158,J.K. Dobbins,RB,Patrick Graham,1,10.7
 00-0036158,J.K. Dobbins,RB,Raheem Morris,1,7.2
 00-0036158,J.K. Dobbins,RB,Rob Leonard,1,0.0
 00-0036158,J.K. Dobbins,RB,Steve Spagnuolo,3,4.7
@@ -3650,6 +3735,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0040870,Ja'Kobi Lane,WR,Jim Leonhard,1,2.3
 00-0040870,Ja'Kobi Lane,WR,Lou Anarumo,1,2.1
 00-0040870,Ja'Kobi Lane,WR,Mike Rutenberg,1,8.0
+00-0040870,Ja'Kobi Lane,WR,Todd Bowles,1,11.0
 00-0036900,Ja'Marr Chase,WR,Anthony Campanile,2,21.1
 00-0036900,Ja'Marr Chase,WR,Anthony Weaver,2,18.55
 00-0036900,Ja'Marr Chase,WR,Brandon Staley,1,2.5
@@ -3667,13 +3753,13 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0036900,Ja'Marr Chase,WR,Patrick Graham,2,29.45
 00-0036900,Ja'Marr Chase,WR,Raheem Morris,1,26.1
 00-0036900,Ja'Marr Chase,WR,Sean Duggan,1,19.7
-00-0036900,Ja'Marr Chase,WR,Steve Spagnuolo,3,10.43
+00-0036900,Ja'Marr Chase,WR,Steve Spagnuolo,4,11.57
 00-0036900,Ja'Marr Chase,WR,Todd Bowles,2,11.1
 00-0036900,Ja'Marr Chase,WR,Vance Joseph,2,13.25
 00-0036900,Ja'Marr Chase,WR,Vic Fangio,2,16.25
 00-0040265,Ja'Seem Reed,WR,Kelvin Sheppard,1,0.0
 00-0039356,Ja'Tavion Sanders,TE,Anthony Campanile,1,4.7
-00-0039356,Ja'Tavion Sanders,TE,Brandon Staley,2,5.35
+00-0039356,Ja'Tavion Sanders,TE,Brandon Staley,3,3.57
 00-0039356,Ja'Tavion Sanders,TE,Chris Shula,1,0.0
 00-0039356,Ja'Tavion Sanders,TE,Jeff Ulbrich,2,4.65
 00-0039356,Ja'Tavion Sanders,TE,Lou Anarumo,1,3.6
@@ -3686,7 +3772,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0040067,Jacardia Wright,RB,Brandon Staley,1,2.0
 00-0040729,Jack Bech,WR,Aden Durde,1,3.0
 00-0040729,Jack Bech,WR,Anthony Campanile,1,0.0
-00-0040729,Jack Bech,WR,Chris O'Leary,1,4.5
+00-0040729,Jack Bech,WR,Chris O'Leary,2,5.95
 00-0040729,Jack Bech,WR,Dennard Wilson,1,0.0
 00-0040729,Jack Bech,WR,Dennis Allen,1,0.0
 00-0040729,Jack Bech,WR,Lou Anarumo,1,5.7
@@ -3703,13 +3789,14 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0041116,Jack Endries,TE,Jeff Ulbrich,1,1.4
 00-0041116,Jack Endries,TE,Mike Rutenberg,1,1.4
 00-0041116,Jack Endries,TE,Patrick Graham,1,1.4
+00-0041116,Jack Endries,TE,Steve Spagnuolo,1,3.4
 00-0036741,Jack Stoll,TE,Aden Durde,1,10.1
 00-0036741,Jack Stoll,TE,Dennis Allen,1,0.0
 00-0036741,Jack Stoll,TE,Ejiro Evero,1,1.7
 00-0036741,Jack Stoll,TE,Jeff Ulbrich,1,1.7
 00-0036741,Jack Stoll,TE,Lou Anarumo,1,1.6
 00-0036741,Jack Stoll,TE,Nick Rallis,1,0.0
-00-0036741,Jack Stoll,TE,Raheem Morris,1,1.4
+00-0036741,Jack Stoll,TE,Raheem Morris,2,0.7
 00-0036741,Jack Stoll,TE,Steve Spagnuolo,1,1.3
 00-0036741,Jack Stoll,TE,Todd Bowles,4,0.75
 00-0041194,Jack Strand,QB,Ejiro Evero,1,-0.04
@@ -3749,6 +3836,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0038896,Jacob Saylors,RB,Brian Flores,2,0.0
 00-0038896,Jacob Saylors,RB,Dennis Allen,2,0.0
 00-0038896,Jacob Saylors,RB,Ejiro Evero,1,0.0
+00-0038896,Jacob Saylors,RB,Gus Bradley,1,1.5
 00-0038896,Jacob Saylors,RB,Jeff Ulbrich,1,0.0
 00-0038896,Jacob Saylors,RB,Jim Leonhard,1,0.0
 00-0038896,Jacob Saylors,RB,Jonathan Gannon,1,0.0
@@ -3771,7 +3859,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0033119,Jacoby Brissett,QB,Lou Anarumo,4,12.27
 00-0033119,Jacoby Brissett,QB,Matt Burke,2,17.5
 00-0033119,Jacoby Brissett,QB,Raheem Morris,2,19.73
-00-0033119,Jacoby Brissett,QB,Todd Bowles,2,16.37
+00-0033119,Jacoby Brissett,QB,Todd Bowles,3,18.09
 00-0033119,Jacoby Brissett,QB,Todd Wash,1,13.74
 00-0033119,Jacoby Brissett,QB,Vance Joseph,1,16.48
 00-0033119,Jacoby Brissett,QB,Vic Fangio,1,16.48
@@ -3787,6 +3875,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0040242,Jacory Croskey-Merritt,RB,Jeff Ulbrich,1,7.7
 00-0040242,Jacory Croskey-Merritt,RB,Kelvin Sheppard,1,3.0
 00-0040242,Jacory Croskey-Merritt,RB,Lou Anarumo,1,7.0
+00-0040242,Jacory Croskey-Merritt,RB,Matt Burke,1,14.4
 00-0040242,Jacory Croskey-Merritt,RB,Steve Spagnuolo,1,2.5
 00-0040242,Jacory Croskey-Merritt,RB,Teryl Austin,1,15.7
 00-0040242,Jacory Croskey-Merritt,RB,Vance Joseph,1,2.0
@@ -3807,6 +3896,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0037741,Jahan Dotson,WR,Jeff Ulbrich,1,5.1
 00-0037741,Jahan Dotson,WR,Jonathan Gannon,3,2.5
 00-0037741,Jahan Dotson,WR,Kelvin Sheppard,1,6.3
+00-0037741,Jahan Dotson,WR,Mike Rutenberg,1,1.7
 00-0037741,Jahan Dotson,WR,Nick Rallis,1,9.0
 00-0037741,Jahan Dotson,WR,Patrick Graham,1,2.9
 00-0037741,Jahan Dotson,WR,Raheem Morris,2,1.9
@@ -3854,6 +3944,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0038752,Jake Bobo,WR,Nick Rallis,4,5.62
 00-0038752,Jake Bobo,WR,Raheem Morris,1,1.8
 00-0038752,Jake Bobo,WR,Todd Bowles,1,0.0
+00-0040081,Jake Briningstool,TE,Al Golden,1,0.0
 00-0040081,Jake Briningstool,TE,Brian Duker,1,1.3
 00-0040081,Jake Briningstool,TE,Chris Shula,1,0.0
 00-0040081,Jake Briningstool,TE,Jeff Ulbrich,1,3.0
@@ -3918,7 +4009,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0034960,Jakobi Meyers,WR,Matt Burke,2,10.2
 00-0034960,Jakobi Meyers,WR,Mike Rutenberg,1,12.2
 00-0034960,Jakobi Meyers,WR,Nick Rallis,1,15.0
-00-0034960,Jakobi Meyers,WR,Patrick Graham,1,6.7
+00-0034960,Jakobi Meyers,WR,Patrick Graham,2,15.25
 00-0034960,Jakobi Meyers,WR,Steve Spagnuolo,4,15.05
 00-0034960,Jakobi Meyers,WR,Todd Bowles,1,13.7
 00-0034960,Jakobi Meyers,WR,Vance Joseph,6,16.4
@@ -3951,7 +4042,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0038640,Jalen Brooks,WR,Vic Fangio,2,1.8
 00-0039491,Jalen Coker,WR,Aden Durde,1,3.6
 00-0039491,Jalen Coker,WR,Anthony Weaver,1,8.7
-00-0039491,Jalen Coker,WR,Brandon Staley,3,6.47
+00-0039491,Jalen Coker,WR,Brandon Staley,4,9.1
 00-0039491,Jalen Coker,WR,Brian Flores,1,2.0
 00-0039491,Jalen Coker,WR,Chris Shula,1,17.4
 00-0039491,Jalen Coker,WR,Dennis Allen,1,33.8
@@ -3965,6 +4056,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0039491,Jalen Coker,WR,Vic Fangio,1,15.7
 00-0038740,Jalen Cropper,WR,Ejiro Evero,1,0.0
 00-0038740,Jalen Cropper,WR,Rob Leonard,1,0.0
+00-0038740,Jalen Cropper,WR,Todd Wash,1,0.0
 00-0036389,Jalen Hurts,QB,Anthony Campanile,1,13.0
 00-0036389,Jalen Hurts,QB,Brian Flores,2,24.63
 00-0036389,Jalen Hurts,QB,Chris Shula,3,19.21
@@ -3980,19 +4072,20 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0036389,Jalen Hurts,QB,Steve Spagnuolo,2,15.22
 00-0036389,Jalen Hurts,QB,Todd Bowles,3,18.53
 00-0036389,Jalen Hurts,QB,Vance Joseph,2,23.58
-00-0039855,Jalen McMillan,WR,Anthony Weaver,1,18.4
+00-0039855,Jalen McMillan,WR,Anthony Weaver,2,14.8
 00-0039855,Jalen McMillan,WR,Brian Flores,1,0.0
 00-0039855,Jalen McMillan,WR,Chris O'Leary,1,0.0
 00-0039855,Jalen McMillan,WR,Ejiro Evero,4,8.3
 00-0039855,Jalen McMillan,WR,Jeff Ulbrich,1,5.8
 00-0039855,Jalen McMillan,WR,Vance Joseph,1,1.6
 00-0040673,Jalen Milroe,QB,Brandon Staley,1,0.3
+00-0040673,Jalen Milroe,QB,Dennard Wilson,1,0.0
 00-0040673,Jalen Milroe,QB,Todd Bowles,1,-2.0
 00-0037291,Jalen Nailor,WR,Aden Durde,3,0.8
 00-0037291,Jalen Nailor,WR,Al Golden,1,6.7
 00-0037291,Jalen Nailor,WR,Brandon Staley,1,2.6
 00-0037291,Jalen Nailor,WR,Brian Duker,1,13.8
-00-0037291,Jalen Nailor,WR,Chris O'Leary,1,1.9
+00-0037291,Jalen Nailor,WR,Chris O'Leary,2,1.8
 00-0037291,Jalen Nailor,WR,Chris Shula,2,3.5
 00-0037291,Jalen Nailor,WR,Dennard Wilson,1,0.0
 00-0037291,Jalen Nailor,WR,Dennis Allen,2,3.2
@@ -4010,6 +4103,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0037291,Jalen Nailor,WR,Vic Fangio,1,5.7
 00-0036387,Jalen Reagor,WR,Brandon Staley,1,2.1
 00-0036387,Jalen Reagor,WR,Dennard Wilson,1,-0.2
+00-0036387,Jalen Reagor,WR,Dennis Allen,1,1.6
 00-0036387,Jalen Reagor,WR,Jeff Ulbrich,2,5.8
 00-0036387,Jalen Reagor,WR,Jonathan Gannon,1,3.4
 00-0036387,Jalen Reagor,WR,Lou Anarumo,2,0.0
@@ -4031,7 +4125,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0037666,Jalen Tolbert,WR,Brandon Staley,1,0.0
 00-0037666,Jalen Tolbert,WR,Brian Duker,1,0.0
 00-0037666,Jalen Tolbert,WR,Brian Flores,1,0.0
-00-0037666,Jalen Tolbert,WR,Dennis Allen,1,7.4
+00-0037666,Jalen Tolbert,WR,Dennis Allen,2,8.5
 00-0037666,Jalen Tolbert,WR,Ejiro Evero,3,4.37
 00-0037666,Jalen Tolbert,WR,Jeff Ulbrich,1,4.8
 00-0037666,Jalen Tolbert,WR,Jim Leonhard,1,2.7
@@ -4079,6 +4173,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0039379,Jamari Thrash,WR,Lou Anarumo,1,0.0
 00-0039379,Jamari Thrash,WR,Steve Spagnuolo,1,0.0
 00-0039379,Jamari Thrash,WR,Vance Joseph,1,3.1
+00-0031503,Jameis Winston,QB,Aden Durde,1,-1.9
 00-0031503,Jameis Winston,QB,Anthony Campanile,1,6.5
 00-0031503,Jameis Winston,QB,Brandon Staley,1,6.48
 00-0031503,Jameis Winston,QB,Brian Flores,1,8.88
@@ -4121,6 +4216,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0037248,James Cook,RB,Ejiro Evero,1,33.6
 00-0037248,James Cook,RB,Gus Bradley,1,15.5
 00-0037248,James Cook,RB,Jeff Ulbrich,6,9.55
+00-0037248,James Cook,RB,Jonathan Gannon,1,26.7
 00-0037248,James Cook,RB,Kelvin Sheppard,1,20.9
 00-0037248,James Cook,RB,Lou Anarumo,1,7.9
 00-0037248,James Cook,RB,Matt Burke,3,16.57
@@ -4160,7 +4256,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0037240,Jameson Williams,WR,Chris Shula,2,25.4
 00-0037240,Jameson Williams,WR,Dennis Allen,3,15.4
 00-0037240,Jameson Williams,WR,Ejiro Evero,2,9.2
-00-0037240,Jameson Williams,WR,Gus Bradley,1,11.8
+00-0037240,Jameson Williams,WR,Gus Bradley,2,21.65
 00-0037240,Jameson Williams,WR,Jeff Ulbrich,2,1.7
 00-0037240,Jameson Williams,WR,Jim Leonhard,1,5.3
 00-0037240,Jameson Williams,WR,Jonathan Gannon,1,26.1
@@ -4182,7 +4278,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0033106,Jared Goff,QB,Dennard Wilson,1,15.5
 00-0033106,Jared Goff,QB,Dennis Allen,3,21.67
 00-0033106,Jared Goff,QB,Ejiro Evero,2,23.96
-00-0033106,Jared Goff,QB,Gus Bradley,1,10.76
+00-0033106,Jared Goff,QB,Gus Bradley,2,18.3
 00-0033106,Jared Goff,QB,Jeff Ulbrich,2,14.7
 00-0033106,Jared Goff,QB,Jim Leonhard,1,29.78
 00-0033106,Jared Goff,QB,Jonathan Gannon,2,16.76
@@ -4257,6 +4353,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0036997,Javonte Williams,RB,Vance Joseph,1,17.9
 00-0036997,Javonte Williams,RB,Vic Fangio,4,21.82
 00-0039405,Jawhar Jordan,RB,Anthony Campanile,1,12.0
+00-0039405,Jawhar Jordan,RB,Daronte Jones,1,6.6
 00-0039405,Jawhar Jordan,RB,Lou Anarumo,1,0.3
 00-0039405,Jawhar Jordan,RB,Nick Rallis,1,13.8
 00-0038543,Jaxon Smith-Njigba,WR,Anthony Campanile,1,30.2
@@ -4267,7 +4364,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0038543,Jaxon Smith-Njigba,WR,Chris Shula,4,21.62
 00-0038543,Jaxon Smith-Njigba,WR,Christian Parker,1,5.2
 00-0038543,Jaxon Smith-Njigba,WR,Daronte Jones,1,35.36
-00-0038543,Jaxon Smith-Njigba,WR,Dennard Wilson,1,37.1
+00-0038543,Jaxon Smith-Njigba,WR,Dennard Wilson,2,39.6
 00-0038543,Jaxon Smith-Njigba,WR,Dennis Allen,1,23.8
 00-0038543,Jaxon Smith-Njigba,WR,Ejiro Evero,2,9.1
 00-0038543,Jaxon Smith-Njigba,WR,Jeff Ulbrich,2,20.0
@@ -4298,6 +4395,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0039910,Jayden Daniels,QB,Ejiro Evero,1,5.24
 00-0039910,Jayden Daniels,QB,Gus Bradley,1,0.4
 00-0039910,Jayden Daniels,QB,Lou Anarumo,1,28.06
+00-0039910,Jayden Daniels,QB,Matt Burke,1,14.66
 00-0039910,Jayden Daniels,QB,Nick Rallis,1,24.02
 00-0039910,Jayden Daniels,QB,Raheem Morris,1,21.0
 00-0039910,Jayden Daniels,QB,Teryl Austin,1,7.1
@@ -4330,6 +4428,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0039146,Jayden Reed,WR,Todd Bowles,1,17.2
 00-0039146,Jayden Reed,WR,Vance Joseph,2,10.8
 00-0039146,Jayden Reed,WR,Vic Fangio,1,33.1
+00-0040959,Jaydn Ott,RB,Al Golden,1,0.0
 00-0040959,Jaydn Ott,RB,Brian Duker,1,1.9
 00-0040959,Jaydn Ott,RB,Jim Leonhard,1,0.0
 00-0040959,Jaydn Ott,RB,Nick Rallis,1,1.2
@@ -4343,6 +4442,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0036613,Jaylen Waddle,WR,Al Golden,1,12.2
 00-0036613,Jaylen Waddle,WR,Anthony Campanile,1,21.8
 00-0036613,Jaylen Waddle,WR,Brandon Staley,3,7.97
+00-0036613,Jaylen Waddle,WR,Brian Duker,1,9.7
 00-0036613,Jaylen Waddle,WR,Chris O'Leary,1,4.8
 00-0036613,Jaylen Waddle,WR,Chris Shula,2,7.5
 00-0036613,Jaylen Waddle,WR,Dennard Wilson,1,7.6
@@ -4361,6 +4461,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0036613,Jaylen Waddle,WR,Todd Wash,1,3.2
 00-0037228,Jaylen Warren,RB,Aden Durde,1,17.4
 00-0037228,Jaylen Warren,RB,Al Golden,4,14.55
+00-0037228,Jaylen Warren,RB,Anthony Campanile,1,9.4
 00-0037228,Jaylen Warren,RB,Anthony Weaver,1,7.8
 00-0037228,Jaylen Warren,RB,Brandon Staley,1,16.7
 00-0037228,Jaylen Warren,RB,Dennis Allen,1,12.8
@@ -4386,6 +4487,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0039874,Jaylen Wright,RB,Brian Flores,1,0.7
 00-0039874,Jaylen Wright,RB,Chris Shula,1,0.3
 00-0039874,Jaylen Wright,RB,Dennard Wilson,1,3.2
+00-0039874,Jaylen Wright,RB,Dennis Allen,1,14.7
 00-0039874,Jaylen Wright,RB,Gus Bradley,1,3.3
 00-0039874,Jaylen Wright,RB,Jeff Ulbrich,2,3.55
 00-0039874,Jaylen Wright,RB,Jim Leonhard,1,1.0
@@ -4467,7 +4569,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0037805,Jeremy Ruckert,TE,Nick Rallis,1,3.7
 00-0037805,Jeremy Ruckert,TE,Sean Duggan,1,0.0
 00-0037805,Jeremy Ruckert,TE,Steve Spagnuolo,1,4.6
-00-0037805,Jeremy Ruckert,TE,Vance Joseph,3,1.4
+00-0037805,Jeremy Ruckert,TE,Vance Joseph,4,1.33
 00-0037805,Jeremy Ruckert,TE,Vic Fangio,1,1.8
 00-0037267,Jerome Ford,RB,Al Golden,1,1.5
 00-0037267,Jerome Ford,RB,Anthony Weaver,2,2.6
@@ -4493,7 +4595,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0036407,Jerry Jeudy,WR,Dennard Wilson,1,16.6
 00-0036407,Jerry Jeudy,WR,Dennis Allen,1,4.2
 00-0036407,Jerry Jeudy,WR,Gus Bradley,1,6.1
-00-0036407,Jerry Jeudy,WR,Jeff Ulbrich,2,13.8
+00-0036407,Jerry Jeudy,WR,Jeff Ulbrich,3,10.37
 00-0036407,Jerry Jeudy,WR,Kelvin Sheppard,1,7.8
 00-0036407,Jerry Jeudy,WR,Lou Anarumo,2,3.4
 00-0036407,Jerry Jeudy,WR,Matt Burke,2,8.75
@@ -4535,7 +4637,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0036442,Joe Burrow,QB,Patrick Graham,2,27.87
 00-0036442,Joe Burrow,QB,Raheem Morris,1,8.16
 00-0036442,Joe Burrow,QB,Sean Duggan,1,24.6
-00-0036442,Joe Burrow,QB,Steve Spagnuolo,2,23.63
+00-0036442,Joe Burrow,QB,Steve Spagnuolo,3,20.65
 00-0036442,Joe Burrow,QB,Todd Bowles,2,19.48
 00-0036442,Joe Burrow,QB,Vance Joseph,1,36.98
 00-0036442,Joe Burrow,QB,Vic Fangio,2,16.47
@@ -4557,6 +4659,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0039398,Joe Milton III,QB,Christian Parker,1,30.74
 00-0039398,Joe Milton III,QB,Dennard Wilson,1,13.16
 00-0039398,Joe Milton III,QB,Dennis Allen,1,-0.36
+00-0039398,Joe Milton III,QB,Lou Anarumo,1,1.96
 00-0039398,Joe Milton III,QB,Patrick Graham,1,6.34
 00-0039398,Joe Milton III,QB,Teryl Austin,1,9.8
 00-0039398,Joe Milton III,QB,Vance Joseph,1,6.32
@@ -4569,6 +4672,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0036628,John Bates,TE,Jeff Ulbrich,1,4.4
 00-0036628,John Bates,TE,Jonathan Gannon,1,0.0
 00-0036628,John Bates,TE,Kelvin Sheppard,1,1.6
+00-0036628,John Bates,TE,Matt Burke,1,7.5
 00-0036628,John Bates,TE,Nick Rallis,2,0.95
 00-0036628,John Bates,TE,Raheem Morris,2,0.7
 00-0036628,John Bates,TE,Steve Spagnuolo,1,3.2
@@ -4606,7 +4710,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0033246,Johnny Mundt,TE,Gus Bradley,2,1.4
 00-0033246,Johnny Mundt,TE,Jeff Ulbrich,2,3.65
 00-0033246,Johnny Mundt,TE,Jonathan Gannon,1,4.8
-00-0033246,Johnny Mundt,TE,Lou Anarumo,2,0.65
+00-0033246,Johnny Mundt,TE,Lou Anarumo,3,1.47
 00-0033246,Johnny Mundt,TE,Matt Burke,3,4.0
 00-0033246,Johnny Mundt,TE,Nick Rallis,2,6.2
 00-0033246,Johnny Mundt,TE,Patrick Graham,1,1.4
@@ -4614,6 +4718,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0033246,Johnny Mundt,TE,Vance Joseph,1,7.1
 00-0033246,Johnny Mundt,TE,Vic Fangio,1,2.1
 00-0041496,Jonah Coleman,RB,Anthony Campanile,1,14.8
+00-0041496,Jonah Coleman,RB,Brian Duker,1,10.9
 00-0041496,Jonah Coleman,RB,Nick Rallis,1,8.9
 00-0041496,Jonah Coleman,RB,Patrick Graham,1,15.2
 00-0041496,Jonah Coleman,RB,Rob Leonard,1,34.9
@@ -4650,6 +4755,8 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0036223,Jonathan Taylor,RB,Steve Spagnuolo,3,16.63
 00-0036223,Jonathan Taylor,RB,Todd Bowles,1,21.1
 00-0036223,Jonathan Taylor,RB,Vance Joseph,2,19.8
+00-0036223,Jonathan Taylor,RB,Vic Fangio,1,23.5
+00-0039344,Jonathon Brooks,RB,Brandon Staley,1,14.9
 00-0039344,Jonathon Brooks,RB,Brian Flores,1,2.8
 00-0039344,Jonathon Brooks,RB,Dennis Allen,1,7.2
 00-0039344,Jonathon Brooks,RB,Jeff Ulbrich,1,2.1
@@ -4666,6 +4773,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0033858,Jonnu Smith,TE,Ejiro Evero,2,4.05
 00-0033858,Jonnu Smith,TE,Gus Bradley,2,14.9
 00-0033858,Jonnu Smith,TE,Jeff Ulbrich,5,6.5
+00-0033858,Jonnu Smith,TE,Jim Leonhard,1,0.0
 00-0033858,Jonnu Smith,TE,Kelvin Sheppard,2,2.35
 00-0033858,Jonnu Smith,TE,Lou Anarumo,2,5.3
 00-0033858,Jonnu Smith,TE,Matt Burke,2,15.25
@@ -4694,9 +4802,11 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0038994,Jordan Addison,WR,Todd Wash,1,6.1
 00-0038994,Jordan Addison,WR,Vance Joseph,1,7.4
 00-0038994,Jordan Addison,WR,Vic Fangio,1,21.8
+00-0038994,Jordan Addison,WR,Zak Kuhr,1,10.0
 00-0040934,Jordan Hudson,WR,Lou Anarumo,1,0.0
 00-0040177,Jordan James,RB,Aden Durde,2,0.0
 00-0040177,Jordan James,RB,Brian Flores,1,0.7
+00-0040177,Jordan James,RB,Chris Shula,1,0.0
 00-0040177,Jordan James,RB,Christian Parker,1,0.0
 00-0040177,Jordan James,RB,Daronte Jones,1,0.0
 00-0040177,Jordan James,RB,Dennard Wilson,1,0.0
@@ -4714,6 +4824,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0036264,Jordan Love,QB,Dennis Allen,3,16.11
 00-0036264,Jordan Love,QB,Ejiro Evero,3,18.17
 00-0036264,Jordan Love,QB,Jeff Ulbrich,2,9.4
+00-0036264,Jordan Love,QB,Jim Leonhard,1,29.28
 00-0036264,Jordan Love,QB,Jonathan Gannon,1,8.52
 00-0036264,Jordan Love,QB,Kelvin Sheppard,3,19.55
 00-0036264,Jordan Love,QB,Matt Burke,1,16.8
@@ -4743,12 +4854,14 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0037525,Jordan Mason,RB,Todd Wash,1,11.5
 00-0037525,Jordan Mason,RB,Vance Joseph,2,2.1
 00-0037525,Jordan Mason,RB,Vic Fangio,2,8.4
+00-0037525,Jordan Mason,RB,Zak Kuhr,1,11.0
 00-0038678,Jordan Mims,RB,Chris Shula,1,0.0
 00-0038678,Jordan Mims,RB,Ejiro Evero,2,2.95
 00-0038678,Jordan Mims,RB,Matt Burke,1,0.0
 00-0038678,Jordan Mims,RB,Todd Bowles,2,4.65
 00-0038678,Jordan Mims,RB,Vic Fangio,1,0.0
 00-0040172,Jordan Watkins,WR,Brian Flores,1,2.9
+00-0040172,Jordan Watkins,WR,Chris Shula,1,0.0
 00-0040172,Jordan Watkins,WR,Christian Parker,1,6.9
 00-0040172,Jordan Watkins,WR,Daronte Jones,1,3.2
 00-0040172,Jordan Watkins,WR,Dennard Wilson,1,6.9
@@ -4777,7 +4890,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0041029,Jordyn Tyson,WR,Dennis Allen,1,2.0
 00-0041029,Jordyn Tyson,WR,Jonathan Gannon,1,5.8
 00-0041029,Jordyn Tyson,WR,Mike Rutenberg,1,5.0
-00-0041029,Jordyn Tyson,WR,Todd Wash,1,19.0
+00-0041029,Jordyn Tyson,WR,Todd Wash,2,15.3
 00-0034857,Josh Allen,QB,Aden Durde,1,19.82
 00-0034857,Josh Allen,QB,Al Golden,1,37.84
 00-0034857,Josh Allen,QB,Anthony Weaver,5,20.16
@@ -4790,6 +4903,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0034857,Josh Allen,QB,Ejiro Evero,1,23.22
 00-0034857,Josh Allen,QB,Gus Bradley,1,18.2
 00-0034857,Josh Allen,QB,Jeff Ulbrich,7,19.96
+00-0034857,Josh Allen,QB,Jonathan Gannon,1,35.14
 00-0034857,Josh Allen,QB,Kelvin Sheppard,1,40.82
 00-0034857,Josh Allen,QB,Lou Anarumo,1,24.72
 00-0034857,Josh Allen,QB,Matt Burke,3,19.47
@@ -4811,6 +4925,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0041100,Josh Cameron,WR,Lou Anarumo,1,0.0
 00-0041100,Josh Cameron,WR,Matt Burke,1,0.0
 00-0041100,Josh Cameron,WR,Mike Rutenberg,1,10.0
+00-0041100,Josh Cameron,WR,Patrick Graham,1,9.9
 00-0041100,Josh Cameron,WR,Vance Joseph,1,0.0
 00-0041100,Josh Cameron,WR,Vic Fangio,1,7.3
 00-0041100,Josh Cameron,WR,Zak Kuhr,1,8.2
@@ -4822,8 +4937,10 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0040887,Josh Cuevas,TE,Jeff Ulbrich,1,4.6
 00-0040887,Josh Cuevas,TE,Jim Leonhard,1,2.5
 00-0040887,Josh Cuevas,TE,Mike Rutenberg,1,14.4
+00-0040887,Josh Cuevas,TE,Todd Bowles,1,18.5
 00-0040887,Josh Cuevas,TE,Todd Wash,1,1.8
 00-0038997,Josh Downs,WR,Aden Durde,1,10.3
+00-0038997,Josh Downs,WR,Al Golden,1,3.7
 00-0038997,Josh Downs,WR,Anthony Campanile,3,8.0
 00-0038997,Josh Downs,WR,Anthony Weaver,3,3.4
 00-0038997,Josh Downs,WR,Brian Flores,2,7.9
@@ -4854,6 +4971,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0035700,Josh Jacobs,RB,Ejiro Evero,2,21.6
 00-0035700,Josh Jacobs,RB,Gus Bradley,1,13.1
 00-0035700,Josh Jacobs,RB,Jeff Ulbrich,1,12.7
+00-0035700,Josh Jacobs,RB,Jim Leonhard,1,18.1
 00-0035700,Josh Jacobs,RB,Kelvin Sheppard,3,14.73
 00-0035700,Josh Jacobs,RB,Matt Burke,1,20.2
 00-0035700,Josh Jacobs,RB,Nick Rallis,2,15.4
@@ -4930,6 +5048,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0038589,Josh Whyle,TE,Todd Bowles,1,3.6
 00-0040429,Josh Williams,RB,Aden Durde,1,0.0
 00-0040429,Josh Williams,RB,Al Golden,1,0.0
+00-0040429,Josh Williams,RB,Anthony Weaver,1,7.7
 00-0040429,Josh Williams,RB,Brandon Staley,1,1.1
 00-0040429,Josh Williams,RB,Chris O'Leary,1,0.0
 00-0033949,Joshua Dobbs,QB,Dennard Wilson,1,0.28
@@ -4987,6 +5106,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0037594,Julius Chestnut,RB,Dennard Wilson,1,0.0
 00-0037594,Julius Chestnut,RB,Gus Bradley,2,0.1
 00-0037594,Julius Chestnut,RB,Jonathan Gannon,1,1.3
+00-0037594,Julius Chestnut,RB,Kelvin Sheppard,1,0.0
 00-0037594,Julius Chestnut,RB,Lou Anarumo,3,1.03
 00-0037594,Julius Chestnut,RB,Matt Burke,4,0.65
 00-0037594,Julius Chestnut,RB,Mike Rutenberg,1,0.0
@@ -5013,7 +5133,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0034975,Justice Hill,RB,Nick Rallis,1,9.5
 00-0034975,Justice Hill,RB,Raheem Morris,1,2.2
 00-0034975,Justice Hill,RB,Steve Spagnuolo,2,20.1
-00-0034975,Justice Hill,RB,Todd Bowles,2,8.3
+00-0034975,Justice Hill,RB,Todd Bowles,3,9.83
 00-0034975,Justice Hill,RB,Todd Wash,1,17.6
 00-0034975,Justice Hill,RB,Vance Joseph,1,8.8
 00-0034975,Justice Hill,RB,Vic Fangio,2,3.85
@@ -5046,7 +5166,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0036355,Justin Herbert,QB,Nick Rallis,2,14.01
 00-0036355,Justin Herbert,QB,Patrick Graham,3,21.58
 00-0036355,Justin Herbert,QB,Raheem Morris,1,16.68
-00-0036355,Justin Herbert,QB,Rob Leonard,1,7.88
+00-0036355,Justin Herbert,QB,Rob Leonard,2,20.23
 00-0036355,Justin Herbert,QB,Steve Spagnuolo,8,15.75
 00-0036355,Justin Herbert,QB,Todd Bowles,2,9.38
 00-0036355,Justin Herbert,QB,Vance Joseph,6,15.21
@@ -5073,6 +5193,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0036322,Justin Jefferson,WR,Todd Wash,1,40.9
 00-0036322,Justin Jefferson,WR,Vance Joseph,1,15.8
 00-0036322,Justin Jefferson,WR,Vic Fangio,2,14.8
+00-0036322,Justin Jefferson,WR,Zak Kuhr,1,15.3
 00-0038590,Justin Shorter,TE,Dennard Wilson,1,0.0
 00-0038590,Justin Shorter,TE,Dennis Allen,1,0.0
 00-0038590,Justin Shorter,TE,Steve Spagnuolo,1,0.0
@@ -5107,7 +5228,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0036040,Juwan Johnson,TE,Rob Leonard,1,23.3
 00-0036040,Juwan Johnson,TE,Steve Spagnuolo,1,8.1
 00-0036040,Juwan Johnson,TE,Todd Bowles,6,11.82
-00-0036040,Juwan Johnson,TE,Todd Wash,1,4.8
+00-0036040,Juwan Johnson,TE,Todd Wash,2,8.9
 00-0036040,Juwan Johnson,TE,Vance Joseph,2,12.5
 00-0036345,K.J. Osborn,WR,Aden Durde,1,1.7
 00-0036345,K.J. Osborn,WR,Brandon Staley,1,10.6
@@ -5115,6 +5236,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0036345,K.J. Osborn,WR,Ejiro Evero,1,2.6
 00-0036345,K.J. Osborn,WR,Jeff Ulbrich,2,1.85
 00-0036345,K.J. Osborn,WR,Jonathan Gannon,1,4.5
+00-0036345,K.J. Osborn,WR,Kelvin Sheppard,1,0.0
 00-0036345,K.J. Osborn,WR,Lou Anarumo,2,3.2
 00-0036345,K.J. Osborn,WR,Patrick Graham,1,5.5
 00-0036345,K.J. Osborn,WR,Steve Spagnuolo,1,9.9
@@ -5128,6 +5250,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0041547,KC Concepcion,WR,Brian Duker,1,1.5
 00-0041547,KC Concepcion,WR,Ejiro Evero,1,2.9
 00-0041547,KC Concepcion,WR,Gus Bradley,1,23.2
+00-0041547,KC Concepcion,WR,Jeff Ulbrich,1,16.9
 00-0041547,KC Concepcion,WR,Matt Burke,1,11.7
 00-0041547,KC Concepcion,WR,Patrick Graham,2,9.05
 00-0041547,KC Concepcion,WR,Rob Leonard,1,11.3
@@ -5161,7 +5284,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0041397,Kaden Wetjen,WR,Zak Kuhr,1,0.0
 00-0041052,Kaelon Black,RB,Aden Durde,2,1.1
 00-0041052,Kaelon Black,RB,Brian Flores,1,2.5
-00-0041052,Kaelon Black,RB,Chris Shula,1,8.0
+00-0041052,Kaelon Black,RB,Chris Shula,2,10.5
 00-0041052,Kaelon Black,RB,Christian Parker,1,14.6
 00-0041052,Kaelon Black,RB,Daronte Jones,1,4.7
 00-0041052,Kaelon Black,RB,Dennard Wilson,1,4.1
@@ -5204,6 +5327,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0032464,Kalif Raymond,WR,Matt Burke,1,0.0
 00-0032464,Kalif Raymond,WR,Nick Rallis,1,0.0
 00-0032464,Kalif Raymond,WR,Patrick Graham,1,4.2
+00-0032464,Kalif Raymond,WR,Sean Duggan,1,15.5
 00-0032464,Kalif Raymond,WR,Steve Spagnuolo,2,1.5
 00-0032464,Kalif Raymond,WR,Todd Bowles,4,5.8
 00-0032464,Kalif Raymond,WR,Vance Joseph,1,2.2
@@ -5211,7 +5335,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0032464,Kalif Raymond,WR,Zak Kuhr,1,0.0
 00-0039589,Kameron Johnson,WR,Aden Durde,1,0.2
 00-0039589,Kameron Johnson,WR,Al Golden,1,0.0
-00-0039589,Kameron Johnson,WR,Anthony Weaver,1,0.0
+00-0039589,Kameron Johnson,WR,Anthony Weaver,2,0.0
 00-0039589,Kameron Johnson,WR,Brandon Staley,2,0.0
 00-0039589,Kameron Johnson,WR,Brian Flores,1,0.0
 00-0039589,Kameron Johnson,WR,Chris O'Leary,1,0.0
@@ -5259,6 +5383,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0038608,Kayshon Boutte,WR,Nick Rallis,1,3.9
 00-0041096,Kaytron Allen,RB,Brian Duker,1,0.0
 00-0041096,Kaytron Allen,RB,Christian Parker,1,2.4
+00-0041096,Kaytron Allen,RB,Dennis Allen,1,7.5
 00-0041096,Kaytron Allen,RB,Jim Leonhard,1,0.0
 00-0041096,Kaytron Allen,RB,Kelvin Sheppard,1,5.5
 00-0041096,Kaytron Allen,RB,Lou Anarumo,2,0.35
@@ -5276,6 +5401,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0040184,KeAndre Lambert-Smith,WR,Chris Shula,1,0.0
 00-0040184,KeAndre Lambert-Smith,WR,Dennard Wilson,1,0.0
 00-0040184,KeAndre Lambert-Smith,WR,Matt Burke,2,3.0
+00-0040184,KeAndre Lambert-Smith,WR,Rob Leonard,1,0.0
 00-0040184,KeAndre Lambert-Smith,WR,Steve Spagnuolo,3,4.93
 00-0040184,KeAndre Lambert-Smith,WR,Todd Bowles,1,0.0
 00-0040184,KeAndre Lambert-Smith,WR,Vance Joseph,1,4.4
@@ -5293,7 +5419,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0038454,Keaton Mitchell,RB,Matt Burke,3,5.27
 00-0038454,Keaton Mitchell,RB,Nick Rallis,1,0.9
 00-0038454,Keaton Mitchell,RB,Raheem Morris,1,7.2
-00-0038454,Keaton Mitchell,RB,Rob Leonard,1,4.9
+00-0038454,Keaton Mitchell,RB,Rob Leonard,2,2.45
 00-0038454,Keaton Mitchell,RB,Steve Spagnuolo,1,0.4
 00-0038454,Keaton Mitchell,RB,Todd Bowles,1,1.8
 00-0038454,Keaton Mitchell,RB,Vance Joseph,1,5.9
@@ -5305,7 +5431,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0030279,Keenan Allen,WR,Anthony Campanile,2,11.5
 00-0030279,Keenan Allen,WR,Anthony Weaver,2,7.95
 00-0030279,Keenan Allen,WR,Brian Flores,6,18.43
-00-0030279,Keenan Allen,WR,Chris Shula,1,4.9
+00-0030279,Keenan Allen,WR,Chris Shula,2,5.4
 00-0030279,Keenan Allen,WR,Christian Parker,2,8.85
 00-0030279,Keenan Allen,WR,Dennard Wilson,3,11.97
 00-0030279,Keenan Allen,WR,Ejiro Evero,1,6.3
@@ -5323,6 +5449,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0040363,Keleki Latu,TE,Brian Duker,1,0.0
 00-0040363,Keleki Latu,TE,Brian Flores,1,9.5
 00-0040363,Keleki Latu,TE,Chris Shula,1,0.0
+00-0040363,Keleki Latu,TE,Jonathan Gannon,1,0.0
 00-0040363,Keleki Latu,TE,Kelvin Sheppard,1,0.0
 00-0040363,Keleki Latu,TE,Matt Burke,1,0.0
 00-0040363,Keleki Latu,TE,Rob Leonard,1,0.0
@@ -5375,10 +5502,11 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0036842,Kene Nwangwu,RB,Mike Rutenberg,1,0.0
 00-0036842,Kene Nwangwu,RB,Patrick Graham,1,0.3
 00-0036842,Kene Nwangwu,RB,Steve Spagnuolo,1,0.0
-00-0036842,Kene Nwangwu,RB,Vance Joseph,2,0.0
+00-0036842,Kene Nwangwu,RB,Vance Joseph,3,0.0
 00-0036842,Kene Nwangwu,RB,Vic Fangio,1,0.0
 00-0036842,Kene Nwangwu,RB,Zak Kuhr,1,0.0
 00-0038134,Kenneth Walker III,RB,Aden Durde,1,9.7
+00-0038134,Kenneth Walker III,RB,Al Golden,1,10.5
 00-0038134,Kenneth Walker III,RB,Anthony Campanile,1,4.7
 00-0038134,Kenneth Walker III,RB,Brandon Staley,2,23.35
 00-0038134,Kenneth Walker III,RB,Brian Duker,1,36.3
@@ -5447,6 +5575,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0041032,Kenyon Sadiq,TE,Rob Leonard,1,3.2
 00-0041032,Kenyon Sadiq,TE,Sean Duggan,2,2.25
 00-0041032,Kenyon Sadiq,TE,Steve Spagnuolo,1,8.9
+00-0041032,Kenyon Sadiq,TE,Vance Joseph,1,4.4
 00-0041032,Kenyon Sadiq,TE,Zak Kuhr,1,2.2
 00-0039901,Keon Coleman,WR,Aden Durde,1,18.0
 00-0039901,Keon Coleman,WR,Al Golden,1,3.6
@@ -5459,6 +5588,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0039901,Keon Coleman,WR,Dennard Wilson,1,16.5
 00-0039901,Keon Coleman,WR,Ejiro Evero,1,6.0
 00-0039901,Keon Coleman,WR,Jeff Ulbrich,3,7.13
+00-0039901,Keon Coleman,WR,Jonathan Gannon,1,2.5
 00-0039901,Keon Coleman,WR,Kelvin Sheppard,1,12.3
 00-0039901,Keon Coleman,WR,Matt Burke,2,6.5
 00-0039901,Keon Coleman,WR,Nick Rallis,1,9.1
@@ -5476,6 +5606,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0041529,Kevin Coleman Jr.,WR,Al Golden,1,12.0
 00-0041529,Kevin Coleman Jr.,WR,Brian Duker,2,0.55
 00-0041529,Kevin Coleman Jr.,WR,Brian Flores,1,1.3
+00-0041529,Kevin Coleman Jr.,WR,Dennis Allen,1,11.1
 00-0041529,Kevin Coleman Jr.,WR,Jim Leonhard,1,0.0
 00-0041529,Kevin Coleman Jr.,WR,Kelvin Sheppard,1,1.6
 00-0041529,Kevin Coleman Jr.,WR,Lou Anarumo,1,1.6
@@ -5509,6 +5640,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0036906,Khalil Herbert,RB,Gus Bradley,1,0.9
 00-0036906,Khalil Herbert,RB,Kelvin Sheppard,1,0.0
 00-0036906,Khalil Herbert,RB,Matt Burke,1,8.7
+00-0036906,Khalil Herbert,RB,Mike Rutenberg,1,5.9
 00-0036906,Khalil Herbert,RB,Nick Rallis,1,19.1
 00-0036906,Khalil Herbert,RB,Raheem Morris,1,3.8
 00-0036906,Khalil Herbert,RB,Steve Spagnuolo,2,3.1
@@ -5527,6 +5659,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0037261,Khalil Shakir,WR,Ejiro Evero,1,20.8
 00-0037261,Khalil Shakir,WR,Gus Bradley,1,11.8
 00-0037261,Khalil Shakir,WR,Jeff Ulbrich,5,7.24
+00-0037261,Khalil Shakir,WR,Jonathan Gannon,1,21.3
 00-0037261,Khalil Shakir,WR,Kelvin Sheppard,1,6.8
 00-0037261,Khalil Shakir,WR,Lou Anarumo,1,9.7
 00-0037261,Khalil Shakir,WR,Matt Burke,2,13.0
@@ -5575,7 +5708,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0029604,Kirk Cousins,QB,Todd Wash,1,21.68
 00-0029604,Kirk Cousins,QB,Vance Joseph,2,14.2
 00-0029604,Kirk Cousins,QB,Vic Fangio,2,17.02
-00-0029604,Kirk Cousins,QB,Zak Kuhr,1,13.72
+00-0029604,Kirk Cousins,QB,Zak Kuhr,2,9.13
 00-0037311,Ko Kieft,TE,Brian Flores,2,0.0
 00-0037311,Ko Kieft,TE,Dennis Allen,1,0.0
 00-0037311,Ko Kieft,TE,Ejiro Evero,2,0.0
@@ -5598,7 +5731,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0040590,Konata Mumpfield,WR,Jonathan Gannon,1,10.9
 00-0040590,Konata Mumpfield,WR,Kelvin Sheppard,1,0.0
 00-0040590,Konata Mumpfield,WR,Nick Rallis,4,4.03
-00-0040590,Konata Mumpfield,WR,Raheem Morris,1,0.0
+00-0040590,Konata Mumpfield,WR,Raheem Morris,2,4.85
 00-0040590,Konata Mumpfield,WR,Rob Leonard,1,2.5
 00-0040590,Konata Mumpfield,WR,Steve Spagnuolo,1,6.3
 00-0040590,Konata Mumpfield,WR,Todd Bowles,1,4.5
@@ -5612,6 +5745,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0034577,Kyle Allen,QB,Sean Duggan,1,-0.1
 00-0034577,Kyle Allen,QB,Vic Fangio,1,9.8
 00-0040014,Kyle McCord,QB,Brian Duker,1,9.82
+00-0040014,Kyle McCord,QB,Dennis Allen,1,18.1
 00-0040014,Kyle McCord,QB,Jim Leonhard,1,2.98
 00-0040014,Kyle McCord,QB,Lou Anarumo,1,12.76
 00-0040014,Kyle McCord,QB,Vance Joseph,1,10.78
@@ -5622,6 +5756,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0040236,Kyle Monangai,RB,Brian Flores,3,6.87
 00-0040236,Kyle Monangai,RB,Ejiro Evero,1,20.4
 00-0040236,Kyle Monangai,RB,Kelvin Sheppard,3,8.8
+00-0040236,Kyle Monangai,RB,Sean Duggan,1,16.2
 00-0040236,Kyle Monangai,RB,Vic Fangio,2,11.05
 00-0036970,Kyle Pitts,TE,Aden Durde,2,14.25
 00-0036970,Kyle Pitts,TE,Al Golden,1,5.3
@@ -5637,6 +5772,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0036970,Kyle Pitts,TE,Kelvin Sheppard,1,7.4
 00-0036970,Kyle Pitts,TE,Lou Anarumo,2,4.85
 00-0036970,Kyle Pitts,TE,Matt Burke,1,15.7
+00-0036970,Kyle Pitts,TE,Mike Rutenberg,1,6.8
 00-0036970,Kyle Pitts,TE,Nick Rallis,2,12.35
 00-0036970,Kyle Pitts,TE,Patrick Graham,1,0.0
 00-0036970,Kyle Pitts,TE,Raheem Morris,2,8.55
@@ -5668,7 +5804,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0036876,Kylen Granson,TE,Ejiro Evero,1,0.0
 00-0036876,Kylen Granson,TE,Jeff Ulbrich,1,1.4
 00-0036876,Kylen Granson,TE,Jonathan Gannon,1,2.6
-00-0036876,Kylen Granson,TE,Kelvin Sheppard,1,1.4
+00-0036876,Kylen Granson,TE,Kelvin Sheppard,2,0.7
 00-0036876,Kylen Granson,TE,Lou Anarumo,1,3.7
 00-0036876,Kylen Granson,TE,Matt Burke,5,3.06
 00-0036876,Kylen Granson,TE,Patrick Graham,2,6.0
@@ -5711,7 +5847,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0037840,Kyren Williams,RB,Matt Burke,1,13.9
 00-0037840,Kyren Williams,RB,Nick Rallis,8,16.91
 00-0037840,Kyren Williams,RB,Patrick Graham,1,3.9
-00-0037840,Kyren Williams,RB,Raheem Morris,1,15.5
+00-0037840,Kyren Williams,RB,Raheem Morris,2,9.5
 00-0037840,Kyren Williams,RB,Rob Leonard,1,18.1
 00-0037840,Kyren Williams,RB,Steve Spagnuolo,2,5.75
 00-0037840,Kyren Williams,RB,Todd Bowles,1,5.8
@@ -5745,7 +5881,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0039915,Ladd McConkey,WR,Lou Anarumo,2,17.0
 00-0039915,Ladd McConkey,WR,Matt Burke,1,4.1
 00-0039915,Ladd McConkey,WR,Nick Rallis,2,14.4
-00-0039915,Ladd McConkey,WR,Rob Leonard,1,6.5
+00-0039915,Ladd McConkey,WR,Rob Leonard,2,12.25
 00-0039915,Ladd McConkey,WR,Steve Spagnuolo,4,9.45
 00-0039915,Ladd McConkey,WR,Todd Bowles,2,17.0
 00-0039915,Ladd McConkey,WR,Vance Joseph,3,10.37
@@ -5769,6 +5905,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0034796,Lamar Jackson,QB,Vance Joseph,1,23.6
 00-0034796,Lamar Jackson,QB,Vic Fangio,2,34.0
 00-0040568,Lan Larison,RB,Aden Durde,1,2.9
+00-0040568,Lan Larison,RB,Brian Flores,1,0.6
 00-0040568,Lan Larison,RB,Chris O'Leary,1,0.4
 00-0040568,Lan Larison,RB,Jim Leonhard,1,0.0
 00-0040568,Lan Larison,RB,Jonathan Gannon,1,0.4
@@ -5787,6 +5924,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0032951,Laquon Treadwell,WR,Raheem Morris,1,1.1
 00-0032951,Laquon Treadwell,WR,Sean Duggan,1,11.4
 00-0032951,Laquon Treadwell,WR,Steve Spagnuolo,3,4.9
+00-0032951,Laquon Treadwell,WR,Vic Fangio,1,10.6
 00-0040238,LeQuint Allen Jr.,RB,Aden Durde,1,2.2
 00-0040238,LeQuint Allen Jr.,RB,Al Golden,2,0.65
 00-0040238,LeQuint Allen Jr.,RB,Anthony Weaver,1,0.0
@@ -5797,11 +5935,13 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0040238,LeQuint Allen Jr.,RB,Lou Anarumo,3,1.03
 00-0040238,LeQuint Allen Jr.,RB,Matt Burke,3,1.2
 00-0040238,LeQuint Allen Jr.,RB,Nick Rallis,1,0.2
+00-0040238,LeQuint Allen Jr.,RB,Patrick Graham,1,2.1
 00-0040238,LeQuint Allen Jr.,RB,Steve Spagnuolo,1,0.0
 00-0040238,LeQuint Allen Jr.,RB,Vance Joseph,2,0.5
 00-0040238,LeQuint Allen Jr.,RB,Vic Fangio,1,0.0
 00-0040238,LeQuint Allen Jr.,RB,Zak Kuhr,1,2.9
 00-0038409,Lew Nichols III,RB,Al Golden,2,2.75
+00-0038409,Lew Nichols III,RB,Anthony Campanile,1,0.0
 00-0038409,Lew Nichols III,RB,Brandon Staley,1,0.0
 00-0038409,Lew Nichols III,RB,Lou Anarumo,2,0.3
 00-0038409,Lew Nichols III,RB,Matt Burke,1,0.3
@@ -5904,6 +6044,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0040735,Luther Burden III,WR,Jeff Ulbrich,1,17.5
 00-0040735,Luther Burden III,WR,Jonathan Gannon,1,8.9
 00-0040735,Luther Burden III,WR,Kelvin Sheppard,3,5.5
+00-0040735,Luther Burden III,WR,Sean Duggan,1,14.1
 00-0040735,Luther Burden III,WR,Todd Bowles,1,20.7
 00-0040735,Luther Burden III,WR,Vic Fangio,2,13.7
 00-0040735,Luther Burden III,WR,Zak Kuhr,1,23.7
@@ -5928,7 +6069,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0033555,Mack Hollins,WR,Anthony Campanile,1,14.7
 00-0033555,Mack Hollins,WR,Anthony Weaver,3,7.27
 00-0033555,Mack Hollins,WR,Brandon Staley,3,5.3
-00-0033555,Mack Hollins,WR,Brian Flores,1,6.6
+00-0033555,Mack Hollins,WR,Brian Flores,2,5.0
 00-0033555,Mack Hollins,WR,Chris O'Leary,1,12.2
 00-0033555,Mack Hollins,WR,Chris Shula,1,15.7
 00-0033555,Mack Hollins,WR,Dennard Wilson,2,3.65
@@ -5953,6 +6094,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0040867,Makai Lemon,WR,Dennis Allen,1,5.9
 00-0040867,Makai Lemon,WR,Ejiro Evero,1,4.9
 00-0040867,Makai Lemon,WR,Gus Bradley,1,1.9
+00-0040867,Makai Lemon,WR,Lou Anarumo,1,8.7
 00-0040867,Makai Lemon,WR,Patrick Graham,1,1.3
 00-0040867,Makai Lemon,WR,Teryl Austin,1,5.1
 00-0039920,Malachi Corley,WR,Aden Durde,1,0.8
@@ -5966,11 +6108,13 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0039920,Malachi Corley,WR,Dennis Allen,1,2.0
 00-0039920,Malachi Corley,WR,Ejiro Evero,1,0.0
 00-0039920,Malachi Corley,WR,Gus Bradley,2,1.0
+00-0039920,Malachi Corley,WR,Jeff Ulbrich,1,1.5
 00-0039920,Malachi Corley,WR,Matt Burke,2,3.25
 00-0039920,Malachi Corley,WR,Nick Rallis,1,1.2
 00-0039920,Malachi Corley,WR,Patrick Graham,2,0.0
 00-0039920,Malachi Corley,WR,Rob Leonard,1,0.0
 00-0039920,Malachi Corley,WR,Todd Bowles,1,0.0
+00-0041042,Malachi Fields,WR,Aden Durde,1,0.0
 00-0041042,Malachi Fields,WR,Anthony Campanile,1,4.5
 00-0041042,Malachi Fields,WR,Brandon Staley,1,3.9
 00-0041042,Malachi Fields,WR,Chris Shula,1,5.0
@@ -6011,6 +6155,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0041267,Malik McClain,WR,Mike Rutenberg,1,0.0
 00-0041267,Malik McClain,WR,Sean Duggan,2,0.0
 00-0041267,Malik McClain,WR,Steve Spagnuolo,1,0.0
+00-0039337,Malik Nabers,WR,Aden Durde,1,13.6
 00-0039337,Malik Nabers,WR,Anthony Campanile,1,18.5
 00-0039337,Malik Nabers,WR,Brandon Staley,1,28.5
 00-0039337,Malik Nabers,WR,Brian Flores,1,11.6
@@ -6114,14 +6259,16 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0034753,Mark Andrews,TE,Mike Rutenberg,1,1.4
 00-0034753,Mark Andrews,TE,Nick Rallis,1,14.0
 00-0034753,Mark Andrews,TE,Steve Spagnuolo,2,6.7
-00-0034753,Mark Andrews,TE,Todd Bowles,2,13.2
+00-0034753,Mark Andrews,TE,Todd Bowles,3,9.43
 00-0034753,Mark Andrews,TE,Todd Wash,1,3.4
 00-0034753,Mark Andrews,TE,Vance Joseph,1,4.6
 00-0034753,Mark Andrews,TE,Vic Fangio,2,22.3
 00-0040598,Mark Redman,TE,Brian Flores,1,-0.5
+00-0040598,Mark Redman,TE,Jim Leonhard,1,2.2
 00-0040598,Mark Redman,TE,Kelvin Sheppard,1,0.0
 00-0040598,Mark Redman,TE,Todd Bowles,1,4.9
 00-0041472,Marlin Klein,TE,Anthony Weaver,1,3.9
+00-0041472,Marlin Klein,TE,Daronte Jones,1,2.3
 00-0041472,Marlin Klein,TE,Jim Leonhard,1,2.6
 00-0041472,Marlin Klein,TE,Lou Anarumo,1,12.4
 00-0041472,Marlin Klein,TE,Patrick Graham,1,9.2
@@ -6165,6 +6312,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0039849,Marvin Harrison Jr.,WR,Brian Flores,1,17.0
 00-0039849,Marvin Harrison Jr.,WR,Chris O'Leary,2,4.15
 00-0039849,Marvin Harrison Jr.,WR,Chris Shula,2,22.3
+00-0039849,Marvin Harrison Jr.,WR,Daronte Jones,1,8.8
 00-0039849,Marvin Harrison Jr.,WR,Dennard Wilson,3,9.87
 00-0039849,Marvin Harrison Jr.,WR,Ejiro Evero,2,6.3
 00-0039849,Marvin Harrison Jr.,WR,Jeff Ulbrich,2,9.4
@@ -6176,6 +6324,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0038976,Marvin Mims Jr.,WR,Al Golden,1,20.5
 00-0038976,Marvin Mims Jr.,WR,Anthony Campanile,1,5.9
 00-0038976,Marvin Mims Jr.,WR,Brandon Staley,1,3.1
+00-0038976,Marvin Mims Jr.,WR,Brian Duker,1,0.0
 00-0038976,Marvin Mims Jr.,WR,Brian Flores,1,3.2
 00-0038976,Marvin Mims Jr.,WR,Chris O'Leary,1,2.9
 00-0038976,Marvin Mims Jr.,WR,Dennard Wilson,1,4.2
@@ -6201,6 +6350,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0036176,Mason Kinsey,WR,Matt Burke,4,0.6
 00-0034771,Mason Rudolph,QB,Aden Durde,1,0.48
 00-0034771,Mason Rudolph,QB,Al Golden,2,4.98
+00-0034771,Mason Rudolph,QB,Anthony Campanile,1,7.84
 00-0034771,Mason Rudolph,QB,Anthony Weaver,1,3.4
 00-0034771,Mason Rudolph,QB,Dennis Allen,1,7.54
 00-0034771,Mason Rudolph,QB,Gus Bradley,2,7.25
@@ -6220,7 +6370,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0040736,Mason Taylor,TE,Sean Duggan,2,16.6
 00-0040736,Mason Taylor,TE,Steve Spagnuolo,1,2.1
 00-0040736,Mason Taylor,TE,Todd Bowles,1,5.8
-00-0040736,Mason Taylor,TE,Vance Joseph,1,1.2
+00-0040736,Mason Taylor,TE,Vance Joseph,2,5.3
 00-0040736,Mason Taylor,TE,Zak Kuhr,1,7.3
 00-0039623,Mason Tipton,WR,Anthony Weaver,1,4.9
 00-0039623,Mason Tipton,WR,Dennis Allen,1,0.0
@@ -6239,6 +6389,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0040667,Matthew Golden,WR,Dennis Allen,3,6.9
 00-0040667,Matthew Golden,WR,Ejiro Evero,2,11.9
 00-0040667,Matthew Golden,WR,Jeff Ulbrich,1,21.0
+00-0040667,Matthew Golden,WR,Jim Leonhard,1,25.4
 00-0040667,Matthew Golden,WR,Kelvin Sheppard,2,6.75
 00-0040667,Matthew Golden,WR,Nick Rallis,1,7.7
 00-0040667,Matthew Golden,WR,Todd Bowles,1,11.7
@@ -6251,6 +6402,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0040879,Matthew Hibner,TE,Jim Leonhard,1,0.0
 00-0040879,Matthew Hibner,TE,Lou Anarumo,1,2.3
 00-0040879,Matthew Hibner,TE,Matt Burke,1,5.7
+00-0040879,Matthew Hibner,TE,Todd Bowles,1,6.7
 00-0040879,Matthew Hibner,TE,Todd Wash,1,3.2
 00-0026498,Matthew Stafford,QB,Aden Durde,3,20.67
 00-0026498,Matthew Stafford,QB,Anthony Campanile,1,27.38
@@ -6269,7 +6421,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0026498,Matthew Stafford,QB,Lou Anarumo,2,19.43
 00-0026498,Matthew Stafford,QB,Matt Burke,1,13.6
 00-0026498,Matthew Stafford,QB,Nick Rallis,8,17.37
-00-0026498,Matthew Stafford,QB,Raheem Morris,1,4.1
+00-0026498,Matthew Stafford,QB,Raheem Morris,2,4.57
 00-0026498,Matthew Stafford,QB,Rob Leonard,1,17.5
 00-0026498,Matthew Stafford,QB,Steve Spagnuolo,1,10.24
 00-0026498,Matthew Stafford,QB,Todd Bowles,2,16.71
@@ -6283,9 +6435,11 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0040494,Max Brosmer,QB,Al Golden,1,1.16
 00-0040494,Max Brosmer,QB,Jim Leonhard,1,2.32
 00-0040494,Max Brosmer,QB,Kelvin Sheppard,1,3.64
+00-0040618,Max Hurleman,WR,Anthony Campanile,1,0.0
 00-0040618,Max Hurleman,WR,Matt Burke,1,7.6
 00-0040618,Max Hurleman,WR,Vance Joseph,1,0.0
 00-0040618,Max Hurleman,WR,Vic Fangio,1,18.1
+00-0041510,Max Klare,TE,Raheem Morris,1,2.1
 00-0041510,Max Klare,TE,Steve Spagnuolo,1,8.6
 00-0035140,Mecole Hardman,WR,Brandon Staley,2,4.55
 00-0035140,Mecole Hardman,WR,Ejiro Evero,1,1.5
@@ -6321,7 +6475,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0039066,Michael Mayer,TE,Brandon Staley,2,13.05
 00-0039066,Michael Mayer,TE,Brian Duker,1,10.3
 00-0039066,Michael Mayer,TE,Brian Flores,1,2.4
-00-0039066,Michael Mayer,TE,Chris O'Leary,1,5.3
+00-0039066,Michael Mayer,TE,Chris O'Leary,2,5.5
 00-0039066,Michael Mayer,TE,Chris Shula,1,6.2
 00-0039066,Michael Mayer,TE,Dennard Wilson,1,16.0
 00-0039066,Michael Mayer,TE,Ejiro Evero,1,1.7
@@ -6352,7 +6506,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0039917,Michael Penix Jr.,QB,Vance Joseph,1,0.96
 00-0036252,Michael Pittman,WR,Aden Durde,1,5.6
 00-0036252,Michael Pittman,WR,Al Golden,1,3.6
-00-0036252,Michael Pittman,WR,Anthony Campanile,2,10.25
+00-0036252,Michael Pittman,WR,Anthony Campanile,3,7.4
 00-0036252,Michael Pittman,WR,Anthony Weaver,2,14.65
 00-0036252,Michael Pittman,WR,Brandon Staley,1,7.9
 00-0036252,Michael Pittman,WR,Brian Flores,1,2.4
@@ -6391,7 +6545,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0031408,Mike Evans,WR,Aden Durde,2,16.1
 00-0031408,Mike Evans,WR,Anthony Weaver,1,12.1
 00-0031408,Mike Evans,WR,Brian Flores,2,20.75
-00-0031408,Mike Evans,WR,Chris Shula,1,16.9
+00-0031408,Mike Evans,WR,Chris Shula,2,9.85
 00-0031408,Mike Evans,WR,Daronte Jones,1,12.4
 00-0031408,Mike Evans,WR,Dennard Wilson,1,9.4
 00-0031408,Mike Evans,WR,Ejiro Evero,6,18.23
@@ -6421,14 +6575,14 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0034829,Mike Gesicki,TE,Nick Rallis,1,6.7
 00-0034829,Mike Gesicki,TE,Patrick Graham,3,6.8
 00-0034829,Mike Gesicki,TE,Sean Duggan,1,7.4
-00-0034829,Mike Gesicki,TE,Steve Spagnuolo,2,8.9
+00-0034829,Mike Gesicki,TE,Steve Spagnuolo,3,7.9
 00-0034829,Mike Gesicki,TE,Todd Bowles,1,18.8
 00-0034829,Mike Gesicki,TE,Vance Joseph,3,9.97
 00-0034829,Mike Gesicki,TE,Vic Fangio,1,12.3
 00-0040878,Mike Washington Jr.,RB,Aden Durde,1,3.7
 00-0040878,Mike Washington Jr.,RB,Brandon Staley,1,11.4
 00-0040878,Mike Washington Jr.,RB,Brian Duker,1,8.3
-00-0040878,Mike Washington Jr.,RB,Chris O'Leary,1,0.7
+00-0040878,Mike Washington Jr.,RB,Chris O'Leary,2,3.25
 00-0040878,Mike Washington Jr.,RB,Chris Shula,1,2.7
 00-0040878,Mike Washington Jr.,RB,Jim Leonhard,1,6.0
 00-0040878,Mike Washington Jr.,RB,Mike Rutenberg,1,1.9
@@ -6447,7 +6601,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0035243,Miles Sanders,RB,Vic Fangio,1,4.0
 00-0040187,Mitchell Evans,TE,Aden Durde,1,1.6
 00-0040187,Mitchell Evans,TE,Anthony Weaver,2,11.4
-00-0040187,Mitchell Evans,TE,Brandon Staley,3,0.0
+00-0040187,Mitchell Evans,TE,Brandon Staley,4,0.47
 00-0040187,Mitchell Evans,TE,Brian Flores,1,4.7
 00-0040187,Mitchell Evans,TE,Chris Shula,1,5.0
 00-0040187,Mitchell Evans,TE,Dennis Allen,1,1.9
@@ -6527,6 +6681,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0036893,Najee Harris,RB,Vic Fangio,2,7.05
 00-0038783,Nate Adkins,TE,Al Golden,1,2.5
 00-0038783,Nate Adkins,TE,Anthony Campanile,2,6.4
+00-0038783,Nate Adkins,TE,Brian Duker,1,1.4
 00-0038783,Nate Adkins,TE,Brian Flores,1,0.0
 00-0038783,Nate Adkins,TE,Chris Shula,1,7.8
 00-0038783,Nate Adkins,TE,Ejiro Evero,1,7.3
@@ -6548,6 +6703,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0041503,Nate Boerkircher,TE,Lou Anarumo,1,10.1
 00-0041503,Nate Boerkircher,TE,Matt Burke,1,8.8
 00-0041503,Nate Boerkircher,TE,Mike Rutenberg,1,1.9
+00-0041503,Nate Boerkircher,TE,Patrick Graham,1,2.7
 00-0041503,Nate Boerkircher,TE,Vic Fangio,1,4.0
 00-0041503,Nate Boerkircher,TE,Zak Kuhr,1,0.0
 00-0040547,Nate Carter,RB,Anthony Weaver,1,1.4
@@ -6558,6 +6714,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0040886,Nicholas Singleton,RB,Anthony Campanile,1,0.3
 00-0040886,Nicholas Singleton,RB,Anthony Weaver,1,0.2
 00-0040886,Nicholas Singleton,RB,Daronte Jones,1,0.4
+00-0040886,Nicholas Singleton,RB,Kelvin Sheppard,1,1.5
 00-0040886,Nicholas Singleton,RB,Vic Fangio,1,1.0
 00-0034791,Nick Chubb,RB,Aden Durde,1,2.1
 00-0034791,Nick Chubb,RB,Anthony Campanile,2,6.6
@@ -6574,6 +6731,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0040058,Nick Kallerup,TE,Brian Flores,1,0.0
 00-0040058,Nick Kallerup,TE,Chris Shula,1,0.0
 00-0040058,Nick Kallerup,TE,Christian Parker,1,0.0
+00-0040058,Nick Kallerup,TE,Dennard Wilson,1,0.0
 00-0040058,Nick Kallerup,TE,Lou Anarumo,1,0.0
 00-0040058,Nick Kallerup,TE,Nick Rallis,1,0.0
 00-0033319,Nick Mullens,QB,Dennard Wilson,1,-0.3
@@ -6611,6 +6769,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0036554,Nico Collins,WR,Chris O'Leary,1,15.5
 00-0036554,Nico Collins,WR,Chris Shula,1,5.5
 00-0036554,Nico Collins,WR,Christian Parker,1,30.8
+00-0036554,Nico Collins,WR,Daronte Jones,1,15.3
 00-0036554,Nico Collins,WR,Dennard Wilson,5,14.74
 00-0036554,Nico Collins,WR,Ejiro Evero,1,7.0
 00-0036554,Nico Collins,WR,Gus Bradley,4,22.6
@@ -6629,6 +6788,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0038519,Nikko Remigio,WR,Anthony Weaver,1,1.2
 00-0038519,Nikko Remigio,WR,Brian Duker,1,0.0
 00-0038519,Nikko Remigio,WR,Chris O'Leary,1,0.0
+00-0038519,Nikko Remigio,WR,Daronte Jones,1,0.0
 00-0038519,Nikko Remigio,WR,Dennard Wilson,1,0.0
 00-0038519,Nikko Remigio,WR,Kelvin Sheppard,1,0.0
 00-0038519,Nikko Remigio,WR,Lou Anarumo,3,0.0
@@ -6670,9 +6830,10 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0035644,Noah Fant,TE,Rob Leonard,1,19.3
 00-0035644,Noah Fant,TE,Steve Spagnuolo,1,9.2
 00-0035644,Noah Fant,TE,Todd Bowles,1,6.4
-00-0035644,Noah Fant,TE,Todd Wash,1,0.0
+00-0035644,Noah Fant,TE,Todd Wash,2,0.0
 00-0035644,Noah Fant,TE,Vance Joseph,3,9.4
 00-0036637,Noah Gray,TE,Aden Durde,1,7.4
+00-0036637,Noah Gray,TE,Al Golden,1,5.4
 00-0036637,Noah Gray,TE,Brandon Staley,3,2.83
 00-0036637,Noah Gray,TE,Brian Duker,1,2.1
 00-0036637,Noah Gray,TE,Brian Flores,1,4.1
@@ -6741,6 +6902,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0041511,Omar Cooper Jr.,WR,Gus Bradley,1,4.0
 00-0041511,Omar Cooper Jr.,WR,Sean Duggan,1,22.5
 00-0041511,Omar Cooper Jr.,WR,Steve Spagnuolo,1,13.8
+00-0041511,Omar Cooper Jr.,WR,Vance Joseph,1,4.9
 00-0041511,Omar Cooper Jr.,WR,Zak Kuhr,1,22.3
 00-0040666,Omarion Hampton,RB,Aden Durde,1,13.3
 00-0040666,Omarion Hampton,RB,Anthony Weaver,1,17.5
@@ -6749,7 +6911,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0040666,Omarion Hampton,RB,Jim Leonhard,1,5.6
 00-0040666,Omarion Hampton,RB,Matt Burke,2,13.0
 00-0040666,Omarion Hampton,RB,Nick Rallis,1,8.3
-00-0040666,Omarion Hampton,RB,Rob Leonard,1,17.5
+00-0040666,Omarion Hampton,RB,Rob Leonard,2,15.2
 00-0040666,Omarion Hampton,RB,Steve Spagnuolo,3,7.83
 00-0040666,Omarion Hampton,RB,Todd Bowles,1,4.9
 00-0040666,Omarion Hampton,RB,Vance Joseph,2,14.9
@@ -6765,7 +6927,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0040189,Oronde Gadsden II,TE,Lou Anarumo,1,29.4
 00-0040189,Oronde Gadsden II,TE,Matt Burke,2,7.95
 00-0040189,Oronde Gadsden II,TE,Nick Rallis,1,5.2
-00-0040189,Oronde Gadsden II,TE,Rob Leonard,1,9.8
+00-0040189,Oronde Gadsden II,TE,Rob Leonard,2,10.05
 00-0040189,Oronde Gadsden II,TE,Steve Spagnuolo,2,7.4
 00-0040189,Oronde Gadsden II,TE,Todd Bowles,1,0.0
 00-0040189,Oronde Gadsden II,TE,Vance Joseph,3,4.63
@@ -6779,6 +6941,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0041041,Oscar Delp,TE,Jeff Ulbrich,1,0.0
 00-0041041,Oscar Delp,TE,Mike Rutenberg,1,0.0
 00-0041041,Oscar Delp,TE,Patrick Graham,1,1.2
+00-0041041,Oscar Delp,TE,Todd Wash,1,2.2
 00-0038458,Owen Wright,RB,Chris Shula,1,0.6
 00-0038606,Parker Washington,WR,Aden Durde,1,4.9
 00-0038606,Parker Washington,WR,Al Golden,2,7.3
@@ -6807,6 +6970,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0035639,Parris Campbell,WR,Todd Bowles,1,11.7
 00-0040134,Pat Bryant,WR,Al Golden,1,0.0
 00-0040134,Pat Bryant,WR,Anthony Campanile,2,5.4
+00-0040134,Pat Bryant,WR,Brian Duker,1,17.9
 00-0040134,Pat Bryant,WR,Chris Shula,1,14.4
 00-0040134,Pat Bryant,WR,Lou Anarumo,1,3.8
 00-0040134,Pat Bryant,WR,Matt Burke,1,4.0
@@ -6819,6 +6983,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0040134,Pat Bryant,WR,Vic Fangio,1,0.0
 00-0036894,Pat Freiermuth,TE,Aden Durde,1,6.1
 00-0036894,Pat Freiermuth,TE,Al Golden,4,11.9
+00-0036894,Pat Freiermuth,TE,Anthony Campanile,1,9.2
 00-0036894,Pat Freiermuth,TE,Anthony Weaver,1,7.5
 00-0036894,Pat Freiermuth,TE,Brandon Staley,1,4.0
 00-0036894,Pat Freiermuth,TE,Dennis Allen,1,10.9
@@ -6838,6 +7003,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0036894,Pat Freiermuth,TE,Zak Kuhr,1,7.4
 00-0040331,Patrick Herbert,TE,Aden Durde,1,0.0
 00-0033873,Patrick Mahomes,QB,Aden Durde,1,6.0
+00-0033873,Patrick Mahomes,QB,Al Golden,1,13.92
 00-0033873,Patrick Mahomes,QB,Anthony Campanile,1,26.72
 00-0033873,Patrick Mahomes,QB,Brandon Staley,3,26.21
 00-0033873,Patrick Mahomes,QB,Brian Duker,1,16.48
@@ -6858,6 +7024,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0033873,Patrick Mahomes,QB,Todd Bowles,2,23.95
 00-0033873,Patrick Mahomes,QB,Vance Joseph,7,19.26
 00-0033873,Patrick Mahomes,QB,Vic Fangio,1,22.08
+00-0033376,Patrick Ricard,RB,Aden Durde,1,0.0
 00-0033376,Patrick Ricard,RB,Brian Flores,1,0.3
 00-0033376,Patrick Ricard,RB,Christian Parker,1,0.0
 00-0033376,Patrick Ricard,RB,Jeff Ulbrich,1,1.7
@@ -6869,6 +7036,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0033376,Patrick Ricard,RB,Vance Joseph,1,7.3
 00-0033376,Patrick Ricard,RB,Vic Fangio,1,0.5
 00-0039050,Payne Durham,TE,Aden Durde,1,0.0
+00-0039050,Payne Durham,TE,Anthony Weaver,1,1.6
 00-0039050,Payne Durham,TE,Brandon Staley,1,0.0
 00-0039050,Payne Durham,TE,Brian Flores,1,0.0
 00-0039050,Payne Durham,TE,Christian Parker,1,1.5
@@ -6893,7 +7061,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0033439,Pharaoh Brown,TE,Patrick Graham,1,2.5
 00-0033439,Pharaoh Brown,TE,Steve Spagnuolo,1,1.4
 00-0033439,Pharaoh Brown,TE,Vance Joseph,1,4.5
-00-0033439,Pharaoh Brown,TE,Vic Fangio,1,3.3
+00-0033439,Pharaoh Brown,TE,Vic Fangio,2,1.65
 00-0040021,Phil Mafah,RB,Raheem Morris,1,2.1
 00-0022942,Philip Rivers,QB,Aden Durde,1,6.8
 00-0022942,Philip Rivers,QB,Anthony Campanile,1,7.78
@@ -6948,7 +7116,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0038544,Quentin Johnston,WR,Matt Burke,2,14.05
 00-0038544,Quentin Johnston,WR,Nick Rallis,1,3.7
 00-0038544,Quentin Johnston,WR,Patrick Graham,2,6.55
-00-0038544,Quentin Johnston,WR,Rob Leonard,1,2.4
+00-0038544,Quentin Johnston,WR,Rob Leonard,2,13.5
 00-0038544,Quentin Johnston,WR,Steve Spagnuolo,6,9.5
 00-0038544,Quentin Johnston,WR,Todd Bowles,2,9.7
 00-0038544,Quentin Johnston,WR,Vance Joseph,5,8.58
@@ -6958,6 +7126,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0036271,Quez Watkins,WR,Matt Burke,1,3.6
 00-0036271,Quez Watkins,WR,Raheem Morris,1,2.4
 00-0036271,Quez Watkins,WR,Vance Joseph,1,4.9
+00-0036271,Quez Watkins,WR,Vic Fangio,1,11.1
 00-0040234,Quinn Ewers,QB,Al Golden,1,6.9
 00-0040234,Quinn Ewers,QB,Lou Anarumo,1,0.32
 00-0040234,Quinn Ewers,QB,Todd Bowles,1,15.78
@@ -6990,6 +7159,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0040730,RJ Harvey,RB,Aden Durde,1,14.6
 00-0040730,RJ Harvey,RB,Al Golden,1,19.8
 00-0040730,RJ Harvey,RB,Anthony Campanile,1,22.1
+00-0040730,RJ Harvey,RB,Brian Duker,1,15.1
 00-0040730,RJ Harvey,RB,Chris O'Leary,1,0.7
 00-0040730,RJ Harvey,RB,Chris Shula,1,10.7
 00-0040730,RJ Harvey,RB,Dennard Wilson,1,7.9
@@ -7013,7 +7183,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0037256,Rachaad White,RB,Jeff Ulbrich,2,3.1
 00-0037256,Rachaad White,RB,Kelvin Sheppard,1,8.4
 00-0037256,Rachaad White,RB,Lou Anarumo,1,5.3
-00-0037256,Rachaad White,RB,Matt Burke,2,21.25
+00-0037256,Rachaad White,RB,Matt Burke,3,15.33
 00-0037256,Rachaad White,RB,Nick Rallis,1,5.9
 00-0037256,Rachaad White,RB,Raheem Morris,2,11.05
 00-0037256,Rachaad White,RB,Steve Spagnuolo,2,14.55
@@ -7039,9 +7209,11 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0040466,Raheim Sanders,RB,Anthony Campanile,1,5.6
 00-0040466,Raheim Sanders,RB,Brian Duker,1,2.3
 00-0040466,Raheim Sanders,RB,Ejiro Evero,1,9.1
+00-0040466,Raheim Sanders,RB,Jeff Ulbrich,1,22.7
 00-0040466,Raheim Sanders,RB,Patrick Graham,1,3.6
 00-0040466,Raheim Sanders,RB,Rob Leonard,1,0.0
 00-0040466,Raheim Sanders,RB,Todd Bowles,1,2.1
+00-0039067,Rashee Rice,WR,Al Golden,1,5.5
 00-0039067,Rashee Rice,WR,Brandon Staley,1,17.0
 00-0039067,Rashee Rice,WR,Brian Duker,1,9.9
 00-0039067,Rashee Rice,WR,Brian Flores,1,13.3
@@ -7068,6 +7240,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0039796,Rasheen Ali,RB,Matt Burke,3,-0.1
 00-0039796,Rasheen Ali,RB,Mike Rutenberg,1,0.0
 00-0039796,Rasheen Ali,RB,Steve Spagnuolo,1,0.0
+00-0039796,Rasheen Ali,RB,Todd Bowles,1,0.0
 00-0039796,Rasheen Ali,RB,Vic Fangio,1,0.0
 00-0037545,Rashid Shaheed,WR,Aden Durde,1,8.2
 00-0037545,Rashid Shaheed,WR,Brian Flores,2,5.0
@@ -7075,7 +7248,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0037545,Rashid Shaheed,WR,Chris Shula,3,8.6
 00-0037545,Rashid Shaheed,WR,Christian Parker,1,4.2
 00-0037545,Rashid Shaheed,WR,Daronte Jones,1,3.4
-00-0037545,Rashid Shaheed,WR,Dennard Wilson,1,0.5
+00-0037545,Rashid Shaheed,WR,Dennard Wilson,2,2.1
 00-0037545,Rashid Shaheed,WR,Dennis Allen,1,8.0
 00-0037545,Rashid Shaheed,WR,Ejiro Evero,3,9.47
 00-0037545,Rashid Shaheed,WR,Gus Bradley,1,24.3
@@ -7126,6 +7299,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0039875,Ray Davis,RB,Ejiro Evero,1,1.6
 00-0039875,Ray Davis,RB,Gus Bradley,1,0.6
 00-0039875,Ray Davis,RB,Jeff Ulbrich,3,10.13
+00-0039875,Ray Davis,RB,Jonathan Gannon,1,0.6
 00-0039875,Ray Davis,RB,Kelvin Sheppard,1,0.0
 00-0039875,Ray Davis,RB,Matt Burke,3,2.57
 00-0039875,Ray Davis,RB,Nick Rallis,1,3.7
@@ -7150,6 +7324,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0034407,Ray-Ray McCloud,WR,Vic Fangio,2,3.75
 00-0036187,Reggie Gilliam,RB,Aden Durde,1,0.0
 00-0036187,Reggie Gilliam,RB,Al Golden,1,0.0
+00-0036187,Reggie Gilliam,RB,Brian Flores,1,0.0
 00-0036187,Reggie Gilliam,RB,Ejiro Evero,1,0.0
 00-0036187,Reggie Gilliam,RB,Jeff Ulbrich,2,0.15
 00-0036187,Reggie Gilliam,RB,Kelvin Sheppard,1,1.6
@@ -7168,6 +7343,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0036875,Rhamondre Stevenson,RB,Anthony Weaver,3,14.57
 00-0036875,Rhamondre Stevenson,RB,Brandon Staley,2,2.35
 00-0036875,Rhamondre Stevenson,RB,Brian Duker,1,3.6
+00-0036875,Rhamondre Stevenson,RB,Brian Flores,1,7.5
 00-0036875,Rhamondre Stevenson,RB,Chris O'Leary,1,42.0
 00-0036875,Rhamondre Stevenson,RB,Chris Shula,1,12.9
 00-0036875,Rhamondre Stevenson,RB,Dennard Wilson,2,19.6
@@ -7198,7 +7374,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0039916,Ricky Pearsall,WR,Todd Bowles,1,17.3
 00-0036139,Rico Dowdle,RB,Aden Durde,1,9.3
 00-0036139,Rico Dowdle,RB,Al Golden,1,5.4
-00-0036139,Rico Dowdle,RB,Anthony Campanile,1,3.6
+00-0036139,Rico Dowdle,RB,Anthony Campanile,2,4.05
 00-0036139,Rico Dowdle,RB,Anthony Weaver,1,32.4
 00-0036139,Rico Dowdle,RB,Brandon Staley,4,10.88
 00-0036139,Rico Dowdle,RB,Chris Shula,1,9.9
@@ -7244,6 +7420,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0033757,Robert Tonyan,TE,Vic Fangio,1,2.3
 00-0039739,Roman Wilson,WR,Aden Durde,1,1.7
 00-0039739,Roman Wilson,WR,Al Golden,3,7.13
+00-0039739,Roman Wilson,WR,Anthony Campanile,1,3.0
 00-0039739,Roman Wilson,WR,Dennis Allen,1,0.0
 00-0039739,Roman Wilson,WR,Jeff Ulbrich,1,5.6
 00-0039739,Roman Wilson,WR,Lou Anarumo,2,-0.3
@@ -7267,6 +7444,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0039919,Rome Odunze,WR,Kelvin Sheppard,2,29.25
 00-0039919,Rome Odunze,WR,Matt Burke,1,5.3
 00-0039919,Rome Odunze,WR,Nick Rallis,1,15.4
+00-0039919,Rome Odunze,WR,Sean Duggan,1,10.3
 00-0039919,Rome Odunze,WR,Todd Bowles,1,16.0
 00-0039919,Rome Odunze,WR,Vic Fangio,2,5.1
 00-0039919,Rome Odunze,WR,Zak Kuhr,1,10.9
@@ -7275,7 +7453,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0037816,Romeo Doubs,WR,Anthony Campanile,1,7.9
 00-0037816,Romeo Doubs,WR,Brandon Staley,1,16.3
 00-0037816,Romeo Doubs,WR,Brian Duker,1,11.2
-00-0037816,Romeo Doubs,WR,Brian Flores,5,8.92
+00-0037816,Romeo Doubs,WR,Brian Flores,6,9.0
 00-0037816,Romeo Doubs,WR,Dennard Wilson,1,2.8
 00-0037816,Romeo Doubs,WR,Dennis Allen,2,9.7
 00-0037816,Romeo Doubs,WR,Ejiro Evero,2,17.0
@@ -7308,7 +7486,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0037557,Ronnie Rivers,RB,Kelvin Sheppard,1,0.0
 00-0037557,Ronnie Rivers,RB,Lou Anarumo,1,0.0
 00-0037557,Ronnie Rivers,RB,Nick Rallis,5,3.1
-00-0037557,Ronnie Rivers,RB,Raheem Morris,1,3.4
+00-0037557,Ronnie Rivers,RB,Raheem Morris,2,1.7
 00-0039021,Roschon Johnson,RB,Aden Durde,2,2.15
 00-0039021,Roschon Johnson,RB,Anthony Campanile,1,0.0
 00-0039021,Roschon Johnson,RB,Brandon Staley,2,3.6
@@ -7372,6 +7550,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0036020,Salvon Ahmed,RB,Jeff Ulbrich,1,0.7
 00-0036020,Salvon Ahmed,RB,Kelvin Sheppard,1,8.7
 00-0036020,Salvon Ahmed,RB,Patrick Graham,1,12.1
+00-0036020,Salvon Ahmed,RB,Sean Duggan,1,3.0
 00-0036020,Salvon Ahmed,RB,Steve Spagnuolo,1,3.2
 00-0036020,Salvon Ahmed,RB,Todd Bowles,1,2.5
 00-0034869,Sam Darnold,QB,Aden Durde,1,22.94
@@ -7382,7 +7561,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0034869,Sam Darnold,QB,Chris Shula,3,13.99
 00-0034869,Sam Darnold,QB,Christian Parker,1,6.28
 00-0034869,Sam Darnold,QB,Daronte Jones,1,27.66
-00-0034869,Sam Darnold,QB,Dennard Wilson,2,20.65
+00-0034869,Sam Darnold,QB,Dennard Wilson,3,23.55
 00-0034869,Sam Darnold,QB,Dennis Allen,1,17.52
 00-0034869,Sam Darnold,QB,Ejiro Evero,1,6.08
 00-0034869,Sam Darnold,QB,Gus Bradley,1,19.0
@@ -7409,7 +7588,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0039065,Sam LaPorta,TE,Dennard Wilson,1,16.8
 00-0039065,Sam LaPorta,TE,Dennis Allen,2,10.0
 00-0039065,Sam LaPorta,TE,Ejiro Evero,2,21.05
-00-0039065,Sam LaPorta,TE,Gus Bradley,1,4.9
+00-0039065,Sam LaPorta,TE,Gus Bradley,2,5.35
 00-0039065,Sam LaPorta,TE,Jeff Ulbrich,1,5.3
 00-0039065,Sam LaPorta,TE,Jim Leonhard,1,17.2
 00-0039065,Sam LaPorta,TE,Jonathan Gannon,1,2.8
@@ -7428,6 +7607,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0041558,Sam Roush,TE,Jeff Ulbrich,1,0.0
 00-0041558,Sam Roush,TE,Jonathan Gannon,1,0.0
 00-0041558,Sam Roush,TE,Kelvin Sheppard,1,8.1
+00-0041558,Sam Roush,TE,Sean Duggan,1,3.8
 00-0041558,Sam Roush,TE,Todd Bowles,1,4.3
 00-0041558,Sam Roush,TE,Vic Fangio,1,2.6
 00-0033526,Samaje Perine,RB,Anthony Campanile,2,0.35
@@ -7446,7 +7626,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0033526,Samaje Perine,RB,Nick Rallis,1,8.3
 00-0033526,Samaje Perine,RB,Patrick Graham,4,8.53
 00-0033526,Samaje Perine,RB,Sean Duggan,1,15.8
-00-0033526,Samaje Perine,RB,Steve Spagnuolo,3,9.07
+00-0033526,Samaje Perine,RB,Steve Spagnuolo,4,7.58
 00-0033526,Samaje Perine,RB,Todd Bowles,3,8.3
 00-0033526,Samaje Perine,RB,Vance Joseph,3,2.83
 00-0033526,Samaje Perine,RB,Vic Fangio,1,0.0
@@ -7465,7 +7645,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0034844,Saquon Barkley,RB,Jeff Ulbrich,1,15.8
 00-0034844,Saquon Barkley,RB,Jonathan Gannon,1,6.8
 00-0034844,Saquon Barkley,RB,Kelvin Sheppard,1,10.0
-00-0034844,Saquon Barkley,RB,Lou Anarumo,1,12.1
+00-0034844,Saquon Barkley,RB,Lou Anarumo,2,9.1
 00-0034844,Saquon Barkley,RB,Nick Rallis,1,27.2
 00-0034844,Saquon Barkley,RB,Patrick Graham,2,13.9
 00-0034844,Saquon Barkley,RB,Raheem Morris,1,8.8
@@ -7480,6 +7660,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0040009,Savion Williams,WR,Christian Parker,1,8.1
 00-0040009,Savion Williams,WR,Dennis Allen,1,0.9
 00-0040009,Savion Williams,WR,Ejiro Evero,2,2.25
+00-0040009,Savion Williams,WR,Jim Leonhard,1,9.2
 00-0040009,Savion Williams,WR,Kelvin Sheppard,2,4.6
 00-0040009,Savion Williams,WR,Nick Rallis,1,0.0
 00-0040009,Savion Williams,WR,Vic Fangio,1,2.2
@@ -7491,6 +7672,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0038614,Scott Matlock,RB,Lou Anarumo,1,0.0
 00-0038614,Scott Matlock,RB,Matt Burke,1,0.0
 00-0038614,Scott Matlock,RB,Patrick Graham,1,0.0
+00-0038614,Scott Matlock,RB,Rob Leonard,1,0.0
 00-0038614,Scott Matlock,RB,Steve Spagnuolo,4,1.15
 00-0038614,Scott Matlock,RB,Vance Joseph,3,0.67
 00-0038614,Scott Matlock,RB,Vic Fangio,1,0.0
@@ -7507,7 +7689,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0035298,Scott Miller,WR,Vance Joseph,1,0.0
 00-0035298,Scott Miller,WR,Vic Fangio,1,0.0
 00-0038951,Sean Tucker,RB,Aden Durde,1,2.9
-00-0038951,Sean Tucker,RB,Anthony Weaver,1,0.8
+00-0038951,Sean Tucker,RB,Anthony Weaver,2,1.6
 00-0038951,Sean Tucker,RB,Brandon Staley,2,9.55
 00-0038951,Sean Tucker,RB,Brian Flores,1,4.4
 00-0038951,Sean Tucker,RB,Chris O'Leary,1,0.0
@@ -7546,6 +7728,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0040668,Shedeur Sanders,QB,Dennard Wilson,1,33.46
 00-0040668,Shedeur Sanders,QB,Dennis Allen,1,3.48
 00-0040668,Shedeur Sanders,QB,Ejiro Evero,1,0.0
+00-0040668,Shedeur Sanders,QB,Jeff Ulbrich,1,15.7
 00-0040668,Shedeur Sanders,QB,Patrick Graham,1,0.08
 00-0040668,Shedeur Sanders,QB,Rob Leonard,1,0.0
 00-0038891,Shedrick Jackson,WR,Matt Burke,1,0.0
@@ -7573,6 +7756,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0039364,Sione Vaki,RB,Dennard Wilson,1,0.0
 00-0039364,Sione Vaki,RB,Dennis Allen,2,1.75
 00-0039364,Sione Vaki,RB,Ejiro Evero,1,2.7
+00-0039364,Sione Vaki,RB,Gus Bradley,1,6.4
 00-0039364,Sione Vaki,RB,Jeff Ulbrich,1,6.4
 00-0039364,Sione Vaki,RB,Jim Leonhard,1,3.0
 00-0039364,Sione Vaki,RB,Jonathan Gannon,1,0.5
@@ -7608,6 +7792,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0039376,Spencer Rattler,QB,Jonathan Gannon,1,13.06
 00-0039376,Spencer Rattler,QB,Nick Rallis,1,11.46
 00-0039376,Spencer Rattler,QB,Todd Bowles,3,9.92
+00-0039376,Spencer Rattler,QB,Todd Wash,1,30.88
 00-0039376,Spencer Rattler,QB,Vance Joseph,1,6.28
 00-0031588,Stefon Diggs,WR,Aden Durde,1,7.3
 00-0031588,Stefon Diggs,WR,Al Golden,2,6.25
@@ -7621,6 +7806,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0031588,Stefon Diggs,WR,Gus Bradley,3,13.53
 00-0031588,Stefon Diggs,WR,Jeff Ulbrich,5,13.34
 00-0031588,Stefon Diggs,WR,Lou Anarumo,2,15.55
+00-0031588,Stefon Diggs,WR,Matt Burke,1,8.8
 00-0031588,Stefon Diggs,WR,Patrick Graham,1,13.6
 00-0031588,Stefon Diggs,WR,Raheem Morris,2,21.3
 00-0031588,Stefon Diggs,WR,Steve Spagnuolo,2,18.6
@@ -7630,6 +7816,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0031588,Stefon Diggs,WR,Vic Fangio,4,13.35
 00-0035039,Stephen Carlson,TE,Anthony Campanile,1,3.0
 00-0035039,Stephen Carlson,TE,Kelvin Sheppard,1,5.0
+00-0035039,Stephen Carlson,TE,Sean Duggan,1,0.0
 00-0035039,Stephen Carlson,TE,Todd Bowles,1,0.0
 00-0032385,Sterling Shepard,WR,Aden Durde,1,11.9
 00-0032385,Sterling Shepard,WR,Brandon Staley,2,1.65
@@ -7687,6 +7874,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0035229,T.J. Hockenson,TE,Todd Wash,1,10.8
 00-0035229,T.J. Hockenson,TE,Vance Joseph,1,9.5
 00-0035229,T.J. Hockenson,TE,Vic Fangio,2,10.65
+00-0035229,T.J. Hockenson,TE,Zak Kuhr,1,9.8
 00-0040208,Tahj Brooks,RB,Anthony Campanile,1,0.0
 00-0040208,Tahj Brooks,RB,Anthony Weaver,2,0.65
 00-0040208,Tahj Brooks,RB,Brandon Staley,1,0.0
@@ -7699,6 +7887,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0040208,Tahj Brooks,RB,Nick Rallis,1,2.9
 00-0040208,Tahj Brooks,RB,Patrick Graham,2,0.6
 00-0040208,Tahj Brooks,RB,Sean Duggan,1,0.0
+00-0040208,Tahj Brooks,RB,Steve Spagnuolo,1,0.0
 00-0040208,Tahj Brooks,RB,Todd Bowles,1,0.0
 00-0040208,Tahj Brooks,RB,Vance Joseph,1,0.0
 00-0040154,Tai Felton,WR,Aden Durde,1,0.0
@@ -7714,6 +7903,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0040154,Tai Felton,WR,Todd Bowles,1,0.0
 00-0040154,Tai Felton,WR,Todd Wash,1,8.5
 00-0040154,Tai Felton,WR,Vic Fangio,1,0.0
+00-0040154,Tai Felton,WR,Zak Kuhr,1,0.0
 00-0038555,Tank Bigsby,RB,Anthony Weaver,1,7.3
 00-0038555,Tank Bigsby,RB,Brian Flores,2,1.2
 00-0038555,Tank Bigsby,RB,Chris Shula,2,2.75
@@ -7724,6 +7914,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0038555,Tank Bigsby,RB,Gus Bradley,5,11.6
 00-0038555,Tank Bigsby,RB,Jeff Ulbrich,1,4.2
 00-0038555,Tank Bigsby,RB,Kelvin Sheppard,1,3.4
+00-0038555,Tank Bigsby,RB,Lou Anarumo,1,0.5
 00-0038555,Tank Bigsby,RB,Matt Burke,4,5.28
 00-0038555,Tank Bigsby,RB,Todd Bowles,1,0.0
 00-0038555,Tank Bigsby,RB,Vance Joseph,1,0.0
@@ -7731,6 +7922,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0038977,Tank Dell,WR,Anthony Weaver,2,8.25
 00-0038977,Tank Dell,WR,Brian Flores,1,11.2
 00-0038977,Tank Dell,WR,Chris O'Leary,1,20.5
+00-0038977,Tank Dell,WR,Daronte Jones,1,6.0
 00-0038977,Tank Dell,WR,Dennard Wilson,2,7.85
 00-0038977,Tank Dell,WR,Ejiro Evero,1,6.1
 00-0038977,Tank Dell,WR,Gus Bradley,3,14.2
@@ -7768,10 +7960,12 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0038400,Tanner McKee,QB,Christian Parker,1,10.54
 00-0038400,Tanner McKee,QB,Daronte Jones,1,6.98
 00-0038400,Tanner McKee,QB,Ejiro Evero,1,12.6
+00-0038400,Tanner McKee,QB,Lou Anarumo,1,1.88
 00-0037524,Tay Martin,WR,Brandon Staley,1,0.0
 00-0037524,Tay Martin,WR,Brian Flores,1,0.0
 00-0037524,Tay Martin,WR,Dennis Allen,1,0.0
 00-0037524,Tay Martin,WR,Ejiro Evero,1,0.0
+00-0037524,Tay Martin,WR,Gus Bradley,1,2.0
 00-0037524,Tay Martin,WR,Jeff Ulbrich,2,1.2
 00-0037524,Tay Martin,WR,Jim Leonhard,1,0.0
 00-0037524,Tay Martin,WR,Matt Burke,1,11.9
@@ -7802,6 +7996,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0037277,Teagan Quitoriano,TE,Steve Spagnuolo,1,7.8
 00-0037277,Teagan Quitoriano,TE,Vic Fangio,1,4.0
 00-0041048,Ted Hurst III,WR,Al Golden,1,6.6
+00-0041048,Ted Hurst III,WR,Anthony Weaver,1,25.5
 00-0041048,Ted Hurst III,WR,Brian Flores,1,11.0
 00-0041048,Ted Hurst III,WR,Chris O'Leary,1,5.7
 00-0041048,Ted Hurst III,WR,Dennis Allen,1,0.0
@@ -7832,7 +8027,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0036410,Tee Higgins,WR,Patrick Graham,2,16.3
 00-0036410,Tee Higgins,WR,Raheem Morris,1,4.1
 00-0036410,Tee Higgins,WR,Sean Duggan,1,4.2
-00-0036410,Tee Higgins,WR,Steve Spagnuolo,2,7.7
+00-0036410,Tee Higgins,WR,Steve Spagnuolo,3,7.67
 00-0036410,Tee Higgins,WR,Todd Bowles,2,12.6
 00-0036410,Tee Higgins,WR,Vance Joseph,2,23.15
 00-0036410,Tee Higgins,WR,Vic Fangio,1,25.4
@@ -7869,7 +8064,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0040124,Tetairoa McMillan,WR,Aden Durde,1,1.5
 00-0040124,Tetairoa McMillan,WR,Anthony Campanile,1,11.8
 00-0040124,Tetairoa McMillan,WR,Anthony Weaver,2,16.2
-00-0040124,Tetairoa McMillan,WR,Brandon Staley,3,7.33
+00-0040124,Tetairoa McMillan,WR,Brandon Staley,4,10.03
 00-0040124,Tetairoa McMillan,WR,Brian Flores,1,22.4
 00-0040124,Tetairoa McMillan,WR,Chris Shula,1,11.3
 00-0040124,Tetairoa McMillan,WR,Dennis Allen,1,10.5
@@ -7883,7 +8078,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0040124,Tetairoa McMillan,WR,Vic Fangio,1,14.6
 00-0040237,Tez Johnson,WR,Aden Durde,1,9.9
 00-0040237,Tez Johnson,WR,Al Golden,1,-0.4
-00-0040237,Tez Johnson,WR,Anthony Weaver,1,3.9
+00-0040237,Tez Johnson,WR,Anthony Weaver,2,3.65
 00-0040237,Tez Johnson,WR,Brandon Staley,1,9.3
 00-0040237,Tez Johnson,WR,Brian Flores,1,1.8
 00-0040237,Tez Johnson,WR,Chris O'Leary,1,-0.9
@@ -7920,6 +8115,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0040311,Theo Wease Jr.,WR,Steve Spagnuolo,1,4.1
 00-0040311,Theo Wease Jr.,WR,Todd Bowles,1,13.3
 00-0040311,Theo Wease Jr.,WR,Vance Joseph,1,2.6
+00-0040225,Thomas Fidone II,TE,Aden Durde,1,0.0
 00-0040225,Thomas Fidone II,TE,Brandon Staley,1,0.0
 00-0040225,Thomas Fidone II,TE,Lou Anarumo,1,1.8
 00-0040225,Thomas Fidone II,TE,Matt Burke,1,3.9
@@ -7967,6 +8163,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0035544,Tom Kennedy,WR,Nick Rallis,1,0.0
 00-0035544,Tom Kennedy,WR,Todd Bowles,1,0.0
 00-0038476,Tommy DeVito,QB,Anthony Campanile,1,1.4
+00-0038476,Tommy DeVito,QB,Brian Flores,1,2.82
 00-0038476,Tommy DeVito,QB,Chris O'Leary,1,14.72
 00-0038476,Tommy DeVito,QB,Jeff Ulbrich,1,7.16
 00-0038476,Tommy DeVito,QB,Jim Leonhard,1,21.7
@@ -7977,7 +8174,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0037005,Tommy Tremble,TE,Aden Durde,1,1.6
 00-0037005,Tommy Tremble,TE,Anthony Campanile,1,1.2
 00-0037005,Tommy Tremble,TE,Anthony Weaver,2,2.25
-00-0037005,Tommy Tremble,TE,Brandon Staley,2,6.05
+00-0037005,Tommy Tremble,TE,Brandon Staley,3,12.6
 00-0037005,Tommy Tremble,TE,Brian Flores,1,8.0
 00-0037005,Tommy Tremble,TE,Chris Shula,1,1.2
 00-0037005,Tommy Tremble,TE,Dennis Allen,1,5.5
@@ -8008,6 +8205,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0035261,Tony Pollard,RB,Gus Bradley,2,12.9
 00-0035261,Tony Pollard,RB,Jeff Ulbrich,2,17.55
 00-0035261,Tony Pollard,RB,Jonathan Gannon,2,10.6
+00-0035261,Tony Pollard,RB,Kelvin Sheppard,1,24.8
 00-0035261,Tony Pollard,RB,Lou Anarumo,5,11.22
 00-0035261,Tony Pollard,RB,Matt Burke,5,9.9
 00-0035261,Tony Pollard,RB,Mike Rutenberg,1,36.5
@@ -8021,6 +8219,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0040648,Tory Horton,WR,Brandon Staley,1,18.2
 00-0040648,Tory Horton,WR,Chris O'Leary,1,7.6
 00-0040648,Tory Horton,WR,Daronte Jones,1,7.8
+00-0040648,Tory Horton,WR,Dennard Wilson,1,0.0
 00-0040648,Tory Horton,WR,Dennis Allen,1,7.6
 00-0040648,Tory Horton,WR,Matt Burke,1,0.0
 00-0040648,Tory Horton,WR,Nick Rallis,2,3.1
@@ -8047,7 +8246,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0036973,Travis Etienne,RB,Rob Leonard,1,9.0
 00-0036973,Travis Etienne,RB,Steve Spagnuolo,3,8.43
 00-0036973,Travis Etienne,RB,Todd Bowles,1,6.1
-00-0036973,Travis Etienne,RB,Todd Wash,1,6.4
+00-0036973,Travis Etienne,RB,Todd Wash,2,10.65
 00-0036973,Travis Etienne,RB,Vance Joseph,1,16.6
 00-0036973,Travis Etienne,RB,Vic Fangio,1,5.0
 00-0035594,Travis Homer,RB,Al Golden,3,0.0
@@ -8065,6 +8264,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0035594,Travis Homer,RB,Vic Fangio,1,0.0
 00-0035594,Travis Homer,RB,Zak Kuhr,1,1.6
 00-0030506,Travis Kelce,TE,Aden Durde,1,8.4
+00-0030506,Travis Kelce,TE,Al Golden,1,23.0
 00-0030506,Travis Kelce,TE,Anthony Campanile,1,19.1
 00-0030506,Travis Kelce,TE,Brandon Staley,3,27.17
 00-0030506,Travis Kelce,TE,Brian Duker,1,17.3
@@ -8121,7 +8321,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0038563,Tre Tucker,WR,Brandon Staley,2,14.5
 00-0038563,Tre Tucker,WR,Brian Duker,1,0.0
 00-0038563,Tre Tucker,WR,Brian Flores,1,0.0
-00-0038563,Tre Tucker,WR,Chris O'Leary,1,22.9
+00-0038563,Tre Tucker,WR,Chris O'Leary,2,21.3
 00-0038563,Tre Tucker,WR,Chris Shula,2,14.5
 00-0038563,Tre Tucker,WR,Dennard Wilson,1,12.0
 00-0038563,Tre Tucker,WR,Dennis Allen,1,4.2
@@ -8166,7 +8366,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0040644,Trevor Etienne,RB,Aden Durde,1,0.0
 00-0040644,Trevor Etienne,RB,Anthony Campanile,1,0.4
 00-0040644,Trevor Etienne,RB,Anthony Weaver,2,4.25
-00-0040644,Trevor Etienne,RB,Brandon Staley,3,1.0
+00-0040644,Trevor Etienne,RB,Brandon Staley,4,0.75
 00-0040644,Trevor Etienne,RB,Brian Flores,1,0.0
 00-0040644,Trevor Etienne,RB,Chris Shula,1,1.4
 00-0040644,Trevor Etienne,RB,Jeff Ulbrich,2,0.1
@@ -8190,7 +8390,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0036971,Trevor Lawrence,QB,Matt Burke,7,14.12
 00-0036971,Trevor Lawrence,QB,Mike Rutenberg,1,26.1
 00-0036971,Trevor Lawrence,QB,Nick Rallis,1,17.14
-00-0036971,Trevor Lawrence,QB,Patrick Graham,1,16.7
+00-0036971,Trevor Lawrence,QB,Patrick Graham,2,11.95
 00-0036971,Trevor Lawrence,QB,Steve Spagnuolo,3,18.81
 00-0036971,Trevor Lawrence,QB,Todd Bowles,1,9.34
 00-0036971,Trevor Lawrence,QB,Vance Joseph,2,18.66
@@ -8248,7 +8448,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0037742,Treylon Burks,WR,Jonathan Gannon,1,9.5
 00-0037742,Treylon Burks,WR,Kelvin Sheppard,1,8.8
 00-0037742,Treylon Burks,WR,Lou Anarumo,2,11.35
-00-0037742,Treylon Burks,WR,Matt Burke,2,6.25
+00-0037742,Treylon Burks,WR,Matt Burke,3,4.17
 00-0037742,Treylon Burks,WR,Patrick Graham,1,3.1
 00-0037742,Treylon Burks,WR,Raheem Morris,1,10.6
 00-0037742,Treylon Burks,WR,Teryl Austin,1,2.8
@@ -8259,6 +8459,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0039868,Troy Franklin,WR,Aden Durde,1,1.2
 00-0039868,Troy Franklin,WR,Al Golden,1,9.5
 00-0039868,Troy Franklin,WR,Anthony Campanile,2,7.15
+00-0039868,Troy Franklin,WR,Brian Duker,1,4.7
 00-0039868,Troy Franklin,WR,Chris O'Leary,1,3.6
 00-0039868,Troy Franklin,WR,Chris Shula,1,3.1
 00-0039868,Troy Franklin,WR,Dennard Wilson,1,8.4
@@ -8305,6 +8506,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0038996,Tucker Kraft,TE,Ejiro Evero,3,10.43
 00-0038996,Tucker Kraft,TE,Gus Bradley,1,3.6
 00-0038996,Tucker Kraft,TE,Jeff Ulbrich,1,6.6
+00-0038996,Tucker Kraft,TE,Jim Leonhard,1,8.7
 00-0038996,Tucker Kraft,TE,Kelvin Sheppard,2,12.35
 00-0038996,Tucker Kraft,TE,Matt Burke,1,12.3
 00-0038996,Tucker Kraft,TE,Nick Rallis,2,10.15
@@ -8330,6 +8532,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0036849,Tutu Atwell,WR,Matt Burke,1,1.4
 00-0036849,Tutu Atwell,WR,Nick Rallis,5,5.88
 00-0036849,Tutu Atwell,WR,Patrick Graham,1,9.5
+00-0036849,Tutu Atwell,WR,Raheem Morris,1,7.8
 00-0036849,Tutu Atwell,WR,Steve Spagnuolo,2,3.2
 00-0036849,Tutu Atwell,WR,Vance Joseph,1,0.0
 00-0036849,Tutu Atwell,WR,Vic Fangio,3,2.6
@@ -8359,6 +8562,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0035537,Ty Johnson,RB,Ejiro Evero,1,0.6
 00-0035537,Ty Johnson,RB,Gus Bradley,1,6.2
 00-0035537,Ty Johnson,RB,Jeff Ulbrich,4,6.08
+00-0035537,Ty Johnson,RB,Jonathan Gannon,1,1.1
 00-0035537,Ty Johnson,RB,Lou Anarumo,1,0.0
 00-0035537,Ty Johnson,RB,Matt Burke,2,4.85
 00-0035537,Ty Johnson,RB,Nick Rallis,1,0.7
@@ -8392,7 +8596,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0036630,Tylan Wallace,WR,Chris Shula,1,0.0
 00-0036630,Tylan Wallace,WR,Dennis Allen,1,1.6
 00-0036630,Tylan Wallace,WR,Ejiro Evero,1,0.0
-00-0036630,Tylan Wallace,WR,Jeff Ulbrich,1,0.0
+00-0036630,Tylan Wallace,WR,Jeff Ulbrich,2,0.75
 00-0036630,Tylan Wallace,WR,Kelvin Sheppard,1,0.0
 00-0036630,Tylan Wallace,WR,Lou Anarumo,4,7.4
 00-0036630,Tylan Wallace,WR,Matt Burke,2,2.05
@@ -8428,6 +8632,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0037085,Tyler Badie,RB,Al Golden,1,2.1
 00-0037085,Tyler Badie,RB,Anthony Campanile,2,3.05
 00-0037085,Tyler Badie,RB,Brandon Staley,1,9.4
+00-0037085,Tyler Badie,RB,Brian Duker,1,0.0
 00-0037085,Tyler Badie,RB,Chris O'Leary,1,1.1
 00-0037085,Tyler Badie,RB,Chris Shula,1,2.4
 00-0037085,Tyler Badie,RB,Dennard Wilson,1,3.6
@@ -8487,7 +8692,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0033110,Tyler Higbee,TE,Matt Burke,1,0.0
 00-0033110,Tyler Higbee,TE,Nick Rallis,6,10.27
 00-0033110,Tyler Higbee,TE,Patrick Graham,1,3.1
-00-0033110,Tyler Higbee,TE,Raheem Morris,1,1.2
+00-0033110,Tyler Higbee,TE,Raheem Morris,2,3.95
 00-0033110,Tyler Higbee,TE,Rob Leonard,1,3.4
 00-0033110,Tyler Higbee,TE,Steve Spagnuolo,1,5.3
 00-0033110,Tyler Higbee,TE,Todd Bowles,1,0.0
@@ -8556,6 +8761,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0040128,Tyler Warren,TE,Sean Duggan,1,2.4
 00-0040128,Tyler Warren,TE,Steve Spagnuolo,2,11.95
 00-0040128,Tyler Warren,TE,Vance Joseph,1,11.9
+00-0040128,Tyler Warren,TE,Vic Fangio,1,6.4
 00-0038104,Tyquan Thornton,WR,Anthony Campanile,1,12.0
 00-0038104,Tyquan Thornton,WR,Brandon Staley,1,3.9
 00-0038104,Tyquan Thornton,WR,Jeff Ulbrich,4,1.95
@@ -8584,6 +8790,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0038679,Tyrell Shavers,WR,Anthony Weaver,2,3.9
 00-0038679,Tyrell Shavers,WR,Brandon Staley,1,0.0
 00-0038679,Tyrell Shavers,WR,Jeff Ulbrich,2,9.8
+00-0038679,Tyrell Shavers,WR,Jonathan Gannon,1,8.0
 00-0038679,Tyrell Shavers,WR,Sean Duggan,1,0.0
 00-0038679,Tyrell Shavers,WR,Steve Spagnuolo,2,0.85
 00-0038679,Tyrell Shavers,WR,Todd Bowles,1,19.0
@@ -8597,7 +8804,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0028118,Tyrod Taylor,QB,Jonathan Gannon,1,9.88
 00-0028118,Tyrod Taylor,QB,Raheem Morris,1,18.76
 00-0028118,Tyrod Taylor,QB,Todd Bowles,1,16.68
-00-0039384,Tyrone Tracy Jr.,RB,Aden Durde,1,14.0
+00-0039384,Tyrone Tracy Jr.,RB,Aden Durde,2,8.1
 00-0039384,Tyrone Tracy Jr.,RB,Brandon Staley,1,18.5
 00-0039384,Tyrone Tracy Jr.,RB,Brian Flores,2,5.75
 00-0039384,Tyrone Tracy Jr.,RB,Chris Shula,1,0.0
@@ -8633,7 +8840,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0036415,Van Jefferson,WR,Gus Bradley,4,3.75
 00-0036415,Van Jefferson,WR,Jeff Ulbrich,1,9.5
 00-0036415,Van Jefferson,WR,Lou Anarumo,5,3.9
-00-0036415,Van Jefferson,WR,Matt Burke,2,6.4
+00-0036415,Van Jefferson,WR,Matt Burke,3,4.73
 00-0036415,Van Jefferson,WR,Nick Rallis,1,0.0
 00-0036415,Van Jefferson,WR,Patrick Graham,1,12.4
 00-0036415,Van Jefferson,WR,Steve Spagnuolo,3,5.43
@@ -8644,7 +8851,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0037745,Velus Jones Jr.,RB,Brandon Staley,1,1.4
 00-0037745,Velus Jones Jr.,RB,Brian Flores,2,1.5
 00-0037745,Velus Jones Jr.,RB,Christian Parker,1,1.8
-00-0037745,Velus Jones Jr.,RB,Dennard Wilson,1,2.9
+00-0037745,Velus Jones Jr.,RB,Dennard Wilson,2,1.4
 00-0037745,Velus Jones Jr.,RB,Jeff Ulbrich,2,1.9
 00-0037745,Velus Jones Jr.,RB,Jonathan Gannon,1,-0.7
 00-0037745,Velus Jones Jr.,RB,Nick Rallis,2,0.2
@@ -8691,6 +8898,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0041524,Will Kacmarek,TE,Al Golden,1,1.5
 00-0041524,Will Kacmarek,TE,Brian Duker,1,2.7
 00-0041524,Will Kacmarek,TE,Brian Flores,1,2.5
+00-0041524,Will Kacmarek,TE,Dennis Allen,1,3.6
 00-0041524,Will Kacmarek,TE,Kelvin Sheppard,1,1.6
 00-0041524,Will Kacmarek,TE,Lou Anarumo,1,1.5
 00-0041524,Will Kacmarek,TE,Raheem Morris,1,1.4
@@ -8716,7 +8924,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0039746,Will Shipley,RB,Dennis Allen,2,2.1
 00-0039746,Will Shipley,RB,Ejiro Evero,1,0.0
 00-0039746,Will Shipley,RB,Gus Bradley,1,4.9
-00-0039746,Will Shipley,RB,Lou Anarumo,1,-0.3
+00-0039746,Will Shipley,RB,Lou Anarumo,2,-0.15
 00-0039746,Will Shipley,RB,Patrick Graham,1,0.9
 00-0039746,Will Shipley,RB,Teryl Austin,1,3.1
 00-0039746,Will Shipley,RB,Todd Bowles,2,0.0
@@ -8728,6 +8936,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0040583,Woody Marks,RB,Chris O'Leary,1,8.4
 00-0040583,Woody Marks,RB,Chris Shula,1,0.3
 00-0040583,Woody Marks,RB,Christian Parker,1,8.2
+00-0040583,Woody Marks,RB,Daronte Jones,1,8.5
 00-0040583,Woody Marks,RB,Dennard Wilson,3,14.37
 00-0040583,Woody Marks,RB,Gus Bradley,1,12.5
 00-0040583,Woody Marks,RB,Jim Leonhard,1,5.0
@@ -8738,7 +8947,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0040583,Woody Marks,RB,Steve Spagnuolo,1,15.6
 00-0040583,Woody Marks,RB,Todd Bowles,1,6.1
 00-0040583,Woody Marks,RB,Vance Joseph,1,2.7
-00-0038496,Xavier Gipson,WR,Aden Durde,1,0.9
+00-0038496,Xavier Gipson,WR,Aden Durde,2,2.0
 00-0038496,Xavier Gipson,WR,Anthony Campanile,1,1.6
 00-0038496,Xavier Gipson,WR,Anthony Weaver,2,0.25
 00-0038496,Xavier Gipson,WR,Brandon Staley,1,5.2
@@ -8762,6 +8971,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0038618,Xavier Hutchinson,WR,Chris O'Leary,1,11.9
 00-0038618,Xavier Hutchinson,WR,Chris Shula,1,5.5
 00-0038618,Xavier Hutchinson,WR,Christian Parker,1,7.6
+00-0038618,Xavier Hutchinson,WR,Daronte Jones,1,16.7
 00-0038618,Xavier Hutchinson,WR,Dennard Wilson,5,4.86
 00-0038618,Xavier Hutchinson,WR,Gus Bradley,5,3.26
 00-0038618,Xavier Hutchinson,WR,Jeff Ulbrich,2,1.75
@@ -8791,6 +9001,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0040522,Xavier Restrepo,WR,Anthony Campanile,3,3.43
 00-0040522,Xavier Restrepo,WR,Christian Parker,1,1.5
 00-0040522,Xavier Restrepo,WR,Daronte Jones,1,11.9
+00-0040522,Xavier Restrepo,WR,Kelvin Sheppard,1,5.9
 00-0038359,Xavier Smith,WR,Aden Durde,4,2.52
 00-0038359,Xavier Smith,WR,Anthony Campanile,1,3.5
 00-0038359,Xavier Smith,WR,Anthony Weaver,1,0.0
@@ -8804,7 +9015,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0038359,Xavier Smith,WR,Lou Anarumo,1,0.0
 00-0038359,Xavier Smith,WR,Matt Burke,1,4.6
 00-0038359,Xavier Smith,WR,Nick Rallis,4,3.8
-00-0038359,Xavier Smith,WR,Raheem Morris,1,0.0
+00-0038359,Xavier Smith,WR,Raheem Morris,2,1.6
 00-0038359,Xavier Smith,WR,Steve Spagnuolo,1,0.3
 00-0038359,Xavier Smith,WR,Vance Joseph,1,0.0
 00-0038359,Xavier Smith,WR,Vic Fangio,2,0.0
@@ -8814,6 +9025,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0039521,Xavier Weaver,WR,Jeff Ulbrich,1,3.9
 00-0039521,Xavier Weaver,WR,Todd Bowles,1,0.0
 00-0039894,Xavier Worthy,WR,Aden Durde,1,4.1
+00-0039894,Xavier Worthy,WR,Al Golden,1,0.0
 00-0039894,Xavier Worthy,WR,Anthony Campanile,1,11.1
 00-0039894,Xavier Worthy,WR,Brian Duker,1,10.8
 00-0039894,Xavier Worthy,WR,Chris O'Leary,1,14.3
@@ -8835,7 +9047,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0039165,Zach Charbonnet,RB,Brian Flores,2,7.25
 00-0039165,Zach Charbonnet,RB,Chris Shula,4,9.62
 00-0039165,Zach Charbonnet,RB,Christian Parker,1,26.5
-00-0039165,Zach Charbonnet,RB,Dennard Wilson,1,9.5
+00-0039165,Zach Charbonnet,RB,Dennard Wilson,2,13.2
 00-0039165,Zach Charbonnet,RB,Dennis Allen,1,5.9
 00-0039165,Zach Charbonnet,RB,Ejiro Evero,2,15.85
 00-0039165,Zach Charbonnet,RB,Jeff Ulbrich,2,10.35
@@ -8858,7 +9070,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0030061,Zach Ertz,TE,Jeff Ulbrich,1,6.1
 00-0030061,Zach Ertz,TE,Jonathan Gannon,1,10.8
 00-0030061,Zach Ertz,TE,Kelvin Sheppard,1,9.4
-00-0030061,Zach Ertz,TE,Lou Anarumo,2,8.9
+00-0030061,Zach Ertz,TE,Lou Anarumo,3,8.6
 00-0030061,Zach Ertz,TE,Nick Rallis,1,7.2
 00-0030061,Zach Ertz,TE,Patrick Graham,1,15.5
 00-0030061,Zach Ertz,TE,Raheem Morris,3,5.63
@@ -8880,11 +9092,13 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0041044,Zachariah Branch,WR,Ejiro Evero,1,3.4
 00-0041044,Zachariah Branch,WR,Jonathan Gannon,1,1.7
 00-0041044,Zachariah Branch,WR,Kelvin Sheppard,1,4.2
+00-0041044,Zachariah Branch,WR,Mike Rutenberg,1,5.2
 00-0041044,Zachariah Branch,WR,Patrick Graham,1,0.0
 00-0041044,Zachariah Branch,WR,Raheem Morris,1,2.7
 00-0041044,Zachariah Branch,WR,Todd Bowles,1,0.0
 00-0037340,Zaire Mitchell-Paden,TE,Al Golden,1,0.0
 00-0037340,Zaire Mitchell-Paden,TE,Ejiro Evero,1,2.4
+00-0037340,Zaire Mitchell-Paden,TE,Jeff Ulbrich,1,0.0
 00-0037340,Zaire Mitchell-Paden,TE,Matt Burke,2,0.65
 00-0037340,Zaire Mitchell-Paden,TE,Rob Leonard,1,0.0
 00-0038040,Zamir White,RB,Anthony Weaver,1,0.9
@@ -8936,7 +9150,7 @@ gsis_id,name,position,opp_coordinator,games,avg_ppr
 00-0039064,Zay Flowers,WR,Nick Rallis,1,6.9
 00-0039064,Zay Flowers,WR,Raheem Morris,1,20.0
 00-0039064,Zay Flowers,WR,Steve Spagnuolo,2,12.75
-00-0039064,Zay Flowers,WR,Todd Bowles,1,4.0
+00-0039064,Zay Flowers,WR,Todd Bowles,2,11.4
 00-0039064,Zay Flowers,WR,Todd Wash,1,16.4
 00-0039064,Zay Flowers,WR,Vance Joseph,1,29.7
 00-0039064,Zay Flowers,WR,Vic Fangio,1,10.1
