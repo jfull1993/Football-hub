@@ -53,6 +53,7 @@ input.tl2{width:72px;min-height:38px}
 
   <div class="seg" role="group" aria-label="Parlay type"><button type="button" data-mode="player" aria-pressed="true">Player props</button><button type="button" data-mode="team" aria-pressed="false">Team props</button></div>
   <div class="muted" id="note"></div>
+  <div class="controls"><label class="muted">Show <select id="gameSel"><option value="">All games</option></select></label><span class="muted" id="gameHint"></span></div>
 
 <div class="view" id="viewPlayer">
   <div class="banner">This page is for information, not advice. It ranks the legs the models are most sure about and stacks them into parlays, spread across as many games as possible. Legs from the same game are treated as linked. A high chance is not the same as a good bet: books price likely legs heavily, so a safe-looking parlay can still pay less than it should. The "vs book" column shows whether the model beats the book's own price. The models are not proven on real betting results yet. Only bet what you can afford to lose.</div>
@@ -234,7 +235,8 @@ function calAdj(model, stat, p) {
 }
 
 /* Build every possible leg (each player-stat, over and under) with the model chances on the same line. */
-function winOK(id) { return typeof hubOK !== "function" || hubOK(id); }
+let GSEL = "";
+function winOK(id) { if (GSEL && id !== GSEL) return false; return typeof hubOK !== "function" || hubOK(id); }
 function buildLegs() {
   const useCal = $("oCal").checked, useBp = $("oBp").checked, needBook = $("oBook").checked, agree = $("oAgree").checked, minP = +$("minP").value;
   const legs = [];
@@ -437,9 +439,40 @@ function ticketHTML(legs, idx) {
     money + '<div class="muted">' + esc(edgeTxt + link) + "</div>" +
     '<div class="controls"><button data-send="' + idx + '">Send to my slip on the Bets page</button><button class="alt" data-copy="' + esc(txt) + '">Copy as text</button><button class="alt" data-log="' + idx + '">Log this bet</button></div></div>';
 }
+/* Plain-words reason why a parlay can't be built, with the counts at each step. */
+function diagnose(n, cap, poolN) {
+  const rows = ROWS.filter(r => winOK(r.game_id) && !isOut(r.statusNow));
+  const withBook = rows.filter(r => bookInfo(r));
+  const withB = withBook.filter(r => { const pb = PB[r.id]; return pb && (r.isTD ? num(pb.b_p_over) !== null : num(pb.b_p_at_book) !== null); });
+  const where = GSEL ? "this game" : "these games";
+  let why, btn = "";
+  if (!rows.length) why = "There are no player projections for " + where + " yet. Projections are built Wednesday to Sunday. If the game is missing, run Actions > Build props and trends > Run workflow in GitHub.";
+  else if (!withBook.length) {
+    const only = $("oBook").checked;
+    why = "None of the " + rows.length + " projected player stats has a sportsbook line yet" + (only ? ", and the builder is set to use only legs with a sportsbook line" : ", so the builder is using the models' own lines, and only " + poolN + " legs clear your settings for a " + n + "-leg parlay") + ". Lines are pulled once a week (Wednesday), and late games like Monday night often post their lines after that. To pull them now: in GitHub open Actions > Refresh game lines > Run workflow (about 6 credits per game), wait for the green check, then tap Refresh above." + (only ? " Or use the models' own lines for now:" : " You can also lower the minimum chance or choose fewer legs.");
+    if (only) btn = '<button type="button" class="alt" data-diag="nobook">Use model lines (no sportsbook line needed)</button>';
+  } else if (!withB.length) why = "Sportsbook lines are loaded, but Model B has not been rebuilt since they arrived, so legs only have one model and need two. Run Actions > Refresh game lines > Run workflow (it rebuilds Model B too), then tap Refresh above.";
+  else if (!poolN) {
+    why = "Lines and models are in place, but no leg clears " + Math.round(+$("minP").value * 100) + "% with every model agreeing. You can loosen both:";
+    btn = '<button type="button" class="alt" data-diag="relax">Loosen to 50% and drop the agreement rule</button>';
+  } else why = "Only " + poolN + " legs qualify, not enough for a " + n + "-leg parlay" + (cap < 99 ? " with at most " + cap + " per game" : "") + ". Choose fewer legs per parlay or lower the minimum chance.";
+  return '<div class="muted">' + rows.length + " player stats projected · " + withBook.length + " with sportsbook lines · " + withB.length + " scored by Model B · " + poolN + " legs pass your settings</div><div>" + esc(why) + "</div>" + btn;
+}
+function fillGames() {
+  const sel = $("gameSel"), list = GAMES.slice().sort((a, b) => (a.gameday + (a.gametime || "")).localeCompare(b.gameday + (b.gametime || "")));
+  sel.innerHTML = '<option value="">All games</option>' + list.map(g => {
+    const dt = new Date(g.gameday + "T12:00:00"), day = isNaN(dt) ? g.gameday : dt.toLocaleDateString(undefined, { weekday: "short" });
+    return '<option value="' + esc(g.game_id) + '">' + esc(g.away_team) + " @ " + esc(g.home_team) + " · " + esc(day) + " " + esc(fmtTimeET(g.gametime)) + "</option>";
+  }).join("");
+  const saved = lsGet("hubGame");
+  GSEL = list.some(g => g.game_id === saved) ? saved : "";
+  sel.value = GSEL;
+  gameHint();
+}
+function gameHint() { $("gameHint").textContent = GSEL ? "One game only: parlays can use as many legs from it as you like." : ""; }
 let TICKETS = [];
 function render() {
-  const n = +$("nLegs").value, rank = $("rank").value, cap = +$("perGame").value;
+  const n = +$("nLegs").value, rank = $("rank").value, cap = GSEL ? 99 : +$("perGame").value;
   const all = buildLegs();
   const pool = dedupe(all, rank);
   pool.forEach(l => { l._rankKey = rank === "value" ? (l.edge === null ? -1 : l.edge) : l.p; });
@@ -447,7 +480,7 @@ function render() {
   $("poolInfo").textContent = pool.length + " legs qualify across " + games + " games.";
   TICKETS = makeTickets(pool, n, cap);
   $("tickets").innerHTML = TICKETS.length ? TICKETS.map((t, i) => ticketHTML(t, i)).join("")
-    : '<div class="card"><div class="muted">Not enough qualifying legs for a ' + n + '-leg parlay with at most ' + cap + ' per game. Lower the minimum chance, raise "Most legs from one game", untick "every model must agree" or "only legs with a sportsbook line", or choose fewer legs.</div></div>';
+    : '<div class="card"><h3>Nothing to build yet</h3>' + diagnose(n, cap, pool.length) + "</div>";
   $("pool").innerHTML = pool.length ? '<table class="stack"><thead><tr><th>Leg</th><th>Chance</th><th>Models</th><th>Book</th><th>Edge</th></tr></thead><tbody>' + pool.slice(0, 60).map(l =>
     "<tr><td>" + esc(legText(l)) + '<div class="muted">' + esc(l.r.team) + " " + (l.r.home === "Y" ? "vs " : "@ ") + esc(l.r.opp) + "</div></td><td>" + pct(l.p) + "</td><td>" + esc(l.models.join(" · ")) + "</td><td>" + (l.pBook === null ? "n/a" : pct(l.pBook)) + "</td><td>" + (l.edge === null ? "n/a" : signed(Math.round(l.edge * 100)) + " pts") + "</td></tr>").join("") + "</tbody></table>" : '<div class="muted">None.</div>';
 }
@@ -872,6 +905,12 @@ async function init() {
   document.body.addEventListener("click", ev => {
     const t = ev.target instanceof HTMLElement ? ev.target : null;
     if (!t) return;
+    const dg = t.closest("[data-diag]");
+    if (dg) {
+      if (dg.dataset.diag === "nobook") $("oBook").checked = false;
+      else { $("minP").value = "0.5"; $("oAgree").checked = false; }
+      render(); return;
+    }
     const sr = t.closest("[data-tsrc]"), au = t.closest("[data-tauto]"), m = t.closest("[data-mode]"), tl = t.closest("[data-tleg]"), rm = t.closest("[data-trm]"), lg = t.closest("[data-tlog]"), cl = t.closest("[data-tclear]");
     if (sr) setSrc(sr.dataset.tsrc);
     else if (au) autoFill();
@@ -894,6 +933,9 @@ async function init() {
       renderTeam();
     }
   });
+  fillGames();
+  $("gameSel").addEventListener("change", () => { GSEL = $("gameSel").value; lsSet("hubGame", GSEL); gameHint(); render(); renderWinners(); renderTeam(); });
+  render(); renderWinners();
   renderScore();
   document.querySelectorAll("[data-tsrc]").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.tsrc === TSRC)));
   setMode(lsGet("hubParlayMode") === "team" ? "team" : "player");
