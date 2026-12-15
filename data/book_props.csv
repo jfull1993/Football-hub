@@ -5238,449 +5238,452 @@ fetched_at,game,commence_time,book,stat,market,player,line,over_price,under_pric
 2026-12-13 23:47 UTC,BUF@GB,2026-12-14T01:20:00Z,bovada,rush_yds,player_rush_yds,Ray Davis,4.5,-110,-120
 2026-12-13 23:47 UTC,BUF@GB,2026-12-14T01:20:00Z,bovada,rush_yds,player_rush_yds,Savion Williams,3.5,-120,-110
 2026-12-13 23:47 UTC,BUF@GB,2026-12-14T01:20:00Z,bovada,rush_yds,player_rush_yds,Ty Johnson,2.5,110,-145
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,anytime_td,player_anytime_td,Bhayshul Tuten,,115,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,anytime_td,player_anytime_td,Jaylen Warren,,170,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,anytime_td,player_anytime_td,Jakobi Meyers,,195,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,anytime_td,player_anytime_td,Josh Cameron,,340,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,anytime_td,player_anytime_td,DK Metcalf,,360,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,anytime_td,player_anytime_td,Brenton Strange,,400,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,anytime_td,player_anytime_td,Rico Dowdle,,450,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,anytime_td,player_anytime_td,Trevor Lawrence,,475,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,anytime_td,player_anytime_td,Pat Freiermuth,,475,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,anytime_td,player_anytime_td,Jacksonville Jaguars D/ST,,500,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,anytime_td,player_anytime_td,Pittsburgh Steelers D/ST,,500,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,anytime_td,player_anytime_td,J.K. Dobbins,,550,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,anytime_td,player_anytime_td,Brian Thomas Jr,,650,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,anytime_td,player_anytime_td,Ameer Abdullah,,650,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,anytime_td,player_anytime_td,Germie Bernard,,650,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,anytime_td,player_anytime_td,Travis Hunter,,750,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,anytime_td,player_anytime_td,Darnell Washington,,750,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,anytime_td,player_anytime_td,Nate Boerkircher,,850,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,anytime_td,player_anytime_td,Michael Pittman Jr.,,950,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,anytime_td,player_anytime_td,Max Hurleman,,1300,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,anytime_td,player_anytime_td,Tanner Koziol,,1600,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,anytime_td,player_anytime_td,Roman Wilson,,1700,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,anytime_td,player_anytime_td,Mason Rudolph,,1700,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,anytime_td,player_anytime_td,Quintin Morris,,1900,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,anytime_td,player_anytime_td,LeQuint Allen Jr.,,2200,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,anytime_td,player_anytime_td,Austin Trammell,,2200,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,anytime_td,player_anytime_td,Robert Tonyan,,4000,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,anytime_td,player_anytime_td,Travis Homer,,4500,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,anytime_td,player_anytime_td,Riley Nowakowski,,4500,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,anytime_td,player_anytime_td,Lew Nichols,,5000,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,pass_tds,player_pass_tds,Trevor Lawrence,1.5,121,-155
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,pass_tds,player_pass_tds,Mason Rudolph,0.5,-199,154
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,pass_yds,player_pass_yds,Trevor Lawrence,221.5,-113,-111
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,pass_yds,player_pass_yds,Mason Rudolph,181.5,-113,-111
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,rec_yds,player_reception_yds,Jakobi Meyers,53.5,-111,-113
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,rec_yds,player_reception_yds,DK Metcalf,40.5,-113,-111
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,rec_yds,player_reception_yds,Josh Cameron,36.5,-110,-114
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,rec_yds,player_reception_yds,Brenton Strange,34.5,-111,-113
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,rec_yds,player_reception_yds,Pat Freiermuth,21.5,-108,-116
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,rec_yds,player_reception_yds,Germie Bernard,20.5,-108,-116
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,rec_yds,player_reception_yds,Jaylen Warren,17.5,-115,-109
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,rec_yds,player_reception_yds,Brian Thomas Jr,15.5,-112,-112
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,rec_yds,player_reception_yds,Travis Hunter,14.5,-107,-117
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,rec_yds,player_reception_yds,Bhayshul Tuten,13.5,-107,-117
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,rec_yds,player_reception_yds,Darnell Washington,12.5,-113,-111
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,rec_yds,player_reception_yds,Michael Pittman Jr.,12.5,-110,-114
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,rec_yds,player_reception_yds,Nate Boerkircher,10.5,-107,-117
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,rec_yds,player_reception_yds,Max Hurleman,7.5,-117,-107
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,rec_yds,player_reception_yds,Rico Dowdle,6.5,-114,-110
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,receptions,player_receptions,Jakobi Meyers,4.5,-135,106
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,receptions,player_receptions,DK Metcalf,3.5,108,-138
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,receptions,player_receptions,Brenton Strange,3.5,114,-146
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,receptions,player_receptions,Josh Cameron,3.5,130,-166
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,receptions,player_receptions,Jaylen Warren,2.5,-121,-106
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,receptions,player_receptions,Pat Freiermuth,2.5,-104,-123
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,receptions,player_receptions,Germie Bernard,2.5,106,-135
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,receptions,player_receptions,Travis Hunter,1.5,-132,104
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,receptions,player_receptions,Bhayshul Tuten,1.5,-131,103
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,receptions,player_receptions,Brian Thomas Jr,1.5,103,-132
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,receptions,player_receptions,Rico Dowdle,1.5,110,-140
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,receptions,player_receptions,Michael Pittman Jr.,1.5,114,-145
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,receptions,player_receptions,Darnell Washington,1.5,124,-158
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,receptions,player_receptions,Nate Boerkircher,1.5,179,-232
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,receptions,player_receptions,Max Hurleman,0.5,-205,159
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,rush_yds,player_rush_yds,Jaylen Warren,56.5,-110,-114
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,rush_yds,player_rush_yds,Bhayshul Tuten,50.5,-111,-113
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,rush_yds,player_rush_yds,Rico Dowdle,27.5,-115,-109
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,rush_yds,player_rush_yds,J.K. Dobbins,18.5,-113,-111
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,rush_yds,player_rush_yds,Trevor Lawrence,13.5,-116,-108
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,rush_yds,player_rush_yds,Mason Rudolph,4.5,-103,-122
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,anytime_td,player_anytime_td,Bhayshul Tuten,,120,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,anytime_td,player_anytime_td,Jaylen Warren,,175,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,anytime_td,player_anytime_td,Jakobi Meyers,,190,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,anytime_td,player_anytime_td,Josh Cameron,,350,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,anytime_td,player_anytime_td,Brenton Strange,,370,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,anytime_td,player_anytime_td,DK Metcalf,,370,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,anytime_td,player_anytime_td,Pat Freiermuth,,460,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,anytime_td,player_anytime_td,Rico Dowdle,,480,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,anytime_td,player_anytime_td,Trevor Lawrence,,470,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,anytime_td,player_anytime_td,Germie Bernard,,650,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,anytime_td,player_anytime_td,Brian Thomas Jr,,650,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,anytime_td,player_anytime_td,J.K. Dobbins,,650,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,anytime_td,player_anytime_td,Travis Hunter,,700,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,anytime_td,player_anytime_td,Ameer Abdullah,,650,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,anytime_td,player_anytime_td,Pittsburgh Steelers Defense,,700,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,anytime_td,player_anytime_td,Darnell Washington,,700,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,anytime_td,player_anytime_td,Jacksonville Jaguars Defense,,800,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,anytime_td,player_anytime_td,Nate Boerkircher,,850,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,anytime_td,player_anytime_td,Michael Pittman Jr.,,1000,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,anytime_td,player_anytime_td,Max Hurleman,,1100,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,anytime_td,player_anytime_td,Mason Rudolph,,1500,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,anytime_td,player_anytime_td,Quintin Morris,,1700,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,anytime_td,player_anytime_td,Tanner Koziol,,1700,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,anytime_td,player_anytime_td,Roman Wilson,,1700,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,anytime_td,player_anytime_td,LeQuint Allen Jr.,,1700,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,anytime_td,player_anytime_td,Lew Nichols,,5000,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,anytime_td,player_anytime_td,Travis Homer,,5000,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,anytime_td,player_anytime_td,Robert Tonyan,,5000,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,anytime_td,player_anytime_td,Riley Nowakowski,,6000,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,pass_tds,player_pass_tds,Mason Rudolph,0.5,-196,148
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,pass_tds,player_pass_tds,Trevor Lawrence,1.5,140,-184
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,pass_yds,player_pass_yds,Trevor Lawrence,221.5,-113,-113
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,pass_yds,player_pass_yds,Mason Rudolph,184.5,-113,-113
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,rec_yds,player_reception_yds,DK Metcalf,39.5,-113,-113
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,rec_yds,player_reception_yds,Jakobi Meyers,55.5,-113,-113
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,rec_yds,player_reception_yds,Bhayshul Tuten,14.5,-113,-113
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,rec_yds,player_reception_yds,Darnell Washington,12.5,-113,-113
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,rec_yds,player_reception_yds,Nate Boerkircher,8.5,-113,-113
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,rec_yds,player_reception_yds,Pat Freiermuth,20.5,-113,-113
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,rec_yds,player_reception_yds,Travis Hunter,14.5,-113,-113
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,rec_yds,player_reception_yds,Brian Thomas Jr,15.5,-113,-113
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,rec_yds,player_reception_yds,Rico Dowdle,5.5,-113,-113
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,rec_yds,player_reception_yds,Germie Bernard,19.5,-113,-113
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,rec_yds,player_reception_yds,Brenton Strange,34.5,-113,-113
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,rec_yds,player_reception_yds,Michael Pittman Jr.,11.5,-113,-113
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,rec_yds,player_reception_yds,Josh Cameron,34.5,-113,-113
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,rec_yds,player_reception_yds,Max Hurleman,6.5,-113,-113
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,rec_yds,player_reception_yds,Jaylen Warren,17.5,-113,-113
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,receptions,player_receptions,DK Metcalf,3.5,100,-132
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,receptions,player_receptions,Bhayshul Tuten,1.5,-136,102
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,receptions,player_receptions,Rico Dowdle,1.5,106,-140
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,receptions,player_receptions,Michael Pittman Jr.,1.5,116,-154
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,receptions,player_receptions,Travis Hunter,1.5,-132,100
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,receptions,player_receptions,Josh Cameron,2.5,-172,128
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,receptions,player_receptions,Jakobi Meyers,4.5,-154,116
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,receptions,player_receptions,Darnell Washington,1.5,118,-158
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,receptions,player_receptions,Jaylen Warren,2.5,-114,-114
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,receptions,player_receptions,Max Hurleman,0.5,-188,140
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,receptions,player_receptions,Pat Freiermuth,2.5,-102,-130
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,receptions,player_receptions,Nate Boerkircher,1.5,182,-250
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,receptions,player_receptions,Brenton Strange,3.5,102,-136
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,receptions,player_receptions,Germie Bernard,2.5,114,-148
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,receptions,player_receptions,Brian Thomas Jr,1.5,108,-144
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,rush_yds,player_rush_yds,Rico Dowdle,29.5,-113,-113
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,rush_yds,player_rush_yds,J.K. Dobbins,18.5,-113,-113
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,rush_yds,player_rush_yds,Jaylen Warren,54.5,-113,-113
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,rush_yds,player_rush_yds,Mason Rudolph,5.5,-113,-113
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,rush_yds,player_rush_yds,Bhayshul Tuten,48.5,-113,-113
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,rush_yds,player_rush_yds,Trevor Lawrence,13.5,-113,-113
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Lew Nichols,,3400,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Kaden Wetjen,,3400,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Robert Tonyan,,2900,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Riley Nowakowski,,3400,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Travis Homer,,3400,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Eli Heidenreich,,2900,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Max Hurleman,,1000,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,anytime_td,player_anytime_td,CJ Williams,,1400,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Roman Wilson,,1300,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Quintin Morris,,1400,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Tanner Koziol,,1400,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Mason Rudolph,,1300,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,anytime_td,player_anytime_td,LeQuint Allen Jr.,,1400,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Germie Bernard,,500,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Michael Pittman Jr.,,800,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Darnell Washington,,600,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Travis Hunter,,550,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,anytime_td,player_anytime_td,DK Metcalf,,325,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Pat Freiermuth,,450,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Brian Thomas Jr,,600,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Trevor Lawrence,,450,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Josh Cameron,,325,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Brenton Strange,,350,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Nate Boerkircher,,750,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Rico Dowdle,,450,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Jakobi Meyers,,180,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Ameer Abdullah,,450,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Bhayshul Tuten,,110,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Jaylen Warren,,170,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,anytime_td,player_anytime_td,J.K. Dobbins,,550,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,pass_tds,player_pass_tds,Trevor Lawrence,1.5,126,-164
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,pass_tds,player_pass_tds,Mason Rudolph,0.5,-196,148
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,pass_yds,player_pass_yds,Mason Rudolph,182.5,-114,-114
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,pass_yds,player_pass_yds,Trevor Lawrence,221.5,-114,-114
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,rec_yds,player_reception_yds,Germie Bernard,19.5,-119,-109
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,rec_yds,player_reception_yds,DK Metcalf,40.5,-114,-114
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,rec_yds,player_reception_yds,Darnell Washington,12.5,-114,-114
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,rec_yds,player_reception_yds,Jaylen Warren,17.5,-116,-111
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,rec_yds,player_reception_yds,Michael Pittman Jr.,12.5,-114,-114
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,rec_yds,player_reception_yds,Rico Dowdle,6.5,-119,-109
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,rec_yds,player_reception_yds,Travis Hunter,14.5,-112,-115
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,rec_yds,player_reception_yds,Brian Thomas Jr,15.5,-114,-114
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,rec_yds,player_reception_yds,Josh Cameron,35.5,-114,-114
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,rec_yds,player_reception_yds,Jakobi Meyers,55.5,-114,-114
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,rec_yds,player_reception_yds,Pat Freiermuth,21.5,-110,-118
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,rec_yds,player_reception_yds,Max Hurleman,7.5,-118,-110
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,rec_yds,player_reception_yds,Brenton Strange,34.5,-114,-114
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,rec_yds,player_reception_yds,Nate Boerkircher,8.5,-119,-109
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,receptions,player_receptions,Germie Bernard,2.5,107,-139
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,receptions,player_receptions,Darnell Washington,1.5,115,-149
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,receptions,player_receptions,Pat Freiermuth,2.5,-102,-127
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,receptions,player_receptions,DK Metcalf,3.5,106,-137
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,receptions,player_receptions,Michael Pittman Jr.,1.5,125,-164
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,receptions,player_receptions,Jaylen Warren,2.5,-130,100
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,receptions,player_receptions,Rico Dowdle,1.5,103,-133
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,receptions,player_receptions,Jakobi Meyers,4.5,-145,112
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,receptions,player_receptions,Josh Cameron,3.5,130,-169
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,receptions,player_receptions,Brenton Strange,3.5,128,-167
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,receptions,player_receptions,Travis Hunter,1.5,-123,-105
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,receptions,player_receptions,Brian Thomas Jr,1.5,106,-137
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,receptions,player_receptions,Nate Boerkircher,1.5,178,-238
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,receptions,player_receptions,Max Hurleman,0.5,-196,149
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,rush_yds,player_rush_yds,Mason Rudolph,4.5,-115,-112
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,rush_yds,player_rush_yds,Jaylen Warren,54.5,-114,-114
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,rush_yds,player_rush_yds,Bhayshul Tuten,48.5,-115,-112
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,rush_yds,player_rush_yds,Trevor Lawrence,13.5,-114,-114
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,rush_yds,player_rush_yds,Rico Dowdle,27.5,-116,-111
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,rush_yds,player_rush_yds,J.K. Dobbins,18.5,-114,-114
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,anytime_td,player_anytime_td,Trevor Lawrence,,460,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,anytime_td,player_anytime_td,Lew Nichols,,1400,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,anytime_td,player_anytime_td,Brian Thomas Jr,,575,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,anytime_td,player_anytime_td,Tanner Koziol,,1500,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,anytime_td,player_anytime_td,J.K. Dobbins,,650,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,anytime_td,player_anytime_td,Ameer Abdullah,,600,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,anytime_td,player_anytime_td,Michael Pittman Jr.,,700,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,anytime_td,player_anytime_td,Josh Cameron,,350,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,anytime_td,player_anytime_td,Jakobi Meyers,,180,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,anytime_td,player_anytime_td,Bhayshul Tuten,,115,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,anytime_td,player_anytime_td,DK Metcalf,,295,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,anytime_td,player_anytime_td,Max Hurleman,,1200,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,anytime_td,player_anytime_td,Travis Hunter,,575,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,anytime_td,player_anytime_td,Germie Bernard,,500,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,anytime_td,player_anytime_td,Darnell Washington,,750,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,anytime_td,player_anytime_td,Quintin Morris,,1300,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,anytime_td,player_anytime_td,Robert Tonyan,,2500,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,anytime_td,player_anytime_td,Nate Boerkircher,,750,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,anytime_td,player_anytime_td,Austin Trammell,,1800,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,anytime_td,player_anytime_td,LeQuint Allen Jr.,,2000,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,anytime_td,player_anytime_td,Riley Nowakowski,,4000,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,anytime_td,player_anytime_td,Jaylen Warren,,170,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,anytime_td,player_anytime_td,Pat Freiermuth,,475,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,anytime_td,player_anytime_td,Rico Dowdle,,375,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,anytime_td,player_anytime_td,Brenton Strange,,350,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,anytime_td,player_anytime_td,Roman Wilson,,1000,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,anytime_td,player_anytime_td,Mason Rudolph,,1500,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,anytime_td,player_anytime_td,Travis Homer,,2800,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,pass_tds,player_pass_tds,Trevor Lawrence,1.5,130,-175
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,pass_tds,player_pass_tds,Mason Rudolph,0.5,-210,155
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,pass_yds,player_pass_yds,Trevor Lawrence,212.5,-115,-115
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,pass_yds,player_pass_yds,Mason Rudolph,174.5,-115,-115
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,rec_yds,player_reception_yds,Travis Hunter,15.5,-112,-118
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,rec_yds,player_reception_yds,Jaylen Warren,18.5,-115,-115
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,rec_yds,player_reception_yds,Michael Pittman Jr.,12.5,-120,-112
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,rec_yds,player_reception_yds,Rico Dowdle,6.5,-113,-118
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,rec_yds,player_reception_yds,Nate Boerkircher,9.5,-115,-115
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,rec_yds,player_reception_yds,Brenton Strange,33.5,-117,-114
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,rec_yds,player_reception_yds,Bhayshul Tuten,12.5,-115,-115
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,rec_yds,player_reception_yds,Pat Freiermuth,19.5,-117,-114
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,rec_yds,player_reception_yds,Darnell Washington,11.5,-112,-120
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,rec_yds,player_reception_yds,DK Metcalf,43.5,-117,-114
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,rec_yds,player_reception_yds,Brian Thomas Jr,14.5,-117,-114
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,rec_yds,player_reception_yds,Josh Cameron,38.5,-115,-115
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,rec_yds,player_reception_yds,Germie Bernard,19.5,-115,-115
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,rec_yds,player_reception_yds,Jakobi Meyers,57.5,-114,-117
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,receptions,player_receptions,Josh Cameron,3.5,133,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,receptions,player_receptions,Jakobi Meyers,4.5,-157,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,receptions,player_receptions,Brian Thomas Jr,1.5,-108,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,receptions,player_receptions,Travis Hunter,1.5,-150,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,receptions,player_receptions,Jaylen Warren,2.5,-110,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,receptions,player_receptions,Rico Dowdle,1.5,114,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,receptions,player_receptions,Darnell Washington,1.5,123,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,receptions,player_receptions,Nate Boerkircher,1.5,165,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,receptions,player_receptions,Germie Bernard,2.5,112,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,receptions,player_receptions,Bhayshul Tuten,1.5,-148,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,receptions,player_receptions,Pat Freiermuth,2.5,-103,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,receptions,player_receptions,DK Metcalf,3.5,102,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,receptions,player_receptions,Brenton Strange,3.5,114,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,receptions,player_receptions,Michael Pittman Jr.,1.5,108,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,rush_yds,player_rush_yds,J.K. Dobbins,18.5,-115,-115
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,rush_yds,player_rush_yds,Rico Dowdle,29.5,-118,-113
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,rush_yds,player_rush_yds,Bhayshul Tuten,48.5,-118,-113
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,rush_yds,player_rush_yds,Trevor Lawrence,13.5,-114,-117
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,rush_yds,player_rush_yds,Jaylen Warren,56.5,-118,-113
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,anytime_td,player_anytime_td,Tanner Koziol,,2000,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,anytime_td,player_anytime_td,Travis Hunter,,600,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,anytime_td,player_anytime_td,Jakobi Meyers,,185,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,anytime_td,player_anytime_td,Riley Nowakowski,,4500,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,anytime_td,player_anytime_td,DK Metcalf,,350,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,anytime_td,player_anytime_td,Pat Freiermuth,,525,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,anytime_td,player_anytime_td,Trevor Lawrence,,425,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,anytime_td,player_anytime_td,Jacksonville Jaguars D/ST,,425,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,anytime_td,player_anytime_td,Jaylen Warren,,185,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,anytime_td,player_anytime_td,Pittsburgh Steelers D/ST,,575,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,anytime_td,player_anytime_td,Darnell Washington,,675,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,anytime_td,player_anytime_td,Brian Thomas Jr,,575,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,anytime_td,player_anytime_td,Nate Boerkircher,,725,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,anytime_td,player_anytime_td,Brenton Strange,,333,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,anytime_td,player_anytime_td,Germie Bernard,,600,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,anytime_td,player_anytime_td,Roman Wilson,,1400,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,anytime_td,player_anytime_td,Michael Pittman Jr.,,850,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,anytime_td,player_anytime_td,Josh Cameron,,320,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,anytime_td,player_anytime_td,Max Hurleman,,1200,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,anytime_td,player_anytime_td,Mason Rudolph,,1500,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,anytime_td,player_anytime_td,Bhayshul Tuten,,110,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,anytime_td,player_anytime_td,Rico Dowdle,,450,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,anytime_td,player_anytime_td,Lew Nichols,,5500,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,anytime_td,player_anytime_td,Travis Homer,,5500,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,anytime_td,player_anytime_td,CJ Williams,,1650,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,anytime_td,player_anytime_td,Austin Trammell,,1900,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,pass_tds,player_pass_tds,Trevor Lawrence,1.5,130,-175
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,pass_tds,player_pass_tds,Mason Rudolph,0.5,-190,140
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,pass_yds,player_pass_yds,Mason Rudolph,177.5,-125,-105
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,pass_yds,player_pass_yds,Trevor Lawrence,220.5,-115,-115
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,rec_yds,player_reception_yds,Darnell Washington,12.5,-115,-115
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,rec_yds,player_reception_yds,Germie Bernard,20.5,-115,-115
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,rec_yds,player_reception_yds,DK Metcalf,41.5,-115,-115
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,rec_yds,player_reception_yds,Brenton Strange,32.5,-115,-115
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,rec_yds,player_reception_yds,Pat Freiermuth,21.5,-115,-115
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,rec_yds,player_reception_yds,Travis Hunter,14.5,-115,-115
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,rec_yds,player_reception_yds,Michael Pittman Jr.,12.5,-115,-115
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,rec_yds,player_reception_yds,Brian Thomas Jr,15.5,-115,-115
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,rec_yds,player_reception_yds,Max Hurleman,7.5,-115,-115
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,rec_yds,player_reception_yds,Jaylen Warren,16.5,-125,-105
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,rec_yds,player_reception_yds,Jakobi Meyers,55.5,-115,-115
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,rec_yds,player_reception_yds,Bhayshul Tuten,10.5,-150,110
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,rec_yds,player_reception_yds,Rico Dowdle,6.5,-118,-111
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,rec_yds,player_reception_yds,Josh Cameron,34.5,-115,-115
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,rec_yds,player_reception_yds,Nate Boerkircher,7.5,-120,-110
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,receptions,player_receptions,Pat Freiermuth,2.5,105,-140
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,receptions,player_receptions,Darnell Washington,1.5,120,-160
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,receptions,player_receptions,DK Metcalf,3.5,105,-140
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,receptions,player_receptions,Germie Bernard,2.5,105,-140
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,receptions,player_receptions,Jaylen Warren,2.5,-120,-110
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,receptions,player_receptions,Rico Dowdle,1.5,105,-140
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,receptions,player_receptions,Michael Pittman Jr.,1.5,115,-155
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,receptions,player_receptions,Brian Thomas Jr,1.5,110,-150
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,receptions,player_receptions,Travis Hunter,1.5,-145,105
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,receptions,player_receptions,Josh Cameron,2.5,-185,135
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,receptions,player_receptions,Brenton Strange,3.5,115,-155
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,receptions,player_receptions,Jakobi Meyers,4.5,-155,115
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,receptions,player_receptions,Nate Boerkircher,0.5,-175,130
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,receptions,player_receptions,Bhayshul Tuten,1.5,-135,100
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,rush_yds,player_rush_yds,Jaylen Warren,54.5,-115,-115
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,rush_yds,player_rush_yds,Mason Rudolph,4.5,-120,-111
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,rush_yds,player_rush_yds,Bhayshul Tuten,48.5,-120,-111
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,rush_yds,player_rush_yds,Trevor Lawrence,12.5,-120,-110
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,rush_yds,player_rush_yds,Rico Dowdle,27.5,-120,-111
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,anytime_td,player_anytime_td,Mason Rudolph,,1700,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,anytime_td,player_anytime_td,Darnell Washington,,725,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,anytime_td,player_anytime_td,DK Metcalf,,360,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,anytime_td,player_anytime_td,Pat Freiermuth,,460,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,anytime_td,player_anytime_td,Germie Bernard,,625,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,anytime_td,player_anytime_td,Jaylen Warren,,170,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,anytime_td,player_anytime_td,Pittsburgh Steelers Defense,,500,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,anytime_td,player_anytime_td,Jacksonville Jaguars Defense,,500,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,anytime_td,player_anytime_td,Austin Trammell,,2200,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,anytime_td,player_anytime_td,Michael Pittman Jr.,,900,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,anytime_td,player_anytime_td,Max Hurleman,,1300,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,anytime_td,player_anytime_td,Riley Nowakowski,,4000,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,anytime_td,player_anytime_td,Robert Tonyan,,4000,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,anytime_td,player_anytime_td,Roman Wilson,,1700,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,anytime_td,player_anytime_td,Bhayshul Tuten,,115,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,anytime_td,player_anytime_td,Trevor Lawrence,,460,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,anytime_td,player_anytime_td,Rico Dowdle,,440,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,anytime_td,player_anytime_td,Josh Cameron,,340,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,anytime_td,player_anytime_td,Brian Thomas Jr,,625,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,anytime_td,player_anytime_td,Nate Boerkircher,,825,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,anytime_td,player_anytime_td,Jakobi Meyers,,195,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,anytime_td,player_anytime_td,Brenton Strange,,400,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,anytime_td,player_anytime_td,Travis Hunter,,725,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,anytime_td,player_anytime_td,Quintin Morris,,1900,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,anytime_td,player_anytime_td,Tanner Koziol,,1600,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,anytime_td,player_anytime_td,J.K. Dobbins,,525,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,anytime_td,player_anytime_td,Lew Nichols,,5000,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,anytime_td,player_anytime_td,Travis Homer,,4000,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,anytime_td,player_anytime_td,Ameer Abdullah,,625,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,anytime_td,player_anytime_td,LeQuint Allen Jr.,,2200,
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,pass_tds,player_pass_tds,Mason Rudolph,0.5,-200,150
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,pass_tds,player_pass_tds,Trevor Lawrence,1.5,120,-160
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,pass_yds,player_pass_yds,Mason Rudolph,151.5,-260,190
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,pass_yds,player_pass_yds,Mason Rudolph,161.5,-190,145
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,pass_yds,player_pass_yds,Mason Rudolph,171.5,-145,110
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,pass_yds,player_pass_yds,Mason Rudolph,181.5,-115,-115
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,pass_yds,player_pass_yds,Mason Rudolph,191.5,110,-145
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,pass_yds,player_pass_yds,Mason Rudolph,201.5,140,-185
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,pass_yds,player_pass_yds,Mason Rudolph,211.5,175,-240
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,pass_yds,player_pass_yds,Trevor Lawrence,191.5,-250,185
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,pass_yds,player_pass_yds,Trevor Lawrence,201.5,-190,145
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,pass_yds,player_pass_yds,Trevor Lawrence,211.5,-145,110
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,pass_yds,player_pass_yds,Trevor Lawrence,221.5,-115,-115
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,pass_yds,player_pass_yds,Trevor Lawrence,231.5,110,-145
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,pass_yds,player_pass_yds,Trevor Lawrence,241.5,140,-185
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,pass_yds,player_pass_yds,Trevor Lawrence,251.5,175,-240
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rec_yds,player_reception_yds,Bhayshul Tuten,13.5,-110,-120
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rec_yds,player_reception_yds,Brenton Strange,24.5,-230,170
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rec_yds,player_reception_yds,Brenton Strange,29.5,-160,120
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rec_yds,player_reception_yds,Brenton Strange,34.5,-115,-115
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rec_yds,player_reception_yds,Brenton Strange,39.5,115,-150
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rec_yds,player_reception_yds,Brenton Strange,44.5,150,-200
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rec_yds,player_reception_yds,Brian Thomas Jr,15.5,-115,-115
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rec_yds,player_reception_yds,Darnell Washington,12.5,-115,-115
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rec_yds,player_reception_yds,DK Metcalf,30.5,-215,160
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rec_yds,player_reception_yds,DK Metcalf,35.5,-150,115
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rec_yds,player_reception_yds,DK Metcalf,40.5,-115,-115
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rec_yds,player_reception_yds,DK Metcalf,45.5,115,-150
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rec_yds,player_reception_yds,DK Metcalf,50.5,145,-190
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rec_yds,player_reception_yds,Germie Bernard,20.5,-110,-120
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rec_yds,player_reception_yds,Jakobi Meyers,43.5,-190,145
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rec_yds,player_reception_yds,Jakobi Meyers,48.5,-145,110
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rec_yds,player_reception_yds,Jakobi Meyers,53.5,-115,-115
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rec_yds,player_reception_yds,Jakobi Meyers,58.5,110,-145
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rec_yds,player_reception_yds,Jakobi Meyers,63.5,135,-180
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rec_yds,player_reception_yds,Jaylen Warren,17.5,-120,-110
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rec_yds,player_reception_yds,Josh Cameron,26.5,-220,165
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rec_yds,player_reception_yds,Josh Cameron,31.5,-160,120
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rec_yds,player_reception_yds,Josh Cameron,36.5,-115,-115
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rec_yds,player_reception_yds,Josh Cameron,41.5,115,-150
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rec_yds,player_reception_yds,Josh Cameron,46.5,150,-200
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rec_yds,player_reception_yds,Max Hurleman,7.5,-120,-110
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rec_yds,player_reception_yds,Michael Pittman Jr.,12.5,-115,-115
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rec_yds,player_reception_yds,Nate Boerkircher,10.5,-110,-120
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rec_yds,player_reception_yds,Pat Freiermuth,21.5,-110,-120
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rec_yds,player_reception_yds,Rico Dowdle,6.5,-115,-115
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rec_yds,player_reception_yds,Travis Hunter,14.5,-110,-120
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,receptions,player_receptions,Bhayshul Tuten,1.5,-135,105
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,receptions,player_receptions,Brenton Strange,3.5,115,-150
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,receptions,player_receptions,Brian Thomas Jr,1.5,105,-135
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,receptions,player_receptions,Darnell Washington,1.5,120,-160
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,receptions,player_receptions,DK Metcalf,3.5,110,-145
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,receptions,player_receptions,Germie Bernard,2.5,105,-135
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,receptions,player_receptions,Jakobi Meyers,4.5,-135,105
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,receptions,player_receptions,Jaylen Warren,2.5,-125,-105
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,receptions,player_receptions,Josh Cameron,3.5,130,-170
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,receptions,player_receptions,Max Hurleman,0.5,-210,155
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,receptions,player_receptions,Michael Pittman Jr.,1.5,115,-150
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,receptions,player_receptions,Nate Boerkircher,1.5,175,-240
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,receptions,player_receptions,Pat Freiermuth,2.5,-105,-125
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,receptions,player_receptions,Rico Dowdle,1.5,110,-145
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,receptions,player_receptions,Travis Hunter,1.5,-135,105
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rush_yds,player_rush_yds,Bhayshul Tuten,40.5,-220,165
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rush_yds,player_rush_yds,Bhayshul Tuten,45.5,-160,120
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rush_yds,player_rush_yds,Bhayshul Tuten,50.5,-115,-115
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rush_yds,player_rush_yds,Bhayshul Tuten,55.5,115,-150
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rush_yds,player_rush_yds,Bhayshul Tuten,60.5,150,-200
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rush_yds,player_rush_yds,J.K. Dobbins,18.5,-115,-115
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rush_yds,player_rush_yds,Jaylen Warren,46.5,-210,155
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rush_yds,player_rush_yds,Jaylen Warren,51.5,-150,115
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rush_yds,player_rush_yds,Jaylen Warren,56.5,-115,-115
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rush_yds,player_rush_yds,Jaylen Warren,61.5,115,-150
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rush_yds,player_rush_yds,Jaylen Warren,66.5,150,-200
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rush_yds,player_rush_yds,Mason Rudolph,4.5,-105,-125
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rush_yds,player_rush_yds,Rico Dowdle,17.5,-320,230
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rush_yds,player_rush_yds,Rico Dowdle,22.5,-185,140
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rush_yds,player_rush_yds,Rico Dowdle,27.5,-120,-110
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rush_yds,player_rush_yds,Rico Dowdle,32.5,120,-160
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rush_yds,player_rush_yds,Rico Dowdle,37.5,170,-230
-2026-12-14 23:59 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rush_yds,player_rush_yds,Trevor Lawrence,13.5,-120,-110
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,anytime_td,player_anytime_td,Bhayshul Tuten,,115,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,anytime_td,player_anytime_td,Jaylen Warren,,170,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,anytime_td,player_anytime_td,Jakobi Meyers,,195,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,anytime_td,player_anytime_td,Josh Cameron,,340,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,anytime_td,player_anytime_td,DK Metcalf,,360,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,anytime_td,player_anytime_td,Brenton Strange,,400,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,anytime_td,player_anytime_td,Rico Dowdle,,450,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,anytime_td,player_anytime_td,Trevor Lawrence,,475,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,anytime_td,player_anytime_td,Pat Freiermuth,,475,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,anytime_td,player_anytime_td,Jacksonville Jaguars D/ST,,500,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,anytime_td,player_anytime_td,Pittsburgh Steelers D/ST,,500,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,anytime_td,player_anytime_td,J.K. Dobbins,,550,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,anytime_td,player_anytime_td,Brian Thomas Jr,,650,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,anytime_td,player_anytime_td,Ameer Abdullah,,650,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,anytime_td,player_anytime_td,Germie Bernard,,650,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,anytime_td,player_anytime_td,Travis Hunter,,750,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,anytime_td,player_anytime_td,Darnell Washington,,750,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,anytime_td,player_anytime_td,Nate Boerkircher,,850,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,anytime_td,player_anytime_td,Michael Pittman Jr.,,950,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,anytime_td,player_anytime_td,Max Hurleman,,1300,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,anytime_td,player_anytime_td,Tanner Koziol,,1600,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,anytime_td,player_anytime_td,Roman Wilson,,1700,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,anytime_td,player_anytime_td,Mason Rudolph,,1700,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,anytime_td,player_anytime_td,Quintin Morris,,1900,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,anytime_td,player_anytime_td,LeQuint Allen Jr.,,2200,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,anytime_td,player_anytime_td,Austin Trammell,,2200,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,anytime_td,player_anytime_td,Robert Tonyan,,4000,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,anytime_td,player_anytime_td,Travis Homer,,4500,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,anytime_td,player_anytime_td,Riley Nowakowski,,4500,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,anytime_td,player_anytime_td,Lew Nichols,,5000,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,pass_tds,player_pass_tds,Trevor Lawrence,1.5,121,-155
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,pass_tds,player_pass_tds,Mason Rudolph,0.5,-199,154
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,pass_yds,player_pass_yds,Trevor Lawrence,221.5,-113,-111
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,pass_yds,player_pass_yds,Mason Rudolph,182.5,-111,-113
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,rec_yds,player_reception_yds,Jakobi Meyers,53.5,-111,-113
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,rec_yds,player_reception_yds,DK Metcalf,40.5,-113,-111
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,rec_yds,player_reception_yds,Josh Cameron,36.5,-110,-114
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,rec_yds,player_reception_yds,Brenton Strange,34.5,-111,-113
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,rec_yds,player_reception_yds,Pat Freiermuth,21.5,-108,-116
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,rec_yds,player_reception_yds,Germie Bernard,20.5,-108,-116
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,rec_yds,player_reception_yds,Jaylen Warren,17.5,-115,-109
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,rec_yds,player_reception_yds,Brian Thomas Jr,15.5,-112,-112
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,rec_yds,player_reception_yds,Travis Hunter,14.5,-107,-117
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,rec_yds,player_reception_yds,Bhayshul Tuten,13.5,-107,-117
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,rec_yds,player_reception_yds,Darnell Washington,12.5,-113,-111
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,rec_yds,player_reception_yds,Michael Pittman Jr.,12.5,-110,-114
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,rec_yds,player_reception_yds,Nate Boerkircher,10.5,-107,-117
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,rec_yds,player_reception_yds,Max Hurleman,7.5,-117,-107
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,rec_yds,player_reception_yds,Rico Dowdle,6.5,-114,-110
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,receptions,player_receptions,Jakobi Meyers,4.5,-135,106
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,receptions,player_receptions,DK Metcalf,3.5,108,-138
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,receptions,player_receptions,Brenton Strange,3.5,114,-146
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,receptions,player_receptions,Josh Cameron,3.5,130,-166
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,receptions,player_receptions,Jaylen Warren,2.5,-121,-106
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,receptions,player_receptions,Pat Freiermuth,2.5,-104,-123
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,receptions,player_receptions,Germie Bernard,2.5,106,-135
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,receptions,player_receptions,Travis Hunter,1.5,-132,104
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,receptions,player_receptions,Bhayshul Tuten,1.5,-131,103
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,receptions,player_receptions,Brian Thomas Jr,1.5,103,-132
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,receptions,player_receptions,Rico Dowdle,1.5,110,-140
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,receptions,player_receptions,Michael Pittman Jr.,1.5,114,-145
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,receptions,player_receptions,Darnell Washington,1.5,124,-158
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,receptions,player_receptions,Nate Boerkircher,1.5,179,-232
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,receptions,player_receptions,Max Hurleman,0.5,-205,159
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,rush_yds,player_rush_yds,Jaylen Warren,56.5,-110,-114
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,rush_yds,player_rush_yds,Bhayshul Tuten,50.5,-111,-113
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,rush_yds,player_rush_yds,Rico Dowdle,27.5,-115,-109
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,rush_yds,player_rush_yds,J.K. Dobbins,18.5,-113,-111
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,rush_yds,player_rush_yds,Trevor Lawrence,13.5,-116,-108
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,draftkings,rush_yds,player_rush_yds,Mason Rudolph,4.5,-114,-110
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,anytime_td,player_anytime_td,Bhayshul Tuten,,120,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,anytime_td,player_anytime_td,Jaylen Warren,,175,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,anytime_td,player_anytime_td,Jakobi Meyers,,195,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,anytime_td,player_anytime_td,Josh Cameron,,360,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,anytime_td,player_anytime_td,Brenton Strange,,370,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,anytime_td,player_anytime_td,DK Metcalf,,370,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,anytime_td,player_anytime_td,Pat Freiermuth,,460,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,anytime_td,player_anytime_td,Trevor Lawrence,,470,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,anytime_td,player_anytime_td,Rico Dowdle,,490,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,anytime_td,player_anytime_td,Germie Bernard,,650,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,anytime_td,player_anytime_td,Brian Thomas Jr,,650,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,anytime_td,player_anytime_td,J.K. Dobbins,,650,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,anytime_td,player_anytime_td,Pittsburgh Steelers Defense,,700,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,anytime_td,player_anytime_td,Travis Hunter,,700,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,anytime_td,player_anytime_td,Darnell Washington,,700,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,anytime_td,player_anytime_td,Ameer Abdullah,,700,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,anytime_td,player_anytime_td,Jacksonville Jaguars Defense,,800,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,anytime_td,player_anytime_td,Nate Boerkircher,,900,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,anytime_td,player_anytime_td,Michael Pittman Jr.,,1000,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,anytime_td,player_anytime_td,Max Hurleman,,1100,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,anytime_td,player_anytime_td,Mason Rudolph,,1600,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,anytime_td,player_anytime_td,Roman Wilson,,1700,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,anytime_td,player_anytime_td,LeQuint Allen Jr.,,2000,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,anytime_td,player_anytime_td,Tanner Koziol,,2200,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,anytime_td,player_anytime_td,Quintin Morris,,2700,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,anytime_td,player_anytime_td,Austin Trammell,,3300,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,anytime_td,player_anytime_td,Lew Nichols,,5000,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,anytime_td,player_anytime_td,Robert Tonyan,,5500,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,anytime_td,player_anytime_td,Travis Homer,,6000,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,pass_tds,player_pass_tds,Mason Rudolph,0.5,-196,148
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,pass_tds,player_pass_tds,Trevor Lawrence,1.5,140,-184
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,pass_yds,player_pass_yds,Trevor Lawrence,221.5,-113,-113
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,pass_yds,player_pass_yds,Mason Rudolph,184.5,-113,-113
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,rec_yds,player_reception_yds,DK Metcalf,39.5,-113,-113
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,rec_yds,player_reception_yds,Jakobi Meyers,55.5,-113,-113
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,rec_yds,player_reception_yds,Bhayshul Tuten,14.5,-113,-113
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,rec_yds,player_reception_yds,Darnell Washington,12.5,-113,-113
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,rec_yds,player_reception_yds,Nate Boerkircher,8.5,-113,-113
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,rec_yds,player_reception_yds,Pat Freiermuth,20.5,-113,-113
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,rec_yds,player_reception_yds,Travis Hunter,14.5,-113,-113
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,rec_yds,player_reception_yds,Brian Thomas Jr,15.5,-113,-113
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,rec_yds,player_reception_yds,Rico Dowdle,5.5,-113,-113
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,rec_yds,player_reception_yds,Germie Bernard,19.5,-113,-113
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,rec_yds,player_reception_yds,Brenton Strange,34.5,-113,-113
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,rec_yds,player_reception_yds,Michael Pittman Jr.,11.5,-113,-113
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,rec_yds,player_reception_yds,Josh Cameron,34.5,-113,-113
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,rec_yds,player_reception_yds,Max Hurleman,6.5,-113,-113
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,rec_yds,player_reception_yds,Jaylen Warren,18.5,-113,-113
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,receptions,player_receptions,DK Metcalf,3.5,100,-132
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,receptions,player_receptions,Bhayshul Tuten,1.5,-136,102
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,receptions,player_receptions,Rico Dowdle,1.5,106,-140
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,receptions,player_receptions,Michael Pittman Jr.,1.5,116,-154
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,receptions,player_receptions,Travis Hunter,1.5,-132,100
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,receptions,player_receptions,Josh Cameron,2.5,-172,128
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,receptions,player_receptions,Jakobi Meyers,4.5,-154,116
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,receptions,player_receptions,Darnell Washington,1.5,118,-158
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,receptions,player_receptions,Jaylen Warren,2.5,-122,-108
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,receptions,player_receptions,Max Hurleman,0.5,-188,140
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,receptions,player_receptions,Pat Freiermuth,2.5,-102,-130
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,receptions,player_receptions,Nate Boerkircher,1.5,182,-250
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,receptions,player_receptions,Brenton Strange,3.5,102,-136
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,receptions,player_receptions,Germie Bernard,2.5,114,-148
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,receptions,player_receptions,Brian Thomas Jr,1.5,108,-144
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,rush_yds,player_rush_yds,Rico Dowdle,29.5,-113,-113
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,rush_yds,player_rush_yds,J.K. Dobbins,18.5,-113,-113
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,rush_yds,player_rush_yds,Jaylen Warren,54.5,-113,-113
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,rush_yds,player_rush_yds,Mason Rudolph,5.5,-113,-113
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,rush_yds,player_rush_yds,Bhayshul Tuten,48.5,-113,-113
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,fanduel,rush_yds,player_rush_yds,Trevor Lawrence,13.5,-113,-113
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Lew Nichols,,3400,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Kaden Wetjen,,3400,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Robert Tonyan,,3400,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Riley Nowakowski,,3400,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Travis Homer,,3400,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Eli Heidenreich,,2900,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Max Hurleman,,1100,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,anytime_td,player_anytime_td,CJ Williams,,1400,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Roman Wilson,,1400,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Quintin Morris,,1700,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Tanner Koziol,,1400,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Mason Rudolph,,1400,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,anytime_td,player_anytime_td,LeQuint Allen Jr.,,1700,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Germie Bernard,,600,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Michael Pittman Jr.,,900,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Darnell Washington,,700,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Travis Hunter,,700,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,anytime_td,player_anytime_td,DK Metcalf,,350,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Pat Freiermuth,,450,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Brian Thomas Jr,,650,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Trevor Lawrence,,450,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Josh Cameron,,325,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Brenton Strange,,350,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Nate Boerkircher,,800,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Rico Dowdle,,450,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Jakobi Meyers,,180,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Ameer Abdullah,,550,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Bhayshul Tuten,,110,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Jaylen Warren,,170,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,anytime_td,player_anytime_td,J.K. Dobbins,,550,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,pass_tds,player_pass_tds,Trevor Lawrence,1.5,126,-164
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,pass_tds,player_pass_tds,Mason Rudolph,0.5,-196,148
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,pass_yds,player_pass_yds,Mason Rudolph,182.5,-114,-114
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,pass_yds,player_pass_yds,Trevor Lawrence,221.5,-114,-114
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,rec_yds,player_reception_yds,DK Metcalf,40.5,-114,-114
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,rec_yds,player_reception_yds,Darnell Washington,12.5,-114,-114
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,rec_yds,player_reception_yds,Jaylen Warren,17.5,-118,-110
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,rec_yds,player_reception_yds,Michael Pittman Jr.,12.5,-114,-114
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,rec_yds,player_reception_yds,Rico Dowdle,6.5,-119,-109
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,rec_yds,player_reception_yds,Travis Hunter,14.5,-112,-115
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,rec_yds,player_reception_yds,Brian Thomas Jr,15.5,-114,-114
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,rec_yds,player_reception_yds,Josh Cameron,35.5,-114,-114
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,rec_yds,player_reception_yds,Germie Bernard,20.5,-110,-118
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,rec_yds,player_reception_yds,Jakobi Meyers,55.5,-114,-114
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,rec_yds,player_reception_yds,Pat Freiermuth,21.5,-110,-118
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,rec_yds,player_reception_yds,Max Hurleman,7.5,-118,-110
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,rec_yds,player_reception_yds,Brenton Strange,34.5,-114,-114
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,rec_yds,player_reception_yds,Nate Boerkircher,8.5,-112,-115
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,receptions,player_receptions,Germie Bernard,2.5,107,-139
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,receptions,player_receptions,Darnell Washington,1.5,115,-149
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,receptions,player_receptions,Pat Freiermuth,2.5,-102,-127
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,receptions,player_receptions,DK Metcalf,3.5,106,-137
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,receptions,player_receptions,Michael Pittman Jr.,1.5,125,-164
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,receptions,player_receptions,Jaylen Warren,2.5,-130,100
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,receptions,player_receptions,Rico Dowdle,1.5,104,-135
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,receptions,player_receptions,Jakobi Meyers,4.5,-147,114
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,receptions,player_receptions,Josh Cameron,3.5,128,-167
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,receptions,player_receptions,Brenton Strange,3.5,128,-167
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,receptions,player_receptions,Travis Hunter,1.5,-123,-105
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,receptions,player_receptions,Brian Thomas Jr,1.5,106,-137
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,receptions,player_receptions,Nate Boerkircher,1.5,178,-238
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,receptions,player_receptions,Max Hurleman,0.5,-196,149
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,rush_yds,player_rush_yds,Mason Rudolph,4.5,-115,-112
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,rush_yds,player_rush_yds,Jaylen Warren,54.5,-114,-114
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,rush_yds,player_rush_yds,Bhayshul Tuten,49.5,-112,-115
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,rush_yds,player_rush_yds,Trevor Lawrence,13.5,-114,-114
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,rush_yds,player_rush_yds,Rico Dowdle,27.5,-115,-112
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betonlineag,rush_yds,player_rush_yds,J.K. Dobbins,18.5,-114,-114
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,anytime_td,player_anytime_td,Trevor Lawrence,,460,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,anytime_td,player_anytime_td,Lew Nichols,,1400,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,anytime_td,player_anytime_td,Brian Thomas Jr,,575,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,anytime_td,player_anytime_td,Tanner Koziol,,1500,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,anytime_td,player_anytime_td,J.K. Dobbins,,650,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,anytime_td,player_anytime_td,Ameer Abdullah,,600,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,anytime_td,player_anytime_td,Michael Pittman Jr.,,700,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,anytime_td,player_anytime_td,Josh Cameron,,350,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,anytime_td,player_anytime_td,Jakobi Meyers,,180,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,anytime_td,player_anytime_td,Bhayshul Tuten,,115,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,anytime_td,player_anytime_td,DK Metcalf,,295,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,anytime_td,player_anytime_td,Max Hurleman,,1200,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,anytime_td,player_anytime_td,Travis Hunter,,575,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,anytime_td,player_anytime_td,Germie Bernard,,500,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,anytime_td,player_anytime_td,Darnell Washington,,750,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,anytime_td,player_anytime_td,Quintin Morris,,1300,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,anytime_td,player_anytime_td,Robert Tonyan,,2500,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,anytime_td,player_anytime_td,Nate Boerkircher,,750,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,anytime_td,player_anytime_td,Austin Trammell,,1800,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,anytime_td,player_anytime_td,LeQuint Allen Jr.,,2000,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,anytime_td,player_anytime_td,Riley Nowakowski,,4000,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,anytime_td,player_anytime_td,Jaylen Warren,,170,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,anytime_td,player_anytime_td,Pat Freiermuth,,475,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,anytime_td,player_anytime_td,Rico Dowdle,,375,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,anytime_td,player_anytime_td,Brenton Strange,,350,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,anytime_td,player_anytime_td,Roman Wilson,,1000,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,anytime_td,player_anytime_td,Mason Rudolph,,1500,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,anytime_td,player_anytime_td,Travis Homer,,2800,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,pass_tds,player_pass_tds,Trevor Lawrence,1.5,130,-175
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,pass_tds,player_pass_tds,Mason Rudolph,0.5,-210,155
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,pass_yds,player_pass_yds,Trevor Lawrence,212.5,-115,-115
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,pass_yds,player_pass_yds,Mason Rudolph,174.5,-115,-115
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,rec_yds,player_reception_yds,Travis Hunter,15.5,-112,-118
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,rec_yds,player_reception_yds,Jaylen Warren,18.5,-115,-115
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,rec_yds,player_reception_yds,Michael Pittman Jr.,12.5,-120,-112
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,rec_yds,player_reception_yds,Rico Dowdle,6.5,-113,-118
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,rec_yds,player_reception_yds,Nate Boerkircher,9.5,-115,-115
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,rec_yds,player_reception_yds,Brenton Strange,33.5,-117,-114
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,rec_yds,player_reception_yds,Bhayshul Tuten,12.5,-115,-115
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,rec_yds,player_reception_yds,Pat Freiermuth,19.5,-117,-114
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,rec_yds,player_reception_yds,Darnell Washington,11.5,-112,-120
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,rec_yds,player_reception_yds,DK Metcalf,43.5,-117,-114
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,rec_yds,player_reception_yds,Brian Thomas Jr,14.5,-117,-114
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,rec_yds,player_reception_yds,Josh Cameron,38.5,-115,-115
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,rec_yds,player_reception_yds,Germie Bernard,19.5,-115,-115
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,rec_yds,player_reception_yds,Jakobi Meyers,57.5,-114,-117
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,receptions,player_receptions,Josh Cameron,3.5,133,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,receptions,player_receptions,Jakobi Meyers,4.5,-157,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,receptions,player_receptions,Brian Thomas Jr,1.5,-108,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,receptions,player_receptions,Travis Hunter,1.5,-150,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,receptions,player_receptions,Jaylen Warren,2.5,-110,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,receptions,player_receptions,Rico Dowdle,1.5,114,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,receptions,player_receptions,Darnell Washington,1.5,123,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,receptions,player_receptions,Nate Boerkircher,1.5,165,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,receptions,player_receptions,Germie Bernard,2.5,112,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,receptions,player_receptions,Bhayshul Tuten,1.5,-148,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,receptions,player_receptions,Pat Freiermuth,2.5,-103,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,receptions,player_receptions,DK Metcalf,3.5,102,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,receptions,player_receptions,Brenton Strange,3.5,114,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,receptions,player_receptions,Michael Pittman Jr.,1.5,108,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,rush_yds,player_rush_yds,J.K. Dobbins,18.5,-115,-115
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,rush_yds,player_rush_yds,Rico Dowdle,29.5,-118,-113
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,rush_yds,player_rush_yds,Bhayshul Tuten,48.5,-118,-113
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,rush_yds,player_rush_yds,Trevor Lawrence,13.5,-114,-117
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betrivers,rush_yds,player_rush_yds,Jaylen Warren,56.5,-118,-113
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,anytime_td,player_anytime_td,Tanner Koziol,,2200,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,anytime_td,player_anytime_td,Travis Hunter,,600,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,anytime_td,player_anytime_td,Jakobi Meyers,,185,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,anytime_td,player_anytime_td,Riley Nowakowski,,4500,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,anytime_td,player_anytime_td,DK Metcalf,,350,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,anytime_td,player_anytime_td,Pat Freiermuth,,450,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,anytime_td,player_anytime_td,Trevor Lawrence,,450,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,anytime_td,player_anytime_td,Jacksonville Jaguars D/ST,,475,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,anytime_td,player_anytime_td,Jaylen Warren,,185,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,anytime_td,player_anytime_td,Pittsburgh Steelers D/ST,,575,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,anytime_td,player_anytime_td,Darnell Washington,,675,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,anytime_td,player_anytime_td,Brian Thomas Jr,,550,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,anytime_td,player_anytime_td,Nate Boerkircher,,750,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,anytime_td,player_anytime_td,Brenton Strange,,350,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,anytime_td,player_anytime_td,Germie Bernard,,575,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,anytime_td,player_anytime_td,Roman Wilson,,1400,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,anytime_td,player_anytime_td,Michael Pittman Jr.,,850,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,anytime_td,player_anytime_td,Josh Cameron,,350,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,anytime_td,player_anytime_td,Max Hurleman,,1200,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,anytime_td,player_anytime_td,Mason Rudolph,,1500,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,anytime_td,player_anytime_td,Bhayshul Tuten,,115,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,anytime_td,player_anytime_td,Ameer Abdullah,,650,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,anytime_td,player_anytime_td,LeQuint Allen Jr.,,1700,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,anytime_td,player_anytime_td,Rico Dowdle,,450,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,anytime_td,player_anytime_td,J.K. Dobbins,,525,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,anytime_td,player_anytime_td,Lew Nichols,,5500,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,anytime_td,player_anytime_td,Travis Homer,,5500,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,anytime_td,player_anytime_td,Austin Trammell,,3000,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,pass_tds,player_pass_tds,Trevor Lawrence,1.5,130,-175
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,pass_tds,player_pass_tds,Mason Rudolph,0.5,-190,140
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,pass_yds,player_pass_yds,Mason Rudolph,178.5,-125,-105
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,pass_yds,player_pass_yds,Trevor Lawrence,223.5,-115,-115
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,rec_yds,player_reception_yds,Darnell Washington,12.5,-115,-115
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,rec_yds,player_reception_yds,Germie Bernard,20.5,-115,-115
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,rec_yds,player_reception_yds,DK Metcalf,41.5,-115,-115
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,rec_yds,player_reception_yds,Brenton Strange,33.5,-111,-120
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,rec_yds,player_reception_yds,Josh Cameron,36.5,-111,-118
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,rec_yds,player_reception_yds,Pat Freiermuth,21.5,-115,-115
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,rec_yds,player_reception_yds,Brian Thomas Jr,16.5,-115,-115
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,rec_yds,player_reception_yds,Michael Pittman Jr.,12.5,-115,-115
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,rec_yds,player_reception_yds,Max Hurleman,7.5,-115,-115
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,rec_yds,player_reception_yds,Jaylen Warren,16.5,-140,105
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,rec_yds,player_reception_yds,Jakobi Meyers,56.5,-115,-115
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,rec_yds,player_reception_yds,Rico Dowdle,6.5,-118,-111
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,rec_yds,player_reception_yds,Nate Boerkircher,7.5,-120,-110
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,rec_yds,player_reception_yds,Travis Hunter,16.5,-115,-115
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,rec_yds,player_reception_yds,Bhayshul Tuten,12.5,-125,-105
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,receptions,player_receptions,Pat Freiermuth,2.5,105,-140
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,receptions,player_receptions,Darnell Washington,1.5,120,-160
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,receptions,player_receptions,DK Metcalf,3.5,105,-140
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,receptions,player_receptions,Germie Bernard,2.5,105,-140
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,receptions,player_receptions,Jaylen Warren,2.5,-125,-105
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,receptions,player_receptions,Rico Dowdle,1.5,100,-135
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,receptions,player_receptions,Michael Pittman Jr.,1.5,115,-155
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,receptions,player_receptions,Brian Thomas Jr,1.5,110,-150
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,receptions,player_receptions,Travis Hunter,1.5,-145,105
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,receptions,player_receptions,Brenton Strange,3.5,115,-155
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,receptions,player_receptions,Jakobi Meyers,4.5,-155,115
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,receptions,player_receptions,Josh Cameron,3.5,125,-165
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,receptions,player_receptions,Nate Boerkircher,0.5,-175,130
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,receptions,player_receptions,Bhayshul Tuten,1.5,-145,105
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,rush_yds,player_rush_yds,Jaylen Warren,53.5,-115,-115
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,rush_yds,player_rush_yds,Mason Rudolph,4.5,-120,-111
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,rush_yds,player_rush_yds,Bhayshul Tuten,49.5,-115,-115
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,rush_yds,player_rush_yds,Trevor Lawrence,12.5,-120,-110
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,rush_yds,player_rush_yds,Rico Dowdle,27.5,-115,-115
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,betmgm,rush_yds,player_rush_yds,J.K. Dobbins,16.5,-120,-110
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,anytime_td,player_anytime_td,Mason Rudolph,,1700,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,anytime_td,player_anytime_td,Darnell Washington,,725,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,anytime_td,player_anytime_td,DK Metcalf,,360,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,anytime_td,player_anytime_td,Pat Freiermuth,,460,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,anytime_td,player_anytime_td,Germie Bernard,,625,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,anytime_td,player_anytime_td,Jaylen Warren,,170,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,anytime_td,player_anytime_td,Pittsburgh Steelers Defense,,500,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,anytime_td,player_anytime_td,Jacksonville Jaguars Defense,,500,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,anytime_td,player_anytime_td,Austin Trammell,,2200,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,anytime_td,player_anytime_td,Michael Pittman Jr.,,900,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,anytime_td,player_anytime_td,Max Hurleman,,1300,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,anytime_td,player_anytime_td,Riley Nowakowski,,4000,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,anytime_td,player_anytime_td,Robert Tonyan,,4000,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,anytime_td,player_anytime_td,Roman Wilson,,1700,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,anytime_td,player_anytime_td,Bhayshul Tuten,,115,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,anytime_td,player_anytime_td,Trevor Lawrence,,460,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,anytime_td,player_anytime_td,Rico Dowdle,,440,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,anytime_td,player_anytime_td,Josh Cameron,,340,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,anytime_td,player_anytime_td,Brian Thomas Jr,,625,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,anytime_td,player_anytime_td,Nate Boerkircher,,825,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,anytime_td,player_anytime_td,Jakobi Meyers,,195,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,anytime_td,player_anytime_td,Brenton Strange,,400,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,anytime_td,player_anytime_td,Travis Hunter,,725,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,anytime_td,player_anytime_td,Quintin Morris,,1900,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,anytime_td,player_anytime_td,Tanner Koziol,,1600,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,anytime_td,player_anytime_td,J.K. Dobbins,,525,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,anytime_td,player_anytime_td,Lew Nichols,,5000,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,anytime_td,player_anytime_td,Travis Homer,,4000,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,anytime_td,player_anytime_td,Ameer Abdullah,,625,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,anytime_td,player_anytime_td,LeQuint Allen Jr.,,2200,
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,pass_tds,player_pass_tds,Mason Rudolph,0.5,-200,150
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,pass_tds,player_pass_tds,Trevor Lawrence,1.5,120,-160
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,pass_yds,player_pass_yds,Mason Rudolph,152.5,-260,190
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,pass_yds,player_pass_yds,Mason Rudolph,162.5,-190,145
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,pass_yds,player_pass_yds,Mason Rudolph,172.5,-145,110
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,pass_yds,player_pass_yds,Mason Rudolph,182.5,-115,-115
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,pass_yds,player_pass_yds,Mason Rudolph,192.5,110,-145
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,pass_yds,player_pass_yds,Mason Rudolph,202.5,140,-185
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,pass_yds,player_pass_yds,Mason Rudolph,212.5,175,-240
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,pass_yds,player_pass_yds,Trevor Lawrence,191.5,-250,185
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,pass_yds,player_pass_yds,Trevor Lawrence,201.5,-190,145
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,pass_yds,player_pass_yds,Trevor Lawrence,211.5,-145,110
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,pass_yds,player_pass_yds,Trevor Lawrence,221.5,-115,-115
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,pass_yds,player_pass_yds,Trevor Lawrence,231.5,110,-145
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,pass_yds,player_pass_yds,Trevor Lawrence,241.5,140,-185
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,pass_yds,player_pass_yds,Trevor Lawrence,251.5,175,-240
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rec_yds,player_reception_yds,Bhayshul Tuten,13.5,-110,-120
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rec_yds,player_reception_yds,Brenton Strange,24.5,-230,170
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rec_yds,player_reception_yds,Brenton Strange,29.5,-160,120
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rec_yds,player_reception_yds,Brenton Strange,34.5,-115,-115
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rec_yds,player_reception_yds,Brenton Strange,39.5,115,-150
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rec_yds,player_reception_yds,Brenton Strange,44.5,150,-200
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rec_yds,player_reception_yds,Brian Thomas Jr,15.5,-115,-115
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rec_yds,player_reception_yds,Darnell Washington,12.5,-115,-115
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rec_yds,player_reception_yds,DK Metcalf,30.5,-215,160
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rec_yds,player_reception_yds,DK Metcalf,35.5,-150,115
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rec_yds,player_reception_yds,DK Metcalf,40.5,-115,-115
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rec_yds,player_reception_yds,DK Metcalf,45.5,115,-150
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rec_yds,player_reception_yds,DK Metcalf,50.5,145,-190
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rec_yds,player_reception_yds,Germie Bernard,20.5,-110,-120
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rec_yds,player_reception_yds,Jakobi Meyers,43.5,-190,145
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rec_yds,player_reception_yds,Jakobi Meyers,48.5,-145,110
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rec_yds,player_reception_yds,Jakobi Meyers,53.5,-115,-115
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rec_yds,player_reception_yds,Jakobi Meyers,58.5,110,-145
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rec_yds,player_reception_yds,Jakobi Meyers,63.5,135,-180
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rec_yds,player_reception_yds,Jaylen Warren,17.5,-120,-110
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rec_yds,player_reception_yds,Josh Cameron,26.5,-220,165
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rec_yds,player_reception_yds,Josh Cameron,31.5,-160,120
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rec_yds,player_reception_yds,Josh Cameron,36.5,-115,-115
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rec_yds,player_reception_yds,Josh Cameron,41.5,115,-150
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rec_yds,player_reception_yds,Josh Cameron,46.5,150,-200
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rec_yds,player_reception_yds,Max Hurleman,7.5,-120,-110
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rec_yds,player_reception_yds,Michael Pittman Jr.,12.5,-115,-115
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rec_yds,player_reception_yds,Nate Boerkircher,10.5,-110,-120
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rec_yds,player_reception_yds,Pat Freiermuth,21.5,-110,-120
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rec_yds,player_reception_yds,Rico Dowdle,6.5,-115,-115
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rec_yds,player_reception_yds,Travis Hunter,14.5,-110,-120
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,receptions,player_receptions,Bhayshul Tuten,1.5,-135,105
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,receptions,player_receptions,Brenton Strange,3.5,115,-150
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,receptions,player_receptions,Brian Thomas Jr,1.5,105,-135
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,receptions,player_receptions,Darnell Washington,1.5,120,-160
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,receptions,player_receptions,DK Metcalf,3.5,110,-145
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,receptions,player_receptions,Germie Bernard,2.5,105,-135
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,receptions,player_receptions,Jakobi Meyers,4.5,-135,105
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,receptions,player_receptions,Jaylen Warren,2.5,-125,-105
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,receptions,player_receptions,Josh Cameron,3.5,130,-170
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,receptions,player_receptions,Max Hurleman,0.5,-210,155
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,receptions,player_receptions,Michael Pittman Jr.,1.5,115,-150
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,receptions,player_receptions,Nate Boerkircher,1.5,175,-240
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,receptions,player_receptions,Pat Freiermuth,2.5,-105,-125
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,receptions,player_receptions,Rico Dowdle,1.5,110,-145
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,receptions,player_receptions,Travis Hunter,1.5,-135,105
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rush_yds,player_rush_yds,Bhayshul Tuten,40.5,-220,165
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rush_yds,player_rush_yds,Bhayshul Tuten,45.5,-160,120
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rush_yds,player_rush_yds,Bhayshul Tuten,50.5,-115,-115
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rush_yds,player_rush_yds,Bhayshul Tuten,55.5,115,-150
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rush_yds,player_rush_yds,Bhayshul Tuten,60.5,150,-200
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rush_yds,player_rush_yds,J.K. Dobbins,18.5,-115,-115
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rush_yds,player_rush_yds,Jaylen Warren,46.5,-210,155
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rush_yds,player_rush_yds,Jaylen Warren,51.5,-150,115
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rush_yds,player_rush_yds,Jaylen Warren,56.5,-115,-115
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rush_yds,player_rush_yds,Jaylen Warren,61.5,115,-150
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rush_yds,player_rush_yds,Jaylen Warren,66.5,150,-200
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rush_yds,player_rush_yds,Mason Rudolph,4.5,-115,-115
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rush_yds,player_rush_yds,Rico Dowdle,17.5,-320,230
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rush_yds,player_rush_yds,Rico Dowdle,22.5,-185,140
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rush_yds,player_rush_yds,Rico Dowdle,27.5,-120,-110
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rush_yds,player_rush_yds,Rico Dowdle,32.5,120,-160
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rush_yds,player_rush_yds,Rico Dowdle,37.5,170,-230
+2026-12-15 00:05 UTC,PIT@JAX,2026-12-15T01:15:00Z,bovada,rush_yds,player_rush_yds,Trevor Lawrence,13.5,-120,-110
