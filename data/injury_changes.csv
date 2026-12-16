@@ -1426,3 +1426,107 @@ detected_at,team,player,position,old_status,new_status,detail,comment
 2026-12-16 18:38 UTC,Seattle Seahawks,Uchenna Nwosu,LB,Active,REMOVED,,
 2026-12-16 18:38 UTC,Tampa Bay Buccaneers,Kenny Gainwell,RB,Injured Reserve,REMOVED,,
 2026-12-16 18:38 UTC,Washington Commanders,Brandon Aiyuk,WR,Active,REMOVED,,
+2026-12-16 23:28 UTC,Atlanta Falcons,C.J. Henderson,CB,NEW,Questionable,Not Specified,questionable
+2026-12-16 23:28 UTC,Atlanta Falcons,Gervon Dexter Sr.,DT,Active,Questionable,Not Specified,questionable
+2026-12-16 23:28 UTC,Atlanta Falcons,Brandon Dorlus,DT,NEW,Questionable,Not Specified,questionable
+2026-12-16 23:28 UTC,Atlanta Falcons,Cameron Williams,OL,Questionable,Active,,
+2026-12-16 23:28 UTC,Atlanta Falcons,Brian Robinson Jr.,RB,NEW,Injured Reserve,Not Specified,"Robinson (hamstring) returned to limited practice Wednesday and opened his 21-day window to return from injured reserve, Will McFadden of the Falcons' team site reports."
+2026-12-16 23:28 UTC,Atlanta Falcons,Kyle Pitts Sr.,TE,Active,Questionable,Not Specified,"Pitts (foot) was limited at Wednesday's practice, Will McFadden of the Falcons' official site reports."
+2026-12-16 23:28 UTC,Baltimore Ravens,Olaivavega Ioane,G,Questionable,Active,,
+2026-12-16 23:28 UTC,Baltimore Ravens,Zay Flowers,WR,Active,Questionable,,Flowers (foot) was a limited participant in Wednesday's practice.
+2026-12-16 23:28 UTC,Baltimore Ravens,Rashod Bateman,WR,Questionable,Active,,Bateman (illness) was a full participant in Wednesday's practice.
+2026-12-16 23:28 UTC,Carolina Panthers,Damien Lewis,G,Active,Questionable,Not Specified,questionable
+2026-12-16 23:28 UTC,Carolina Panthers,Derrick Brown,DT,NEW,Questionable,Not Specified,questionable
+2026-12-16 23:28 UTC,Carolina Panthers,Feleipe Franks,TE,Active,Questionable,Not Specified,questionable
+2026-12-16 23:28 UTC,Cincinnati Bengals,B.J. Hill,DT,Active,Questionable,,questionable
+2026-12-16 23:28 UTC,Cleveland Browns,Harold Fannin Jr.,TE,Active,Questionable,,"Fannin (groin) was a limited participant in Wednesday's practice, Chris Easterling of the Akron Beacon Journalreports."
+2026-12-16 23:28 UTC,Cleveland Browns,Isaiah McGuire,DE,NEW,Questionable,,questionable
+2026-12-16 23:28 UTC,Dallas Cowboys,Otito Ogbonnia,DT,Questionable,Active,,
+2026-12-16 23:28 UTC,Dallas Cowboys,CeeDee Lamb,WR,Questionable,Active,,"Lamb (ankle) wasn't listed on the Cowboys' injury report Wednesday, Tommy Yarrish of the Cowboys' official site reports."
+2026-12-16 23:28 UTC,Dallas Cowboys,Javonte Williams,RB,Questionable,Active,,"Williams (ankle) is not on the injury report Wednesday, Tommy Yarrish of the Cowboys' official site reports."
+2026-12-16 23:28 UTC,Denver Broncos,Devon Key,S,NEW,Questionable,,questionable
+2026-12-16 23:28 UTC,Detroit Lions,DeAndre Carter,WR,Questionable,Active,,
+2026-12-16 23:28 UTC,Green Bay Packers,Josh Jacobs,RB,Active,Questionable,Not Specified,"Jacobs (finger/quadricep) practiced on a limited basis Wednesday, Rob Demovsky of ESPN.com reports."
+2026-12-16 23:28 UTC,Green Bay Packers,Tucker Kraft,TE,Out,Injured Reserve,Surgery,The Packers placed Kraft (knee) on injured reserve Wednesday.
+2026-12-16 23:28 UTC,Houston Texans,Tank Dell,WR,Active,Questionable,,questionable
+2026-12-16 23:28 UTC,Houston Texans,Xavier Hutchinson,WR,Active,Questionable,,questionable
+2026-12-16 23:28 UTC,Houston Texans,Naquan Jones,DT,NEW,Questionable,,questionable
+2026-12-16 23:28 UTC,Houston Texans,Reed Blankenship,S,NEW,Questionable,,questionable
+2026-12-16 23:28 UTC,Houston Texans,Logan Hall,DE,NEW,Questionable,,questionable
+2026-12-16 23:28 UTC,Houston Texans,Kayshon Boutte,WR,Questionable,Active,,
+2026-12-16 23:28 UTC,Indianapolis Colts,Drew Ogletree,TE,Active,Questionable,,Ogletree (knee) did not practice Wednesday.
+2026-12-16 23:28 UTC,Jacksonville Jaguars,Antonio Johnson,S,Active,Questionable,,questionable
+2026-12-16 23:28 UTC,Jacksonville Jaguars,Dennis Gardeck,LB,NEW,Questionable,,questionable
+2026-12-16 23:28 UTC,Jacksonville Jaguars,Bhayshul Tuten,RB,Active,Questionable,,questionable
+2026-12-16 23:28 UTC,Kansas City Chiefs,Melvin Smith Jr.,CB,NEW,Injured Reserve,,ir
+2026-12-16 23:28 UTC,Las Vegas Raiders,Jalen Nailor,WR,Active,Questionable,,"Nailor (knee) was a limited practice participant Wednesday, Paul Gutierrez of the Raiders' official site reports."
+2026-12-16 23:28 UTC,Las Vegas Raiders,JJ Pegues,DT,Questionable,Active,,
+2026-12-16 23:28 UTC,Las Vegas Raiders,Brock Bowers,TE,Active,Questionable,,"Bowers (ankle) was a limited participant in Wednesday's practice, Ryan McFadden of ESPN.com reports."
+2026-12-16 23:28 UTC,Los Angeles Chargers,David Njoku,TE,Questionable,Active,,Njoku (shoulder)  doesn't have an injury designation for Thursday's game against San Francisco.
+2026-12-16 23:28 UTC,Los Angeles Chargers,Kimani Vidal,RB,Doubtful,Out,Sprain,Vidal (knee)  is ruled out for Thursday's game against San Francisco.
+2026-12-16 23:28 UTC,Los Angeles Chargers,Scott Matlock,FB,Questionable,Active,,
+2026-12-16 23:28 UTC,Los Angeles Chargers,Daiyan Henley,LB,Questionable,Out,Soreness,Henley (knee) did not practice Tuesday.
+2026-12-16 23:28 UTC,Los Angeles Rams,Trent McDuffie,CB,NEW,Questionable,Not Specified,questionable
+2026-12-16 23:28 UTC,Los Angeles Rams,Warren McClendon Jr.,OT,Out,Injured Reserve,Ruptured,ir
+2026-12-16 23:28 UTC,Los Angeles Rams,Konata Mumpfield,WR,Active,Questionable,Not Specified,"Mumpfield was limited at Wednesday's walkthrough due to a chest injury, Sarah Barshop of ESPN.com reports."
+2026-12-16 23:28 UTC,Los Angeles Rams,Kyren Williams,RB,Active,Questionable,Not Specified,"Williams (toe) practiced a limited capacity Wednesday, Tommy Yarrish of the Cowboys' official site reports."
+2026-12-16 23:28 UTC,Los Angeles Rams,Myles Garrett,DE,Active,Questionable,,Garrett (knee) will be listed as a non-participant on Wednesday's injury report NFL.com's Taylor Bisciotti reports.
+2026-12-16 23:28 UTC,Miami Dolphins,Greg Dulcich,TE,Active,Questionable,,"Dulcich (ankle) was a limited practice participant Wednesday, Rob Demovsky of ESPN.com reports."
+2026-12-16 23:28 UTC,Miami Dolphins,Josh Uche,LB,NEW,Questionable,,questionable
+2026-12-16 23:28 UTC,Miami Dolphins,Austin Jackson,OT,Questionable,Active,,
+2026-12-16 23:28 UTC,Miami Dolphins,Chop Robinson,LB,NEW,Questionable,,questionable
+2026-12-16 23:28 UTC,Miami Dolphins,Dante Trader Jr.,S,Active,Questionable,,questionable
+2026-12-16 23:28 UTC,Miami Dolphins,Zayne Anderson,S,Active,Questionable,,questionable
+2026-12-16 23:28 UTC,Minnesota Vikings,T.J. Hockenson,TE,Active,Questionable,Not Specified,"Head coach Kevin O'Connell said Hockenson (illness/chest) won't practice Wednesday, but he's hopeful the tight end will return to drills Thursday, Ben Goessling of The Minnesota Star Tribune reports."
+2026-12-16 23:28 UTC,New Orleans Saints,Quincy Riley,CB,Active,Questionable,Not Specified,questionable
+2026-12-16 23:28 UTC,New Orleans Saints,Kaden Elliss,LB,NEW,Questionable,Not Specified,questionable
+2026-12-16 23:28 UTC,New Orleans Saints,Kelvin Banks Jr.,OT,NEW,Questionable,Not Specified,questionable
+2026-12-16 23:28 UTC,New Orleans Saints,Isaiah Stalbird,LB,NEW,Questionable,Not Specified,questionable
+2026-12-16 23:28 UTC,New Orleans Saints,Charlie Smyth,PK,Active,Questionable,Not Specified,questionable
+2026-12-16 23:28 UTC,New York Giants,Francis Mauigoa,OT,Active,Questionable,Not Specified,questionable
+2026-12-16 23:28 UTC,New York Giants,Xavier Gipson,WR,NEW,Questionable,Not Specified,questionable
+2026-12-16 23:28 UTC,New York Giants,Bryan Hudson,C,Questionable,Doubtful,Sprain,"Hudson (ankle) is dealing with a high ankle sprain that will make it difficult for him to play Sunday against the Browns, Art Stapleton of The Bergen Record reports."
+2026-12-16 23:28 UTC,Pittsburgh Steelers,Chris Boswell,PK,Active,Questionable,,questionable
+2026-12-16 23:28 UTC,Pittsburgh Steelers,Zach Frazier,C,NEW,Doubtful,,doubtful
+2026-12-16 23:28 UTC,Pittsburgh Steelers,Cole Holcomb,LB,NEW,Questionable,,questionable
+2026-12-16 23:28 UTC,Pittsburgh Steelers,Travis Homer,RB,Questionable,Injured Reserve,Not Specified,Homer (ankle) was placed on injured reserve Wednesday.
+2026-12-16 23:28 UTC,San Francisco 49ers,Deommodore Lenoir,CB,Questionable,Out,Sprain,out
+2026-12-16 23:28 UTC,San Francisco 49ers,Garret Wallow,LB,Questionable,Active,,
+2026-12-16 23:28 UTC,San Francisco 49ers,Siran Neal,S,Questionable,Active,,
+2026-12-16 23:28 UTC,San Francisco 49ers,Luke Gifford,LB,Questionable,Active,,
+2026-12-16 23:28 UTC,San Francisco 49ers,Upton Stout,CB,Questionable,Active,,
+2026-12-16 23:28 UTC,San Francisco 49ers,Mac Jones,QB,Questionable,Active,,"Jones (ankle) doesn't have an injury designation for Thursday's game against the Chargers, Matt Barrows of The Athletic reports."
+2026-12-16 23:28 UTC,Tampa Bay Buccaneers,Anthony Nelson,LB,NEW,Questionable,Not Specified,questionable
+2026-12-16 23:28 UTC,Tampa Bay Buccaneers,Chris Godwin Jr.,WR,Questionable,Active,,"Head coach Todd Bowles said Godwin (shoulder) practiced fully Wednesday, Brianna Dix of the Buccaneers' official site reports."
+2026-12-16 23:28 UTC,Tennessee Titans,Tony Pollard,RB,Active,Questionable,,Pollard (ankle) didn't practice Wednesday.
+2026-12-16 23:28 UTC,Tennessee Titans,Dorian Mausi,LB,Questionable,Active,,
+2026-12-16 23:28 UTC,Tennessee Titans,John Franklin-Myers,DE,Active,Questionable,,questionable
+2026-12-16 23:28 UTC,Washington Commanders,Colson Yankoff,TE,NEW,Questionable,Not Specified,questionable
+2026-12-16 23:28 UTC,Washington Commanders,Lucas Patrick,G,Active,Questionable,Not Specified,questionable
+2026-12-16 23:28 UTC,Washington Commanders,Amik Robertson,CB,Active,Questionable,Not Specified,questionable
+2026-12-16 23:28 UTC,Washington Commanders,Jordan Magee,LB,Active,Questionable,Not Specified,questionable
+2026-12-16 23:28 UTC,Washington Commanders,K'Lavon Chaisson,LB,NEW,Questionable,Not Specified,questionable
+2026-12-16 23:28 UTC,Washington Commanders,Rachaad White,RB,Active,Questionable,Not Specified,White (illness) did not practice  Wednesday.
+2026-12-16 23:28 UTC,Atlanta Falcons,Michael Penix Jr.,QB,Injured Reserve,REMOVED,,
+2026-12-16 23:28 UTC,Atlanta Falcons,Xavier Watts,S,Active,REMOVED,,
+2026-12-16 23:28 UTC,Atlanta Falcons,Austin Hooper,TE,Active,REMOVED,,
+2026-12-16 23:28 UTC,Carolina Panthers,Tre'von Moehrig,S,Active,REMOVED,,
+2026-12-16 23:28 UTC,Cleveland Browns,Mason Graham,DT,Active,REMOVED,,
+2026-12-16 23:28 UTC,Denver Broncos,Nate Adkins,TE,Active,REMOVED,,
+2026-12-16 23:28 UTC,Houston Texans,Kayden McDonald,DT,Active,REMOVED,,
+2026-12-16 23:28 UTC,Houston Texans,Kamari Lassiter,CB,Active,REMOVED,,
+2026-12-16 23:28 UTC,Houston Texans,Will Anderson Jr.,DE,Active,REMOVED,,
+2026-12-16 23:28 UTC,Jacksonville Jaguars,Cole Van Lanen,OT,Active,REMOVED,,
+2026-12-16 23:28 UTC,Kansas City Chiefs,Andrew Armstrong,WR,Active,REMOVED,,
+2026-12-16 23:28 UTC,Los Angeles Rams,Ethan Evans,P,Injured Reserve,REMOVED,,
+2026-12-16 23:28 UTC,Miami Dolphins,Jackson Woodard,LB,Active,REMOVED,,
+2026-12-16 23:28 UTC,Miami Dolphins,Tyrique Stevenson Sr.,CB,Active,REMOVED,,
+2026-12-16 23:28 UTC,New Orleans Saints,CJ Donaldson,RB,Injured Reserve,REMOVED,,
+2026-12-16 23:28 UTC,New Orleans Saints,David Edwards,G,Active,REMOVED,,
+2026-12-16 23:28 UTC,New Orleans Saints,Julian Blackmon,S,Active,REMOVED,,
+2026-12-16 23:28 UTC,New York Giants,Jalin Hyatt,WR,Active,REMOVED,,
+2026-12-16 23:28 UTC,Pittsburgh Steelers,Jamel Dean,CB,Active,REMOVED,,
+2026-12-16 23:28 UTC,Pittsburgh Steelers,Payton Wilson,LB,Active,REMOVED,,
+2026-12-16 23:28 UTC,Tampa Bay Buccaneers,SirVocea Dennis,LB,Active,REMOVED,,
+2026-12-16 23:28 UTC,Washington Commanders,Luke McCaffrey,WR,Injured Reserve,REMOVED,,
+2026-12-16 23:28 UTC,Washington Commanders,Frankie Luvu,LB,Active,REMOVED,,
