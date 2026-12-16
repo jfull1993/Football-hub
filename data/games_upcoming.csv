@@ -1,18 +1,18 @@
 game_id,season,week,gameday,gametime,away_team,home_team,stadium,location,roof,surface,spread_line,total_line,away_moneyline,home_moneyline,temp_f,wind_mph,precip_pct,weather_note
-2026_15_SF_LAC,2026,15,2026-12-17,20:15,SF,LAC,SoFi Stadium,Home,dome,matrixturf,-10.5,50.5,-591,441,63.9,3.7,0,indoors
-2026_15_SEA_PHI,2026,15,2026-12-19,17:00,SEA,PHI,Lincoln Financial Field,Home,outdoors,grass,-11.5,39.5,-650,473,40.8,3.8,0,
-2026_15_CHI_BUF,2026,15,2026-12-19,20:20,CHI,BUF,Highmark Stadium,Home,outdoors,a_turf,3,56.5,130,-154,30.8,10.4,9,
-2026_15_CIN_CAR,2026,15,2026-12-20,13:00,CIN,CAR,Bank of America Stadium,Home,outdoors,grass,-3.5,55.5,-198,166,51.4,5.4,0,
-2026_15_MIA_GB,2026,15,2026-12-20,13:00,MIA,GB,Lambeau Field,Home,outdoors,grass,13.5,42.5,600,-890,36.9,7.2,3,
-2026_15_JAX_HOU,2026,15,2026-12-20,13:00,JAX,HOU,Reliant Stadium,Home,,astroturf,3.5,42.5,145,-172,60.3,7.1,11,
+2026_15_SF_LAC,2026,15,2026-12-17,20:15,SF,LAC,SoFi Stadium,Home,dome,matrixturf,-10.5,50.5,-670,488,64.2,5.2,0,indoors
+2026_15_SEA_PHI,2026,15,2026-12-19,17:00,SEA,PHI,Lincoln Financial Field,Home,outdoors,grass,-11.5,39.5,-640,466,40.8,3.8,0,
+2026_15_CHI_BUF,2026,15,2026-12-19,20:20,CHI,BUF,Highmark Stadium,Home,outdoors,a_turf,3,56.5,126,-149,30.8,10.4,10,
+2026_15_CIN_CAR,2026,15,2026-12-20,13:00,CIN,CAR,Bank of America Stadium,Home,outdoors,grass,-3.5,55.5,-192,161,51.4,5.4,0,
+2026_15_MIA_GB,2026,15,2026-12-20,13:00,MIA,GB,Lambeau Field,Home,outdoors,grass,13.5,42.5,600,-890,36.9,7.2,2,
+2026_15_JAX_HOU,2026,15,2026-12-20,13:00,JAX,HOU,Reliant Stadium,Home,,astroturf,3,42.5,131,-155,60.3,7.1,11,
 2026_15_CLE_NYG,2026,15,2026-12-20,13:00,CLE,NYG,MetLife Stadium,Home,outdoors,fieldturf,3,41.5,127,-150,43.1,10.7,1,
-2026_15_BAL_PIT,2026,15,2026-12-20,13:00,BAL,PIT,Acrisure Stadium,Home,outdoors,grass,2.5,39.5,116,-138,41.7,10.6,6,
-2026_15_NO_TB,2026,15,2026-12-20,13:00,NO,TB,Raymond James Stadium,Home,outdoors,grass,6.5,42.5,259,-320,61.6,6.9,0,
-2026_15_IND_TEN,2026,15,2026-12-20,13:00,IND,TEN,Nissan Stadium,Home,outdoors,grass,1.5,47.5,-104,-113,52.1,5.6,0,
-2026_15_ATL_WAS,2026,15,2026-12-20,13:00,ATL,WAS,Northwest Stadium,Home,outdoors,grass,5.5,41.5,202,-245,46.7,9.2,0,
-2026_15_NYJ_ARI,2026,15,2026-12-20,16:05,NYJ,ARI,State Farm Stadium,Home,,grass,-4.5,43.5,-222,185,70.3,4.7,0,
-2026_15_DAL_LA,2026,15,2026-12-20,16:25,DAL,LA,SoFi Stadium,Home,dome,matrixturf,3.5,51.5,154,-183,69.7,8.5,0,indoors
-2026_15_DEN_LV,2026,15,2026-12-20,16:25,DEN,LV,Allegiant Stadium,Home,dome,grass,-7,45.5,-323,261,58.5,4.2,0,indoors
-2026_15_DET_MIN,2026,15,2026-12-20,20:20,DET,MIN,U.S. Bank Stadium,Home,dome,sportturf,4.5,45.5,172,-206,34.0,4.5,0,indoors
-2026_15_NE_KC,2026,15,2026-12-21,20:15,NE,KC,GEHA Field at Arrowhead Stadium,Home,outdoors,grass,10.5,37.5,432,-577,57.6,22.2,1,
-2026_16_HOU_PHI,2026,16,2026-12-24,20:15,HOU,PHI,Lincoln Financial Field,Home,outdoors,grass,-6.5,41.5,-311,252,55.2,17.5,47,
+2026_15_BAL_PIT,2026,15,2026-12-20,13:00,BAL,PIT,Acrisure Stadium,Home,outdoors,grass,2.5,39.5,116,-137,41.7,10.6,8,
+2026_15_NO_TB,2026,15,2026-12-20,13:00,NO,TB,Raymond James Stadium,Home,outdoors,grass,6.5,42.5,281,-350,61.6,6.9,0,
+2026_15_IND_TEN,2026,15,2026-12-20,13:00,IND,TEN,Nissan Stadium,Home,outdoors,grass,-1.5,48.5,-110,-107,52.1,5.6,0,
+2026_15_ATL_WAS,2026,15,2026-12-20,13:00,ATL,WAS,Northwest Stadium,Home,outdoors,grass,5.5,41.5,202,-244,46.7,9.2,0,
+2026_15_NYJ_ARI,2026,15,2026-12-20,16:05,NYJ,ARI,State Farm Stadium,Home,,grass,-4.5,43.5,-218,181,70.3,4.7,0,
+2026_15_DAL_LA,2026,15,2026-12-20,16:25,DAL,LA,SoFi Stadium,Home,dome,matrixturf,3.5,51.5,159,-190,69.7,8.5,0,indoors
+2026_15_DEN_LV,2026,15,2026-12-20,16:25,DEN,LV,Allegiant Stadium,Home,dome,grass,-7,45.5,-322,261,58.5,4.2,0,indoors
+2026_15_DET_MIN,2026,15,2026-12-20,20:20,DET,MIN,U.S. Bank Stadium,Home,dome,sportturf,4.5,44.5,178,-213,34.0,4.5,0,indoors
+2026_15_NE_KC,2026,15,2026-12-21,20:15,NE,KC,GEHA Field at Arrowhead Stadium,Home,outdoors,grass,10.5,37.5,460,-620,57.6,22.2,1,
+2026_16_HOU_PHI,2026,16,2026-12-24,20:15,HOU,PHI,Lincoln Financial Field,Home,outdoors,grass,-6.5,41.5,-310,251,55.2,17.5,39,
