@@ -10316,39 +10316,6 @@ gsis_id,season,week,gameday,team,opp,home,opp_hc,dc,roof,surface,temp,wind,team_
 00-0039338,2026,9,2026-11-08,LV,SF,N,Kyle Shanahan,Raheem Morris,outdoors,,,,17,38,0.0,0.0,0.0,0.0,1.0,2.0,8.0,7.0,111.0,1.0
 00-0039338,2026,10,2026-11-15,LV,SEA,Y,Mike Macdonald,Aden Durde,dome,,,,13,21,0.0,0.0,0.0,0.0,0.0,0.0,2.0,2.0,18.0,0.0
 00-0039338,2026,14,2026-12-13,LV,LAC,Y,Jim Harbaugh,Chris O'Leary,dome,,,,18,41,0.0,0.0,0.0,0.0,0.0,0.0,7.0,3.0,55.0,0.0
-00-0039342,2024,1,2024-09-08,CAR,NO,N,Dennis Allen,,dome,sportturf,,,10,47,0.0,0.0,0.0,0.0,0.0,0.0,7.0,4.0,35.0,0.0
-00-0039342,2024,3,2024-09-22,CAR,LV,N,Antonio Pierce,,dome,grass,,,36,22,0.0,0.0,0.0,0.0,0.0,0.0,3.0,2.0,42.0,0.0
-00-0039342,2024,4,2024-09-29,CAR,CIN,Y,Zac Taylor,Lou Anarumo,outdoors,grass,78,6,24,34,0.0,0.0,0.0,0.0,2.0,10.0,10.0,6.0,66.0,1.0
-00-0039342,2024,5,2024-10-06,CAR,CHI,N,Matt Eberflus,,outdoors,grass,74,7,10,36,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,8.0,0.0
-00-0039342,2024,6,2024-10-13,CAR,ATL,Y,Raheem Morris,,outdoors,grass,79,9,20,38,0.0,0.0,0.0,0.0,0.0,0.0,4.0,3.0,23.0,1.0
-00-0039342,2024,7,2024-10-20,CAR,WAS,N,Dan Quinn,,outdoors,grass,76,2,7,40,0.0,0.0,0.0,0.0,1.0,6.0,3.0,2.0,3.0,0.0
-00-0039342,2024,8,2024-10-27,CAR,DEN,N,Sean Payton,Vance Joseph,outdoors,grass,76,4,14,28,0.0,0.0,0.0,0.0,1.0,0.0,7.0,4.0,34.0,1.0
-00-0039342,2024,9,2024-11-03,CAR,NO,Y,Dennis Allen,,outdoors,grass,66,7,23,22,0.0,0.0,0.0,0.0,1.0,6.0,6.0,4.0,33.0,1.0
-00-0039342,2024,10,2024-11-10,CAR,NYG,Y,Brian Daboll,,outdoors,,,,20,17,0.0,0.0,0.0,0.0,0.0,0.0,4.0,3.0,40.0,0.0
-00-0039342,2024,12,2024-11-24,CAR,KC,Y,Andy Reid,Steve Spagnuolo,outdoors,grass,61,5,27,30,0.0,0.0,0.0,0.0,0.0,0.0,6.0,4.0,56.0,0.0
-00-0039342,2024,13,2024-12-01,CAR,TB,Y,Todd Bowles,Todd Bowles,outdoors,grass,51,7,23,26,0.0,0.0,0.0,0.0,0.0,0.0,8.0,4.0,53.0,0.0
-00-0039342,2024,14,2024-12-08,CAR,PHI,N,Nick Sirianni,Vic Fangio,outdoors,grass,55,16,16,22,0.0,0.0,0.0,0.0,0.0,0.0,8.0,2.0,39.0,0.0
-00-0039342,2024,15,2024-12-15,CAR,DAL,Y,Mike McCarthy,,outdoors,grass,45,7,14,30,0.0,0.0,0.0,0.0,1.0,2.0,3.0,2.0,7.0,0.0
-00-0039342,2024,17,2024-12-29,CAR,TB,N,Todd Bowles,Todd Bowles,outdoors,grass,76,8,14,48,0.0,0.0,0.0,0.0,0.0,0.0,9.0,5.0,28.0,0.0
-00-0039342,2024,18,2025-01-05,CAR,ATL,N,Raheem Morris,,closed,fieldturf,,,44,38,0.0,0.0,0.0,0.0,0.0,0.0,5.0,3.0,30.0,0.0
-00-0039342,2025,1,2025-09-07,CAR,JAX,N,Liam Coen,Anthony Campanile,outdoors,grass,85,3,10,26,0.0,0.0,0.0,0.0,0.0,0.0,7.0,3.0,10.0,0.0
-00-0039342,2025,2,2025-09-14,CAR,ARI,N,Jonathan Gannon,Nick Rallis,closed,grass,,,22,27,0.0,0.0,0.0,0.0,1.0,0.0,8.0,1.0,-2.0,0.0
-00-0039342,2025,5,2025-10-05,CAR,MIA,Y,Mike McDaniel,Anthony Weaver,outdoors,grass,77,8,27,24,0.0,0.0,0.0,0.0,0.0,0.0,3.0,2.0,31.0,1.0
-00-0039342,2025,6,2025-10-12,CAR,DAL,Y,Brian Schottenheimer,,outdoors,grass,68,15,30,27,0.0,0.0,0.0,0.0,0.0,0.0,2.0,2.0,11.0,0.0
-00-0039342,2025,7,2025-10-19,CAR,NYJ,N,Aaron Glenn,,outdoors,fieldturf,71,13,13,6,0.0,0.0,0.0,0.0,0.0,0.0,11.0,9.0,92.0,1.0
-00-0039342,2025,8,2025-10-26,CAR,BUF,Y,Sean McDermott,,outdoors,grass,63,9,9,40,0.0,0.0,0.0,0.0,0.0,0.0,3.0,2.0,17.0,0.0
-00-0039342,2025,9,2025-11-02,CAR,GB,N,Matt LaFleur,,outdoors,grass,47,15,16,13,0.0,0.0,0.0,0.0,0.0,0.0,3.0,1.0,22.0,0.0
-00-0039342,2025,10,2025-11-09,CAR,NO,Y,Kellen Moore,Brandon Staley,outdoors,grass,73,15,7,17,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0
-00-0039342,2025,11,2025-11-16,CAR,ATL,N,Raheem Morris,Jeff Ulbrich,closed,fieldturf,,,30,27,0.0,0.0,0.0,0.0,0.0,0.0,8.0,4.0,83.0,1.0
-00-0039342,2025,12,2025-11-24,CAR,SF,N,Kyle Shanahan,,outdoors,grass,58,3,9,20,0.0,0.0,0.0,0.0,0.0,0.0,5.0,3.0,22.0,0.0
-00-0039342,2025,13,2025-11-30,CAR,LA,Y,Sean McVay,Chris Shula,outdoors,grass,45,3,31,28,0.0,0.0,0.0,0.0,0.0,0.0,2.0,1.0,1.0,0.0
-00-0039342,2025,15,2025-12-14,CAR,NO,N,Kellen Moore,Brandon Staley,dome,sportturf,,,17,20,0.0,0.0,0.0,0.0,0.0,0.0,3.0,2.0,39.0,0.0
-00-0039342,2025,16,2025-12-21,CAR,TB,Y,Todd Bowles,Todd Bowles,outdoors,grass,61,8,23,20,0.0,0.0,0.0,0.0,0.0,0.0,3.0,1.0,12.0,0.0
-00-0039342,2025,17,2025-12-28,CAR,SEA,Y,Mike Macdonald,Aden Durde,outdoors,grass,43,2,10,27,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,3.0,0.0
-00-0039342,2025,18,2026-01-03,CAR,TB,N,Todd Bowles,Todd Bowles,outdoors,grass,69,11,14,16,0.0,0.0,0.0,0.0,0.0,0.0,4.0,3.0,22.0,0.0
-00-0039342,2026,1,2026-09-13,CAR,CHI,Y,Ben Johnson,Dennis Allen,outdoors,grass,89,2,37,59,0.0,0.0,0.0,0.0,0.0,0.0,2.0,0.0,0.0,0.0
-00-0039342,2026,2,2026-09-20,CAR,ATL,N,Kevin Stefanski,Jeff Ulbrich,closed,fieldturf,,,34,3,0.0,0.0,0.0,0.0,0.0,0.0,4.0,2.0,64.0,0.0
-00-0039342,2026,12,2026-11-30,CAR,TB,N,Todd Bowles,Todd Bowles,outdoors,,,,38,20,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 00-0039344,2024,12,2024-11-24,CAR,KC,Y,Andy Reid,Steve Spagnuolo,outdoors,grass,61,5,27,30,0.0,0.0,0.0,0.0,2.0,7.0,0.0,0.0,0.0,0.0
 00-0039344,2024,13,2024-12-01,CAR,TB,Y,Todd Bowles,Todd Bowles,outdoors,grass,51,7,23,26,0.0,0.0,0.0,0.0,6.0,18.0,3.0,3.0,23.0,0.0
 00-0039344,2024,14,2024-12-08,CAR,PHI,N,Nick Sirianni,Vic Fangio,outdoors,grass,55,16,16,22,0.0,0.0,0.0,0.0,1.0,-3.0,0.0,0.0,0.0,0.0
