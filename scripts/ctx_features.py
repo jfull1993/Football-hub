@@ -1,6 +1,8 @@
 """Extra model inputs built from data/ctx_*.csv plus the game logs: usage, pace, protection and pass rush,
 rest and travel, referee tendency, how the opponent defends the player's role (WR1, WR2, RB1 ...), and efficiency:
 yards per target, catch rate, yards per carry, touchdown rate, and how well each team passes and each defense allows.
+Weather: rain, gusts, and how much a team that usually plays indoors is out of its element in cold, wind or rain
+(from data/ctx_weather.csv for past games and data/game_context.csv for the coming week).
 Every value uses only games played before the game being predicted."""
 import bisect
 import os
@@ -12,9 +14,12 @@ CTX_FEATURES = ["has_p", "snap4", "snap_trend", "tshare4", "ashare4", "rzt4", "r
                 "t_pass", "t_neutral", "t_plays", "ol_sack", "opp_plays", "opp_sack", "opp_hit",
                 "rest", "opp_rest", "tz_shift", "short_wk", "ref_pen", "role_rel",
                 "p_ypt", "p_catch", "p_ypc", "p_ypa", "p_cmp", "p_tdt", "p_ptd",
-                "t_ypa", "t_ypc", "o_ypa", "o_cmp", "o_ypc"]
+                "t_ypa", "t_ypc", "o_ypa", "o_cmp", "o_ypc",
+                "wx_rain", "wx_gust", "dome_share", "dome_stress"]
 STAT_KEYS = ("pass_yds", "completions", "pass_tds", "rush_yds", "carries", "receptions", "rec_yds", "tds")
 P_FILE, T_FILE, G_FILE = "data/ctx_player_week.csv", "data/ctx_team_week.csv", "data/ctx_game_team.csv"
+W_FILE, FC_FILE = "data/ctx_weather.csv", "data/game_context.csv"
+ESPN_TEAM = {"WSH": "WAS", "LAR": "LA", "JAC": "JAX", "LAC": "LAC", "OAK": "LV", "SD": "LAC", "STL": "LA"}
 
 
 def _f(v):
@@ -75,6 +80,7 @@ def prepare(c):
                 "rest": _f(r.get("rest")), "tz": _f(r.get("tz_shift")) or 0.0, "ref": _f(r.get("ref_pen")) or 0.0}
         except (ValueError, KeyError):
             continue
+    prepare_weather(c)
     # roles: WR1/WR2/WR3 by targets, RB1/RB2 by carries, TE1/TE2, QB
     by = defaultdict(list)
     for pid, gl in c.logs.items():
@@ -173,7 +179,7 @@ def features(c, pid, pos, stat, team, opp, key, i, gkey):
          "rest": rest, "opp_rest": go.get("rest") if go.get("rest") is not None else 7.0,
          "tz_shift": gt.get("tz", 0.0), "short_wk": 1.0 if rest <= 5 else 0.0, "ref_pen": gt.get("ref", 0.0),
          "role_rel": role_rel}
-    return [d[n] for n in CTX_FEATURES[:21]] + eff_features(c, pid, team, opp, key, i)
+    return [d[n] for n in CTX_FEATURES[:21]] + eff_features(c, pid, team, opp, key, i) + wx_features(c, team, opp, key, gkey)
 
 
 # ---------------------------------------------------------------- efficiency (yards per play, per target, per carry)
@@ -242,3 +248,42 @@ def eff_features(c, pid, team, opp, key, i):
     o_cmp = _team_rate(c, c.eff_def, opp, key, 8, "comp", "att", L["cmp"], 80.0)
     o_ypc = _team_rate(c, c.eff_def, opp, key, 8, "ryds", "car", L["ypc"], 80.0)
     return [ypt, catch, ypc, ypa, cmp_, tdt, ptd, t_ypa, t_ypc, o_ypa, o_cmp, o_ypc]
+
+
+# ---------------------------------------------------------------- weather
+def prepare_weather(c):
+    """Weather at kickoff for past games (data/ctx_weather.csv) and the forecast for this week's games (data/game_context.csv)."""
+    c.wx, c.wxfc = {}, {}
+    if os.path.exists(W_FILE):
+        for r in read_csv(W_FILE):
+            try:
+                c.wx[(int(r["season"]), int(r["week"]), r["team"])] = {
+                    "indoor": r.get("indoor") == "Y", "temp": _f(r.get("temp")), "wind": _f(r.get("wind")) or 0.0,
+                    "gust": _f(r.get("gust")) or 0.0, "precip": _f(r.get("precip")) or 0.0}
+            except (ValueError, KeyError):
+                continue
+    if os.path.exists(FC_FILE):
+        for r in read_csv(FC_FILE):
+            if "SCHEDULED" not in (r.get("status") or "SCHEDULED"):
+                continue
+            home, away = ESPN_TEAM.get(r.get("home", ""), r.get("home", "")), ESPN_TEAM.get(r.get("away", ""), r.get("away", ""))
+            w = {"indoor": r.get("indoor") == "Y", "temp": _f(r.get("temp_f")), "wind": _f(r.get("wind_mph")) or 0.0,
+                 "gust": _f(r.get("gust_mph")) or 0.0, "precip": _f(r.get("precip_in")) or 0.0}
+            c.wxfc[(home, away)] = w
+            c.wxfc[(away, home)] = w
+
+
+def wx_features(c, team, opp, key, gkey):
+    """Rain, gusts, the share of the team's last 8 games played indoors, and that share times how rough the weather is.
+    A game with no weather information counts as calm (all zeros)."""
+    upcoming = (int(gkey[0]), int(gkey[1])) != (int(key[0]), int(key[1]))
+    w = c.wxfc.get((team, opp)) if upcoming else c.wx.get((int(gkey[0]), int(gkey[1]), team))
+    tk = c.team_keys.get(team, [])
+    prev = tk[max(0, bisect.bisect_left(tk, key) - 8):bisect.bisect_left(tk, key)]
+    ind = [c.gctx[(int(k[0]), int(k[1]), team)]["indoor"] for k in prev if (int(k[0]), int(k[1]), team) in c.gctx]
+    share = sum(ind) / len(ind) if len(ind) >= 4 else 0.0
+    if not w or w["indoor"]:
+        return [0.0, 0.0, share, 0.0]
+    temp = w["temp"] if w["temp"] is not None else 60.0
+    rough = max(0.0, 45.0 - temp) / 25.0 + max(0.0, w["wind"] - 10.0) / 10.0 + min(1.0, w["precip"] / 0.1)
+    return [w["precip"], w["gust"], share, share * rough]
