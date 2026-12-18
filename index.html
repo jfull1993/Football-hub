@@ -57,6 +57,18 @@ a.btn{display:inline-block;padding:8px 14px;border-radius:8px;background:var(--a
     <div><a class="btn" href="parlay.html">Build a parlay</a> <a class="btn" href="bets.html" style="background:var(--card);color:var(--accent);border:1px solid var(--line)">See every prop</a></div>
   </div>
 
+  <div class="card" id="biasCard" style="display:none">
+    <h2>How the models are doing</h2>
+    <div class="muted" id="biasNote"></div>
+    <div id="biasHead" style="font-size:15px"></div>
+    <div class="controls"><select id="biasStat" aria-label="Stat"></select></div>
+    <div class="tw"><table class="stack">
+      <thead><tr><th>Who</th><th>Props scored</th><th>Said Over</th><th>Over really hit</th><th>Gap</th><th>Score vs sportsbook</th></tr></thead>
+      <tbody id="biasRows"></tbody>
+    </table></div>
+    <div class="muted">Gap = what the source said minus what happened. A positive gap means it leans too far toward Overs; negative means too far toward Unders. Score is a Brier score (lower is better); "vs sportsbook" is the model's score minus the sportsbook's on the same props, so below zero means the model beat the book. Props where the player did not play or landed exactly on the line are skipped.</div>
+  </div>
+
   <div class="card">
     <h2>This week's games</h2>
     <div id="games" class="grid"></div>
@@ -104,7 +116,7 @@ const FILES = {
   chg: "data/injury_changes.csv",
   ctx: "data/game_context.csv",
   inact: "data/inactives_latest.csv",
-  props: "data/props.csv", pb: "data/props_b.csv", bp: "data/props_bplus.csv", book: "data/book_props.csv", cal: "data/backtest_calibration.csv"
+  props: "data/props.csv", pb: "data/props_b.csv", bp: "data/props_bplus.csv", book: "data/book_props.csv", cal: "data/backtest_calibration.csv", bias: "data/bias_report.csv"
 };
 
 function parseCSV(text) {
@@ -393,14 +405,49 @@ function renderGlance(games, ctx, chg, leans, leansLoaded) {
   document.getElementById("glance").innerHTML = items.map(t => "<li>" + t + "</li>").join("");
 }
 
+
+let BIAS = [];
+function renderBias() {
+  const card = document.getElementById("biasCard");
+  if (!BIAS.length) { card.style.display = "none"; return; }
+  card.style.display = "";
+  const sel = document.getElementById("biasStat");
+  if (!sel.options.length) {
+    const stats = [...new Set(BIAS.map(r => r.stat))];
+    sel.innerHTML = stats.map(s => "<option value=\"" + esc(s) + "\">" + esc(s === "ALL lines" ? "All over/under stats together" : s.replace(/_/g, " ")) + "</option>").join("");
+    sel.addEventListener("input", renderBias);
+  }
+  const rows = BIAS.filter(r => r.stat === sel.value);
+  const pct = v => (Math.round(Number(v) * 1000) / 10).toFixed(1) + "%";
+  const gapTxt = v => (Number(v) > 0 ? "+" : "") + (Math.round(Number(v) * 1000) / 10).toFixed(1) + " pts";
+  document.getElementById("biasRows").innerHTML = rows.map(r => {
+    const vs = r.book_brier_same_props !== "" && r.source !== "Sportsbook" && r.source !== "Model A" ? Number(r.brier) - Number(r.book_brier_same_props) : null;
+    const vsTxt = vs === null ? '<span class="muted">n/a</span>' : '<span class="chip ' + (vs < -0.0005 ? "ok" : vs > 0.0005 ? "out" : "") + '">' + (vs < -0.0005 ? "Better than book " : vs > 0.0005 ? "Worse than book " : "Same as book ") + (vs > 0 ? "+" : "") + vs.toFixed(4) + "</span>";
+    return "<tr><td><b>" + esc(r.source) + "</b></td><td>" + esc(r.n) + "</td><td>" + pct(r.avg_pred_over) + "</td><td>" + pct(r.actual_over) + "</td><td>" + gapTxt(r.gap) + "</td><td>" + vsTxt + "</td></tr>";
+  }).join("");
+  const all = BIAS.filter(r => r.stat === "ALL lines");
+  const mb = all.find(r => r.source === "Model B") || all.find(r => r.source === "Model A");
+  const days = all.length ? all[0].first_gameday + " to " + all[0].last_gameday : "";
+  let head = "";
+  if (mb) {
+    const n = Number(mb.n), gap = Number(mb.gap);
+    if (n < 100) head = "Only " + n + " props scored so far, too few to read much into. This fills in as games are played.";
+    else if (gap > 0.04) head = "Across " + n + " scored props, " + esc(mb.source) + " leans too far toward <b>Overs</b>: it said Over " + pct(mb.avg_pred_over) + " of the time and Overs actually hit " + pct(mb.actual_over) + ".";
+    else if (gap < -0.04) head = "Across " + n + " scored props, " + esc(mb.source) + " leans too far toward <b>Unders</b>: it said Over " + pct(mb.avg_pred_over) + " of the time and Overs actually hit " + pct(mb.actual_over) + ".";
+    else head = "Across " + n + " scored props, " + esc(mb.source) + " is balanced: it said Over " + pct(mb.avg_pred_over) + " of the time and Overs actually hit " + pct(mb.actual_over) + ".";
+  }
+  document.getElementById("biasHead").innerHTML = head;
+  document.getElementById("biasNote").textContent = days ? "Saved picks scored against real results (" + days + "). Updated " + (all[0].updated || "") + "." : "";
+}
+
 function showError(id, e) {
   document.getElementById(id).innerHTML = '<div class="err">Could not load this section: ' + esc(e.message) + "</div>";
 }
 
 async function init() {
-  const [games, hist, inj, chg, ctx, inact, props, pb, bp, book, cal] = await Promise.allSettled([
+  const [games, hist, inj, chg, ctx, inact, props, pb, bp, book, cal, bias] = await Promise.allSettled([
     load(FILES.games), load(FILES.hist), load(FILES.inj), load(FILES.chg), load(FILES.ctx), load(FILES.inact),
-    load(FILES.props), load(FILES.pb), load(FILES.bp), load(FILES.book), load(FILES.cal)
+    load(FILES.props), load(FILES.pb), load(FILES.bp), load(FILES.book), load(FILES.cal), load(FILES.bias)
   ]);
   const rowsOf = r => (r.status === "fulfilled" ? r.value.rows : []);
   const ctxRows = ctx.status === "fulfilled" ? ctx.value.rows : [];
@@ -429,6 +476,7 @@ async function init() {
   doLeans();
   if (!leansLoaded) document.getElementById("betsCard").style.display = "none";
   document.addEventListener("hubwindow", doLeans);
+  try { BIAS = bias.status === "fulfilled" ? bias.value.rows : []; renderBias(); } catch (e) { document.getElementById("biasCard").style.display = "none"; }
   const mod = inj.status === "fulfilled" && inj.value.modified ? new Date(inj.value.modified) : null;
   document.getElementById("updated").textContent = mod && !isNaN(mod) ? "Injury data updated " + mod.toLocaleString() : "Data updates on a schedule";
 }
