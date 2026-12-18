@@ -3,7 +3,7 @@ name: Refresh game lines
 on:
   schedule:
     - cron: "0 14 * * 4"   # Thursday 9am ET: Thursday night game
-    - cron: "0 12 * * 0"   # Sunday 7am ET: Sunday games
+    - cron: "0 14 * * 6"   # Saturday 9am ET: Saturday games, only if there are any
     - cron: "0 14 * * 1"   # Monday 9am ET: Monday night game
   workflow_dispatch:
     inputs:
@@ -37,6 +37,8 @@ jobs:
           HOURS: ${{ inputs.hours || '30' }}
         run: |
           if [ -n "$GAME" ]; then unset HOURS; fi
+          # On the Saturday automatic run only look 15 hours ahead, so Sunday's games are not pulled early
+          if [ "$GITHUB_EVENT_NAME" = "schedule" ] && [ "$(date -u +%u)" = "6" ]; then HOURS=15; fi
           python scripts/fetch_book_props.py
       - name: Rebuild props
         continue-on-error: true
