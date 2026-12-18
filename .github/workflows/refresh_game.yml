@@ -1,6 +1,10 @@
 name: Refresh game lines
 
 on:
+  schedule:
+    - cron: "0 14 * * 4"   # Thursday 9am ET: Thursday night game
+    - cron: "0 12 * * 0"   # Sunday 7am ET: Sunday games
+    - cron: "0 14 * * 1"   # Monday 9am ET: Monday night game
   workflow_dispatch:
     inputs:
       game:
@@ -30,8 +34,10 @@ jobs:
         env:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
           GAME: ${{ inputs.game }}
-          HOURS: ${{ inputs.game == '' && inputs.hours || '' }}
-        run: python scripts/fetch_book_props.py
+          HOURS: ${{ inputs.hours || '30' }}
+        run: |
+          if [ -n "$GAME" ]; then unset HOURS; fi
+          python scripts/fetch_book_props.py
       - name: Rebuild props
         continue-on-error: true
         run: python scripts/fetch_props.py
