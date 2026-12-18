@@ -109,6 +109,9 @@ def main():
             todo.append(ev)
     print(f"{len(todo)} games to pull" + (f" (game {GAME})" if GAME else "") + (f" starting within {HOURS} hours" if HOURS else f" in the next {DAYS_AHEAD} days") + f". Credits left before pulling: {left}. "
           f"This pull will cost about {len(todo) * len(MARKETS)}.")
+    if not todo:
+        print("No games in that window, so nothing to pull and no credits spent.")
+        return
     fetched_at = now.strftime("%Y-%m-%d %H:%M UTC")
     rows = []
     for ev in todo:
