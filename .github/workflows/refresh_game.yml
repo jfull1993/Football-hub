@@ -4,11 +4,11 @@ on:
   workflow_dispatch:
     inputs:
       game:
-        description: "One game like PHI@NYG, or one team like PHI. Leave blank to use the hours below."
+        description: "One game like PHI@NYG, or one team like PHI. Leave blank to use the hours box instead."
         required: false
         default: ""
       hours:
-        description: "Pull every game starting within this many hours (ignored if you typed a game)"
+        description: "Used only when the game box is blank: pull every game starting within this many hours"
         required: false
         default: "30"
 
@@ -16,7 +16,7 @@ permissions:
   contents: write
 
 jobs:
-  run:
+  refresh:
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
@@ -26,18 +26,18 @@ jobs:
           python-version: "3.12"
       - name: Install packages
         run: pip install numpy scikit-learn
-      - name: Pull sportsbook lines for these games
+      - name: Pull sportsbook lines
         env:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
           GAME: ${{ inputs.game }}
           HOURS: ${{ inputs.game == '' && inputs.hours || '' }}
         run: python scripts/fetch_book_props.py
-      - name: Rebuild player projections
+      - name: Rebuild props
         continue-on-error: true
         run: python scripts/fetch_props.py
       - name: Rebuild Model B
         run: python scripts/fetch_model_b.py
-      - name: Rebuild Model B+ column
+      - name: Rebuild Model B plus
         continue-on-error: true
         run: python scripts/fetch_model_bplus.py
       - name: Save results
