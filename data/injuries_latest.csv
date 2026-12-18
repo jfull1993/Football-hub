@@ -49,14 +49,13 @@ Atlanta Falcons,Robert Longerbeam,CB,Active,,,,2026-12-14T16:26Z,
 Atlanta Falcons,Andy Dalton,QB,Active,,,,2026-12-13T23:53Z,Dalton completed 23 of 41 passes for 250 yards and two touchdowns in Sunday's 27-13 loss to the Browns.
 Atlanta Falcons,Drake London,WR,Active,,,,2026-12-13T21:51Z,London caught eight of 12 targets for 126 yards and a touchdown in Sunday's 27-13 loss to the Browns.
 Atlanta Falcons,Bijan Robinson,RB,Active,,,,2026-12-13T21:48Z,Robinson rushed eight times for 31 yards while catching three of four targets for 23 yards and a touchdown in Sunday's 27-13 loss to the Browns.
-Baltimore Ravens,Nate Wiggins,CB,Out,Concussion,Concussion,2026-12-27,2026-12-18T18:38Z,out
-Baltimore Ravens,Keyon Martin,CB,Out,Concussion,Concussion,2026-12-27,2026-12-18T18:37Z,out
-Baltimore Ravens,Trey Hendrickson,LB,Injured Reserve,Elbow,Not Specified,2027-02-15,2026-12-18T18:36Z,ir
 Baltimore Ravens,Zay Flowers,WR,Questionable,Foot,Not Specified,2026-12-20,2026-12-18T16:57Z,"Flowers (foot) is participating in practice Friday, Jamison Hensley of ESPN.com reports."
 Baltimore Ravens,Nnamdi Madubuike,DT,Questionable,Hamstring,Not Specified,2026-12-20,2026-12-17T21:54Z,"Madubuike (hamstring) was downgraded to DNP at Thursday's practice, Jonas Shaffer of TheBaltimoreBanner.com reports."
 Baltimore Ravens,Mike Green,LB,Questionable,Foot,Not Specified,2026-12-20,2026-12-17T21:51Z,"Green (foot) did not practice Thursday, Jonas Shaffer of TheBaltimoreBanner.com reports."
 Baltimore Ravens,Devontez Walker,WR,Questionable,Knee,Not Specified,2026-12-20,2026-12-17T18:30Z,"Walker (knee) did not practice Thursday, Jeff Zrebiec of The Athletic reports."
 Baltimore Ravens,Olaivavega Ioane,G,Active,,,,2026-12-17T01:55Z,Ioane (hand) was a full participant at practice Wednesday.
+Baltimore Ravens,Nate Wiggins,CB,Questionable,Concussion,Concussion,2026-12-20,2026-12-17T00:44Z,Wiggins (concussion) did not participate in Wednesday's practice.
+Baltimore Ravens,Trey Hendrickson,LB,Questionable,Elbow,Not Specified,2026-12-20,2026-12-17T00:37Z,Hendrickson (elbow) did not participate in Wednesday's practice.
 Baltimore Ravens,Rashod Bateman,WR,Active,,,,2026-12-16T22:14Z,Bateman (illness) was a full participant in Wednesday's practice.
 Baltimore Ravens,Tyler Loop,PK,Injured Reserve,Groin,Not Specified,2026-12-20,2026-12-16T20:18Z,"Loop (groin) is ramping up in practice, but a decision on his Week 15 status will not be made until later in the week, Brian Wacker of The Baltimore Sun reports."
 Baltimore Ravens,Lamar Jackson,QB,Injured Reserve,Thumb,Surgery,2026-12-27,2026-12-16T01:44Z,"Jackson (thumb) hasn't been ruled out from playing again this season despite the fact that Baltimore is essentially eliminated from playoff contention, Jamison Hensley of ESPN reports."
@@ -72,6 +71,7 @@ Baltimore Ravens,Jacoby Brissett,QB,Active,,,,2026-12-14T02:02Z,Brissett complet
 Baltimore Ravens,Ja'Kobi Lane,WR,Active,,,,2026-12-14T01:26Z,Lane caught three of four targets for 80 yards during the Ravens' 33-32 loss to the Buccaneers on Sunday.
 Baltimore Ravens,Josh Cuevas,TE,Active,,,,2026-12-14T01:13Z,Cuevas brought in all four of his targets for 25 yards and two touchdowns during the Ravens' 33-32 loss to the Buccaneers on Sunday.
 Baltimore Ravens,Derrick Henry,RB,Active,,,,2026-12-13T22:45Z,Henry rushed 15 times for 26 yards and a touchdown and failed to bring in his only target in the Ravens' 33-32 loss to the Buccaneers on Sunday.
+Baltimore Ravens,Keyon Martin,CB,Questionable,Concussion,Concussion,2026-12-27,2026-12-13T21:02Z,Martin is being evaluated for a concussion and is questionable to return to Sunday's game against the Buccaneers.
 Baltimore Ravens,Chuma Edoga,OT,Questionable,Knee,Not Specified,2026-12-20,2026-12-13T20:43Z,Edoga sustained a knee injury during Sunday's game against the Buccaneers.
 Baltimore Ravens,Jaylinn Hawkins,S,Active,,,,2026-12-13T18:42Z,"Hawkins (head) has returned to Sunday's game against the Buccaneers, Jonas Shaffer of TheBaltimoreBanner.com reports."
 Buffalo Bills,Keleki Latu,TE,Out,Thumb,Not Specified,2026-12-25,2026-12-17T18:27Z,"Latu (thumb) has been ruled out for Saturday's game against the Bears, Maddy Glab of the Bills' official site reports."
@@ -549,7 +549,7 @@ New England Patriots,Christian Elliss,LB,Active,,,,2026-12-12T02:33Z,"Elliss rec
 New England Patriots,Robert Spillane,LB,Active,,,,2026-12-12T02:31Z,"Spillane logged 10 tackles (four solo), including one tackle for loss, and one pass defensed in the Patriots' 10-9 loss to the Vikings on Thursday."
 New England Patriots,Christian Gonzalez,CB,Active,,,,2026-12-12T02:26Z,Gonzalez recorded six tackles (four solo) and one pass defensed for an interception in the Patriots' 10-9 loss to the Vikings on Thursday.
 New England Patriots,Efton Chism III,WR,Active,,,,2026-12-12T01:24Z,Chism failed to haul in his lone target and returned one punt for three yards during the Patriots' 10-9 loss to the Vikings on Thursday.
-New Orleans Saints,Jalen Moreno-Cropper,WR,Questionable,Concussion,Concussion,2026-12-20,2026-12-18T18:23Z,questionable
+New Orleans Saints,Jalen Moreno-Cropper,WR,Questionable,Concussion,Concussion,2026-12-20,2026-12-18T18:34Z,questionable
 New Orleans Saints,Kelvin Banks Jr.,OT,Questionable,Toe,Not Specified,2026-12-20,2026-12-18T01:56Z,Banks (toe) was a limited participant at practice Thursday.
 New Orleans Saints,Kaden Elliss,LB,Questionable,Hamstring,Not Specified,2026-12-20,2026-12-18T00:42Z,Elliss (hamstring) did not participate at practice Thursday.
 New Orleans Saints,Charlie Smyth,PK,Questionable,Hip,Not Specified,2026-12-20,2026-12-18T00:38Z,Smyth (hip) was a limited participant at practice Thursday.
