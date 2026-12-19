@@ -474,11 +474,11 @@ Los Angeles Rams,Ty Simpson,QB,Active,,,,2026-12-13T20:25Z,"Simpson (coach's dec
 Los Angeles Rams,Emmanuel Forbes Jr.,CB,Active,,,,2026-12-11T22:41Z,
 Los Angeles Rams,Coleman Shelton,C,Active,,,,2026-12-11T02:21Z,"Shelton (hamstring) was a full participant in Thursday's practice, Adam Caplan of SiriusXM NFL Radio reports."
 Los Angeles Rams,Kam Curl,S,Active,,,,2026-12-11T01:41Z,"Curl (toe) was a full participant in Thursday's practice, Adam Caplan of SiriusXM NFL Radio reports."
-Miami Dolphins,Malik Willis,QB,Injured Reserve,Groin,Not Specified,2026-12-20,2026-12-19T18:05Z,"Willis (groin) is expected to be activated from injured reserve and start Sunday against the Packers, Ian Rapoport of NFL Network reports."
+Miami Dolphins,Malik Willis,QB,Active,,,,2026-12-19T18:05Z,"Willis (groin) is expected to be activated from injured reserve and start Sunday against the Packers, Ian Rapoport of NFL Network reports."
 Miami Dolphins,Will Kacmarek,TE,Active,,,,2026-12-19T01:10Z,"Kacmarek (ankle) does not have an injury designation for Sunday's game against the Packers, David Furones of the South Florida Sun Sentinel reports."
 Miami Dolphins,Dante Trader Jr.,S,Doubtful,Groin,Not Specified,2026-12-20,2026-12-19T01:08Z,"Trade (groin) is listed as doubtful for Sunday's game against the Packers, David Furones of the South Florida Sun Sentinel reports."
 Miami Dolphins,Caleb Douglas,WR,Active,,,,2026-12-19T00:05Z,Douglas (quadriceps) does not have an injury designation for Sunday's game against the Packers.
-Miami Dolphins,Kyle McCord,QB,Active,,,,2026-12-18T23:32Z,"Head coach Jeff Hafley said Friday that Malik Willis (groin) would start over McCord against the Packers on Sunday if the former is activated from injured reserve, Cameron Wolfe of NFL Network reports."
+Miami Dolphins,Kyle McCord,QB,Active,,,,2026-12-18T23:32Z,"Dolphins head coach Jeff Hafley said Friday that Malik Willis (groin) would start at quarterback over McCord in Sunday's game against the Packers if the former is activated from injured reserve, Cameron Wolfe of NFL Network reports."
 Miami Dolphins,Greg Dulcich,TE,Active,,,,2026-12-18T21:22Z,"Dulcich (ankle) doesn't have an injury designation for Sunday's game at Green Bay, David Furones of the South Florida Sun Sentinel reports."
 Miami Dolphins,Zayne Anderson,S,Questionable,Neck,,2026-12-20,2026-12-18T21:19Z,questionable
 Miami Dolphins,Ollie Gordon II,RB,Questionable,Ankle,Soreness,2026-12-20,2026-12-18T21:17Z,"Gordon (ankle) is listed as questionable for Sunday's game against the Packers, Barry Jackson of the Miami Herald reports."
@@ -524,7 +524,8 @@ Minnesota Vikings,Aaron Jones Sr.,RB,Active,,,,2026-12-11T04:41Z,Jones rushed 10
 Minnesota Vikings,Jordan Mason,RB,Active,,,,2026-12-11T04:37Z,Mason rushed 12 times for 38 yards and a touchdown and brought in his only target for two yards in the Vikings' 10-9 win over the Patriots on Thursday.
 Minnesota Vikings,Justin Jefferson,WR,Active,,,,2026-12-11T04:31Z,Jefferson brought in seven of 14 targets for 83 yards in the Vikings' 10-9 win over the Patriots on Thursday.
 Minnesota Vikings,Joe Huber,G,Active,,,,2026-12-09T00:13Z,
-New England Patriots,Tommy DeVito,QB,Questionable,Chest,Not Specified,2026-12-21,2026-12-19T16:59Z,"DeVito (ribs/chest) was spotted on the field during Saturday's practice session, Mike Reiss of ESPN.com  reports."
+New England Patriots,Tommy DeVito,QB,Questionable,Chest,Not Specified,2026-12-21,2026-12-19T18:15Z,"DeVito (chest) is questionable for Monday's game against the Chiefs, Doug Kyed of the Boston Herald reports."
+New England Patriots,Caleb Lomu,OT,Out,Knee,Not Specified,2026-12-27,2026-12-19T18:13Z,out
 New England Patriots,Marcus Jones,CB,Active,,,,2026-12-19T01:16Z,Jones (chest) was not listed on the Patriots' injury report Friday.
 New England Patriots,DeMario Douglas,WR,Questionable,Ankle,Not Specified,2026-12-21,2026-12-18T21:41Z,Douglas (ankle) remained limited in Friday's practice.
 New England Patriots,Cory Durden,DT,Active,,,,2026-12-18T21:41Z,
@@ -537,7 +538,6 @@ New England Patriots,Reggie Gilliam,FB,Questionable,Knee,Not Specified,2026-12-2
 New England Patriots,Will Campbell,OT,Questionable,Ankle,Not Specified,2026-12-21,2026-12-17T21:38Z,questionable
 New England Patriots,A.J. Brown,WR,Injured Reserve,Hamstring,Not Specified,2027-01-16,2026-12-15T21:18Z,"Brown could be recovered from his hamstring injury by the start of the playoffs if the Patriots clinch a spot, Ian Rapoport of NFL Network reports."
 New England Patriots,Harold Landry III,LB,Out,Knee,Not Specified,2026-12-27,2026-12-15T19:10Z,"Patriots head coach Mike Vrabel said Tuesday that Landry won't be designated for return from the PUP list this week while he continues to recover from a knee injury, Doug Kyed of the Boston Herald reports. ""We're continuing to evaluate Harold,"" Vrabel said. ""I know he's working like crazy to come back."""
-New England Patriots,Caleb Lomu,OT,Doubtful,Knee,Not Specified,2026-12-21,2026-12-15T00:33Z,"Lomu (knee) is expected to miss time moving forward, Ian Rapoport of NFL Network reports."
 New England Patriots,Eric Gregory,DT,Active,,,,2026-12-14T16:43Z,
 New England Patriots,Channing Canada,CB,Active,,,,2026-12-14T16:43Z,
 New England Patriots,Marcus Bryant,OT,Active,,,,2026-12-14T16:43Z,
@@ -549,7 +549,7 @@ New England Patriots,Kevin Byard,S,Active,,,,2026-12-12T02:38Z,"Byard logged eig
 New England Patriots,Christian Elliss,LB,Active,,,,2026-12-12T02:33Z,"Elliss recorded nine tackles (five solo), including one tackle for loss, in the Patriots' 10-9 loss to the Vikings on Thursday."
 New England Patriots,Robert Spillane,LB,Active,,,,2026-12-12T02:31Z,"Spillane logged 10 tackles (four solo), including one tackle for loss, and one pass defensed in the Patriots' 10-9 loss to the Vikings on Thursday."
 New England Patriots,Christian Gonzalez,CB,Active,,,,2026-12-12T02:26Z,Gonzalez recorded six tackles (four solo) and one pass defensed for an interception in the Patriots' 10-9 loss to the Vikings on Thursday.
-New Orleans Saints,Jalen Moreno-Cropper,WR,Questionable,Concussion,Concussion,2026-12-20,2026-12-19T18:13Z,questionable
+New Orleans Saints,Jalen Moreno-Cropper,WR,Questionable,Concussion,Concussion,2026-12-20,2026-12-19T18:21Z,questionable
 New Orleans Saints,Kelvin Banks Jr.,OT,Active,,,,2026-12-19T02:12Z,Banks (toe) does not carry an official injury designation ahead of Sunday's game at Tampa Bay.
 New Orleans Saints,Martin Emerson Jr.,CB,Out,Shin,Not Specified,2026-12-27,2026-12-19T00:31Z,Emerson (shin) is officially listed as out for Sunday's game at Tampa Bay.
 New Orleans Saints,Pete Werner,LB,Out,Hamstring,Not Specified,2026-12-27,2026-12-19T00:27Z,Werner (hamstring) is officially listed as out for Sunday's game at Tampa Bay.
