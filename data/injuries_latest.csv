@@ -324,11 +324,12 @@ Houston Texans,Woody Marks,RB,Active,,,,2026-12-14T00:16Z,Marks carried the ball
 Houston Texans,C.J. Stroud,QB,Active,,,,2026-12-14T00:01Z,Stroud completed 32 of 50 targets for 254 yards and one touchdown with one interception in Sunday's 22-19 overtime loss to the Commanders. He added 11 rushing yards on two carries.
 Houston Texans,Nico Collins,WR,Active,,,,2026-12-13T23:56Z,Collins caught seven of nine targets for 83 yards in Sunday's 22-19 overtime loss to the Commanders.
 Houston Texans,Nikko Remigio,WR,Active,,,,2026-12-11T23:19Z,Remigio (concussion) does not carry an injury designation into Sunday's game against Washington.
-Indianapolis Colts,Justin Walley,CB,Questionable,Hip,,2026-12-20,2026-12-19T00:48Z,Walley (hip) is listed as questionable for Sunday's game against Tennessee.
+Indianapolis Colts,Micheal Clemons,DE,Active,,,,2026-12-19T17:07Z,
+Indianapolis Colts,Justin Walley,CB,Active,,,,2026-12-19T17:07Z,
 Indianapolis Colts,Johnathan Edwards,CB,Questionable,Illness,,2026-12-20,2026-12-18T23:43Z,questionable
 Indianapolis Colts,Arden Key,DE,Out,Ankle,Not Specified,2026-12-26,2026-12-18T22:34Z,Key (ankle) has been ruled out for Sunday's game against Tennessee.
 Indianapolis Colts,Drew Ogletree,TE,Out,Knee,Not Specified,2026-12-26,2026-12-18T22:28Z,Ogletree (knee) has been ruled out for Sunday's game against the Titans.
-Indianapolis Colts,Will Mallory,TE,Out,Hamstring,Not Specified,2026-12-26,2026-12-18T22:23Z,Mallory (hamstring) has been ruled out for Sunday's game against the Titans.
+Indianapolis Colts,Will Mallory,TE,Injured Reserve,Hamstring,Not Specified,2027-02-15,2026-12-18T22:23Z,Mallory (hamstring) has been ruled out for Sunday's game against the Titans.
 Indianapolis Colts,Seth McGowan,RB,Active,,,,2026-12-18T20:39Z,McGowan (hamstring) doesn't have an injury designation for Sunday's game against the Titans.
 Indianapolis Colts,Ashton Dulin,WR,Active,,,,2026-12-17T20:59Z,Dulin (toe) was a full participant at Thursday's practice.
 Indianapolis Colts,Harrison Bryant,TE,Active,,,,2026-12-17T00:19Z,Indianapolis signed Bryant to its 53-man roster Wednesday.
@@ -347,7 +348,6 @@ Indianapolis Colts,Tyler Warren,TE,Active,,,,2026-12-13T21:37Z,Warren caught thr
 Indianapolis Colts,Anthony Richardson Sr.,QB,Active,,,,2026-12-13T21:33Z,Richardson completed 19 of 31 passes for 210 yards and three touchdowns in Sunday's 27-0 win over the Eagles. He added 61 rushing yards on nine carries.
 Indianapolis Colts,Jonathan Taylor,RB,Active,,,,2026-12-13T21:26Z,Taylor carried the ball 31 times for 107 yards and caught all four of his targets for 28 yards and a touchdown in Sunday's 27-0 win over the Eagles.
 Indianapolis Colts,Shane Buechele,QB,Active,,,,2026-12-13T17:43Z,Buechele (coach's decision) is inactive but will serve as the emergency third quarterback against the Eagles.
-Indianapolis Colts,Micheal Clemons,DE,Injured Reserve,Toe,Not Specified,2026-12-20,2026-12-13T00:22Z,The Colts have downgraded Clemons (toe) to out ahead of Sunday's game in Philadelphia.
 Indianapolis Colts,Jalen Travis,OT,Active,,,,2026-12-10T02:04Z,Travis (knee) was a full participant in Wednesday's practice.
 Jacksonville Jaguars,Parker Washington,WR,Active,,,,2026-12-18T21:14Z,Washington (shoulder) was a full participant on Friday's injury report and doesn't have an injury designation for Sunday's game against the Texans.
 Jacksonville Jaguars,Jakobi Meyers,WR,Active,,,,2026-12-18T21:02Z,"With Trevor Lawrence (concussion) ruled out this week, Meyers and Parker Washington will catch passes from backup quarterback Quinn Ewers against the Texans."
@@ -524,10 +524,10 @@ Minnesota Vikings,Aaron Jones Sr.,RB,Active,,,,2026-12-11T04:41Z,Jones rushed 10
 Minnesota Vikings,Jordan Mason,RB,Active,,,,2026-12-11T04:37Z,Mason rushed 12 times for 38 yards and a touchdown and brought in his only target for two yards in the Vikings' 10-9 win over the Patriots on Thursday.
 Minnesota Vikings,Justin Jefferson,WR,Active,,,,2026-12-11T04:31Z,Jefferson brought in seven of 14 targets for 83 yards in the Vikings' 10-9 win over the Patriots on Thursday.
 Minnesota Vikings,Joe Huber,G,Active,,,,2026-12-09T00:13Z,
+New England Patriots,Tommy DeVito,QB,Questionable,Chest,Not Specified,2026-12-21,2026-12-19T16:59Z,"DeVito (ribs/chest) was spotted on the field during Saturday's practice session, Mike Reiss of ESPN.com  reports."
 New England Patriots,Marcus Jones,CB,Active,,,,2026-12-19T01:16Z,Jones (chest) was not listed on the Patriots' injury report Friday.
 New England Patriots,DeMario Douglas,WR,Questionable,Ankle,Not Specified,2026-12-21,2026-12-18T21:41Z,Douglas (ankle) remained limited in Friday's practice.
 New England Patriots,Cory Durden,DT,Active,,,,2026-12-18T21:41Z,
-New England Patriots,Tommy DeVito,QB,Questionable,Chest,Not Specified,2026-12-21,2026-12-18T21:35Z,"DeVito (chest) remained a limited participant on Friday's injury report, according to Matt McMullen of the Chiefs' official site."
 New England Patriots,Rhamondre Stevenson,RB,Questionable,Knee,Not Specified,2026-12-21,2026-12-18T21:33Z,"Stevenson (knee) remained a limited participant on Friday's injury report, according to Matt McMullen of the Chiefs' official site."
 New England Patriots,TreVeyon Henderson,RB,Injured Reserve,Illness,Not Specified,2026-12-21,2026-12-18T21:32Z,Henderson (illness) was listed as a limited participant on Friday's injury report.
 New England Patriots,Matt Pryor,OT,Questionable,Thumb,Not Specified,2026-12-21,2026-12-17T21:40Z,questionable
@@ -549,7 +549,7 @@ New England Patriots,Kevin Byard,S,Active,,,,2026-12-12T02:38Z,"Byard logged eig
 New England Patriots,Christian Elliss,LB,Active,,,,2026-12-12T02:33Z,"Elliss recorded nine tackles (five solo), including one tackle for loss, in the Patriots' 10-9 loss to the Vikings on Thursday."
 New England Patriots,Robert Spillane,LB,Active,,,,2026-12-12T02:31Z,"Spillane logged 10 tackles (four solo), including one tackle for loss, and one pass defensed in the Patriots' 10-9 loss to the Vikings on Thursday."
 New England Patriots,Christian Gonzalez,CB,Active,,,,2026-12-12T02:26Z,Gonzalez recorded six tackles (four solo) and one pass defensed for an interception in the Patriots' 10-9 loss to the Vikings on Thursday.
-New Orleans Saints,Jalen Moreno-Cropper,WR,Questionable,Concussion,Concussion,2026-12-20,2026-12-19T16:01Z,questionable
+New Orleans Saints,Jalen Moreno-Cropper,WR,Questionable,Concussion,Concussion,2026-12-20,2026-12-19T17:09Z,questionable
 New Orleans Saints,Kelvin Banks Jr.,OT,Active,,,,2026-12-19T02:12Z,Banks (toe) does not carry an official injury designation ahead of Sunday's game at Tampa Bay.
 New Orleans Saints,Martin Emerson Jr.,CB,Out,Shin,Not Specified,2026-12-27,2026-12-19T00:31Z,Emerson (shin) is officially listed as out for Sunday's game at Tampa Bay.
 New Orleans Saints,Pete Werner,LB,Out,Hamstring,Not Specified,2026-12-27,2026-12-19T00:27Z,Werner (hamstring) is officially listed as out for Sunday's game at Tampa Bay.
