@@ -78,7 +78,7 @@ Buffalo Bills,Khalil Shakir,WR,Active,,,,2026-12-20T06:46Z,Shakir hauled in all 
 Buffalo Bills,DJ Moore,WR,Active,,,,2026-12-20T05:37Z,Moore secured six of eight targets for 113 yards and two touchdowns in the Bills' 34-28 win over the Bears on Saturday.
 Buffalo Bills,James Cook III,RB,Active,,,,2026-12-20T05:26Z,Cook rushed 20 times for 115 yards in the Bills' 34-28 win over the Bears on Saturday.
 Buffalo Bills,Josh Allen,QB,Active,,,,2026-12-20T05:14Z,Allen completed 17 of 28 passes for 296 yards with four touchdowns and one interception while adding seven rushes for 47 yards in the Bills' 34-28 win over the Bears on Saturday. He added a two-point conversion run.
-Buffalo Bills,Landon Jackson,DE,Questionable,Concussion,,2026-12-25,2026-12-20T02:03Z,Jackson (concussion) has been ruled out for the rest of Saturday's game against Chicago.
+Buffalo Bills,Landon Jackson,DE,Questionable,Concussion,Concussion,2026-12-25,2026-12-20T02:03Z,Jackson (concussion) has been ruled out for the rest of Saturday's game against Chicago.
 Buffalo Bills,Greg Rousseau,LB,Out,Knee,Not Specified,2026-12-25,2026-12-20T00:02Z,Rousseau (knee) is inactive for Saturday's game against Chicago.
 Buffalo Bills,T.J. Sanders,DT,Out,Coach's Decision,Not Specified,2026-12-25,2026-12-19T23:54Z,inactive
 Buffalo Bills,Keleki Latu,TE,Out,Thumb,Not Specified,2026-12-25,2026-12-19T23:54Z,inactive
@@ -128,11 +128,11 @@ Chicago Bears,Kyle Monangai,RB,Active,,,,2026-12-20T05:49Z,Monangai rushed nine 
 Chicago Bears,Rome Odunze,WR,Active,,,,2026-12-20T05:44Z,Odunze brought in five of six targets for 102 yards in the Bears' 34-28 loss to the Bills on Saturday.
 Chicago Bears,Luther Burden III,WR,Active,,,,2026-12-20T05:41Z,Burden brought in six of six of eight targets for 92 yards and a touchdown in the Bears' 34-28 loss to the Bills on Saturday.
 Chicago Bears,D'Andre Swift,RB,Active,,,,2026-12-20T05:31Z,Swift rushed nine times for 25 yards and a touchdown and brought in all four targets for 40 yards in the Bears' 34-28 loss to the Bills on Saturday.
-Chicago Bears,Ozzy Trapilo,OT,Injured Reserve,Foot,Not Specified,2027-02-15,2026-12-20T05:24Z,"Trapilo is done for the 2026 campaign, including the playoffs, due to his foot injury, Courtney Cronin of ESPN.com reports."
+Chicago Bears,Ozzy Trapilo,OT,Injured Reserve,Foot,Not Specified,2027-02-15,2026-12-20T05:24Z,"Bears head coach Ben Johnson said Saturday that Trapilo (foot) will miss the remainder of the 2026 season, Courtney Cronin of ESPN.com reports."
 Chicago Bears,Caleb Williams,QB,Active,,,,2026-12-20T05:22Z,Williams completed 26 of 36 passes for 391 yards with one touchdown and no interceptions and added five rushes for 48 yards and another score in the Bears' 34-28 loss to the Bills on Saturday.
-Chicago Bears,Elijah Hicks,S,Questionable,Toe,,2026-12-25,2026-12-20T03:16Z,Hicks (toe) is questionable to return to Sunday's game against the Bills.
-Chicago Bears,Dillon Thieneman,S,Questionable,Concussion,,2026-12-25,2026-12-20T03:07Z,Thieneman (concussion) has been ruled out for the rest of Saturday's game against the Bills.
-Chicago Bears,Kyler Gordon,CB,Out,Hamstring,,2026-12-25,2026-12-20T01:25Z,Gordon has been ruled out for Saturday's game against the Bills due to a hamstring injury.
+Chicago Bears,Elijah Hicks,S,Questionable,Toe,Not Specified,2026-12-25,2026-12-20T03:16Z,Hicks (toe) is questionable to return to Sunday's game against the Bills.
+Chicago Bears,Dillon Thieneman,S,Questionable,Concussion,Concussion,2026-12-25,2026-12-20T03:07Z,Thieneman (concussion) has been ruled out for the rest of Saturday's game against the Bills.
+Chicago Bears,Kyler Gordon,CB,Questionable,Hamstring,Not Specified,2026-12-25,2026-12-20T01:25Z,Gordon has been ruled out for Saturday's game against the Bills due to a hamstring injury.
 Chicago Bears,Salvon Ahmed,RB,Out,Coach's Decision,Not Specified,2026-12-25,2026-12-20T00:12Z,Ahmed (coach's decision) is inactive for Saturday night's battle against Buffalo.
 Chicago Bears,Austin Booker,DE,Out,Oblique,Not Specified,2026-12-25,2026-12-20T00:10Z,Booker (oblique) is inactive for Saturday's game against the Bills.
 Chicago Bears,Case Keenum,QB,Out,Coach's Decision,Not Specified,2026-12-25,2026-12-20T00:06Z,Keenum (coach's decision) is inactive and working as Chicago's emergency third quarterback Saturday against Buffalo.
@@ -260,7 +260,7 @@ Detroit Lions,Jacob Saylors,RB,Active,,,,2026-12-18T21:09Z,"With Sione Vaki (con
 Detroit Lions,Sione Vaki,RB,Out,Concussion,Concussion,2026-12-28,2026-12-18T20:54Z,"Vaki (concussion) and Isiah Pacheco (ankle) have been ruled out for Sunday's game at Minnesota, while starter Jahmyr Gibbs (ankle) has been cleared to play, Eric Woodyard of ESPN.com reports."
 Detroit Lions,Isiah Pacheco,RB,Out,Ankle,Not Specified,2026-12-28,2026-12-18T20:52Z,"Pacheco (ankle) and Sione Vaki (concussion) have been ruled out for Sunday's game at Minnesota, while starter Jahmyr Gibbs (ankle) has been cleared to play, Eric Woodyard of ESPN.com reports."
 Detroit Lions,Jahmyr Gibbs,RB,Active,,,,2026-12-18T20:51Z,"Gibbs (ankle) doesn't have a designation for Sunday's game at Minnesota, Eric Woodyard of ESPN.com reports."
-Detroit Lions,Devin Cochran,OT,Out,Knee,Not Specified,2027-02-15,2026-12-17T01:49Z,"Cochran (knee) suffered a torn meniscus in Sunday's win over the Titans, Jeremy Reisman of SBnation reports."
+Detroit Lions,Devin Cochran,OT,Out,Knee - Meniscus,Surgery,2027-02-15,2026-12-17T01:49Z,"Cochran (knee) suffered a torn meniscus in Sunday's win over the Titans, Jeremy Reisman of SBnation reports."
 Detroit Lions,Chuck Clark,S,Suspension,Suspension,Not Specified,2026-12-28,2026-12-17T00:24Z,"The NFL upheld Clark's one-game suspension Wednesday, Dave Birkett of the Detroit Free Press reports."
 Detroit Lions,Isaac TeSlaa,WR,Active,,,,2026-12-15T02:54Z,TeSlaa caught his lone target for two yards during the Lions' 31-24 win over the Titans on Sunday.
 Detroit Lions,Jake Bates,PK,Active,,,,2026-12-15T01:39Z,Bates made his only field-goal attempt and went 4-for-4 on extra-point tries during Sunday's 31-24 win over the Titans.
@@ -299,12 +299,12 @@ Green Bay Packers,Jager Burton,C,Active,,,,2026-12-14T16:32Z,
 Green Bay Packers,Benjamin St-Juste,CB,Active,,,,2026-12-14T16:32Z,
 Green Bay Packers,Donovan Jennings,G,Active,,,,2026-12-14T16:32Z,
 Green Bay Packers,Anthony Campbell,DT,Active,,,,2026-12-14T16:32Z,
+Houston Texans,Christian Barmore,DT,Questionable,Knee,Not Specified,2026-12-20,2026-12-20T15:15Z,"Barmore (knee) is listed as questionable but is expected to make his Texans debut Sunday against the Jaguars, Ian Rapoport of NFL Network reports."
 Houston Texans,Jawhar Jordan,RB,Active,,,,2026-12-20T02:14Z,The Texans elevated Jordan from the practice squad to the active roster Saturday.
 Houston Texans,Henry To'oTo'o,LB,Questionable,Hand,Not Specified,2026-12-20,2026-12-20T00:15Z,"To'oTo'o (hand) is listed as questionable but expected to play against the Jaguars on Sunday, Aaron Wilson of KPRC 2 Houston reports."
 Houston Texans,Aireontae Ersery,OT,Questionable,Groin,Strain,2026-12-20,2026-12-19T02:34Z,Ersery (groin) is questionable for Sunday's game against the Jaguars.
 Houston Texans,Trent Brown,OT,Questionable,Finger,Surgery,2026-12-20,2026-12-19T02:33Z,Brown (finger) is questionable for Sunday's game against the Jaguars.
 Houston Texans,Ed Ingram,G,Out,Ankle,Not Specified,2026-12-24,2026-12-19T02:32Z,Ingram (ankle) has been ruled out for Sunday's game against the Jaguars.
-Houston Texans,Christian Barmore,DT,Questionable,Knee,Not Specified,2026-12-20,2026-12-19T01:05Z,Barmore (knee) is listed as questionable for Sunday's game against the Jaguars.
 Houston Texans,Jake Hansen,LB,Questionable,Back,Not Specified,2026-12-20,2026-12-19T01:01Z,Hansen (back) is officially listed as questionable for Sunday's game versus Jacksonville.
 Houston Texans,Marlin Klein,TE,Out,Concussion,Concussion,2026-12-24,2026-12-19T00:48Z,Klein (concussion) is officially listed as out for Sunday's game versus Jacksonville.
 Houston Texans,Naquan Jones,DT,Active,,,,2026-12-18T21:10Z,
@@ -628,7 +628,7 @@ Philadelphia Eagles,Makai Lemon,WR,Active,,,,2026-12-20T02:48Z,Lemon secured fou
 Philadelphia Eagles,Tank Bigsby,RB,Active,,,,2026-12-20T02:45Z,"Bigsby rushed four times for 13 yards, failed to bring in his only target and returned two kickoffs for 37 yards in the Eagles' 25-17 loss to the Seahawks on Saturday."
 Philadelphia Eagles,Tanner McKee,QB,Active,,,,2026-12-20T02:41Z,McKee took over for an injured Joe Milton (ankle) with 1:14 remaining in the Eagles' 25-17 loss to the Seahawks on Saturday and completed two of six passes for 19 yards with no touchdowns and one interception and rushed twice for 20 yards. He also fumbled once but recovered.
 Philadelphia Eagles,DeVonta Smith,WR,Active,,,,2026-12-20T02:24Z,Smith secured four of seven targets for 99 yards and a touchdown in the Eagles' 25-17 loss to the Seahawks on Saturday.
-Philadelphia Eagles,Joe Milton III,QB,Questionable,Ankle,Not Specified,2026-12-24,2026-12-20T01:45Z,"Milton said after Saturday's loss to Seattle that nothing is broken, but he's in significant pain and expects to know more about his ankle injury Sunday, EJ Smith of The Philadelphia Inquirer reports."
+Philadelphia Eagles,Joe Milton III,QB,Questionable,Ankle,Not Specified,2026-12-24,2026-12-20T01:32Z,"Milton (ankle) was spotted on crutches following Saturday's loss to the Seahawks, Jimmy Kempski of PhillyVoice.com reports."
 Philadelphia Eagles,Saquon Barkley,RB,Questionable,Shoulder,Stinger,2026-12-24,2026-12-20T00:59Z,questionable
 Philadelphia Eagles,Will Shipley,RB,Questionable,Oblique,Not Specified,2026-12-24,2026-12-20T00:48Z,Shipley (oblique) is questionable to return to Saturday's game against the Seahawks.
 Philadelphia Eagles,Byron Young,DT,Active,,,,2026-12-20T00:18Z,"Young (pectoral) has returned to Saturday's game against the Seahawks, Andrew DiCecco of InsideTheBirds.com reports."
@@ -724,7 +724,7 @@ Seattle Seahawks,Jason Myers,PK,Active,,,,2026-12-15T01:46Z,Myers made his lone 
 Seattle Seahawks,AJ Barner,TE,Active,,,,2026-12-14T03:51Z,Barner caught one of two targets for 10 yards during Sunday's 38-10 win over the Giants.
 Seattle Seahawks,Michael Dickson,P,Active,,,,2026-12-13T20:03Z,
 Seattle Seahawks,Ernest Jones IV,LB,Active,,,,2026-12-12T00:27Z,"Jones (knee) does not have an injury designation for Sunday's game against the Giants, John Boyle of the Seahawks' official site reports."
-Tampa Bay Buccaneers,Bucky Irving,RB,Out,Ankle,Not Specified,2026-12-27,2026-12-19T23:14Z,"Mike Garafolo of NFL Network reported Saturday that there has been ""positive communication"" between Irving (ankle/personal) and the Buccaneers ""over the last day or so."""
+Tampa Bay Buccaneers,Bucky Irving,RB,Out,Ankle,Sprain,2026-12-27,2026-12-20T14:16Z,"The Buccaneers are leaving the door open for Irving (ankle/personal) to return before the end of the season, but the organization's main focus at this point is providing support for him rather than getting him back on the field, Adam Schefter and Ian Rapoport of ESPN report."
 Tampa Bay Buccaneers,Justin Skule,OT,Out,Calf,Not Specified,2026-12-27,2026-12-19T02:09Z,Skule (calf) is officially listed as out for Sunday's game versus New Orleans.
 Tampa Bay Buccaneers,Alex Anzalone,LB,Questionable,Ankle,Soreness,2026-12-20,2026-12-19T00:21Z,Anzalone (ankle) is questionable for Sunday's game against the Saints.
 Tampa Bay Buccaneers,Antoine Winfield Jr.,S,Out,Ankle,Not Specified,2026-12-27,2026-12-19T00:18Z,Winfield (ankle) has been ruled out for Sunday's game against New Orleans.
