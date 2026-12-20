@@ -49,11 +49,11 @@ Atlanta Falcons,Robert Longerbeam,CB,Active,,,,2026-12-14T16:26Z,
 Atlanta Falcons,Andy Dalton,QB,Active,,,,2026-12-13T23:53Z,Dalton completed 23 of 41 passes for 250 yards and two touchdowns in Sunday's 27-13 loss to the Browns.
 Atlanta Falcons,Drake London,WR,Active,,,,2026-12-13T21:51Z,London caught eight of 12 targets for 126 yards and a touchdown in Sunday's 27-13 loss to the Browns.
 Atlanta Falcons,Bijan Robinson,RB,Active,,,,2026-12-13T21:48Z,Robinson rushed eight times for 31 yards while catching three of four targets for 23 yards and a touchdown in Sunday's 27-13 loss to the Browns.
+Baltimore Ravens,Adisa Isaac,LB,Active,,,,2026-12-20T15:56Z,"The Ravens signed Isaac (hamstring) from the practice squad to the active roster Saturday, Ryan Mink of the team's official site reports."
 Baltimore Ravens,Bilhal Kone,CB,Injured Reserve,Quadriceps,Not Specified,2026-12-27,2026-12-20T01:59Z,"Kone (quadriceps) was not activated from injured reserve Saturday, and he has been ruled out for Sunday's game against the Steelers, Ryan Mink of the Ravens' official site reports."
 Baltimore Ravens,Devin Duvernay,WR,Active,,,,2026-12-20T00:32Z,"The Ravens signed Duvernay from the practice squad to the active roster Saturday, Ryan Mink of the team's official site reports."
 Baltimore Ravens,Devontez Walker,WR,Injured Reserve,Knee,Not Specified,2027-01-16,2026-12-20T00:26Z,"The Ravens placed Walker (knee) on injured reserve Saturday, Ryan Mink of the team's official site reports."
 Baltimore Ravens,Tyler Loop,PK,Questionable,Groin,Not Specified,2026-12-20,2026-12-19T21:33Z,"The Ravens activated Loop (right groin) from injured reserve Saturday, Ryan Mink of the team's official site reports."
-Baltimore Ravens,Adisa Isaac,LB,Active,,,,2026-12-19T21:19Z,
 Baltimore Ravens,Chuma Edoga,OT,Active,,,,2026-12-19T02:27Z,Edoga (knee) does not carry an official injury designation ahead of Sunday's game at Pittsburgh.
 Baltimore Ravens,Keyon Martin,CB,Out,Concussion,Concussion,2026-12-27,2026-12-19T02:04Z,"Martin (concussion) is out for Sunday's game at Pittsburgh, Jeff Zrebiec of The Athletic reports."
 Baltimore Ravens,Mike Green,LB,Questionable,Foot,Not Specified,2026-12-20,2026-12-19T00:38Z,Green (foot) is officially listed as questionable for Sunday's game against the Steelers.
@@ -74,6 +74,8 @@ Baltimore Ravens,Justice Hill,RB,Active,,,,2026-12-14T02:31Z,Hill rushed four ti
 Baltimore Ravens,Jacoby Brissett,QB,Active,,,,2026-12-14T02:02Z,Brissett completed 19 of 28 passes for 303 yards with three touchdowns and one interception while adding two rushes for minus-6 yards in the Ravens' 33-32 loss to the Buccaneers on Sunday.
 Baltimore Ravens,Ja'Kobi Lane,WR,Active,,,,2026-12-14T01:26Z,Lane caught three of four targets for 80 yards during the Ravens' 33-32 loss to the Buccaneers on Sunday.
 Baltimore Ravens,Josh Cuevas,TE,Active,,,,2026-12-14T01:13Z,Cuevas brought in all four of his targets for 25 yards and two touchdowns during the Ravens' 33-32 loss to the Buccaneers on Sunday.
+Buffalo Bills,Keon Coleman,WR,Active,,,,2026-12-20T15:42Z,Coleman caught three of six targets for 23 yards and a touchdown during the Bills' 34-28 win over the Bears on Saturday.
+Buffalo Bills,Dalton Kincaid,TE,Active,,,,2026-12-20T15:36Z,Kincaid caught one of four targets for six yards during the Bills' 34-28 win over the Bears on Saturday.
 Buffalo Bills,Khalil Shakir,WR,Active,,,,2026-12-20T06:46Z,Shakir hauled in all five of his targets for 130 yards and one touchdown and rushed once for 10 yards during Saturday's 34-28 win against the Bears.
 Buffalo Bills,DJ Moore,WR,Active,,,,2026-12-20T05:37Z,Moore secured six of eight targets for 113 yards and two touchdowns in the Bills' 34-28 win over the Bears on Saturday.
 Buffalo Bills,James Cook III,RB,Active,,,,2026-12-20T05:26Z,Cook rushed 20 times for 115 yards in the Bills' 34-28 win over the Bears on Saturday.
@@ -93,8 +95,6 @@ Buffalo Bills,Tyrell Shavers,WR,Active,,,,2026-12-15T05:59Z,Shavers brought in a
 Buffalo Bills,Dawson Knox,TE,Active,,,,2026-12-15T05:54Z,Knox produced two receptions for six yards on two targets versus the Packers in a 40-37 win Sunday.
 Buffalo Bills,Ty Johnson,RB,Active,,,,2026-12-15T05:49Z,Johnson logged one rush for one yard and caught his only target for zero yards in Sunday's 40-37 victory versus Green Bay.
 Buffalo Bills,Tyler Bass,PK,Active,,,,2026-12-15T02:18Z,Bass went 4-for-6 on point-after tries during the Bills' 40-37 win over the Packers on Sunday.
-Buffalo Bills,Keon Coleman,WR,Active,,,,2026-12-14T17:40Z,Coleman caught one pass for 15 yards on four targets in Sunday night's 40-37 win over the Packers.
-Buffalo Bills,Dalton Kincaid,TE,Active,,,,2026-12-14T05:27Z,Kincaid caught four of five targets for 38 yards in Sunday's 40-37 win over the Packers.
 Buffalo Bills,Connor McGovern,C,Active,,,,2026-12-14T03:32Z,"McGovern (ribs) returned to Sunday's game against the Packers, Sal Capaccio of WGR Sports Radio 550 Buffalo reports."
 Buffalo Bills,Ed Oliver,DT,Active,,,,2026-12-10T04:05Z,"Oliver recorded six tackles (three solo), including 1.5 sacks, in Sunday's loss to the Patriots."
 Buffalo Bills,Terrel Bernard,LB,Active,,,,2026-12-10T00:56Z,Bernard (hip) was not listed on Wednesday's injury report.
@@ -301,7 +301,7 @@ Green Bay Packers,Donovan Jennings,G,Active,,,,2026-12-14T16:32Z,
 Green Bay Packers,Anthony Campbell,DT,Active,,,,2026-12-14T16:32Z,
 Houston Texans,Christian Barmore,DT,Questionable,Knee,Not Specified,2026-12-20,2026-12-20T15:15Z,"Barmore (knee) is listed as questionable but is expected to make his Texans debut Sunday against the Jaguars, Ian Rapoport of NFL Network reports."
 Houston Texans,Jawhar Jordan,RB,Active,,,,2026-12-20T02:14Z,The Texans elevated Jordan from the practice squad to the active roster Saturday.
-Houston Texans,Henry To'oTo'o,LB,Questionable,Hand,Not Specified,2026-12-20,2026-12-20T00:15Z,"To'oTo'o (hand) is listed as questionable but expected to play against the Jaguars on Sunday, Aaron Wilson of KPRC 2 Houston reports."
+Houston Texans,Henry To'oTo'o,LB,Questionable,Hand,Not Specified,2026-12-20,2026-12-20T00:15Z,"To'oTo'o (hand) is listed as questionable but is expected to play Sunday against the Jaguars, Aaron Wilson of KPRC 2 Houston reports."
 Houston Texans,Aireontae Ersery,OT,Questionable,Groin,Strain,2026-12-20,2026-12-19T02:34Z,Ersery (groin) is questionable for Sunday's game against the Jaguars.
 Houston Texans,Trent Brown,OT,Questionable,Finger,Surgery,2026-12-20,2026-12-19T02:33Z,Brown (finger) is questionable for Sunday's game against the Jaguars.
 Houston Texans,Ed Ingram,G,Out,Ankle,Not Specified,2026-12-24,2026-12-19T02:32Z,Ingram (ankle) has been ruled out for Sunday's game against the Jaguars.
