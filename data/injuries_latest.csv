@@ -49,6 +49,7 @@ Atlanta Falcons,Jahan Dotson,WR,Active,,,,2026-12-15T02:53Z,Dotson caught one of
 Atlanta Falcons,Jake Moody,PK,Active,,,,2026-12-15T02:25Z,Moody missed his lone field-goal attempt and went 1-for-2 on extra-point tries during the Falcons' 27-13 loss to the Browns on Sunday.
 Atlanta Falcons,Jamal Hill,LB,Active,,,,2026-12-14T16:26Z,
 Atlanta Falcons,Andy Dalton,QB,Active,,,,2026-12-13T23:53Z,Dalton completed 23 of 41 passes for 250 yards and two touchdowns in Sunday's 27-13 loss to the Browns.
+Baltimore Ravens,Josh Cuevas,TE,Questionable,,,,2026-12-20T18:26Z,questionable
 Baltimore Ravens,Mike Green,LB,Active,,,,2026-12-20T16:44Z,Green (foot) is active for Sunday's game against the Steelers.
 Baltimore Ravens,Adam Randall,RB,Out,Coach's Decision,Not Specified,2026-12-27,2026-12-20T16:40Z,Randall (coach's decision) is inactive for Sunday's game against the Steelers.
 Baltimore Ravens,Tyler Loop,PK,Active,,,,2026-12-20T16:33Z,Loop (groin) is active for Sunday's game against the Steelers.
@@ -73,7 +74,6 @@ Baltimore Ravens,Matt Hibner,TE,Active,,,,2026-12-15T04:44Z,Hibner notched two c
 Baltimore Ravens,Chandler Rivers,CB,Active,,,,2026-12-14T16:27Z,
 Baltimore Ravens,Mark Andrews,TE,Active,,,,2026-12-14T03:17Z,Andrews caught both of his targets for 19 yards during Sunday's 33-32 loss to the Buccaneers.
 Baltimore Ravens,Justice Hill,RB,Active,,,,2026-12-14T02:31Z,Hill rushed four times for 84 yards and brought in all three targets for 15 yards in the Ravens' 33-32 loss to the Buccaneers on Sunday.
-Baltimore Ravens,Jacoby Brissett,QB,Active,,,,2026-12-14T02:02Z,Brissett completed 19 of 28 passes for 303 yards with three touchdowns and one interception while adding two rushes for minus-6 yards in the Ravens' 33-32 loss to the Buccaneers on Sunday.
 Buffalo Bills,Dawson Knox,TE,Active,,,,2026-12-20T16:23Z,Knox failed to haul in his lone target during the Bills' 34-28 win over the Bears on Saturday.
 Buffalo Bills,Ty Johnson,RB,Active,,,,2026-12-20T16:19Z,Johnson brought in both of his targets for 24 yards during the Bills' 34-28 win over the Bears on Saturday.
 Buffalo Bills,Tyler Bass,PK,Active,,,,2026-12-20T16:14Z,Bass made both of his field-goal attempts and converted two of his three PATs in the Bills' 34-28 win over the Bears on Saturday.
@@ -299,6 +299,7 @@ Green Bay Packers,Josh Whyle,TE,Injured Reserve,Concussion,Concussion,2027-02-15
 Green Bay Packers,Mark Redman,TE,Active,,,,2026-12-14T16:43Z,Redman hauled in his lone target for a 12-yard reception while playing 23 of the Packers' 63 snaps on offense in Sunday's 40-37 loss to the Bills.
 Green Bay Packers,Jonnu Smith,TE,Active,,,,2026-12-14T16:36Z,Smith failed to reel in his lone target while playing 37 of the Packers' 63 snaps on offense in Sunday's 40-37 loss to the Bills.
 Green Bay Packers,Benjamin St-Juste,CB,Active,,,,2026-12-14T16:32Z,
+Houston Texans,Dominique Robinson,DE,Questionable,Leg,,2026-12-24,2026-12-20T18:35Z,questionable
 Houston Texans,Logan Hall,DE,Out,Knee,Not Specified,2026-12-24,2026-12-20T17:44Z,Hall (knee) is listed as inactive for Sunday's game versus Jacksonville.
 Houston Texans,Trent Brown,OT,Active,,,,2026-12-20T17:42Z,Brown (finger) is active for Sunday's game against the Jaguars.
 Houston Texans,Aireontae Ersery,OT,Active,,,,2026-12-20T17:39Z,Ersery (groin) is active for Sunday's game against the Jaguars.
@@ -323,7 +324,6 @@ Houston Texans,Marvin Harrison Jr.,WR,Active,,,,2026-12-14T02:27Z,Harrison caugh
 Houston Texans,Woody Marks,RB,Active,,,,2026-12-14T00:16Z,Marks carried the ball 13 times for 40 yards and caught three of five targets for 15 yards in Sunday's 22-19 overtime loss to the Commanders.
 Houston Texans,C.J. Stroud,QB,Active,,,,2026-12-14T00:01Z,Stroud completed 32 of 50 targets for 254 yards and one touchdown with one interception in Sunday's 22-19 overtime loss to the Commanders. He added 11 rushing yards on two carries.
 Houston Texans,Nico Collins,WR,Active,,,,2026-12-13T23:56Z,Collins caught seven of nine targets for 83 yards in Sunday's 22-19 overtime loss to the Commanders.
-Houston Texans,Nikko Remigio,WR,Active,,,,2026-12-11T23:19Z,Remigio (concussion) does not carry an injury designation into Sunday's game against Washington.
 Indianapolis Colts,Shane Buechele,QB,Out,Coach's Decision,Not Specified,2026-12-26,2026-12-20T17:06Z,Buechele (coach's decision) is inactive but will serve as the Colts' emergency third quarterback against the Titans on Sunday.
 Indianapolis Colts,Tim Smith,DT,Out,Coach's Decision,Not Specified,2026-12-26,2026-12-20T16:43Z,inactive
 Indianapolis Colts,Wanya Morris,OT,Out,Coach's Decision,Not Specified,2026-12-26,2026-12-20T16:43Z,inactive
@@ -624,11 +624,13 @@ New York Jets,Jamien Sherwood,LB,Active,,,,2026-12-13T17:01Z,Sherwood (toe) is a
 New York Jets,Malachi Moore,S,Active,,,,2026-12-13T16:58Z,Moore (knee) is active for Sunday's game against the Broncos.
 New York Jets,Anez Cooper,G,Injured Reserve,Shoulder,Not Specified,2026-12-27,2026-12-13T00:41Z,The Jets didn't activate Cooper (shoulder) from injured reserve Saturday.
 New York Jets,David Bailey,LB,Active,,,,2026-12-10T00:47Z,Bailey (knee) was not listed on the Jets' injury report Wednesday.
+Philadelphia Eagles,Tanner McKee,QB,Active,,,,2026-12-20T18:14Z,"McKee is likely to start Thursday against the Texans with Joe Milton (ankle) not expected to be available, Mike Garafolo of NFL Network reports."
+Philadelphia Eagles,Jake Elliott,PK,Active,,,,2026-12-20T18:05Z,Elliott made his sole field-goal attempt and converted two PATs in the Eagles' 25-17 loss to the Seahawks on Sunday.
+Philadelphia Eagles,Eli Stowers,TE,Active,,,,2026-12-20T17:56Z,Stowers caught four of five passes for 38 yards during the Eagles' 25-17 loss to the Seahawks on Saturday.
+Philadelphia Eagles,Joe Milton III,QB,Questionable,Ankle,Not Specified,2026-12-24,2026-12-20T17:53Z,"Milton (ankle) is scheduled to undergo further medical evaluations Sunday and isn't expected to be available to play in Week 16 versus the Texans, Mike Garafolo of NFL Network reports."
 Philadelphia Eagles,Makai Lemon,WR,Active,,,,2026-12-20T02:48Z,Lemon secured four of five targets for 64 yards in the Eagles' 25-17 loss to the Seahawks on Saturday.
 Philadelphia Eagles,Tank Bigsby,RB,Active,,,,2026-12-20T02:45Z,"Bigsby rushed four times for 13 yards, failed to bring in his only target and returned two kickoffs for 37 yards in the Eagles' 25-17 loss to the Seahawks on Saturday."
-Philadelphia Eagles,Tanner McKee,QB,Active,,,,2026-12-20T02:41Z,McKee took over for an injured Joe Milton (ankle) with 1:14 remaining in the Eagles' 25-17 loss to the Seahawks on Saturday and completed two of six passes for 19 yards with no touchdowns and one interception and rushed twice for 20 yards. He also fumbled once but recovered.
 Philadelphia Eagles,DeVonta Smith,WR,Active,,,,2026-12-20T02:24Z,Smith secured four of seven targets for 99 yards and a touchdown in the Eagles' 25-17 loss to the Seahawks on Saturday.
-Philadelphia Eagles,Joe Milton III,QB,Questionable,Ankle,Not Specified,2026-12-24,2026-12-20T01:32Z,"Milton (ankle) was spotted on crutches following Saturday's loss to the Seahawks, Jimmy Kempski of PhillyVoice.com reports."
 Philadelphia Eagles,Saquon Barkley,RB,Questionable,Shoulder,Stinger,2026-12-24,2026-12-20T00:59Z,questionable
 Philadelphia Eagles,Will Shipley,RB,Questionable,Oblique,Not Specified,2026-12-24,2026-12-20T00:48Z,Shipley (oblique) is questionable to return to Saturday's game against the Seahawks.
 Philadelphia Eagles,Byron Young,DT,Active,,,,2026-12-20T00:18Z,"Young (pectoral) has returned to Saturday's game against the Seahawks, Andrew DiCecco of InsideTheBirds.com reports."
@@ -647,8 +649,6 @@ Philadelphia Eagles,Zach Ertz,TE,Active,,,,2026-12-18T23:43Z,"Ertz should contin
 Philadelphia Eagles,Jalen Carter,DT,Active,,,,2026-12-17T21:31Z,"Carter (neck) doesn't have an injury designation for Saturday's ga,e against the Seahawks."
 Philadelphia Eagles,Jihaad Campbell,LB,Active,,,,2026-12-17T21:28Z,Campbell (knee) doesn't have an injury designation for Saturday's game against the Seahawks.
 Philadelphia Eagles,Jeremiah Trotter Jr.,LB,Active,,,,2026-12-17T21:26Z,Trotter (concussion) doesn't have an injury designation for Saturday's game against the Seahawks.
-Philadelphia Eagles,Michael Carter II,CB,Active,,,,2026-12-17T02:03Z,Carter (ribs) was a full participant at the Eagles' practice Wednesday.
-Philadelphia Eagles,Elijah Moore,WR,Active,,,,2026-12-16T03:14Z,Moore rushed one time for 16 yards in Sunday's 27-0 loss to the Colts.
 Pittsburgh Steelers,Eli Heidenreich,RB,Out,Coach's Decision,Not Specified,2026-12-27,2026-12-20T16:59Z,Heidenreich (coach's decision) is inactive for Sunday's game against Baltimore.
 Pittsburgh Steelers,Kaden Wetjen,WR,Out,Coach's Decision,Not Specified,2026-12-27,2026-12-20T16:57Z,Wetjen (coach's decision) is inactive for Sunday's game against the Ravens.
 Pittsburgh Steelers,Drew Allar,QB,Out,Coach's Decision,Not Specified,2026-12-27,2026-12-20T16:55Z,Allar (coach's decision) is inactive but will operate as the Steelers' emergency third quarterback against the Ravens on Sunday.
@@ -699,6 +699,7 @@ San Francisco 49ers,Dominick Puni,G,Active,,,,2026-12-18T00:22Z,"Puni (knee) is 
 San Francisco 49ers,Brandin Cooks,WR,Out,Coach's Decision,Not Specified,2026-12-27,2026-12-17T23:59Z,"Cooks (coach's decision) is listed as inactive Thursday at the Chargers, Brooke Evans of the 49ers' official site reports."
 San Francisco 49ers,Kurtis Rourke,QB,Out,Coach's Decision,Not Specified,2026-12-27,2026-12-17T23:49Z,inactive
 San Francisco 49ers,Khalid Kareem,DE,Out,Coach's Decision,Not Specified,2026-12-27,2026-12-17T23:49Z,inactive
+Seattle Seahawks,Rashid Shaheed,WR,Active,,,,2026-12-20T17:53Z,Shaheed turned his lone carry into 18 yards and returned two kickoffs for 53 yards during the Seahawks' 25-17 win over the Eagles on Saturday.
 Seattle Seahawks,AJ Barner,TE,Active,,,,2026-12-20T17:50Z,Barner caught three catches on as many targets for 48 yards and logged a two-yard carry during the Seahawks' 25-17 win over the Eagles on Saturday.
 Seattle Seahawks,Jason Myers,PK,Active,,,,2026-12-20T17:49Z,Myers converted all four of his field-goal attempts and a PAT in the Seahawks' 25-17 win over the Eagles on Saturday.
 Seattle Seahawks,Cooper Kupp,WR,Active,,,,2026-12-20T02:54Z,Kupp brought in six of seven targets for 46 yards and a touchdown in the Seahawks' 25-17 win over the Eagles on Saturday.
@@ -719,7 +720,6 @@ Seattle Seahawks,Zach Charbonnet,RB,Questionable,Concussion,Concussion,2026-12-2
 Seattle Seahawks,Quenton Nelson,G,Active,,,,2026-12-18T02:10Z,"Nelson (knee) does not carry an official injury designation ahead of Saturday's game at Philadelphia, John Boyle of the Seahawks' official site reports."
 Seattle Seahawks,Irv Charles,WR,Active,,,,2026-12-18T00:58Z,"Charles (concussion/knee) does not carry an official injury designation ahead of Saturday's game at Philadelphia, John Boyle of the Seahawks' official site reports."
 Seattle Seahawks,Abraham Lucas,OT,Active,,,,2026-12-17T02:03Z,"Lucas (ankle) was a full participant in Wednesday's practice, John Boyle of the Seahawks' official site reports."
-Seattle Seahawks,Rashid Shaheed,WR,Active,,,,2026-12-16T23:48Z,
 Seattle Seahawks,Jalen Milroe,QB,Active,,,,2026-12-16T15:05Z,Milroe played the Seahawks' final 10 offensive snaps of Sunday's 38-10 win over the Giants and threw an incompletion on his lone pass attempt.
 Seattle Seahawks,Tory Horton,WR,Active,,,,2026-12-16T03:44Z,Horton did not garner a target during Sunday's 38-10 win over the Giants.
 Seattle Seahawks,Michael Dickson,P,Active,,,,2026-12-13T20:03Z,
