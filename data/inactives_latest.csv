@@ -1,28 +1,166 @@
 fetched_at,game,team,player,position,injury,source
-2026-12-19 23:49 UTC,SEA @ PHI,PHI,Johnson,,,didNotPlay
-2026-12-19 23:49 UTC,SEA @ PHI,PHI,Dallas Goedert,TE,Out,didNotPlay
-2026-12-19 23:49 UTC,SEA @ PHI,PHI,Riq Woolen,CB,Out,didNotPlay
-2026-12-19 23:49 UTC,SEA @ PHI,PHI,Kelee Ringo,CB,Out,didNotPlay
-2026-12-19 23:49 UTC,SEA @ PHI,PHI,Ajani Cornelius,OT,Out,didNotPlay
-2026-12-19 23:49 UTC,SEA @ PHI,PHI,Darius Cooper,WR,Out,didNotPlay
-2026-12-19 23:49 UTC,SEA @ PHI,PHI,Cole Payton,QB,Out,didNotPlay
-2026-12-19 23:49 UTC,SEA @ PHI,SEA,DeMarcus Lawrence,LB,Out,didNotPlay
-2026-12-19 23:49 UTC,SEA @ PHI,SEA,Bobby Hart,OT,Out,didNotPlay
-2026-12-19 23:49 UTC,SEA @ PHI,SEA,Nick Mullens,QB,Out,didNotPlay
-2026-12-19 23:49 UTC,SEA @ PHI,SEA,Ty Okada,S,Out,didNotPlay
-2026-12-19 23:49 UTC,SEA @ PHI,SEA,Chase Lundt,OT,Out,didNotPlay
-2026-12-19 23:49 UTC,SEA @ PHI,SEA,Nehemiah Pritchett,CB,Out,didNotPlay
-2026-12-19 23:49 UTC,SEA @ PHI,SEA,Deven Eastern,DT,Out,didNotPlay
-2026-12-19 23:49 UTC,CHI @ BUF,BUF,Kyle Allen,QB,,didNotPlay
-2026-12-19 23:49 UTC,CHI @ BUF,BUF,Greg Rousseau,LB,Questionable,didNotPlay
-2026-12-19 23:49 UTC,CHI @ BUF,BUF,Landon Jackson,DE,,didNotPlay
-2026-12-19 23:49 UTC,CHI @ BUF,BUF,Skyler Bell,WR,,didNotPlay
-2026-12-19 23:49 UTC,CHI @ BUF,BUF,Jude Bowry,OT,,didNotPlay
-2026-12-19 23:49 UTC,CHI @ BUF,BUF,Jalon Kilgore,S,,didNotPlay
-2026-12-19 23:49 UTC,CHI @ BUF,CHI,Case Keenum,QB,,didNotPlay
-2026-12-19 23:49 UTC,CHI @ BUF,CHI,D'Andre Swift,RB,,didNotPlay
-2026-12-19 23:49 UTC,CHI @ BUF,CHI,Jordan McFadden,G,,didNotPlay
-2026-12-19 23:49 UTC,CHI @ BUF,CHI,Shemar Turner,DT,,didNotPlay
-2026-12-19 23:49 UTC,CHI @ BUF,CHI,Tyson Bagent,QB,,didNotPlay
-2026-12-19 23:49 UTC,CHI @ BUF,CHI,Colston Loveland,TE,Out,didNotPlay
-2026-12-19 23:49 UTC,CHI @ BUF,CHI,Keyshaun Elliott,LB,,didNotPlay
+2026-12-20 15:26 UTC,MIA @ GB,GB,Tyrod Taylor,QB,,didNotPlay
+2026-12-20 15:26 UTC,MIA @ GB,GB,Aaron Banks,G,Questionable,didNotPlay
+2026-12-20 15:26 UTC,MIA @ GB,GB,Benjamin St-Juste,CB,,didNotPlay
+2026-12-20 15:26 UTC,MIA @ GB,GB,Donovan Jennings,G,,didNotPlay
+2026-12-20 15:26 UTC,MIA @ GB,GB,MarShawn Lloyd,RB,,didNotPlay
+2026-12-20 15:26 UTC,MIA @ GB,GB,Skyy Moore,WR,Questionable,didNotPlay
+2026-12-20 15:26 UTC,MIA @ GB,GB,Jager Burton,C,,didNotPlay
+2026-12-20 15:26 UTC,MIA @ GB,GB,Anthony Campbell,DT,,didNotPlay
+2026-12-20 15:26 UTC,MIA @ GB,MIA,Austin Jackson,OT,,didNotPlay
+2026-12-20 15:26 UTC,MIA @ GB,MIA,Christian Haynes,G,,didNotPlay
+2026-12-20 15:26 UTC,MIA @ GB,MIA,Brady Cook,QB,,didNotPlay
+2026-12-20 15:26 UTC,MIA @ GB,MIA,Ollie Gordon II,RB,Questionable,didNotPlay
+2026-12-20 15:26 UTC,MIA @ GB,MIA,Marcellas Dial Jr.,CB,,didNotPlay
+2026-12-20 15:26 UTC,IND @ TEN,TEN,Mitchell Trubisky,QB,,didNotPlay
+2026-12-20 15:26 UTC,IND @ TEN,TEN,Dan Moore Jr.,OT,,didNotPlay
+2026-12-20 15:26 UTC,IND @ TEN,TEN,Truman Jones,DE,Out,didNotPlay
+2026-12-20 15:26 UTC,IND @ TEN,TEN,Alontae Taylor,CB,,didNotPlay
+2026-12-20 15:26 UTC,IND @ TEN,TEN,Erick Hallett II,S,,didNotPlay
+2026-12-20 15:26 UTC,IND @ TEN,TEN,Corey Thornton,CB,,didNotPlay
+2026-12-20 15:26 UTC,IND @ TEN,TEN,Dorian Mausi,LB,,didNotPlay
+2026-12-20 15:26 UTC,IND @ TEN,IND,Arden Key,DE,Out,didNotPlay
+2026-12-20 15:26 UTC,IND @ TEN,IND,Shane Buechele,QB,,didNotPlay
+2026-12-20 15:26 UTC,IND @ TEN,IND,Wanya Morris,OT,,didNotPlay
+2026-12-20 15:26 UTC,IND @ TEN,IND,Riley Leonard,QB,,didNotPlay
+2026-12-20 15:26 UTC,IND @ TEN,IND,Seth McGowan,RB,,didNotPlay
+2026-12-20 15:26 UTC,IND @ TEN,IND,Easton Kilty,G,,didNotPlay
+2026-12-20 15:26 UTC,IND @ TEN,IND,Kapena Gushiken,CB,,didNotPlay
+2026-12-20 15:26 UTC,CLE @ NYG,NYG,Aaron Stinnie,G,,didNotPlay
+2026-12-20 15:26 UTC,CLE @ NYG,NYG,Theo Johnson,TE,,didNotPlay
+2026-12-20 15:26 UTC,CLE @ NYG,NYG,J.C. Davis,OT,,didNotPlay
+2026-12-20 15:26 UTC,CLE @ NYG,NYG,CJ Okoye,DT,,didNotPlay
+2026-12-20 15:26 UTC,CLE @ NYG,CLE,Mekhi Blackmon,CB,,didNotPlay
+2026-12-20 15:26 UTC,CLE @ NYG,CLE,Dillon Gabriel,QB,,didNotPlay
+2026-12-20 15:26 UTC,CLE @ NYG,CLE,Taylen Green,QB,,didNotPlay
+2026-12-20 15:26 UTC,CLE @ NYG,CLE,Quinshon Judkins,RB,Out,didNotPlay
+2026-12-20 15:26 UTC,CLE @ NYG,CLE,Toriano Pride Jr.,CB,,didNotPlay
+2026-12-20 15:26 UTC,CLE @ NYG,CLE,Dillon Bell,WR,,didNotPlay
+2026-12-20 15:26 UTC,CLE @ NYG,CLE,Isaiah Bond,WR,,didNotPlay
+2026-12-20 15:26 UTC,CLE @ NYG,CLE,Parker Brailsford,C,,didNotPlay
+2026-12-20 15:26 UTC,CLE @ NYG,CLE,Justin Jefferson,LB,,didNotPlay
+2026-12-20 15:26 UTC,BAL @ PIT,PIT,Will Howard,QB,,didNotPlay
+2026-12-20 15:26 UTC,BAL @ PIT,PIT,Gabriel Rubio,DE,,didNotPlay
+2026-12-20 15:26 UTC,BAL @ PIT,PIT,Jack Sawyer,LB,Out,didNotPlay
+2026-12-20 15:26 UTC,BAL @ PIT,PIT,Brandin Echols,CB,,didNotPlay
+2026-12-20 15:26 UTC,BAL @ PIT,PIT,Drew Allar,QB,,didNotPlay
+2026-12-20 15:26 UTC,BAL @ PIT,PIT,Kaden Wetjen,WR,,didNotPlay
+2026-12-20 15:26 UTC,BAL @ PIT,PIT,Eli Heidenreich,RB,,didNotPlay
+2026-12-20 15:26 UTC,BAL @ PIT,BAL,John Jenkins,DT,,didNotPlay
+2026-12-20 15:26 UTC,BAL @ PIT,BAL,Rashod Bateman,WR,,didNotPlay
+2026-12-20 15:26 UTC,BAL @ PIT,BAL,Joe Fagnano,QB,,didNotPlay
+2026-12-20 15:26 UTC,BAL @ PIT,BAL,Aeneas Peebles,DT,,didNotPlay
+2026-12-20 15:26 UTC,BAL @ PIT,BAL,Adam Randall,RB,,didNotPlay
+2026-12-20 15:26 UTC,BAL @ PIT,BAL,Chandler Rivers,CB,,didNotPlay
+2026-12-20 15:26 UTC,BAL @ PIT,BAL,Olaivavega Ioane,G,,didNotPlay
+2026-12-20 15:26 UTC,NO @ TB,TB,Chris Godwin Jr.,WR,,didNotPlay
+2026-12-20 15:26 UTC,NO @ TB,TB,Easton Stick,QB,,didNotPlay
+2026-12-20 15:26 UTC,NO @ TB,TB,Justin Skule,OT,Out,didNotPlay
+2026-12-20 15:26 UTC,NO @ TB,TB,Antoine Winfield Jr.,S,Out,didNotPlay
+2026-12-20 15:26 UTC,NO @ TB,TB,Jalon Daniels,QB,,didNotPlay
+2026-12-20 15:26 UTC,NO @ TB,TB,Billy Schrauth,G,,didNotPlay
+2026-12-20 15:26 UTC,NO @ TB,NO,Nathan Shepherd,DT,,didNotPlay
+2026-12-20 15:26 UTC,NO @ TB,NO,Christian Braswell,CB,,didNotPlay
+2026-12-20 15:26 UTC,NO @ TB,NO,Tyler Shough,QB,Out,didNotPlay
+2026-12-20 15:26 UTC,NO @ TB,NO,Zach Wilson,QB,,didNotPlay
+2026-12-20 15:26 UTC,NO @ TB,NO,Martin Emerson Jr.,CB,Out,didNotPlay
+2026-12-20 15:26 UTC,NO @ TB,NO,Asim Richards,OT,,didNotPlay
+2026-12-20 15:26 UTC,NO @ TB,NO,Barion Brown,WR,Out,didNotPlay
+2026-12-20 15:26 UTC,NO @ TB,NO,Bryce Lance,WR,,didNotPlay
+2026-12-20 15:26 UTC,ATL @ WSH,WSH,Fabian Moreau,CB,,didNotPlay
+2026-12-20 15:26 UTC,ATL @ WSH,WSH,Charles Omenihu,DE,Out,didNotPlay
+2026-12-20 15:26 UTC,ATL @ WSH,WSH,Athan Kaliakmanis,QB,,didNotPlay
+2026-12-20 15:26 UTC,ATL @ WSH,WSH,Tanoa Togiai,G,,didNotPlay
+2026-12-20 15:26 UTC,ATL @ WSH,WSH,Antonio Williams,WR,Questionable,didNotPlay
+2026-12-20 15:26 UTC,ATL @ WSH,WSH,Robert Henry Jr.,RB,,didNotPlay
+2026-12-20 15:26 UTC,ATL @ WSH,WSH,Esa Pole,OT,,didNotPlay
+2026-12-20 15:26 UTC,ATL @ WSH,ATL,Daniel Jones,QB,,didNotPlay
+2026-12-20 15:26 UTC,ATL @ WSH,ATL,LaCale London,DE,Questionable,didNotPlay
+2026-12-20 15:26 UTC,ATL @ WSH,ATL,Jamal Hill,LB,,didNotPlay
+2026-12-20 15:26 UTC,ATL @ WSH,ATL,Billy Bowman Jr.,CB,Out,didNotPlay
+2026-12-20 15:26 UTC,ATL @ WSH,ATL,Robert Longerbeam,CB,,didNotPlay
+2026-12-20 15:26 UTC,ATL @ WSH,ATL,Jam Miller,RB,,didNotPlay
+2026-12-20 15:26 UTC,ATL @ WSH,ATL,Cameron Williams,OT,,didNotPlay
+2026-12-20 15:26 UTC,ATL @ WSH,ATL,Jack Strand,QB,,didNotPlay
+2026-12-20 15:26 UTC,CIN @ CAR,CAR,Darren Waller,TE,Doubtful,didNotPlay
+2026-12-20 15:26 UTC,CIN @ CAR,CAR,Patrick Jones II,LB,Out,didNotPlay
+2026-12-20 15:26 UTC,CIN @ CAR,CAR,Kenny Pickett,QB,,didNotPlay
+2026-12-20 15:26 UTC,CIN @ CAR,CAR,Haynes King,QB,,didNotPlay
+2026-12-20 15:26 UTC,CIN @ CAR,CAR,TeRah Edwards,DT,,didNotPlay
+2026-12-20 15:26 UTC,CIN @ CAR,CAR,Sam Hecht,C,,didNotPlay
+2026-12-20 15:26 UTC,CIN @ CAR,CIN,Joe Flacco,QB,,didNotPlay
+2026-12-20 15:26 UTC,CIN @ CAR,CIN,Jalen Davis,CB,,didNotPlay
+2026-12-20 15:26 UTC,CIN @ CAR,CIN,Javon Foster,OT,,didNotPlay
+2026-12-20 15:26 UTC,CIN @ CAR,CIN,Brian Parker II,OT,,didNotPlay
+2026-12-20 15:26 UTC,CIN @ CAR,CIN,Mitchell Tinsley,WR,,didNotPlay
+2026-12-20 15:26 UTC,CIN @ CAR,CIN,Connor Lew,C,,didNotPlay
+2026-12-20 15:26 UTC,CIN @ CAR,CIN,Landon Robinson,DT,,didNotPlay
+2026-12-20 15:26 UTC,JAX @ HOU,HOU,Trent Brown,OT,Questionable,didNotPlay
+2026-12-20 15:26 UTC,JAX @ HOU,HOU,Wyatt Teller,G,,didNotPlay
+2026-12-20 15:26 UTC,JAX @ HOU,HOU,Jake Hansen,LB,Questionable,didNotPlay
+2026-12-20 15:26 UTC,JAX @ HOU,HOU,Brevin Jordan,TE,,didNotPlay
+2026-12-20 15:26 UTC,JAX @ HOU,HOU,Kayshon Boutte,WR,,didNotPlay
+2026-12-20 15:26 UTC,JAX @ HOU,HOU,Aireontae Ersery,OT,Questionable,didNotPlay
+2026-12-20 15:26 UTC,JAX @ HOU,JAX,Kaevon Merriweather,S,Questionable,didNotPlay
+2026-12-20 15:26 UTC,JAX @ HOU,JAX,Chris Rodriguez Jr.,RB,,didNotPlay
+2026-12-20 15:26 UTC,JAX @ HOU,JAX,Parker Washington,WR,,didNotPlay
+2026-12-20 15:26 UTC,JAX @ HOU,JAX,Albert Regis,DT,,didNotPlay
+2026-12-20 15:26 UTC,JAX @ HOU,JAX,Bryan Thomas Jr.,DE,,didNotPlay
+2026-12-20 15:26 UTC,JAX @ HOU,JAX,Quinn Ewers,QB,,didNotPlay
+2026-12-20 15:26 UTC,JAX @ HOU,JAX,Jalen Huskey,S,,didNotPlay
+2026-12-20 15:26 UTC,JAX @ HOU,JAX,CJ Williams,WR,,didNotPlay
+2026-12-20 15:26 UTC,NYJ @ ARI,ARI,Zachary Carter,DT,,didNotPlay
+2026-12-20 15:26 UTC,NYJ @ ARI,ARI,Eku Leota,LB,,didNotPlay
+2026-12-20 15:26 UTC,NYJ @ ARI,ARI,Jon Gaines II,G,,didNotPlay
+2026-12-20 15:26 UTC,NYJ @ ARI,ARI,Bam Knight,RB,,didNotPlay
+2026-12-20 15:26 UTC,NYJ @ ARI,ARI,Cody Simon,LB,,didNotPlay
+2026-12-20 15:26 UTC,NYJ @ ARI,ARI,Carson Beck,QB,Questionable,didNotPlay
+2026-12-20 15:26 UTC,NYJ @ ARI,ARI,Max Melton,CB,,didNotPlay
+2026-12-20 15:26 UTC,NYJ @ ARI,ARI,Joey Aguilar,QB,,didNotPlay
+2026-12-20 15:26 UTC,NYJ @ ARI,NYJ,Tim Patrick,WR,,didNotPlay
+2026-12-20 15:26 UTC,NYJ @ ARI,NYJ,Jack Heflin,DT,,didNotPlay
+2026-12-20 15:26 UTC,NYJ @ ARI,NYJ,Jordan Meredith,C,,didNotPlay
+2026-12-20 15:26 UTC,NYJ @ ARI,NYJ,Jelani Woods,TE,,didNotPlay
+2026-12-20 15:26 UTC,NYJ @ ARI,NYJ,Trevin Wallace,LB,,didNotPlay
+2026-12-20 15:26 UTC,NYJ @ ARI,NYJ,Cade Klubnik,QB,,didNotPlay
+2026-12-20 15:26 UTC,DEN @ LV,LV,Thomas Booker IV,DT,,didNotPlay
+2026-12-20 15:26 UTC,DEN @ LV,LV,JJ Pegues,DT,Questionable,didNotPlay
+2026-12-20 15:26 UTC,DEN @ LV,LV,Dont'e Thornton Jr.,WR,,didNotPlay
+2026-12-20 15:26 UTC,DEN @ LV,LV,Dalton Johnson,S,,didNotPlay
+2026-12-20 15:26 UTC,DEN @ LV,LV,Darrell Luter Jr.,CB,Questionable,didNotPlay
+2026-12-20 15:26 UTC,DEN @ LV,LV,Hezekiah Masses,CB,,didNotPlay
+2026-12-20 15:26 UTC,DEN @ LV,LV,Malik Benson,WR,,didNotPlay
+2026-12-20 15:26 UTC,DEN @ LV,LV,Carter Runyon,TE,,didNotPlay
+2026-12-20 15:26 UTC,DEN @ LV,DEN,Jarrett Stidham,QB,,didNotPlay
+2026-12-20 15:26 UTC,DEN @ LV,DEN,Taylor Rapp,S,,didNotPlay
+2026-12-20 15:26 UTC,DEN @ LV,DEN,Sam Ehlinger,QB,,didNotPlay
+2026-12-20 15:26 UTC,DEN @ LV,DEN,Tyler Onyedim,DT,,didNotPlay
+2026-12-20 15:26 UTC,DEN @ LV,DEN,Kage Casey,OT,,didNotPlay
+2026-12-20 15:26 UTC,DEN @ LV,DEN,Dallen Bentley,TE,,didNotPlay
+2026-12-20 15:26 UTC,DAL @ LAR,LAR,Larrell Murchison,DE,,didNotPlay
+2026-12-20 15:26 UTC,DAL @ LAR,LAR,Stetson Bennett IV,QB,,didNotPlay
+2026-12-20 15:26 UTC,DAL @ LAR,LAR,Desjuan Johnson,DE,,didNotPlay
+2026-12-20 15:26 UTC,DAL @ LAR,LAR,Omar Speights,LB,Out,didNotPlay
+2026-12-20 15:26 UTC,DAL @ LAR,LAR,Brennan Presley,WR,,didNotPlay
+2026-12-20 15:26 UTC,DAL @ LAR,LAR,Josh Wallace,CB,Out,didNotPlay
+2026-12-20 15:26 UTC,DAL @ LAR,LAR,Keagen Trost,OT,,didNotPlay
+2026-12-20 15:26 UTC,DAL @ LAR,LAR,Ty Simpson,QB,,didNotPlay
+2026-12-20 15:26 UTC,DAL @ LAR,DAL,KaVontae Turpin,WR,Questionable,didNotPlay
+2026-12-20 15:26 UTC,DAL @ LAR,DAL,Jake Ferguson,TE,Questionable,didNotPlay
+2026-12-20 15:26 UTC,DAL @ LAR,DAL,Elijah Klein,G,,didNotPlay
+2026-12-20 15:26 UTC,DAL @ LAR,DAL,Jonathan Mingo,WR,,didNotPlay
+2026-12-20 15:26 UTC,DAL @ LAR,DAL,Jaishawn Barham,LB,,didNotPlay
+2026-12-20 15:26 UTC,DAL @ LAR,DAL,Devin Moore,CB,,didNotPlay
+2026-12-20 15:26 UTC,DET @ MIN,MIN,Carson Wentz,QB,,didNotPlay
+2026-12-20 15:26 UTC,DET @ MIN,MIN,Kyler Murray,QB,,didNotPlay
+2026-12-20 15:26 UTC,DET @ MIN,MIN,Isaiah Rodgers,CB,,didNotPlay
+2026-12-20 15:26 UTC,DET @ MIN,MIN,Myles Price,WR,,didNotPlay
+2026-12-20 15:26 UTC,DET @ MIN,MIN,Max Brosmer,QB,,didNotPlay
+2026-12-20 15:26 UTC,DET @ MIN,MIN,Jakobe Thomas,S,,didNotPlay
+2026-12-20 15:26 UTC,DET @ MIN,DET,DeAndre Carter,WR,Out,didNotPlay
+2026-12-20 15:26 UTC,DET @ MIN,DET,Joshua Dobbs,QB,,didNotPlay
+2026-12-20 15:26 UTC,DET @ MIN,DET,Jimmy Morrissey,C,,didNotPlay
+2026-12-20 15:26 UTC,DET @ MIN,DET,Tyler Lacy,DT,Out,didNotPlay
+2026-12-20 15:26 UTC,DET @ MIN,DET,Jahmyr Gibbs,RB,,didNotPlay
+2026-12-20 15:26 UTC,DET @ MIN,DET,Ennis Rakestraw Jr.,CB,Questionable,didNotPlay
+2026-12-20 15:26 UTC,DET @ MIN,DET,Keith Abney II,CB,,didNotPlay
