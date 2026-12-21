@@ -1,0 +1,29 @@
+name: Score saved picks
+
+on:
+  schedule:
+    - cron: "0 15 * * 1,2,5"   # Mon, Tue, Fri at 10am ET, after the games before have posted their stats
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  grade:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Score saved picks against real results
+        run: python scripts/grade_picks.py
+      - name: Save results
+        run: |
+          git config user.name "football-hub bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || git commit -m "Score saved picks"
+          git pull --rebase
+          git push
