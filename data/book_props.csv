@@ -5618,399 +5618,415 @@ fetched_at,game,commence_time,book,stat,market,player,line,over_price,under_pric
 2026-12-21 00:00 UTC,DET@MIN,2026-12-21T01:20:00Z,bovada,rush_yds,player_rush_yds,Jordan Mason,49.5,115,-150
 2026-12-21 00:00 UTC,DET@MIN,2026-12-21T01:20:00Z,bovada,rush_yds,player_rush_yds,Jordan Mason,54.5,150,-200
 2026-12-21 00:00 UTC,DET@MIN,2026-12-21T01:20:00Z,bovada,rush_yds,player_rush_yds,Kirk Cousins,0.5,-115,-115
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,anytime_td,player_anytime_td,Kenneth Walker III,,-170,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,anytime_td,player_anytime_td,Rhamondre Stevenson,,155,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,anytime_td,player_anytime_td,Josh Downs,,210,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,anytime_td,player_anytime_td,Travis Kelce,,220,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,anytime_td,player_anytime_td,Rashee Rice,,290,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,anytime_td,player_anytime_td,Kansas City Chiefs D/ST,,370,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,anytime_td,player_anytime_td,New England Patriots D/ST,,475,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,anytime_td,player_anytime_td,Emmett Johnson,,500,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,anytime_td,player_anytime_td,Xavier Worthy,,600,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,anytime_td,player_anytime_td,Cyrus Allen,,600,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,anytime_td,player_anytime_td,Noah Gray,,650,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,anytime_td,player_anytime_td,Romeo Doubs,,650,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,anytime_td,player_anytime_td,Mack Hollins,,650,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,anytime_td,player_anytime_td,Patrick Mahomes,,700,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,anytime_td,player_anytime_td,Hunter Henry,,700,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,anytime_td,player_anytime_td,DeMario Douglas,,800,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,anytime_td,player_anytime_td,Eli Raridon,,800,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,anytime_td,player_anytime_td,Corey Kiner,,900,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,anytime_td,player_anytime_td,Lan Larison,,1000,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,anytime_td,player_anytime_td,Tommy DeVito,,1100,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,anytime_td,player_anytime_td,Jake Briningstool,,1500,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,anytime_td,player_anytime_td,John FitzPatrick,,1800,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,anytime_td,player_anytime_td,Andrew Armstrong,,1900,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,anytime_td,player_anytime_td,Efton Chism III,,2000,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,anytime_td,player_anytime_td,Kyle Williams,,2200,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,anytime_td,player_anytime_td,Jaydn Ott,,3500,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,anytime_td,player_anytime_td,Reggie Gilliam,,6000,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,anytime_td,player_anytime_td,Cameron Latu,,6000,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,pass_tds,player_pass_tds,Patrick Mahomes,1.5,-104,-123
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,pass_tds,player_pass_tds,Tommy DeVito,0.5,-119,-107
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,pass_yds,player_pass_yds,Patrick Mahomes,224.5,-112,-112
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,pass_yds,player_pass_yds,Tommy DeVito,160.5,-112,-112
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,rec_yds,player_reception_yds,Josh Downs,41.5,-113,-111
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,rec_yds,player_reception_yds,Travis Kelce,41.5,-109,-115
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,rec_yds,player_reception_yds,Rashee Rice,35.5,-109,-115
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,rec_yds,player_reception_yds,Mack Hollins,28.5,-114,-110
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,rec_yds,player_reception_yds,Romeo Doubs,28.5,-110,-114
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,rec_yds,player_reception_yds,Hunter Henry,26.5,-112,-112
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,rec_yds,player_reception_yds,DeMario Douglas,23.5,-113,-111
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,rec_yds,player_reception_yds,Rhamondre Stevenson,20.5,-113,-111
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,rec_yds,player_reception_yds,Cyrus Allen,19.5,-110,-114
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,rec_yds,player_reception_yds,Eli Raridon,17.5,-112,-112
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,rec_yds,player_reception_yds,Kenneth Walker III,17.5,-107,-118
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,rec_yds,player_reception_yds,Xavier Worthy,14.5,-117,-107
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,rec_yds,player_reception_yds,Emmett Johnson,14.5,-110,-114
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,rec_yds,player_reception_yds,Noah Gray,11.5,-112,-112
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,receptions,player_receptions,Josh Downs,3.5,-164,128
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,receptions,player_receptions,Travis Kelce,3.5,-127,100
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,receptions,player_receptions,Rashee Rice,3.5,118,-151
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,receptions,player_receptions,Rhamondre Stevenson,3.5,125,-160
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,receptions,player_receptions,Mack Hollins,2.5,-140,110
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,receptions,player_receptions,Hunter Henry,2.5,-133,104
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,receptions,player_receptions,Kenneth Walker III,2.5,-119,-107
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,receptions,player_receptions,Romeo Doubs,2.5,-101,-126
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,receptions,player_receptions,DeMario Douglas,2.5,119,-152
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,receptions,player_receptions,Eli Raridon,1.5,-187,146
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,receptions,player_receptions,Emmett Johnson,1.5,-156,122
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,receptions,player_receptions,Noah Gray,1.5,112,-143
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,receptions,player_receptions,Cyrus Allen,1.5,115,-147
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,receptions,player_receptions,Xavier Worthy,1.5,130,-167
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,rush_yds,player_rush_yds,Kenneth Walker III,85.5,-110,-114
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,rush_yds,player_rush_yds,Rhamondre Stevenson,50.5,-108,-116
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,rush_yds,player_rush_yds,Emmett Johnson,14.5,-118,-106
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,rush_yds,player_rush_yds,Tommy DeVito,14.5,-114,-110
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,rush_yds,player_rush_yds,Patrick Mahomes,7.5,-116,-108
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,anytime_td,player_anytime_td,Kenneth Walker III,,-165,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,anytime_td,player_anytime_td,Rhamondre Stevenson,,165,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,anytime_td,player_anytime_td,Travis Kelce,,220,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,anytime_td,player_anytime_td,Josh Downs,,250,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,anytime_td,player_anytime_td,Rashee Rice,,270,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,anytime_td,player_anytime_td,Emmett Johnson,,500,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,anytime_td,player_anytime_td,Cyrus Allen,,550,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,anytime_td,player_anytime_td,Noah Gray,,600,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,anytime_td,player_anytime_td,Xavier Worthy,,650,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,anytime_td,player_anytime_td,Romeo Doubs,,650,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,anytime_td,player_anytime_td,Mack Hollins,,650,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,anytime_td,player_anytime_td,Hunter Henry,,650,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,anytime_td,player_anytime_td,Patrick Mahomes,,700,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,anytime_td,player_anytime_td,Eli Raridon,,700,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,anytime_td,player_anytime_td,Kansas City Chiefs Defense,,900,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,anytime_td,player_anytime_td,DeMario Douglas,,900,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,anytime_td,player_anytime_td,New England Patriots Defense,,1000,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,anytime_td,player_anytime_td,Corey Kiner,,1000,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,anytime_td,player_anytime_td,Tommy DeVito,,1100,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,anytime_td,player_anytime_td,John FitzPatrick,,1600,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,anytime_td,player_anytime_td,Jake Briningstool,,1600,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,anytime_td,player_anytime_td,Andrew Armstrong,,2200,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,anytime_td,player_anytime_td,Efton Chism III,,2200,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,anytime_td,player_anytime_td,Kyle Williams,,2200,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,anytime_td,player_anytime_td,Jaydn Ott,,4000,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,anytime_td,player_anytime_td,Reggie Gilliam,,5000,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,anytime_td,player_anytime_td,Cameron Latu,,5500,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,pass_tds,player_pass_tds,Tommy DeVito,0.5,-114,-114
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,pass_tds,player_pass_tds,Patrick Mahomes,1.5,-108,-120
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,pass_yds,player_pass_yds,Patrick Mahomes,228.5,-113,-113
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,pass_yds,player_pass_yds,Tommy DeVito,159.5,-113,-113
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,rec_yds,player_reception_yds,Emmett Johnson,13.5,-113,-113
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,rec_yds,player_reception_yds,Rhamondre Stevenson,18.5,-113,-113
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,rec_yds,player_reception_yds,Xavier Worthy,14.5,-113,-113
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,rec_yds,player_reception_yds,Kenneth Walker III,16.5,-113,-113
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,rec_yds,player_reception_yds,Noah Gray,10.5,-113,-113
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,rec_yds,player_reception_yds,Travis Kelce,41.5,-113,-113
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,rec_yds,player_reception_yds,Rashee Rice,34.5,-113,-113
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,rec_yds,player_reception_yds,Romeo Doubs,27.5,-113,-113
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,rec_yds,player_reception_yds,DeMario Douglas,23.5,-113,-113
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,rec_yds,player_reception_yds,Hunter Henry,26.5,-113,-113
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,rec_yds,player_reception_yds,Eli Raridon,18.5,-113,-113
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,rec_yds,player_reception_yds,Josh Downs,41.5,-113,-113
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,rec_yds,player_reception_yds,Cyrus Allen,19.5,-113,-113
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,rec_yds,player_reception_yds,Mack Hollins,27.5,-113,-113
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,receptions,player_receptions,Kenneth Walker III,2.5,-122,-108
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,receptions,player_receptions,Emmett Johnson,1.5,-140,106
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,receptions,player_receptions,Xavier Worthy,1.5,154,-210
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,receptions,player_receptions,Noah Gray,1.5,120,-160
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,receptions,player_receptions,Travis Kelce,3.5,-130,-102
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,receptions,player_receptions,Hunter Henry,2.5,-132,100
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,receptions,player_receptions,Romeo Doubs,2.5,-114,-114
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,receptions,player_receptions,DeMario Douglas,2.5,104,-138
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,receptions,player_receptions,Eli Raridon,1.5,-188,140
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,receptions,player_receptions,Josh Downs,4.5,134,-180
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,receptions,player_receptions,Rashee Rice,3.5,120,-160
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,receptions,player_receptions,Cyrus Allen,1.5,-102,-130
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,receptions,player_receptions,Rhamondre Stevenson,3.5,112,-148
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,receptions,player_receptions,Mack Hollins,2.5,-144,108
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,rush_yds,player_rush_yds,Kenneth Walker III,87.5,-113,-113
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,rush_yds,player_rush_yds,Rhamondre Stevenson,52.5,-113,-113
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,rush_yds,player_rush_yds,Patrick Mahomes,7.5,-120,-106
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,rush_yds,player_rush_yds,Emmett Johnson,14.5,-113,-113
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,rush_yds,player_rush_yds,Tommy DeVito,15.5,-113,-113
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Travis Kelce,,200,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Jake Briningstool,,1400,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Jaydn Ott,,2900,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Kenneth Walker III,,-200,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Andrew Armstrong,,1700,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Cyrus Allen,,550,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Emmett Johnson,,400,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Patrick Mahomes,,600,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Noah Gray,,600,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Xavier Worthy,,550,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Rashee Rice,,250,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Josh Downs,,210,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Kyle Williams,,1900,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Reggie Gilliam,,3400,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,anytime_td,player_anytime_td,DeMario Douglas,,800,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Lan Larison,,1000,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Rhamondre Stevenson,,150,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Hunter Henry,,600,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Tommy DeVito,,1000,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Romeo Doubs,,600,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Mack Hollins,,650,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Eli Raridon,,700,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Efton Chism III,,1900,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Corey Kiner,,900,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Cameron Latu,,3400,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,pass_tds,player_pass_tds,Patrick Mahomes,1.5,-105,-123
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,pass_tds,player_pass_tds,Tommy DeVito,0.5,-116,-111
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,pass_yds,player_pass_yds,Patrick Mahomes,225.5,-118,-110
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,pass_yds,player_pass_yds,Tommy DeVito,160.5,-115,-112
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,rec_yds,player_reception_yds,Travis Kelce,41.5,-115,-112
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,rec_yds,player_reception_yds,Kenneth Walker III,17.5,-111,-116
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,rec_yds,player_reception_yds,Rashee Rice,35.5,-110,-118
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,rec_yds,player_reception_yds,Romeo Doubs,28.5,-109,-119
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,rec_yds,player_reception_yds,Xavier Worthy,14.5,-116,-111
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,rec_yds,player_reception_yds,Josh Downs,41.5,-115,-112
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,rec_yds,player_reception_yds,Emmett Johnson,13.5,-111,-116
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,rec_yds,player_reception_yds,Cyrus Allen,19.5,-115,-112
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,rec_yds,player_reception_yds,Rhamondre Stevenson,18.5,-114,-114
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,rec_yds,player_reception_yds,Eli Raridon,18.5,-109,-119
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,rec_yds,player_reception_yds,Mack Hollins,28.5,-116,-111
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,rec_yds,player_reception_yds,Hunter Henry,26.5,-114,-114
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,rec_yds,player_reception_yds,DeMario Douglas,23.5,-112,-115
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,rec_yds,player_reception_yds,Noah Gray,10.5,-116,-111
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,receptions,player_receptions,Romeo Doubs,2.5,-105,-123
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,receptions,player_receptions,Noah Gray,1.5,113,-147
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,receptions,player_receptions,Emmett Johnson,1.5,-147,113
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,receptions,player_receptions,Xavier Worthy,1.5,139,-182
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,receptions,player_receptions,Rashee Rice,3.5,120,-156
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,receptions,player_receptions,Kyle Williams,0.5,134,-175
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,receptions,player_receptions,DeMario Douglas,2.5,117,-152
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,receptions,player_receptions,Travis Kelce,3.5,-130,101
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,receptions,player_receptions,Kenneth Walker III,2.5,-122,-106
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,receptions,player_receptions,Cyrus Allen,1.5,110,-143
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,receptions,player_receptions,Rhamondre Stevenson,3.5,118,-154
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,receptions,player_receptions,Mack Hollins,2.5,-141,109
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,receptions,player_receptions,Hunter Henry,2.5,-145,112
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,receptions,player_receptions,Josh Downs,4.5,141,-185
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,receptions,player_receptions,Eli Raridon,1.5,-192,147
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,rush_yds,player_rush_yds,Tommy DeVito,14.5,-118,-110
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,rush_yds,player_rush_yds,Kenneth Walker III,87.5,-115,-112
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,rush_yds,player_rush_yds,Emmett Johnson,14.5,-118,-110
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,rush_yds,player_rush_yds,Patrick Mahomes,7.5,-120,-108
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,rush_yds,player_rush_yds,Rhamondre Stevenson,51.5,-112,-115
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,anytime_td,player_anytime_td,Kenneth Walker III,,-180,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,anytime_td,player_anytime_td,Romeo Doubs,,540,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,anytime_td,player_anytime_td,Rashee Rice,,255,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,anytime_td,player_anytime_td,Cyrus Allen,,550,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,anytime_td,player_anytime_td,John FitzPatrick,,2200,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,anytime_td,player_anytime_td,Reggie Gilliam,,2900,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,anytime_td,player_anytime_td,DeMario Douglas,,700,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,anytime_td,player_anytime_td,Patrick Mahomes,,575,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,anytime_td,player_anytime_td,Travis Kelce,,220,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,anytime_td,player_anytime_td,Xavier Worthy,,440,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,anytime_td,player_anytime_td,Eli Raridon,,750,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,anytime_td,player_anytime_td,Efton Chism III,,2200,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,anytime_td,player_anytime_td,Corey Kiner,,650,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,anytime_td,player_anytime_td,Josh Downs,,250,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,anytime_td,player_anytime_td,Jaydn Ott,,4000,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,anytime_td,player_anytime_td,Tommy DeVito,,900,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,anytime_td,player_anytime_td,Kyle Williams,,3500,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,anytime_td,player_anytime_td,Emmett Johnson,,475,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,anytime_td,player_anytime_td,Rhamondre Stevenson,,165,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,anytime_td,player_anytime_td,Hunter Henry,,540,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,anytime_td,player_anytime_td,Cameron Latu,,3500,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,anytime_td,player_anytime_td,Noah Gray,,700,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,anytime_td,player_anytime_td,Andrew Armstrong,,2800,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,anytime_td,player_anytime_td,Jake Briningstool,,1800,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,anytime_td,player_anytime_td,Lan Larison,,1700,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,anytime_td,player_anytime_td,Mack Hollins,,600,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,pass_tds,player_pass_tds,Patrick Mahomes,1.5,-105,-127
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,pass_tds,player_pass_tds,Tommy DeVito,0.5,-118,-113
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,pass_yds,player_pass_yds,Tommy DeVito,162.5,-117,-114
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,pass_yds,player_pass_yds,Patrick Mahomes,223.5,-115,-115
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,rec_yds,player_reception_yds,Mack Hollins,28.5,-115,-115
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,rec_yds,player_reception_yds,Hunter Henry,25.5,-114,-117
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,rec_yds,player_reception_yds,Romeo Doubs,27.5,-114,-117
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,rec_yds,player_reception_yds,Kenneth Walker III,17.5,-121,-110
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,rec_yds,player_reception_yds,Rhamondre Stevenson,17.5,-121,-110
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,rec_yds,player_reception_yds,Eli Raridon,17.5,-117,-114
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,rec_yds,player_reception_yds,Xavier Worthy,14.5,-112,-120
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,rec_yds,player_reception_yds,Rashee Rice,33.5,-114,-117
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,rec_yds,player_reception_yds,Emmett Johnson,13.5,-109,-122
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,rec_yds,player_reception_yds,Josh Downs,38.5,-118,-113
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,rec_yds,player_reception_yds,Travis Kelce,39.5,-118,-113
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,rec_yds,player_reception_yds,DeMario Douglas,21.5,-113,-118
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,rec_yds,player_reception_yds,Cyrus Allen,18.5,-118,-113
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,receptions,player_receptions,Eli Raridon,2.5,135,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,receptions,player_receptions,Romeo Doubs,2.5,-124,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,receptions,player_receptions,Rhamondre Stevenson,3.5,118,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,receptions,player_receptions,Josh Downs,3.5,-137,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,receptions,player_receptions,Mack Hollins,3.5,135,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,receptions,player_receptions,Xavier Worthy,1.5,150,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,receptions,player_receptions,Travis Kelce,3.5,-125,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,receptions,player_receptions,Rashee Rice,3.5,125,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,receptions,player_receptions,Cyrus Allen,1.5,107,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,receptions,player_receptions,Emmett Johnson,1.5,-159,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,receptions,player_receptions,Kenneth Walker III,2.5,-137,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,receptions,player_receptions,DeMario Douglas,2.5,133,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,receptions,player_receptions,Hunter Henry,2.5,-148,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,rush_yds,player_rush_yds,Tommy DeVito,12.5,-121,-110
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,rush_yds,player_rush_yds,Rhamondre Stevenson,49.5,-114,-117
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,rush_yds,player_rush_yds,Patrick Mahomes,7.5,-113,-118
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,rush_yds,player_rush_yds,Kenneth Walker III,84.5,-114,-117
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,rush_yds,player_rush_yds,Emmett Johnson,12.5,-122,-109
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,anytime_td,player_anytime_td,Efton Chism III,,2200,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,anytime_td,player_anytime_td,Eli Raridon,,775,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,anytime_td,player_anytime_td,Andrew Armstrong,,2200,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,anytime_td,player_anytime_td,Corey Kiner,,900,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,anytime_td,player_anytime_td,Romeo Doubs,,625,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,anytime_td,player_anytime_td,Cameron Latu,,5500,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,anytime_td,player_anytime_td,Tommy DeVito,,1000,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,anytime_td,player_anytime_td,Josh Downs,,250,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,anytime_td,player_anytime_td,Travis Kelce,,220,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,anytime_td,player_anytime_td,Kansas City Chiefs D/ST,,425,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,anytime_td,player_anytime_td,Cyrus Allen,,550,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,anytime_td,player_anytime_td,Emmett Johnson,,500,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,anytime_td,player_anytime_td,New England Patriots D/ST,,650,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,anytime_td,player_anytime_td,Jake Briningstool,,1700,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,anytime_td,player_anytime_td,Reggie Gilliam,,5000,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,anytime_td,player_anytime_td,Rashee Rice,,290,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,anytime_td,player_anytime_td,DeMario Douglas,,825,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,anytime_td,player_anytime_td,Xavier Worthy,,650,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,anytime_td,player_anytime_td,Noah Gray,,725,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,anytime_td,player_anytime_td,Rhamondre Stevenson,,155,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,anytime_td,player_anytime_td,Patrick Mahomes,,650,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,anytime_td,player_anytime_td,Kenneth Walker III,,-155,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,anytime_td,player_anytime_td,Mack Hollins,,625,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,anytime_td,player_anytime_td,Hunter Henry,,650,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,pass_tds,player_pass_tds,Tommy DeVito,0.5,-115,-115
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,pass_tds,player_pass_tds,Patrick Mahomes,1.5,-105,-130
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,pass_yds,player_pass_yds,Tommy DeVito,161.5,-115,-115
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,pass_yds,player_pass_yds,Patrick Mahomes,229.5,-115,-115
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,rec_yds,player_reception_yds,Josh Downs,41.5,-120,-111
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,rec_yds,player_reception_yds,Rashee Rice,35.5,-111,-118
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,rec_yds,player_reception_yds,DeMario Douglas,19.5,-135,100
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,rec_yds,player_reception_yds,Rhamondre Stevenson,17.5,-120,-110
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,rec_yds,player_reception_yds,Kenneth Walker III,17.5,-115,-115
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,rec_yds,player_reception_yds,Cyrus Allen,16.5,-135,100
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,rec_yds,player_reception_yds,Xavier Worthy,12.5,-110,-120
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,rec_yds,player_reception_yds,Emmett Johnson,12.5,-120,-111
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,rec_yds,player_reception_yds,Travis Kelce,41.5,-115,-115
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,rec_yds,player_reception_yds,Romeo Doubs,26.5,-115,-115
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,rec_yds,player_reception_yds,Noah Gray,10.5,-120,-110
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,rec_yds,player_reception_yds,Hunter Henry,24.5,-120,-110
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,rec_yds,player_reception_yds,Mack Hollins,29.5,-111,-120
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,rec_yds,player_reception_yds,Eli Raridon,14.5,-140,105
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,receptions,player_receptions,Travis Kelce,3.5,-145,105
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,receptions,player_receptions,Rashee Rice,3.5,115,-155
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,receptions,player_receptions,Xavier Worthy,1.5,130,-175
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,receptions,player_receptions,Cyrus Allen,1.5,105,-145
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,receptions,player_receptions,Kenneth Walker III,2.5,-120,-110
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,receptions,player_receptions,Rhamondre Stevenson,3.5,120,-160
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,receptions,player_receptions,Mack Hollins,2.5,-135,100
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,receptions,player_receptions,Josh Downs,3.5,-160,120
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,receptions,player_receptions,Romeo Doubs,2.5,100,-135
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,receptions,player_receptions,DeMario Douglas,2.5,120,-160
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,receptions,player_receptions,Emmett Johnson,1.5,-155,115
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,receptions,player_receptions,Hunter Henry,2.5,-140,105
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,receptions,player_receptions,Noah Gray,1.5,105,-140
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,receptions,player_receptions,Eli Raridon,1.5,-210,155
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,rush_yds,player_rush_yds,Tommy DeVito,14.5,-120,-110
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,rush_yds,player_rush_yds,Kenneth Walker III,89.5,-105,-125
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,rush_yds,player_rush_yds,Rhamondre Stevenson,51.5,-115,-115
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,rush_yds,player_rush_yds,Emmett Johnson,12.5,-125,-105
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,rush_yds,player_rush_yds,Patrick Mahomes,8.5,-115,-115
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,anytime_td,player_anytime_td,Noah Gray,,625,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,anytime_td,player_anytime_td,Xavier Worthy,,600,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,anytime_td,player_anytime_td,Jake Briningstool,,1500,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,anytime_td,player_anytime_td,Andrew Armstrong,,1900,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,anytime_td,player_anytime_td,John FitzPatrick,,1800,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,anytime_td,player_anytime_td,Jaydn Ott,,3300,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,anytime_td,player_anytime_td,Cyrus Allen,,600,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,anytime_td,player_anytime_td,Emmett Johnson,,500,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,anytime_td,player_anytime_td,Josh Downs,,210,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,anytime_td,player_anytime_td,Patrick Mahomes,,700,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,anytime_td,player_anytime_td,Cameron Latu,,6000,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,anytime_td,player_anytime_td,Corey Kiner,,900,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,anytime_td,player_anytime_td,Romeo Doubs,,625,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,anytime_td,player_anytime_td,Lan Larison,,1000,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,anytime_td,player_anytime_td,DeMario Douglas,,800,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,anytime_td,player_anytime_td,Eli Raridon,,800,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,anytime_td,player_anytime_td,Hunter Henry,,700,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,anytime_td,player_anytime_td,Mack Hollins,,625,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,anytime_td,player_anytime_td,Efton Chism III,,2000,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,anytime_td,player_anytime_td,Reggie Gilliam,,6000,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,anytime_td,player_anytime_td,Rhamondre Stevenson,,155,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,anytime_td,player_anytime_td,Kyle Williams,,2200,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,anytime_td,player_anytime_td,Tommy DeVito,,1100,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,anytime_td,player_anytime_td,New England Patriots Defense,,460,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,anytime_td,player_anytime_td,Kenneth Walker III,,-173,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,anytime_td,player_anytime_td,Rashee Rice,,290,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,anytime_td,player_anytime_td,Travis Kelce,,220,
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,pass_tds,player_pass_tds,Patrick Mahomes,1.5,-115,-115
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,pass_tds,player_pass_tds,Tommy DeVito,0.5,-115,-115
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,pass_yds,player_pass_yds,Patrick Mahomes,225.5,-115,-115
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rec_yds,player_reception_yds,Cyrus Allen,19.5,-115,-115
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rec_yds,player_reception_yds,DeMario Douglas,23.5,-105,-125
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rec_yds,player_reception_yds,Eli Raridon,18.5,100,-130
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rec_yds,player_reception_yds,Emmett Johnson,13.5,-110,-120
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rec_yds,player_reception_yds,Hunter Henry,26.5,-115,-115
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rec_yds,player_reception_yds,Josh Downs,31.5,-210,155
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rec_yds,player_reception_yds,Josh Downs,36.5,-150,115
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rec_yds,player_reception_yds,Josh Downs,41.5,-115,-115
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rec_yds,player_reception_yds,Josh Downs,46.5,115,-150
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rec_yds,player_reception_yds,Josh Downs,51.5,145,-190
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rec_yds,player_reception_yds,Kenneth Walker III,16.5,-115,-115
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rec_yds,player_reception_yds,Mack Hollins,28.5,-115,-115
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rec_yds,player_reception_yds,Noah Gray,10.5,-125,-105
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rec_yds,player_reception_yds,Rashee Rice,24.5,-230,170
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rec_yds,player_reception_yds,Rashee Rice,29.5,-160,120
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rec_yds,player_reception_yds,Rashee Rice,34.5,-115,-115
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rec_yds,player_reception_yds,Rashee Rice,39.5,115,-150
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rec_yds,player_reception_yds,Rashee Rice,44.5,150,-200
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rec_yds,player_reception_yds,Romeo Doubs,28.5,100,-130
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rec_yds,player_reception_yds,Travis Kelce,31.5,-210,155
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rec_yds,player_reception_yds,Travis Kelce,36.5,-150,115
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rec_yds,player_reception_yds,Travis Kelce,41.5,-115,-115
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rec_yds,player_reception_yds,Travis Kelce,46.5,115,-150
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rec_yds,player_reception_yds,Travis Kelce,51.5,145,-190
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rec_yds,player_reception_yds,Xavier Worthy,14.5,-120,-110
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,receptions,player_receptions,Cyrus Allen,1.5,120,-160
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,receptions,player_receptions,DeMario Douglas,2.5,120,-160
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,receptions,player_receptions,Eli Raridon,2.5,165,-220
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,receptions,player_receptions,Emmett Johnson,1.5,-145,110
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,receptions,player_receptions,Hunter Henry,2.5,-135,105
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,receptions,player_receptions,Josh Downs,4.5,145,-190
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,receptions,player_receptions,Kenneth Walker III,2.5,-130,100
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,receptions,player_receptions,Mack Hollins,2.5,-145,110
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,receptions,player_receptions,Noah Gray,1.5,120,-160
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,receptions,player_receptions,Rashee Rice,3.5,120,-160
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,receptions,player_receptions,Romeo Doubs,2.5,-105,-125
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,receptions,player_receptions,Travis Kelce,3.5,-130,100
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,receptions,player_receptions,Xavier Worthy,1.5,145,-190
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rush_yds,player_rush_yds,Emmett Johnson,11.5,-125,-105
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rush_yds,player_rush_yds,Kenneth Walker III,66.5,-340,240
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rush_yds,player_rush_yds,Kenneth Walker III,76.5,-190,145
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rush_yds,player_rush_yds,Kenneth Walker III,86.5,-120,-110
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rush_yds,player_rush_yds,Kenneth Walker III,96.5,130,-170
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rush_yds,player_rush_yds,Kenneth Walker III,106.5,190,-260
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rush_yds,player_rush_yds,Patrick Mahomes,7.5,-130,100
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rush_yds,player_rush_yds,Rhamondre Stevenson,42.5,-215,160
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rush_yds,player_rush_yds,Rhamondre Stevenson,47.5,-160,120
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rush_yds,player_rush_yds,Rhamondre Stevenson,52.5,-115,-115
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rush_yds,player_rush_yds,Rhamondre Stevenson,57.5,115,-150
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rush_yds,player_rush_yds,Rhamondre Stevenson,62.5,150,-200
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rush_yds,player_rush_yds,Tommy DeVito,13.5,-120,-110
-2026-12-21 14:50 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rush_yds,player_rush_yds,TreVeyon Henderson,17.5,-115,-115
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,anytime_td,player_anytime_td,Kenneth Walker III,,-170,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,anytime_td,player_anytime_td,Rhamondre Stevenson,,190,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,anytime_td,player_anytime_td,Travis Kelce,,215,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,anytime_td,player_anytime_td,Josh Downs,,260,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,anytime_td,player_anytime_td,Rashee Rice,,275,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,anytime_td,player_anytime_td,Kansas City Chiefs D/ST,,380,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,anytime_td,player_anytime_td,Emmett Johnson,,500,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,anytime_td,player_anytime_td,New England Patriots D/ST,,500,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,anytime_td,player_anytime_td,Mack Hollins,,550,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,anytime_td,player_anytime_td,Cyrus Allen,,600,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,anytime_td,player_anytime_td,Xavier Worthy,,650,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,anytime_td,player_anytime_td,Hunter Henry,,650,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,anytime_td,player_anytime_td,Noah Gray,,700,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,anytime_td,player_anytime_td,Romeo Doubs,,750,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,anytime_td,player_anytime_td,Eli Raridon,,750,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,anytime_td,player_anytime_td,Patrick Mahomes,,800,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,anytime_td,player_anytime_td,DeMario Douglas,,950,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,anytime_td,player_anytime_td,Tommy DeVito,,1200,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,anytime_td,player_anytime_td,Corey Kiner,,1300,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,anytime_td,player_anytime_td,Jake Briningstool,,1800,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,anytime_td,player_anytime_td,Lan Larison,,2200,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,anytime_td,player_anytime_td,Andrew Armstrong,,2500,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,anytime_td,player_anytime_td,Kyle Williams,,3000,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,anytime_td,player_anytime_td,Efton Chism III,,3500,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,anytime_td,player_anytime_td,Jaydn Ott,,5000,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,anytime_td,player_anytime_td,Reggie Gilliam,,5000,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,anytime_td,player_anytime_td,Cameron Latu,,6000,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,pass_tds,player_pass_tds,Patrick Mahomes,1.5,-115,-111
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,pass_tds,player_pass_tds,Tommy DeVito,0.5,-121,-106
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,pass_yds,player_pass_yds,Patrick Mahomes,232.5,-112,-112
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,pass_yds,player_pass_yds,Tommy DeVito,163.5,-111,-113
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,rec_yds,player_reception_yds,Travis Kelce,44.5,-110,-114
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,rec_yds,player_reception_yds,Josh Downs,43.5,-112,-112
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,rec_yds,player_reception_yds,Rashee Rice,35.5,-110,-114
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,rec_yds,player_reception_yds,Mack Hollins,28.5,-112,-112
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,rec_yds,player_reception_yds,Hunter Henry,27.5,-111,-113
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,rec_yds,player_reception_yds,Romeo Doubs,25.5,-112,-112
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,rec_yds,player_reception_yds,DeMario Douglas,22.5,-113,-111
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,rec_yds,player_reception_yds,Rhamondre Stevenson,20.5,-111,-113
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,rec_yds,player_reception_yds,Cyrus Allen,19.5,-113,-111
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,rec_yds,player_reception_yds,Eli Raridon,18.5,-112,-112
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,rec_yds,player_reception_yds,Kenneth Walker III,17.5,-111,-113
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,rec_yds,player_reception_yds,Emmett Johnson,15.5,-111,-113
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,rec_yds,player_reception_yds,Xavier Worthy,14.5,-111,-113
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,rec_yds,player_reception_yds,Noah Gray,11.5,-113,-111
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,receptions,player_receptions,Josh Downs,4.5,126,-161
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,receptions,player_receptions,Travis Kelce,3.5,-147,115
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,receptions,player_receptions,Rhamondre Stevenson,3.5,-110,-116
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,receptions,player_receptions,Rashee Rice,3.5,116,-148
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,receptions,player_receptions,Mack Hollins,2.5,-149,116
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,receptions,player_receptions,Hunter Henry,2.5,-144,113
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,receptions,player_receptions,Kenneth Walker III,2.5,-138,108
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,receptions,player_receptions,Romeo Doubs,2.5,-102,-125
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,receptions,player_receptions,DeMario Douglas,2.5,108,-138
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,receptions,player_receptions,Eli Raridon,1.5,-176,138
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,receptions,player_receptions,Emmett Johnson,1.5,-150,117
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,receptions,player_receptions,Cyrus Allen,1.5,107,-136
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,receptions,player_receptions,Noah Gray,1.5,107,-137
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,receptions,player_receptions,Xavier Worthy,1.5,137,-175
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,rush_yds,player_rush_yds,Kenneth Walker III,89.5,-112,-112
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,rush_yds,player_rush_yds,Rhamondre Stevenson,52.5,-115,-109
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,rush_yds,player_rush_yds,Corey Kiner,18.5,-109,-116
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,rush_yds,player_rush_yds,Emmett Johnson,16.5,-110,-114
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,rush_yds,player_rush_yds,Tommy DeVito,16.5,-106,-118
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,draftkings,rush_yds,player_rush_yds,Patrick Mahomes,6.5,-113,-111
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,anytime_td,player_anytime_td,Kenneth Walker III,,-170,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,anytime_td,player_anytime_td,Rhamondre Stevenson,,190,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,anytime_td,player_anytime_td,Travis Kelce,,220,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,anytime_td,player_anytime_td,Josh Downs,,270,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,anytime_td,player_anytime_td,Rashee Rice,,280,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,anytime_td,player_anytime_td,Emmett Johnson,,550,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,anytime_td,player_anytime_td,Cyrus Allen,,600,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,anytime_td,player_anytime_td,Mack Hollins,,600,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,anytime_td,player_anytime_td,Hunter Henry,,600,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,anytime_td,player_anytime_td,Xavier Worthy,,650,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,anytime_td,player_anytime_td,Noah Gray,,650,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,anytime_td,player_anytime_td,Kansas City Chiefs Defense,,700,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,anytime_td,player_anytime_td,Romeo Doubs,,700,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,anytime_td,player_anytime_td,Patrick Mahomes,,750,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,anytime_td,player_anytime_td,Eli Raridon,,750,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,anytime_td,player_anytime_td,New England Patriots Defense,,800,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,anytime_td,player_anytime_td,DeMario Douglas,,1000,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,anytime_td,player_anytime_td,Corey Kiner,,1300,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,anytime_td,player_anytime_td,Tommy DeVito,,1400,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,anytime_td,player_anytime_td,Jake Briningstool,,1600,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,anytime_td,player_anytime_td,Lan Larison,,1900,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,anytime_td,player_anytime_td,Andrew Armstrong,,2200,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,anytime_td,player_anytime_td,Efton Chism III,,3300,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,anytime_td,player_anytime_td,Kyle Williams,,3500,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,anytime_td,player_anytime_td,Jaydn Ott,,5000,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,anytime_td,player_anytime_td,Reggie Gilliam,,6500,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,anytime_td,player_anytime_td,Cameron Latu,,6500,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,pass_tds,player_pass_tds,Patrick Mahomes,1.5,-106,-122
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,pass_tds,player_pass_tds,Tommy DeVito,0.5,-118,-110
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,pass_yds,player_pass_yds,Patrick Mahomes,228.5,-113,-113
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,pass_yds,player_pass_yds,Tommy DeVito,159.5,-113,-113
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,rec_yds,player_reception_yds,Romeo Doubs,26.5,-113,-113
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,rec_yds,player_reception_yds,DeMario Douglas,22.5,-113,-113
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,rec_yds,player_reception_yds,Hunter Henry,26.5,-113,-113
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,rec_yds,player_reception_yds,Eli Raridon,18.5,-113,-113
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,rec_yds,player_reception_yds,Emmett Johnson,15.5,-113,-113
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,rec_yds,player_reception_yds,Rhamondre Stevenson,20.5,-113,-113
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,rec_yds,player_reception_yds,Josh Downs,41.5,-113,-113
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,rec_yds,player_reception_yds,Xavier Worthy,14.5,-113,-113
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,rec_yds,player_reception_yds,Kenneth Walker III,16.5,-113,-113
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,rec_yds,player_reception_yds,Noah Gray,10.5,-113,-113
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,rec_yds,player_reception_yds,Cyrus Allen,19.5,-113,-113
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,rec_yds,player_reception_yds,Travis Kelce,42.5,-113,-113
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,rec_yds,player_reception_yds,Rashee Rice,34.5,-113,-113
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,rec_yds,player_reception_yds,Mack Hollins,27.5,-113,-113
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,receptions,player_receptions,Kenneth Walker III,2.5,-122,-108
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,receptions,player_receptions,Hunter Henry,2.5,-132,100
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,receptions,player_receptions,Romeo Doubs,2.5,-102,-130
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,receptions,player_receptions,DeMario Douglas,2.5,112,-148
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,receptions,player_receptions,Eli Raridon,1.5,-188,140
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,receptions,player_receptions,Josh Downs,4.5,134,-180
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,receptions,player_receptions,Emmett Johnson,1.5,-140,106
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,receptions,player_receptions,Xavier Worthy,1.5,148,-200
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,receptions,player_receptions,Noah Gray,1.5,120,-160
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,receptions,player_receptions,Rashee Rice,3.5,120,-160
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,receptions,player_receptions,Travis Kelce,3.5,-130,-102
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,receptions,player_receptions,Cyrus Allen,1.5,106,-140
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,receptions,player_receptions,Rhamondre Stevenson,3.5,102,-136
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,receptions,player_receptions,Mack Hollins,2.5,-144,108
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,rush_yds,player_rush_yds,Tommy DeVito,15.5,-113,-113
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,rush_yds,player_rush_yds,Emmett Johnson,16.5,-113,-113
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,rush_yds,player_rush_yds,Corey Kiner,17.5,-113,-113
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,rush_yds,player_rush_yds,Kenneth Walker III,87.5,-113,-113
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,rush_yds,player_rush_yds,Rhamondre Stevenson,52.5,-113,-113
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,fanduel,rush_yds,player_rush_yds,Patrick Mahomes,5.5,-113,-113
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Travis Kelce,,200,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Jake Briningstool,,1400,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Jaydn Ott,,2900,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Kenneth Walker III,,-200,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Andrew Armstrong,,1700,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Cyrus Allen,,550,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Emmett Johnson,,450,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Patrick Mahomes,,600,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Noah Gray,,600,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Xavier Worthy,,550,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Rashee Rice,,260,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Josh Downs,,240,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Kyle Williams,,2400,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Reggie Gilliam,,3400,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,anytime_td,player_anytime_td,DeMario Douglas,,800,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Lan Larison,,1100,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Rhamondre Stevenson,,160,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Hunter Henry,,600,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Tommy DeVito,,1000,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Romeo Doubs,,600,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Mack Hollins,,500,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Eli Raridon,,650,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Efton Chism III,,2400,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Corey Kiner,,900,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Cameron Latu,,3400,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,pass_tds,player_pass_tds,Patrick Mahomes,1.5,-109,-119
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,pass_tds,player_pass_tds,Tommy DeVito,0.5,-118,-110
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,pass_yds,player_pass_yds,Tommy DeVito,155.5,-114,-114
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,pass_yds,player_pass_yds,Patrick Mahomes,230.5,-103,-125
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,rec_yds,player_reception_yds,Rashee Rice,34.5,-118,-110
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,rec_yds,player_reception_yds,Travis Kelce,42.5,-114,-114
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,rec_yds,player_reception_yds,Xavier Worthy,14.5,-114,-114
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,rec_yds,player_reception_yds,Hunter Henry,27.5,-118,-110
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,rec_yds,player_reception_yds,Kenneth Walker III,16.5,-119,-109
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,rec_yds,player_reception_yds,Cyrus Allen,19.5,-115,-112
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,rec_yds,player_reception_yds,Eli Raridon,18.5,-114,-114
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,rec_yds,player_reception_yds,DeMario Douglas,22.5,-115,-112
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,rec_yds,player_reception_yds,Rhamondre Stevenson,20.5,-114,-114
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,rec_yds,player_reception_yds,Noah Gray,11.5,-114,-114
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,rec_yds,player_reception_yds,Mack Hollins,27.5,-114,-114
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,rec_yds,player_reception_yds,Josh Downs,42.5,-114,-114
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,rec_yds,player_reception_yds,Emmett Johnson,15.5,-114,-114
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,rec_yds,player_reception_yds,Romeo Doubs,25.5,-114,-114
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,receptions,player_receptions,Romeo Doubs,2.5,102,-132
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,receptions,player_receptions,Noah Gray,1.5,113,-147
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,receptions,player_receptions,Emmett Johnson,1.5,-145,112
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,receptions,player_receptions,Xavier Worthy,1.5,136,-179
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,receptions,player_receptions,Rashee Rice,3.5,115,-149
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,receptions,player_receptions,DeMario Douglas,2.5,106,-137
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,receptions,player_receptions,Travis Kelce,3.5,-139,107
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,receptions,player_receptions,Kenneth Walker III,2.5,-130,100
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,receptions,player_receptions,Cyrus Allen,1.5,109,-141
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,receptions,player_receptions,Rhamondre Stevenson,3.5,100,-130
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,receptions,player_receptions,Mack Hollins,2.5,-141,109
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,receptions,player_receptions,Hunter Henry,2.5,-130,100
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,receptions,player_receptions,Josh Downs,4.5,132,-172
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,receptions,player_receptions,Eli Raridon,1.5,-169,130
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,rush_yds,player_rush_yds,Kenneth Walker III,88.5,-112,-115
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,rush_yds,player_rush_yds,Rhamondre Stevenson,52.5,-116,-111
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,rush_yds,player_rush_yds,Patrick Mahomes,6.5,-103,-125
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,rush_yds,player_rush_yds,Corey Kiner,18.5,-110,-118
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,rush_yds,player_rush_yds,Emmett Johnson,16.5,-114,-114
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betonlineag,rush_yds,player_rush_yds,Tommy DeVito,16.5,-109,-119
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,anytime_td,player_anytime_td,Kenneth Walker III,,-186,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,anytime_td,player_anytime_td,Romeo Doubs,,575,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,anytime_td,player_anytime_td,Rashee Rice,,250,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,anytime_td,player_anytime_td,Cyrus Allen,,550,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,anytime_td,player_anytime_td,Reggie Gilliam,,3300,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,anytime_td,player_anytime_td,DeMario Douglas,,700,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,anytime_td,player_anytime_td,Patrick Mahomes,,575,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,anytime_td,player_anytime_td,Travis Kelce,,215,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,anytime_td,player_anytime_td,Xavier Worthy,,480,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,anytime_td,player_anytime_td,Eli Raridon,,750,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,anytime_td,player_anytime_td,Efton Chism III,,2500,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,anytime_td,player_anytime_td,Corey Kiner,,700,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,anytime_td,player_anytime_td,Josh Downs,,245,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,anytime_td,player_anytime_td,Jaydn Ott,,4000,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,anytime_td,player_anytime_td,Tommy DeVito,,900,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,anytime_td,player_anytime_td,Kyle Williams,,2900,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,anytime_td,player_anytime_td,Emmett Johnson,,480,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,anytime_td,player_anytime_td,Rhamondre Stevenson,,170,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,anytime_td,player_anytime_td,Hunter Henry,,525,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,anytime_td,player_anytime_td,Cameron Latu,,3500,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,anytime_td,player_anytime_td,Noah Gray,,650,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,anytime_td,player_anytime_td,Andrew Armstrong,,2000,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,anytime_td,player_anytime_td,Jake Briningstool,,1900,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,anytime_td,player_anytime_td,Lan Larison,,1500,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,anytime_td,player_anytime_td,Mack Hollins,,600,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,pass_tds,player_pass_tds,Patrick Mahomes,1.5,-105,-127
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,pass_tds,player_pass_tds,Tommy DeVito,0.5,-117,-114
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,pass_yds,player_pass_yds,Patrick Mahomes,222.5,-115,-115
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,pass_yds,player_pass_yds,Tommy DeVito,159.5,-115,-115
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,rec_yds,player_reception_yds,Kenneth Walker III,16.5,-120,-112
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,rec_yds,player_reception_yds,Cyrus Allen,17.5,-118,-112
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,rec_yds,player_reception_yds,Hunter Henry,25.5,-115,-115
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,rec_yds,player_reception_yds,Josh Downs,40.5,-113,-118
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,rec_yds,player_reception_yds,Romeo Doubs,24.5,-117,-114
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,rec_yds,player_reception_yds,Rhamondre Stevenson,18.5,-115,-114
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,rec_yds,player_reception_yds,Travis Kelce,41.5,-113,-118
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,rec_yds,player_reception_yds,Rashee Rice,33.5,-115,-115
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,rec_yds,player_reception_yds,Emmett Johnson,13.5,-121,-110
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,rec_yds,player_reception_yds,Eli Raridon,15.5,-120,-112
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,rec_yds,player_reception_yds,Mack Hollins,25.5,-118,-112
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,rec_yds,player_reception_yds,Noah Gray,9.5,-118,-112
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,rec_yds,player_reception_yds,Xavier Worthy,11.5,-118,-113
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,rec_yds,player_reception_yds,DeMario Douglas,21.5,-117,-114
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,receptions,player_receptions,Romeo Doubs,2.5,-112,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,receptions,player_receptions,Rhamondre Stevenson,3.5,100,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,receptions,player_receptions,Josh Downs,3.5,-150,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,receptions,player_receptions,Eli Raridon,1.5,-200,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,receptions,player_receptions,Xavier Worthy,1.5,165,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,receptions,player_receptions,Travis Kelce,3.5,-136,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,receptions,player_receptions,Noah Gray,1.5,123,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,receptions,player_receptions,Rashee Rice,3.5,120,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,receptions,player_receptions,Cyrus Allen,1.5,115,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,receptions,player_receptions,Emmett Johnson,1.5,-177,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,receptions,player_receptions,Kenneth Walker III,2.5,-136,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,receptions,player_receptions,DeMario Douglas,2.5,108,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,receptions,player_receptions,Hunter Henry,2.5,-159,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,receptions,player_receptions,Mack Hollins,2.5,-155,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,rush_yds,player_rush_yds,Rhamondre Stevenson,50.5,-114,-117
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,rush_yds,player_rush_yds,Kenneth Walker III,86.5,-115,-115
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,rush_yds,player_rush_yds,Emmett Johnson,14.5,-117,-114
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,rush_yds,player_rush_yds,Tommy DeVito,14.5,-114,-117
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betrivers,rush_yds,player_rush_yds,Patrick Mahomes,5.5,-112,-120
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,anytime_td,player_anytime_td,Efton Chism III,,2200,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,anytime_td,player_anytime_td,Eli Raridon,,775,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,anytime_td,player_anytime_td,Andrew Armstrong,,2200,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,anytime_td,player_anytime_td,Corey Kiner,,900,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,anytime_td,player_anytime_td,Romeo Doubs,,625,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,anytime_td,player_anytime_td,Cameron Latu,,4500,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,anytime_td,player_anytime_td,Tommy DeVito,,900,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,anytime_td,player_anytime_td,Josh Downs,,275,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,anytime_td,player_anytime_td,Travis Kelce,,220,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,anytime_td,player_anytime_td,Kansas City Chiefs D/ST,,425,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,anytime_td,player_anytime_td,Cyrus Allen,,550,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,anytime_td,player_anytime_td,Emmett Johnson,,500,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,anytime_td,player_anytime_td,New England Patriots D/ST,,575,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,anytime_td,player_anytime_td,Jake Briningstool,,1750,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,anytime_td,player_anytime_td,Reggie Gilliam,,5000,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,anytime_td,player_anytime_td,Rashee Rice,,290,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,anytime_td,player_anytime_td,DeMario Douglas,,825,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,anytime_td,player_anytime_td,Xavier Worthy,,650,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,anytime_td,player_anytime_td,Noah Gray,,775,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,anytime_td,player_anytime_td,Rhamondre Stevenson,,170,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,anytime_td,player_anytime_td,Patrick Mahomes,,700,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,anytime_td,player_anytime_td,Kenneth Walker III,,-160,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,anytime_td,player_anytime_td,Mack Hollins,,625,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,anytime_td,player_anytime_td,Hunter Henry,,625,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,pass_tds,player_pass_tds,Tommy DeVito,0.5,-115,-115
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,pass_tds,player_pass_tds,Patrick Mahomes,1.5,-105,-125
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,pass_yds,player_pass_yds,Patrick Mahomes,230.5,-105,-125
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,pass_yds,player_pass_yds,Tommy DeVito,159.5,-110,-120
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,rec_yds,player_reception_yds,Josh Downs,41.5,-120,-110
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,rec_yds,player_reception_yds,Rashee Rice,34.5,-115,-115
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,rec_yds,player_reception_yds,Kenneth Walker III,16.5,-120,-110
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,rec_yds,player_reception_yds,Xavier Worthy,12.5,-111,-120
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,rec_yds,player_reception_yds,Emmett Johnson,13.5,-125,-105
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,rec_yds,player_reception_yds,Travis Kelce,41.5,-115,-115
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,rec_yds,player_reception_yds,DeMario Douglas,21.5,-115,-115
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,rec_yds,player_reception_yds,Noah Gray,10.5,-115,-115
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,rec_yds,player_reception_yds,Hunter Henry,24.5,-150,110
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,rec_yds,player_reception_yds,Eli Raridon,15.5,-135,100
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,rec_yds,player_reception_yds,Romeo Doubs,24.5,-135,100
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,rec_yds,player_reception_yds,Cyrus Allen,18.5,-115,-115
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,rec_yds,player_reception_yds,Rhamondre Stevenson,18.5,-111,-118
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,rec_yds,player_reception_yds,Mack Hollins,26.5,-120,-111
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,receptions,player_receptions,Travis Kelce,3.5,-145,105
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,receptions,player_receptions,Rashee Rice,3.5,115,-155
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,receptions,player_receptions,Xavier Worthy,1.5,135,-185
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,receptions,player_receptions,Cyrus Allen,1.5,105,-140
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,receptions,player_receptions,Kenneth Walker III,2.5,-115,-115
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,receptions,player_receptions,Rhamondre Stevenson,3.5,-105,-125
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,receptions,player_receptions,Mack Hollins,2.5,-135,100
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,receptions,player_receptions,Josh Downs,3.5,-160,120
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,receptions,player_receptions,Romeo Doubs,2.5,105,-140
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,receptions,player_receptions,DeMario Douglas,2.5,105,-140
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,receptions,player_receptions,Emmett Johnson,1.5,-155,115
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,receptions,player_receptions,Hunter Henry,2.5,-140,105
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,receptions,player_receptions,Noah Gray,1.5,120,-160
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,receptions,player_receptions,Eli Raridon,1.5,-190,140
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,rush_yds,player_rush_yds,Tommy DeVito,15.5,-115,-115
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,rush_yds,player_rush_yds,Kenneth Walker III,88.5,-115,-115
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,rush_yds,player_rush_yds,Rhamondre Stevenson,50.5,-115,-115
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,betmgm,rush_yds,player_rush_yds,Emmett Johnson,16.5,-105,-125
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,anytime_td,player_anytime_td,Noah Gray,,700,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,anytime_td,player_anytime_td,Xavier Worthy,,625,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,anytime_td,player_anytime_td,Jake Briningstool,,1800,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,anytime_td,player_anytime_td,Andrew Armstrong,,2500,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,anytime_td,player_anytime_td,Jaydn Ott,,5000,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,anytime_td,player_anytime_td,Cyrus Allen,,600,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,anytime_td,player_anytime_td,Emmett Johnson,,500,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,anytime_td,player_anytime_td,Josh Downs,,255,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,anytime_td,player_anytime_td,Patrick Mahomes,,800,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,anytime_td,player_anytime_td,Cameron Latu,,6000,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,anytime_td,player_anytime_td,Corey Kiner,,1300,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,anytime_td,player_anytime_td,Romeo Doubs,,725,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,anytime_td,player_anytime_td,Lan Larison,,2200,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,anytime_td,player_anytime_td,DeMario Douglas,,900,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,anytime_td,player_anytime_td,Eli Raridon,,725,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,anytime_td,player_anytime_td,Hunter Henry,,625,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,anytime_td,player_anytime_td,Mack Hollins,,500,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,anytime_td,player_anytime_td,Efton Chism III,,3300,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,anytime_td,player_anytime_td,Reggie Gilliam,,5000,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,anytime_td,player_anytime_td,Rhamondre Stevenson,,190,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,anytime_td,player_anytime_td,Kyle Williams,,2800,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,anytime_td,player_anytime_td,Tommy DeVito,,1200,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,anytime_td,player_anytime_td,New England Patriots Defense,,500,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,anytime_td,player_anytime_td,Kenneth Walker III,,-173,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,anytime_td,player_anytime_td,Rashee Rice,,275,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,anytime_td,player_anytime_td,Travis Kelce,,215,
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,pass_tds,player_pass_tds,Patrick Mahomes,1.5,-120,-110
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,pass_tds,player_pass_tds,Tommy DeVito,0.5,-120,-110
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,pass_yds,player_pass_yds,Patrick Mahomes,202.5,-280,205
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,pass_yds,player_pass_yds,Patrick Mahomes,212.5,-210,155
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,pass_yds,player_pass_yds,Patrick Mahomes,222.5,-160,120
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,pass_yds,player_pass_yds,Patrick Mahomes,232.5,-125,-105
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,pass_yds,player_pass_yds,Patrick Mahomes,242.5,100,-130
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,pass_yds,player_pass_yds,Patrick Mahomes,252.5,130,-170
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,pass_yds,player_pass_yds,Patrick Mahomes,262.5,160,-215
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,pass_yds,player_pass_yds,Tommy DeVito,133.5,-260,190
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,pass_yds,player_pass_yds,Tommy DeVito,143.5,-190,145
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,pass_yds,player_pass_yds,Tommy DeVito,153.5,-145,110
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,pass_yds,player_pass_yds,Tommy DeVito,163.5,-115,-115
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,pass_yds,player_pass_yds,Tommy DeVito,173.5,110,-145
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,pass_yds,player_pass_yds,Tommy DeVito,183.5,140,-185
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,pass_yds,player_pass_yds,Tommy DeVito,193.5,175,-240
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rec_yds,player_reception_yds,Cyrus Allen,19.5,-115,-115
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rec_yds,player_reception_yds,DeMario Douglas,22.5,-115,-115
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rec_yds,player_reception_yds,Eli Raridon,18.5,-115,-115
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rec_yds,player_reception_yds,Emmett Johnson,15.5,-115,-115
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rec_yds,player_reception_yds,Hunter Henry,27.5,-115,-115
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rec_yds,player_reception_yds,Josh Downs,33.5,-210,155
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rec_yds,player_reception_yds,Josh Downs,38.5,-150,115
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rec_yds,player_reception_yds,Josh Downs,43.5,-115,-115
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rec_yds,player_reception_yds,Josh Downs,48.5,110,-145
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rec_yds,player_reception_yds,Josh Downs,53.5,145,-190
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rec_yds,player_reception_yds,Kenneth Walker III,17.5,-115,-115
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rec_yds,player_reception_yds,Mack Hollins,28.5,-115,-115
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rec_yds,player_reception_yds,Noah Gray,11.5,-115,-115
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rec_yds,player_reception_yds,Rashee Rice,25.5,-220,165
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rec_yds,player_reception_yds,Rashee Rice,30.5,-160,120
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rec_yds,player_reception_yds,Rashee Rice,35.5,-115,-115
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rec_yds,player_reception_yds,Rashee Rice,40.5,115,-150
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rec_yds,player_reception_yds,Rashee Rice,45.5,150,-200
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rec_yds,player_reception_yds,Rhamondre Stevenson,20.5,-115,-115
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rec_yds,player_reception_yds,Romeo Doubs,25.5,-115,-115
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rec_yds,player_reception_yds,Travis Kelce,34.5,-210,155
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rec_yds,player_reception_yds,Travis Kelce,39.5,-150,115
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rec_yds,player_reception_yds,Travis Kelce,44.5,-115,-115
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rec_yds,player_reception_yds,Travis Kelce,49.5,110,-145
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rec_yds,player_reception_yds,Travis Kelce,54.5,140,-185
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rec_yds,player_reception_yds,Xavier Worthy,14.5,-115,-115
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,receptions,player_receptions,Cyrus Allen,1.5,105,-135
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,receptions,player_receptions,DeMario Douglas,2.5,105,-135
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,receptions,player_receptions,Eli Raridon,1.5,-180,135
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,receptions,player_receptions,Emmett Johnson,1.5,-150,115
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,receptions,player_receptions,Hunter Henry,2.5,-145,110
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,receptions,player_receptions,Josh Downs,4.5,125,-165
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,receptions,player_receptions,Kenneth Walker III,2.5,-145,110
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,receptions,player_receptions,Mack Hollins,2.5,-150,115
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,receptions,player_receptions,Noah Gray,1.5,105,-135
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,receptions,player_receptions,Rashee Rice,3.5,115,-150
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,receptions,player_receptions,Rhamondre Stevenson,3.5,-110,-120
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,receptions,player_receptions,Romeo Doubs,2.5,-105,-125
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,receptions,player_receptions,Travis Kelce,3.5,-145,110
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,receptions,player_receptions,Xavier Worthy,1.5,135,-180
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rush_yds,player_rush_yds,Corey Kiner,18.5,-110,-120
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rush_yds,player_rush_yds,Emmett Johnson,16.5,-115,-115
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rush_yds,player_rush_yds,Kenneth Walker III,69.5,-320,230
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rush_yds,player_rush_yds,Kenneth Walker III,79.5,-185,140
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rush_yds,player_rush_yds,Kenneth Walker III,89.5,-115,-115
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rush_yds,player_rush_yds,Kenneth Walker III,99.5,135,-180
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rush_yds,player_rush_yds,Kenneth Walker III,109.5,200,-275
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rush_yds,player_rush_yds,Patrick Mahomes,6.5,-115,-115
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rush_yds,player_rush_yds,Rhamondre Stevenson,42.5,-230,170
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rush_yds,player_rush_yds,Rhamondre Stevenson,47.5,-165,125
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rush_yds,player_rush_yds,Rhamondre Stevenson,52.5,-120,-110
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rush_yds,player_rush_yds,Rhamondre Stevenson,57.5,110,-145
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rush_yds,player_rush_yds,Rhamondre Stevenson,62.5,145,-190
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rush_yds,player_rush_yds,Tommy DeVito,16.5,-110,-120
+2026-12-21 23:55 UTC,NE@KC,2026-12-22T01:15:00Z,bovada,rush_yds,player_rush_yds,TreVeyon Henderson,17.5,-115,-115
