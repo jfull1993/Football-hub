@@ -19,11 +19,12 @@ from fetch_props import build_logs
 HISTORY = "data/pick_history.csv"
 GRADED = "data/graded_picks.csv"
 REPORT = "data/bias_report.csv"
+DIAG = "data/model_vs_line.csv"
 LINE_STATS = ["pass_yds", "completions", "pass_tds", "rush_yds", "carries", "receptions", "rec_yds"]
 ALL_STATS = LINE_STATS + ["anytime_td"]
 GRADED_FIELDS = ["gameday", "game_id", "gsis_id", "name", "pos", "team", "stat", "saved_on", "actual",
                  "a_line", "a_p", "a_over", "b_line", "b_p", "b_over", "book_line", "bk_over",
-                 "b_book_p", "bp_book_p", "book_p"]
+                 "b_book_p", "bp_book_p", "book_p", "a_mean", "b_mean"]
 REPORT_FIELDS = ["stat", "source", "n", "avg_pred_over", "actual_over", "gap", "brier", "book_brier_same_props",
                  "pick_hit_rate", "first_gameday", "last_gameday", "updated"]
 SOURCES = [("Model A", "a_p", "a_over"), ("Model B", "b_book_p", "bk_over"),
@@ -98,7 +99,8 @@ def grade(history, actuals, today):
                "a_line": r.get("a_line", ""), "a_p": r.get("a_p_over", ""), "b_line": r.get("b_line", ""),
                "b_p": r.get("b_p_over", ""), "book_line": r.get("book_line", ""),
                "b_book_p": r.get("b_p_over", "") if td else r.get("b_p_at_book", ""),
-               "bp_book_p": "" if td else r.get("bp_p_at_book", ""), "book_p": r.get("book_p_over", "")}
+               "bp_book_p": "" if td else r.get("bp_p_at_book", ""), "book_p": r.get("book_p_over", ""),
+               "a_mean": r.get("a_mean", ""), "b_mean": r.get("b_mean", "")}
         row["a_over"] = a if td else outcome(a, a_line)
         row["b_over"] = a if td else outcome(a, b_line)
         row["bk_over"] = a if td else outcome(a, bk_line)
@@ -138,6 +140,38 @@ def report(graded, updated):
     return out
 
 
+DIAG_FIELDS = ["stat", "n", "avg_book_line", "avg_actual", "avg_model_a_mean", "avg_model_b_mean",
+               "a_mean_vs_actual", "b_mean_vs_actual", "book_line_vs_actual", "avg_book_over_p", "avg_b_over_p",
+               "updated"]
+
+
+def diagnose(graded, updated):
+    """Why do the models lean Under? Compare each model's average expected value with the sportsbook's line and with
+    what really happened, on props that have a sportsbook line. If the model mean sits below the line by more than the
+    actual results do, the model is underestimating players (for example because it learns from games where a player
+    got hurt)."""
+    out = []
+    for stat in LINE_STATS:
+        rows = [r for r in graded if r["stat"] == stat and num(r.get("book_line")) is not None
+                and num(r.get("actual")) is not None and num(r.get("b_mean")) is not None]
+        if not rows:
+            continue
+        n = len(rows)
+        avg = lambda k: sum(num(r[k]) for r in rows) / n
+        a_rows = [r for r in rows if num(r.get("a_mean")) is not None]
+        bl, ac, bm = avg("book_line"), avg("actual"), avg("b_mean")
+        am = sum(num(r["a_mean"]) for r in a_rows) / len(a_rows) if a_rows else None
+        bp = [r for r in rows if num(r.get("b_book_p")) is not None and num(r.get("book_p")) is not None]
+        out.append({"stat": stat, "n": n, "avg_book_line": round(bl, 2), "avg_actual": round(ac, 2),
+                    "avg_model_a_mean": "" if am is None else round(am, 2), "avg_model_b_mean": round(bm, 2),
+                    "a_mean_vs_actual": "" if am is None else round(am - ac, 2),
+                    "b_mean_vs_actual": round(bm - ac, 2), "book_line_vs_actual": round(bl - ac, 2),
+                    "avg_book_over_p": round(sum(num(r["book_p"]) for r in bp) / len(bp), 4) if bp else "",
+                    "avg_b_over_p": round(sum(num(r["b_book_p"]) for r in bp) / len(bp), 4) if bp else "",
+                    "updated": updated})
+    return out
+
+
 def write(path, fields, rows):
     os.makedirs("data", exist_ok=True)
     with open(path, "w", newline="", encoding="utf-8") as f:
@@ -173,11 +207,19 @@ def main():
     write(GRADED, GRADED_FIELDS, graded)
     rep = report(graded, now.strftime("%Y-%m-%d %H:%M UTC"))
     write(REPORT, REPORT_FIELDS, rep)
+    diag = diagnose(graded, now.strftime("%Y-%m-%d %H:%M UTC"))
+    write(DIAG, DIAG_FIELDS, diag)
     print(f"Scored {len(new)} props this run; {len(graded)} scored in total.")
     allrows = [r for r in rep if r["stat"] == "ALL lines"]
     for r in allrows:
         print(f"  {r['source']}: said Over {float(r['avg_pred_over']) * 100:.1f}% of the time, "
               f"Over hit {float(r['actual_over']) * 100:.1f}% (n={r['n']}, score {r['brier']})")
+    if diag:
+        print("Average per stat on props with a sportsbook line (model minus actual: negative = model expects too little):")
+        for d in diag:
+            print(f"  {d['stat']:12s} n={d['n']:4d} line {d['avg_book_line']:7.2f}  actual {d['avg_actual']:7.2f}  "
+                  f"Model B mean {d['avg_model_b_mean']:7.2f}  (B minus actual {d['b_mean_vs_actual']:+.2f}, "
+                  f"book line minus actual {d['book_line_vs_actual']:+.2f})")
 
 
 if __name__ == "__main__":
