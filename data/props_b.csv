@@ -1,9 +1,9 @@
 gsis_id,stat,name,b_mean,variant,b_line,b_floor,b_ceiling,b_p_over,b_p_at_a_line,book_line,b_p_at_book
-00-0039163,completions,C.J. Stroud,20.292,B,20.5,16.8,23.9,0.483,0.274,,
+00-0039163,completions,C.J. Stroud,20.234,B,20.5,16.7,23.7,0.48,0.264,,
 00-0039163,pass_tds,C.J. Stroud,1.3,B,1.5,0.7,2.0,0.37,0.171,1.5,0.37
 00-0039163,pass_yds,C.J. Stroud,222.952,B,218.5,168.1,268.5,0.503,0.444,252.5,0.314
 00-0035685,anytime_td,David Montgomery,0.356,B,,,,0.356,,,
-00-0035685,carries,David Montgomery,14.048,B,13.5,10.8,17.7,0.537,0.596,,
+00-0035685,carries,David Montgomery,14.047,B,13.5,10.8,17.7,0.537,0.596,,
 00-0035685,rec_yds,David Montgomery,13.838,B,8.5,0.0,20.9,0.513,0.307,,
 00-0035685,receptions,David Montgomery,1.757,B,1.5,1.0,2.9,0.497,0.497,,
 00-0035685,rush_yds,David Montgomery,41.957,B,37.5,21.3,63.5,0.503,0.563,,
@@ -32,10 +32,10 @@ gsis_id,stat,name,b_mean,variant,b_line,b_floor,b_ceiling,b_p_over,b_p_at_a_line
 00-0034383,anytime_td,Dalton Schultz,0.202,B,,,,0.202,,,
 00-0034383,rec_yds,Dalton Schultz,32.277,B,29.5,14.0,51.0,0.493,0.52,22.5,0.58
 00-0034383,receptions,Dalton Schultz,2.981,B,2.5,2.0,4.0,0.483,0.483,2.5,0.483
-00-0039398,completions,Joe Milton III,11.918,B,10.5,1.7,16.6,0.51,0.51,,
+00-0039398,completions,Joe Milton III,11.863,B,10.5,1.8,16.5,0.51,0.51,,
 00-0039398,pass_tds,Joe Milton III,0.635,B,0.5,0.0,1.1,0.477,0.477,0.5,0.477
 00-0039398,pass_yds,Joe Milton III,138.046,B,121.5,14.6,198.7,0.498,0.535,170.5,0.339
-00-0038400,completions,Tanner McKee,7.793,B,5.5,0.8,10.8,0.506,0.274,,
+00-0038400,completions,Tanner McKee,7.739,B,5.5,0.8,10.8,0.497,0.264,,
 00-0038400,pass_tds,Tanner McKee,0.365,B,0.5,0.0,0.7,0.503,0.503,,
 00-0038400,pass_yds,Tanner McKee,83.786,B,52.5,3.0,128.6,0.497,0.366,,
 00-0034844,anytime_td,Saquon Barkley,0.191,B,,,,0.191,,,
@@ -58,7 +58,7 @@ gsis_id,stat,name,b_mean,variant,b_line,b_floor,b_ceiling,b_p_over,b_p_at_a_line
 00-0041483,rec_yds,Eli Stowers,18.012,B,13.5,3.7,26.1,0.503,0.643,12.5,0.52
 00-0041483,receptions,Eli Stowers,1.617,B,1.5,0.0,2.1,0.427,0.427,1.5,0.427
 00-0030061,anytime_td,Zach Ertz,0.108,B,,,,0.108,,,
-00-0034857,completions,Josh Allen,19.847,B,20.5,16.9,23.9,0.49,0.43,,
+00-0034857,completions,Josh Allen,19.819,B,20.5,16.9,24.1,0.5,0.437,,
 00-0034857,pass_tds,Josh Allen,2.028,B,1.5,1.0,2.8,0.603,0.328,1.5,0.603
 00-0034857,pass_yds,Josh Allen,254.306,B,255.5,208.4,305.2,0.503,0.434,252.5,0.52
 00-0034857,rush_yds,Josh Allen,34.337,B,26.5,12.2,46.1,0.507,0.294,40.5,0.311
@@ -77,7 +77,7 @@ gsis_id,stat,name,b_mean,variant,b_line,b_floor,b_ceiling,b_p_over,b_p_at_a_line
 00-0038933,anytime_td,Dalton Kincaid,0.242,B,,,,0.242,,,
 00-0038933,rec_yds,Dalton Kincaid,37.967,B,31.5,17.2,50.2,0.5,0.384,39.5,0.367
 00-0038933,receptions,Dalton Kincaid,3.241,B,2.5,2.0,4.0,0.61,0.61,3.5,0.344
-00-0039732,completions,Bo Nix,22.554,B,22.5,18.4,26.6,0.5,0.37,,
+00-0039732,completions,Bo Nix,22.537,B,22.5,18.4,26.5,0.497,0.364,,
 00-0039732,pass_tds,Bo Nix,1.862,B,1.5,1.0,2.1,0.556,0.556,1.5,0.556
 00-0039732,pass_yds,Bo Nix,255.815,B,258.5,209.6,306.6,0.5,0.37,233.5,0.633
 00-0041496,anytime_td,Jonah Coleman,0.537,B,,,,0.537,,,
@@ -96,7 +96,7 @@ gsis_id,stat,name,b_mean,variant,b_line,b_floor,b_ceiling,b_p_over,b_p_at_a_line
 00-0040134,receptions,Pat Bryant,3.989,B,3.5,2.0,6.0,0.566,0.42,3.5,0.566
 00-0039868,anytime_td,Troy Franklin,0.149,B,,,,0.149,,,
 00-0036422,anytime_td,Adam Trautman,0.136,B,,,,0.136,,,
-00-0039918,completions,Caleb Williams,19.319,B,20.5,16.2,24.2,0.487,0.228,,
+00-0039918,completions,Caleb Williams,19.303,B,20.5,16.1,24.3,0.493,0.231,,
 00-0039918,pass_tds,Caleb Williams,1.758,B,1.5,1.0,2.1,0.513,0.221,1.5,0.513
 00-0039918,pass_yds,Caleb Williams,237.924,B,244.5,188.2,291.1,0.5,0.301,252.5,0.463
 00-0039918,rush_yds,Caleb Williams,22.077,B,15.5,4.2,30.7,0.503,0.387,17.5,0.453
@@ -118,7 +118,7 @@ gsis_id,stat,name,b_mean,variant,b_line,b_floor,b_ceiling,b_p_over,b_p_at_a_line
 00-0039919,rec_yds,Rome Odunze,58.324,B,53.5,34.6,85.2,0.503,0.354,64.5,0.377
 00-0039919,receptions,Rome Odunze,3.912,B,3.5,2.0,5.9,0.556,0.257,4.5,0.384
 00-0041558,anytime_td,Sam Roush,0.145,B,,,,0.145,,,
-00-0036264,completions,Jordan Love,20.211,B,20.5,16.6,23.7,0.473,0.407,,
+00-0036264,completions,Jordan Love,20.205,B,20.5,16.7,23.7,0.477,0.41,,
 00-0036264,pass_tds,Jordan Love,1.608,B,1.5,1.0,2.1,0.49,0.214,2.5,0.214
 00-0036264,pass_yds,Jordan Love,243.724,B,244.5,200.1,289.7,0.5,0.38,282.5,0.294
 00-0038685,rec_yds,Chris Brooks,14.899,B,9.5,0.0,23.3,0.5,0.5,,
@@ -140,11 +140,11 @@ gsis_id,stat,name,b_mean,variant,b_line,b_floor,b_ceiling,b_p_over,b_p_at_a_line
 00-0040009,anytime_td,Savion Williams,0.161,B,,,,0.161,,,
 00-0040009,rec_yds,Savion Williams,26.088,B,21.5,8.6,38.2,0.493,0.327,23.5,0.463
 00-0040009,receptions,Savion Williams,2.329,B,1.5,1.0,3.0,0.603,0.38,2.5,0.38
-00-0026498,completions,Matthew Stafford,19.606,B,20.5,16.6,24.5,0.507,0.749,,
+00-0026498,completions,Matthew Stafford,19.577,B,20.5,16.4,24.5,0.497,0.746,,
 00-0026498,pass_tds,Matthew Stafford,1.073,B,0.5,0.0,1.9,0.646,0.324,1.5,0.324
 00-0026498,pass_yds,Matthew Stafford,199.846,B,211.5,148.3,255.4,0.503,0.752,230.5,0.374
 00-0039738,anytime_td,Blake Corum,0.407,B,,,,0.407,,,
-00-0039738,carries,Blake Corum,14.617,B,14.5,11.0,17.6,0.5,0.623,,
+00-0039738,carries,Blake Corum,14.616,B,14.5,11.0,17.6,0.5,0.623,,
 00-0039738,rec_yds,Blake Corum,10.714,B,6.5,0.0,16.7,0.517,0.517,13.5,0.334
 00-0039738,receptions,Blake Corum,1.353,B,1.5,0.0,2.0,0.343,0.343,1.5,0.343
 00-0039738,rush_yds,Blake Corum,72.264,B,68.5,45.6,94.9,0.503,0.364,95.5,0.251
@@ -166,7 +166,7 @@ gsis_id,stat,name,b_mean,variant,b_line,b_floor,b_ceiling,b_p_over,b_p_at_a_line
 00-0033110,anytime_td,Tyler Higbee,0.148,B,,,,0.148,,,
 00-0033110,rec_yds,Tyler Higbee,27.147,B,20.5,7.1,38.4,0.497,0.696,37.5,0.267
 00-0033110,receptions,Tyler Higbee,2.473,B,2.5,1.0,4.0,0.523,0.686,3.5,0.314
-00-0034869,completions,Sam Darnold,16.655,B,18.5,14.3,22.5,0.473,0.6,,
+00-0034869,completions,Sam Darnold,16.639,B,18.5,14.3,22.6,0.48,0.603,,
 00-0034869,pass_tds,Sam Darnold,1.405,B,1.5,1.0,2.0,0.483,0.483,1.5,0.483
 00-0034869,pass_yds,Sam Darnold,203.284,B,210.5,152.9,252.6,0.5,0.606,215.5,0.473
 00-0038797,anytime_td,Emanuel Wilson,0.312,B,,,,0.312,,,
@@ -192,7 +192,7 @@ gsis_id,stat,name,b_mean,variant,b_line,b_floor,b_ceiling,b_p_over,b_p_at_a_line
 00-0039793,anytime_td,AJ Barner,0.18,B,,,,0.18,,,
 00-0039793,rec_yds,AJ Barner,24.892,B,17.5,6.1,36.0,0.5,0.434,19.5,0.45
 00-0039793,receptions,AJ Barner,2.334,B,2.5,1.0,3.0,0.397,0.397,2.5,0.397
-00-0036442,completions,Joe Burrow,22.389,B,22.5,17.8,25.8,0.477,0.324,,
+00-0036442,completions,Joe Burrow,22.333,B,21.5,17.4,25.4,0.5,0.297,,
 00-0036442,pass_tds,Joe Burrow,2.024,B,1.5,1.0,2.8,0.602,0.326,2.5,0.326
 00-0036442,pass_yds,Joe Burrow,268.172,B,266.5,215.5,309.4,0.5,0.209,307.5,0.268
 00-0038597,anytime_td,Chase Brown,0.425,B,,,,0.425,,,
@@ -214,7 +214,7 @@ gsis_id,stat,name,b_mean,variant,b_line,b_floor,b_ceiling,b_p_over,b_p_at_a_line
 00-0036410,receptions,Tee Higgins,4.34,B,4.5,3.0,6.0,0.483,0.483,4.5,0.483
 00-0035631,anytime_td,Drew Sample,0.166,B,,,,0.166,,,
 00-0034829,anytime_td,Mike Gesicki,0.199,B,,,,0.199,,,
-00-0039164,completions,Anthony Richardson,11.621,B,10.5,1.7,16.2,0.492,0.492,,
+00-0039164,completions,Anthony Richardson,11.55,B,10.5,1.7,16.1,0.489,0.489,,
 00-0039164,pass_tds,Anthony Richardson,0.892,B,0.5,0.0,1.1,0.59,0.59,1.5,0.234
 00-0039164,pass_yds,Anthony Richardson,149.606,B,156.5,56.4,213.2,0.493,0.563,197.5,0.301
 00-0039164,rush_yds,Anthony Richardson,32.942,B,27.5,11.6,45.3,0.5,0.218,48.5,0.211
@@ -239,7 +239,7 @@ gsis_id,stat,name,b_mean,variant,b_line,b_floor,b_ceiling,b_p_over,b_p_at_a_line
 00-0040128,anytime_td,Tyler Warren,0.28,B,,,,0.28,,,
 00-0040128,rec_yds,Tyler Warren,46.312,B,42.5,23.6,64.6,0.503,0.453,37.5,0.547
 00-0040128,receptions,Tyler Warren,4.546,B,4.5,3.0,6.0,0.46,0.46,4.5,0.46
-00-0029604,completions,Kirk Cousins,24.803,B,24.5,20.3,28.3,0.473,0.244,,
+00-0029604,completions,Kirk Cousins,24.787,B,24.5,20.4,28.3,0.474,0.246,,
 00-0029604,pass_tds,Kirk Cousins,1.789,B,1.5,1.0,2.1,0.52,0.52,1.5,0.52
 00-0029604,pass_yds,Kirk Cousins,264.82,B,263.5,212.8,307.4,0.5,0.4,251.5,0.547
 00-0033293,anytime_td,Aaron Jones,0.4,B,,,,0.4,,,
@@ -262,7 +262,7 @@ gsis_id,stat,name,b_mean,variant,b_line,b_floor,b_ceiling,b_p_over,b_p_at_a_line
 00-0035229,anytime_td,T.J. Hockenson,0.303,B,,,,0.303,,,
 00-0035229,rec_yds,T.J. Hockenson,47.526,B,42.5,22.4,66.4,0.5,0.35,44.5,0.477
 00-0035229,receptions,T.J. Hockenson,4.612,B,4.5,3.0,6.0,0.51,0.327,4.5,0.51
-00-0039910,completions,Jayden Daniels,10.854,B,9.5,1.5,15.1,0.491,0.337,,
+00-0039910,completions,Jayden Daniels,10.825,B,9.5,1.5,15.1,0.495,0.34,,
 00-0039910,pass_tds,Jayden Daniels,0.9,B,0.5,0.0,1.1,0.603,0.603,1.5,0.244
 00-0039910,pass_yds,Jayden Daniels,135.051,B,117.5,13.0,193.4,0.498,0.418,215.5,0.189
 00-0039910,rush_yds,Jayden Daniels,27.098,B,20.5,6.9,39.4,0.497,0.517,27.5,0.364
@@ -303,7 +303,7 @@ gsis_id,stat,name,b_mean,variant,b_line,b_floor,b_ceiling,b_p_over,b_p_at_a_line
 00-0037744,anytime_td,Trey McBride,0.321,B,,,,0.321,,,
 00-0037744,rec_yds,Trey McBride,59.009,B,54.5,35.4,87.4,0.51,0.42,61.5,0.434
 00-0037744,receptions,Trey McBride,5.762,B,5.5,4.0,7.2,0.517,0.517,6.5,0.374
-00-0039376,completions,Spencer Rattler,16.053,B,17.5,12.3,22.1,0.503,0.397,,
+00-0039376,completions,Spencer Rattler,16.037,B,17.5,12.3,22.1,0.5,0.397,,
 00-0039376,pass_tds,Spencer Rattler,1.025,B,0.5,0.0,1.9,0.633,0.633,1.5,0.314
 00-0039376,pass_yds,Spencer Rattler,180.424,B,194.5,140.7,241.5,0.5,0.467,207.5,0.424
 00-0039373,anytime_td,Audric Estime,0.297,B,,,,0.297,,,
@@ -327,11 +327,11 @@ gsis_id,stat,name,b_mean,variant,b_line,b_floor,b_ceiling,b_p_over,b_p_at_a_line
 00-0036040,rec_yds,Juwan Johnson,36.832,B,28.5,14.0,47.3,0.5,0.5,26.5,0.527
 00-0036040,receptions,Juwan Johnson,3.088,B,3.5,2.0,4.3,0.394,0.616,2.5,0.616
 00-0035644,anytime_td,Noah Fant,0.154,B,,,,0.154,,,
-00-0039150,completions,Bryce Young,22.046,B,21.5,17.9,25.4,0.527,0.307,,
+00-0039150,completions,Bryce Young,22.017,B,21.5,18.0,25.3,0.533,0.307,,
 00-0039150,pass_tds,Bryce Young,1.692,B,1.5,1.0,2.1,0.503,0.503,1.5,0.503
 00-0039150,pass_yds,Bryce Young,239.991,B,246.5,194.8,291.6,0.503,0.264,261.5,0.414
 00-0036555,anytime_td,Chuba Hubbard,0.589,B,,,,0.589,,,
-00-0036555,carries,Chuba Hubbard,18.064,B,17.5,13.5,21.5,0.48,0.254,,
+00-0036555,carries,Chuba Hubbard,18.064,B,17.5,13.5,21.5,0.483,0.254,,
 00-0036555,rec_yds,Chuba Hubbard,20.206,B,14.5,5.0,26.9,0.507,0.327,20.5,0.341
 00-0036555,receptions,Chuba Hubbard,2.877,B,2.5,1.0,4.0,0.48,0.294,2.5,0.48
 00-0036555,rush_yds,Chuba Hubbard,82.685,B,74.5,49.8,107.1,0.503,0.364,83.5,0.437
@@ -349,11 +349,11 @@ gsis_id,stat,name,b_mean,variant,b_line,b_floor,b_ceiling,b_p_over,b_p_at_a_line
 00-0037005,anytime_td,Tommy Tremble,0.245,B,,,,0.245,,,
 00-0037005,rec_yds,Tommy Tremble,30.985,B,23.5,10.0,43.6,0.497,0.374,41.5,0.294
 00-0037005,receptions,Tommy Tremble,3.057,B,2.5,2.0,4.0,0.596,0.244,3.5,0.364
-00-0034771,completions,Mason Rudolph,14.773,B,15.5,9.5,20.7,0.507,0.656,,
+00-0034771,completions,Mason Rudolph,14.778,B,15.5,9.5,20.7,0.507,0.659,,
 00-0034771,pass_tds,Mason Rudolph,0.913,B,0.5,0.0,1.8,0.623,0.623,1.5,0.261
 00-0034771,pass_yds,Mason Rudolph,164.266,B,177.5,113.0,230.2,0.503,0.573,202.5,0.394
 00-0037228,anytime_td,Jaylen Warren,0.333,B,,,,0.333,,,
-00-0037228,carries,Jaylen Warren,12.626,B,12.5,9.0,16.3,0.497,0.35,,
+00-0037228,carries,Jaylen Warren,12.625,B,12.5,9.0,16.3,0.497,0.35,,
 00-0037228,rec_yds,Jaylen Warren,19.755,B,14.5,5.1,26.3,0.497,0.497,16.5,0.434
 00-0037228,receptions,Jaylen Warren,2.636,B,2.5,1.0,4.0,0.424,0.424,2.5,0.424
 00-0037228,rush_yds,Jaylen Warren,50.069,B,46.5,25.7,67.5,0.497,0.58,60.5,0.341
@@ -372,7 +372,7 @@ gsis_id,stat,name,b_mean,variant,b_line,b_floor,b_ceiling,b_p_over,b_p_at_a_line
 00-0036894,anytime_td,Pat Freiermuth,0.191,B,,,,0.191,,,
 00-0036894,rec_yds,Pat Freiermuth,33.34,B,28.5,12.0,47.1,0.5,0.407,28.5,0.5
 00-0036894,receptions,Pat Freiermuth,3.421,B,3.5,2.0,5.0,0.45,0.45,2.5,0.643
-00-0033119,completions,Jacoby Brissett,19.288,B,20.5,16.1,24.2,0.49,0.49,,
+00-0033119,completions,Jacoby Brissett,19.272,B,20.5,16.2,24.2,0.487,0.487,,
 00-0033119,pass_tds,Jacoby Brissett,1.307,B,1.5,0.0,2.0,0.38,0.746,1.5,0.38
 00-0033119,pass_yds,Jacoby Brissett,228.913,B,231.5,179.6,274.1,0.5,0.374,231.5,0.5
 00-0032764,anytime_td,Derrick Henry,0.463,B,,,,0.463,,,
@@ -398,11 +398,11 @@ gsis_id,stat,name,b_mean,variant,b_line,b_floor,b_ceiling,b_p_over,b_p_at_a_line
 00-0034753,rec_yds,Mark Andrews,30.349,B,22.5,8.1,40.9,0.497,0.53,19.5,0.553
 00-0034753,receptions,Mark Andrews,2.981,B,2.5,2.0,4.0,0.493,0.493,2.5,0.493
 00-0040879,anytime_td,Matthew Hibner,0.127,B,,,,0.127,,,
-00-0033537,completions,Deshaun Watson,21.444,B,21.5,17.4,24.9,0.523,0.36,,
+00-0033537,completions,Deshaun Watson,21.415,B,21.5,17.4,24.9,0.527,0.36,,
 00-0033537,pass_tds,Deshaun Watson,1.13,B,1.5,0.0,1.9,0.334,0.669,,
 00-0033537,pass_yds,Deshaun Watson,231.448,B,238.5,181.8,279.0,0.497,0.404,,
 00-0033537,rush_yds,Deshaun Watson,20.127,B,13.5,3.6,31.2,0.51,0.357,,
-00-0040668,completions,Shedeur Sanders,13.402,B,12.5,3.3,19.1,0.51,0.43,,
+00-0040668,completions,Shedeur Sanders,13.417,B,12.5,3.3,19.1,0.51,0.43,,
 00-0040668,pass_tds,Shedeur Sanders,0.715,B,0.5,0.0,1.1,0.511,0.511,1.5,0.195
 00-0040668,pass_yds,Shedeur Sanders,143.607,B,132.5,20.0,204.2,0.502,0.337,220.5,0.193
 00-0040668,rush_yds,Shedeur Sanders,19.163,B,11.5,2.1,30.0,0.51,0.37,29.5,0.261
@@ -412,7 +412,7 @@ gsis_id,stat,name,b_mean,variant,b_line,b_floor,b_ceiling,b_p_over,b_p_at_a_line
 00-0040162,receptions,Dylan Sampson,2.757,B,2.5,1.0,4.0,0.483,0.483,3.5,0.324
 00-0040162,rush_yds,Dylan Sampson,23.465,B,16.5,5.8,32.5,0.503,0.4,24.5,0.367
 00-0040466,anytime_td,Raheim Sanders,0.207,B,,,,0.207,,,
-00-0040466,carries,Raheim Sanders,9.017,B,8.5,5.7,12.6,0.503,0.909,,
+00-0040466,carries,Raheim Sanders,9.017,B,8.5,5.7,12.7,0.503,0.909,,
 00-0040466,rush_yds,Raheim Sanders,26.181,B,18.5,5.6,33.4,0.497,0.57,47.5,0.135
 00-0041037,anytime_td,Denzel Boston,0.116,B,,,,0.116,,,
 00-0036407,anytime_td,Jerry Jeudy,0.155,B,,,,0.155,,,
@@ -424,15 +424,15 @@ gsis_id,stat,name,b_mean,variant,b_line,b_floor,b_ceiling,b_p_over,b_p_at_a_line
 00-0040663,anytime_td,Harold Fannin Jr.,0.254,B,,,,0.254,,,
 00-0040663,rec_yds,Harold Fannin Jr.,53.982,B,53.5,31.4,79.5,0.493,0.374,49.5,0.537
 00-0040663,receptions,Harold Fannin Jr.,4.806,B,4.5,3.0,6.1,0.53,0.221,4.5,0.53
-00-0033077,completions,Dak Prescott,21.22,B,21.5,17.8,25.0,0.533,0.653,,
+00-0033077,completions,Dak Prescott,21.204,B,21.5,17.8,25.0,0.537,0.653,,
 00-0033077,pass_tds,Dak Prescott,1.81,B,1.5,1.0,2.1,0.533,0.533,1.5,0.533
 00-0033077,pass_yds,Dak Prescott,262.079,B,263.5,211.2,311.4,0.5,0.394,259.5,0.513
 00-0033077,rush_yds,Dak Prescott,14.08,B,9.5,1.0,26.2,0.493,0.482,10.5,0.482
-00-0037077,completions,Sam Howell,9.482,B,7.5,1.2,13.2,0.507,0.379,,
+00-0037077,completions,Sam Howell,9.434,B,7.5,1.1,13.1,0.505,0.381,,
 00-0037077,pass_tds,Sam Howell,0.876,B,0.5,0.0,1.2,0.596,0.596,,
 00-0037077,pass_yds,Sam Howell,93.917,B,59.5,3.7,144.2,0.503,0.397,,
 00-0036997,anytime_td,Javonte Williams,0.566,B,,,,0.566,,,
-00-0036997,carries,Javonte Williams,15.839,B,16.5,11.8,20.3,0.477,0.543,,
+00-0036997,carries,Javonte Williams,15.839,B,16.5,11.8,20.3,0.473,0.54,,
 00-0036997,rec_yds,Javonte Williams,17.068,B,11.5,1.9,24.5,0.517,0.407,10.5,0.543
 00-0036997,receptions,Javonte Williams,2.637,B,2.5,1.0,4.0,0.42,0.42,2.5,0.42
 00-0036997,rush_yds,Javonte Williams,57.76,B,56.5,32.2,78.9,0.5,0.5,61.5,0.42
@@ -449,7 +449,7 @@ gsis_id,stat,name,b_mean,variant,b_line,b_floor,b_ceiling,b_p_over,b_p_at_a_line
 00-0039410,rec_yds,Ryan Flournoy,37.037,B,30.5,15.0,48.6,0.493,0.41,30.5,0.493
 00-0039410,receptions,Ryan Flournoy,3.374,B,3.5,2.0,5.0,0.444,0.444,2.5,0.623
 00-0039530,anytime_td,Brevyn Spann-Ford,0.138,B,,,,0.138,,,
-00-0040234,completions,Quinn Ewers,9.108,B,7.5,1.1,12.6,0.487,0.196,,
+00-0040234,completions,Quinn Ewers,9.07,B,6.5,1.0,12.6,0.51,0.197,,
 00-0040234,pass_tds,Quinn Ewers,0.665,B,0.5,0.0,1.1,0.49,0.49,0.5,0.49
 00-0040234,pass_yds,Quinn Ewers,92.46,B,58.5,3.6,142.0,0.503,0.314,179.5,0.119
 00-0032104,anytime_td,Ameer Abdullah,0.172,B,,,,0.172,,,
@@ -477,12 +477,12 @@ gsis_id,stat,name,b_mean,variant,b_line,b_floor,b_ceiling,b_p_over,b_p_at_a_line
 00-0038606,rec_yds,Parker Washington,60.442,B,55.5,34.5,87.8,0.493,0.314,49.5,0.58
 00-0038606,receptions,Parker Washington,4.492,B,4.5,3.0,6.0,0.41,0.307,3.5,0.596
 00-0038935,anytime_td,Brenton Strange,0.177,B,,,,0.177,,,
-00-0036355,completions,Justin Herbert,19.085,B,19.5,15.6,23.5,0.51,0.633,,
+00-0036355,completions,Justin Herbert,19.056,B,19.5,15.4,23.5,0.497,0.616,,
 00-0036355,pass_tds,Justin Herbert,1.499,B,1.5,1.0,2.1,0.49,0.779,,
 00-0036355,pass_yds,Justin Herbert,224.659,B,220.5,169.4,270.7,0.5,0.623,,
 00-0036355,rush_yds,Justin Herbert,19.828,B,12.5,2.7,29.1,0.487,0.304,,
 00-0040666,anytime_td,Omarion Hampton,0.466,B,,,,0.466,,,
-00-0040666,carries,Omarion Hampton,13.91,B,13.5,10.1,17.6,0.527,0.291,,
+00-0040666,carries,Omarion Hampton,13.911,B,13.5,10.1,17.7,0.53,0.294,,
 00-0040666,rec_yds,Omarion Hampton,11.305,B,6.5,0.0,15.4,0.503,0.54,,
 00-0040666,receptions,Omarion Hampton,1.494,B,1.5,0.0,2.1,0.4,0.4,,
 00-0040666,rush_yds,Omarion Hampton,54.466,B,49.5,29.8,75.9,0.493,0.4,,
@@ -496,10 +496,10 @@ gsis_id,stat,name,b_mean,variant,b_line,b_floor,b_ceiling,b_p_over,b_p_at_a_line
 00-0033885,anytime_td,David Njoku,0.18,B,,,,0.18,,,
 00-0033885,rec_yds,David Njoku,31.566,B,24.5,11.0,43.4,0.497,0.6,,
 00-0033885,receptions,David Njoku,2.935,B,2.5,2.0,4.0,0.503,0.752,,
-00-0040014,completions,Kyle McCord,19.843,B,20.5,17.0,24.0,0.493,0.819,,
+00-0040014,completions,Kyle McCord,19.827,B,20.5,17.0,24.1,0.497,0.822,,
 00-0040014,pass_tds,Kyle McCord,1.086,B,0.5,0.0,1.9,0.653,0.653,,
 00-0040014,pass_yds,Kyle McCord,214.164,B,212.5,163.1,265.6,0.497,0.623,,
-00-0038128,completions,Malik Willis,14.536,B,15.5,9.1,20.8,0.507,0.666,,
+00-0038128,completions,Malik Willis,14.465,B,15.5,9.0,20.9,0.51,0.666,,
 00-0038128,pass_tds,Malik Willis,0.972,B,0.5,0.0,1.9,0.62,0.62,0.5,0.62
 00-0038128,pass_yds,Malik Willis,176.647,B,190.5,143.8,237.5,0.51,0.729,183.5,0.56
 00-0038128,rush_yds,Malik Willis,17.958,B,10.5,3.0,26.2,0.493,0.221,27.5,0.248
@@ -524,7 +524,7 @@ gsis_id,stat,name,b_mean,variant,b_line,b_floor,b_ceiling,b_p_over,b_p_at_a_line
 00-0037252,anytime_td,Greg Dulcich,0.149,B,,,,0.149,,,
 00-0037252,rec_yds,Greg Dulcich,30.259,B,24.5,9.7,41.2,0.493,0.527,21.5,0.527
 00-0037252,receptions,Greg Dulcich,2.931,B,2.5,1.7,4.0,0.493,0.493,2.5,0.493
-00-0030565,completions,Geno Smith,19.372,B,20.5,16.1,24.0,0.483,0.603,,
+00-0030565,completions,Geno Smith,19.356,B,20.5,16.1,24.0,0.483,0.603,,
 00-0030565,pass_tds,Geno Smith,1.256,B,1.5,0.9,2.0,0.357,0.357,1.5,0.357
 00-0030565,pass_yds,Geno Smith,226.646,B,225.5,173.3,272.5,0.5,0.527,227.5,0.493
 00-0039794,anytime_td,Braelon Allen,0.325,B,,,,0.325,,,
@@ -551,7 +551,7 @@ gsis_id,stat,name,b_mean,variant,b_line,b_floor,b_ceiling,b_p_over,b_p_at_a_line
 00-0040736,anytime_td,Mason Taylor,0.143,B,,,,0.143,,,
 00-0040736,rec_yds,Mason Taylor,30.247,B,23.5,9.8,41.0,0.51,0.387,22.5,0.52
 00-0040736,receptions,Mason Taylor,2.974,B,2.5,1.0,4.0,0.477,0.321,2.5,0.477
-00-0037834,completions,Brock Purdy,20.33,B,20.5,16.8,23.9,0.493,0.324,,
+00-0037834,completions,Brock Purdy,20.323,B,20.5,16.8,23.8,0.49,0.317,,
 00-0037834,pass_tds,Brock Purdy,1.82,B,1.5,1.0,2.1,0.527,0.234,,
 00-0037834,pass_yds,Brock Purdy,237.82,B,244.5,188.1,290.2,0.5,0.384,,
 00-0033280,anytime_td,Christian McCaffrey,0.621,B,,,,0.621,,,
@@ -575,10 +575,10 @@ gsis_id,stat,name,b_mean,variant,b_line,b_floor,b_ceiling,b_p_over,b_p_at_a_line
 00-0033288,anytime_td,George Kittle,0.365,B,,,,0.365,,,
 00-0033288,rec_yds,George Kittle,49.434,B,41.5,26.3,65.3,0.497,0.414,,
 00-0033288,receptions,George Kittle,3.799,B,3.5,2.0,5.0,0.513,0.513,,
-00-0027973,completions,Andy Dalton,16.676,B,18.5,14.3,22.4,0.48,0.736,,
+00-0027973,completions,Andy Dalton,16.659,B,18.5,14.3,22.5,0.477,0.736,,
 00-0027973,pass_tds,Andy Dalton,1.263,B,1.5,0.7,2.0,0.35,0.749,1.5,0.35
 00-0027973,pass_yds,Andy Dalton,187.886,B,200.5,141.1,244.6,0.503,0.679,211.5,0.437
-00-0039917,completions,Michael Penix Jr.,9.995,B,8.5,1.2,13.9,0.5,0.186,,
+00-0039917,completions,Michael Penix Jr.,9.978,B,8.5,1.2,13.9,0.5,0.186,,
 00-0039917,pass_tds,Michael Penix Jr.,0.999,B,0.5,0.0,1.9,0.61,0.61,,
 00-0039917,pass_yds,Michael Penix Jr.,183.337,B,197.5,139.8,246.2,0.5,0.596,,
 00-0039917,rush_yds,Michael Penix Jr.,11.784,B,8.5,0.8,22.9,0.492,0.567,,
@@ -606,7 +606,7 @@ gsis_id,stat,name,b_mean,variant,b_line,b_floor,b_ceiling,b_p_over,b_p_at_a_line
 00-0036970,anytime_td,Kyle Pitts,0.224,B,,,,0.224,,,
 00-0036970,rec_yds,Kyle Pitts,35.972,B,25.5,10.0,45.8,0.497,0.38,34.5,0.38
 00-0036970,receptions,Kyle Pitts,3.434,B,3.5,2.0,5.1,0.467,0.347,3.5,0.467
-00-0034855,completions,Baker Mayfield,19.738,B,20.5,16.8,24.0,0.497,0.42,,
+00-0034855,completions,Baker Mayfield,19.709,B,20.5,16.3,23.9,0.493,0.427,,
 00-0034855,pass_tds,Baker Mayfield,1.665,B,1.5,1.0,2.1,0.49,0.846,1.5,0.49
 00-0034855,pass_yds,Baker Mayfield,202.087,B,208.5,151.5,251.2,0.5,0.4,231.5,0.354
 00-0034855,rush_yds,Baker Mayfield,16.569,B,11.5,3.1,26.9,0.5,0.331,14.5,0.444
@@ -635,10 +635,10 @@ gsis_id,stat,name,b_mean,variant,b_line,b_floor,b_ceiling,b_p_over,b_p_at_a_line
 00-0038129,anytime_td,Cade Otton,0.224,B,,,,0.224,,,
 00-0038129,rec_yds,Cade Otton,34.68,B,28.5,14.1,47.3,0.493,0.43,31.5,0.46
 00-0038129,receptions,Cade Otton,3.284,B,2.5,2.0,4.0,0.593,0.211,3.5,0.357
-00-0038579,completions,Aidan O'Connell,11.382,B,9.5,1.7,15.8,0.519,0.192,,
+00-0038579,completions,Aidan O'Connell,11.364,B,9.5,1.7,15.8,0.519,0.188,,
 00-0038579,pass_tds,Aidan O'Connell,1.302,B,1.5,0.7,2.0,0.37,0.749,,
 00-0038579,pass_yds,Aidan O'Connell,143.07,B,129.5,18.5,203.9,0.498,0.28,,
-00-0041562,completions,Fernando Mendoza,15.511,B,16.5,10.2,21.4,0.487,0.244,,
+00-0041562,completions,Fernando Mendoza,15.507,B,16.5,10.2,21.4,0.487,0.244,,
 00-0041562,pass_tds,Fernando Mendoza,1.455,B,1.5,1.0,2.0,0.49,0.772,1.5,0.49
 00-0041562,pass_yds,Fernando Mendoza,215.942,B,215.5,162.5,270.6,0.497,0.291,193.5,0.61
 00-0041562,rush_yds,Fernando Mendoza,21.628,B,15.5,5.9,30.5,0.513,0.307,17.5,0.447
@@ -660,12 +660,12 @@ gsis_id,stat,name,b_mean,variant,b_line,b_floor,b_ceiling,b_p_over,b_p_at_a_line
 00-0039066,anytime_td,Michael Mayer,0.231,B,,,,0.231,,,
 00-0039066,rec_yds,Michael Mayer,36.23,B,25.5,10.0,45.9,0.503,0.513,22.5,0.553
 00-0039066,receptions,Michael Mayer,3.33,B,3.5,2.0,4.9,0.42,0.603,2.5,0.603
-00-0040676,completions,Cam Ward,22.047,B,21.5,17.9,25.4,0.527,0.164,,
+00-0040676,completions,Cam Ward,22.019,B,21.5,18.0,25.3,0.533,0.161,,
 00-0040676,pass_tds,Cam Ward,1.673,B,1.5,1.0,2.1,0.497,0.218,1.5,0.497
 00-0040676,pass_yds,Cam Ward,249.566,B,251.5,207.0,295.9,0.503,0.171,234.5,0.603
 00-0040676,rush_yds,Cam Ward,16.906,B,11.5,3.6,27.2,0.497,0.533,16.5,0.404
 00-0035261,anytime_td,Tony Pollard,0.562,B,,,,0.562,,,
-00-0035261,carries,Tony Pollard,19.913,B,18.5,15.0,22.7,0.5,0.139,,
+00-0035261,carries,Tony Pollard,19.914,B,18.5,15.0,22.7,0.5,0.139,,
 00-0035261,rec_yds,Tony Pollard,21.319,B,15.5,5.0,30.9,0.503,0.42,19.5,0.42
 00-0035261,receptions,Tony Pollard,3.008,B,2.5,2.0,4.0,0.53,0.341,3.5,0.341
 00-0035261,rush_yds,Tony Pollard,88.966,B,79.5,53.7,115.2,0.502,0.261,79.5,0.502
@@ -686,7 +686,7 @@ gsis_id,stat,name,b_mean,variant,b_line,b_floor,b_ceiling,b_p_over,b_p_at_a_line
 00-0040584,anytime_td,Gunnar Helm,0.22,B,,,,0.22,,,
 00-0040584,rec_yds,Gunnar Helm,33.411,B,28.5,12.8,47.3,0.503,0.503,24.5,0.56
 00-0040584,receptions,Gunnar Helm,3.408,B,3.5,2.0,5.0,0.453,0.321,3.5,0.453
-00-0033106,completions,Jared Goff,21.807,B,21.5,17.6,24.6,0.52,0.427,,
+00-0033106,completions,Jared Goff,21.791,B,21.5,17.7,24.7,0.523,0.43,,
 00-0033106,pass_tds,Jared Goff,1.858,B,1.5,1.0,2.1,0.547,0.547,1.5,0.547
 00-0033106,pass_yds,Jared Goff,273.63,B,275.5,223.0,314.1,0.5,0.403,242.5,0.665
 00-0039139,anytime_td,Jahmyr Gibbs,0.742,B,,,,0.742,,,
@@ -703,7 +703,7 @@ gsis_id,stat,name,b_mean,variant,b_line,b_floor,b_ceiling,b_p_over,b_p_at_a_line
 00-0039065,anytime_td,Sam LaPorta,0.346,B,,,,0.346,,,
 00-0039065,rec_yds,Sam LaPorta,44.312,B,37.5,20.8,60.9,0.51,0.653,38.5,0.49
 00-0039065,receptions,Sam LaPorta,3.883,B,3.5,2.0,5.0,0.533,0.357,3.5,0.533
-00-0039923,completions,J.J. McCarthy,15.759,B,17.5,12.0,21.8,0.497,0.447,,
+00-0039923,completions,J.J. McCarthy,15.743,B,17.5,11.9,21.7,0.493,0.44,,
 00-0039923,pass_tds,J.J. McCarthy,1.199,B,1.5,0.0,2.0,0.331,0.331,1.5,0.331
 00-0039923,pass_yds,J.J. McCarthy,204.319,B,212.5,157.9,254.9,0.497,0.354,212.5,0.497
 00-0040715,anytime_td,Cam Skattebo,0.387,B,,,,0.387,,,
