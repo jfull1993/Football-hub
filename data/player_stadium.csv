@@ -28,6 +28,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0039793,AJ Barner,Ford Field,1,10.7
 00-0039793,AJ Barner,Gillette Stadium,1,0.0
 00-0039793,AJ Barner,Levi's Stadium,3,4.17
+00-0039793,AJ Barner,Lincoln Financial Field,1,8.0
 00-0039793,AJ Barner,Lumen Field,24,6.38
 00-0039793,AJ Barner,Mercedes-Benz Stadium,2,3.6
 00-0039793,AJ Barner,MetLife Stadium,1,9.4
@@ -76,7 +77,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0033293,Aaron Jones,Soldier Field,5,16.56
 00-0033293,Aaron Jones,TIAA Bank Stadium,1,12.1
 00-0033293,Aaron Jones,Tottenham Stadium,2,8.15
-00-0033293,Aaron Jones,U.S. Bank Stadium,21,12.67
+00-0033293,Aaron Jones,U.S. Bank Stadium,22,12.51
 00-0023459,Aaron Rodgers,Acrisure Stadium,14,13.68
 00-0023459,Aaron Rodgers,FedExField,1,15.76
 00-0023459,Aaron Rodgers,FirstEnergy Stadium,1,7.32
@@ -122,7 +123,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0030035,Adam Thielen,Tottenham Stadium,1,15.2
 00-0030035,Adam Thielen,U.S. Bank Stadium,14,7.21
 00-0036422,Adam Trautman,Acrisure Stadium,2,3.95
-00-0036422,Adam Trautman,Allegiant Stadium,3,2.7
+00-0036422,Adam Trautman,Allegiant Stadium,4,4.1
 00-0036422,Adam Trautman,Bank of America Stadium,2,2.7
 00-0036422,Adam Trautman,Empower Field at Mile High,22,4.28
 00-0036422,Adam Trautman,FedExField,1,7.7
@@ -158,6 +159,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0039890,Adonai Mitchell,New Era Field,1,0.0
 00-0039890,Adonai Mitchell,Nissan Stadium,3,3.97
 00-0039890,Adonai Mitchell,SoFi Stadium,3,5.8
+00-0039890,Adonai Mitchell,State Farm Stadium,1,6.9
 00-0039890,Adonai Mitchell,TIAA Bank Stadium,2,13.28
 00-0039890,Adonai Mitchell,U.S. Bank Stadium,1,3.2
 00-0038658,Adrian Martinez,MetLife Stadium,1,-0.1
@@ -240,7 +242,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0033906,Alvin Kamara,NRG Stadium,1,17.4
 00-0033906,Alvin Kamara,New Era Field,1,11.2
 00-0033906,Alvin Kamara,Paycor Stadium,1,2.3
-00-0033906,Alvin Kamara,Raymond James Stadium,2,6.3
+00-0033906,Alvin Kamara,Raymond James Stadium,3,4.83
 00-0033906,Alvin Kamara,SoFi Stadium,3,9.13
 00-0033906,Alvin Kamara,Soldier Field,2,6.55
 00-0033906,Alvin Kamara,Stade de France,1,13.2
@@ -294,7 +296,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0036963,Amon-Ra St. Brown,SoFi Stadium,2,35.95
 00-0036963,Amon-Ra St. Brown,Soldier Field,4,17.77
 00-0036963,Amon-Ra St. Brown,State Farm Stadium,2,16.7
-00-0036963,Amon-Ra St. Brown,U.S. Bank Stadium,4,20.48
+00-0036963,Amon-Ra St. Brown,U.S. Bank Stadium,5,17.66
 00-0035876,Andre Baccellia,Allegiant Stadium,1,3.2
 00-0035876,Andre Baccellia,Levi's Stadium,1,1.6
 00-0035876,Andre Baccellia,Mercedes-Benz Stadium,1,1.7
@@ -303,7 +305,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0035876,Andre Baccellia,State Farm Stadium,5,1.56
 00-0038619,Andrei Iosivas,AT&T Stadium,1,8.1
 00-0038619,Andrei Iosivas,Acrisure Stadium,3,5.27
-00-0038619,Andrei Iosivas,Bank of America Stadium,1,3.9
+00-0038619,Andrei Iosivas,Bank of America Stadium,2,3.05
 00-0038619,Andrei Iosivas,Empower Field at Mile High,1,3.7
 00-0038619,Andrei Iosivas,FirstEnergy Stadium,1,0.0
 00-0038619,Andrei Iosivas,GEHA Field at Arrowhead Stadium,1,14.7
@@ -321,7 +323,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0038619,Andrei Iosivas,State Farm Stadium,1,1.9
 00-0038619,Andrei Iosivas,TIAA Bank Stadium,1,0.0
 00-0040298,Andrew Armstrong,Empower Field at Mile High,1,0.0
-00-0040298,Andrew Armstrong,GEHA Field at Arrowhead Stadium,3,0.77
+00-0040298,Andrew Armstrong,GEHA Field at Arrowhead Stadium,4,0.57
 00-0040298,Andrew Armstrong,Highmark Stadium,1,0.0
 00-0040298,Andrew Armstrong,Lumen Field,1,1.3
 00-0040298,Andrew Armstrong,Mercedes-Benz Stadium,1,11.3
@@ -358,6 +360,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0027973,Andy Dalton,Mercedes-Benz Stadium,1,10.42
 00-0027973,Andy Dalton,Mercedes-Benz Superdome,8,11.97
 00-0027973,Andy Dalton,MetLife Stadium,1,2.2
+00-0027973,Andy Dalton,Northwest Stadium,1,24.26
 00-0027973,Andy Dalton,Raymond James Stadium,1,13.26
 00-0027973,Andy Dalton,Soldier Field,2,0.87
 00-0027973,Andy Dalton,State Farm Stadium,1,26.54
@@ -380,7 +383,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0039816,Anthony Gould,Lincoln Financial Field,1,11.4
 00-0039816,Anthony Gould,Lucas Oil Stadium,15,0.97
 00-0039816,Anthony Gould,MetLife Stadium,1,0.0
-00-0039816,Anthony Gould,Nissan Stadium,1,0.0
+00-0039816,Anthony Gould,Nissan Stadium,2,2.5
 00-0039816,Anthony Gould,Reliant Stadium,1,6.8
 00-0039816,Anthony Gould,SoFi Stadium,2,0.65
 00-0039816,Anthony Gould,TIAA Bank Stadium,1,1.3
@@ -393,9 +396,9 @@ gsis_id,name,stadium,games,avg_ppr
 00-0039164,Anthony Richardson,Lucas Oil Stadium,11,13.91
 00-0039164,Anthony Richardson,MetLife Stadium,1,28.08
 00-0039164,Anthony Richardson,NRG Stadium,2,14.62
-00-0039164,Anthony Richardson,Nissan Stadium,1,-0.1
+00-0039164,Anthony Richardson,Nissan Stadium,2,8.15
 00-0039164,Anthony Richardson,Reliant Stadium,1,0.2
-00-0040394,Anthony Tyus III,Bank of America Stadium,5,1.66
+00-0040394,Anthony Tyus III,Bank of America Stadium,6,1.38
 00-0040394,Anthony Tyus III,Caesars Superdome,1,0.0
 00-0040394,Anthony Tyus III,Huntington Bank Field,1,0.0
 00-0040394,Anthony Tyus III,Lambeau Field,1,0.0
@@ -425,7 +428,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0041040,Antonio Williams,Levi's Stadium,1,8.0
 00-0041040,Antonio Williams,Lincoln Financial Field,1,16.4
 00-0041040,Antonio Williams,MetLife Stadium,1,12.2
-00-0041040,Antonio Williams,Northwest Stadium,5,9.34
+00-0041040,Antonio Williams,Northwest Stadium,6,10.22
 00-0041040,Antonio Williams,State Farm Stadium,1,7.2
 00-0041040,Antonio Williams,Tottenham Hotspur Stadium,1,5.1
 00-0040582,Arian Smith,M&T Bank Stadium,1,0.8
@@ -446,13 +449,13 @@ gsis_id,name,stadium,games,avg_ppr
 00-0035021,Ashton Dulin,Lucas Oil Stadium,23,2.09
 00-0035021,Ashton Dulin,MetLife Stadium,1,0.0
 00-0035021,Ashton Dulin,NRG Stadium,3,2.53
-00-0035021,Ashton Dulin,Nissan Stadium,2,0.0
+00-0035021,Ashton Dulin,Nissan Stadium,3,0.57
 00-0035021,Ashton Dulin,Reliant Stadium,1,5.0
 00-0035021,Ashton Dulin,SoFi Stadium,1,2.8
 00-0035021,Ashton Dulin,TIAA Bank Stadium,2,7.05
 00-0035021,Ashton Dulin,Tottenham Hotspur Stadium,1,5.9
 00-0035021,Ashton Dulin,U.S. Bank Stadium,3,2.23
-00-0040122,Ashton Jeanty,Allegiant Stadium,15,16.71
+00-0040122,Ashton Jeanty,Allegiant Stadium,16,17.08
 00-0040122,Ashton Jeanty,Caesars Superdome,1,12.3
 00-0040122,Ashton Jeanty,Empower Field at Mile High,2,21.6
 00-0040122,Ashton Jeanty,FedExField,1,6.3
@@ -478,7 +481,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0039373,Audric Estime,Mercedes-Benz Superdome,3,5.17
 00-0039373,Audric Estime,Nissan Stadium,1,16.8
 00-0039373,Audric Estime,Paycor Stadium,2,3.4
-00-0039373,Audric Estime,Raymond James Stadium,1,1.1
+00-0039373,Audric Estime,Raymond James Stadium,2,11.2
 00-0039373,Audric Estime,SoFi Stadium,1,10.8
 00-0033699,Austin Ekeler,AT&T Stadium,1,5.2
 00-0033699,Austin Ekeler,Allegiant Stadium,2,10.5
@@ -496,7 +499,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0033699,Austin Ekeler,MetLife Stadium,3,15.83
 00-0033699,Austin Ekeler,NRG Stadium,1,34.9
 00-0033699,Austin Ekeler,Nissan Stadium,1,5.2
-00-0033699,Austin Ekeler,Northwest Stadium,5,5.92
+00-0033699,Austin Ekeler,Northwest Stadium,6,5.35
 00-0033699,Austin Ekeler,Paycor Stadium,1,13.7
 00-0033699,Austin Ekeler,Raymond James Stadium,1,10.2
 00-0033699,Austin Ekeler,SoFi Stadium,16,19.39
@@ -522,6 +525,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0032392,Austin Hooper,NRG Stadium,1,1.5
 00-0032392,Austin Hooper,New Era Field,3,5.47
 00-0032392,Austin Hooper,Nissan Stadium,10,5.75
+00-0032392,Austin Hooper,Northwest Stadium,1,1.4
 00-0032392,Austin Hooper,Paycor Stadium,2,6.0
 00-0032392,Austin Hooper,Raymond James Stadium,2,0.95
 00-0032392,Austin Hooper,SoFi Stadium,2,3.7
@@ -573,7 +577,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0034855,Baker Mayfield,NRG Stadium,2,19.45
 00-0034855,Baker Mayfield,New Era Field,2,19.1
 00-0034855,Baker Mayfield,Paycor Stadium,2,12.92
-00-0034855,Baker Mayfield,Raymond James Stadium,30,17.08
+00-0034855,Baker Mayfield,Raymond James Stadium,31,16.66
 00-0034855,Baker Mayfield,SoFi Stadium,5,13.45
 00-0034855,Baker Mayfield,Soldier Field,1,7.72
 00-0034855,Baker Mayfield,U.S. Bank Stadium,1,16.02
@@ -588,7 +592,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0037157,Bam Knight,New Era Field,1,15.7
 00-0037157,Bam Knight,Raymond James Stadium,1,16.8
 00-0037157,Bam Knight,SoFi Stadium,1,11.8
-00-0037157,Bam Knight,State Farm Stadium,12,6.06
+00-0037157,Bam Knight,State Farm Stadium,13,5.85
 00-0037157,Bam Knight,U.S. Bank Stadium,1,16.8
 00-0041099,Barion Brown,Caesars Superdome,5,1.14
 00-0041099,Barion Brown,Ford Field,1,0.3
@@ -602,7 +606,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0041094,Bauer Sharp,Ford Field,1,0.0
 00-0041094,Bauer Sharp,M&T Bank Stadium,1,4.8
 00-0041094,Bauer Sharp,Paycor Stadium,1,0.0
-00-0041094,Bauer Sharp,Raymond James Stadium,5,2.44
+00-0041094,Bauer Sharp,Raymond James Stadium,6,2.27
 00-0041094,Bauer Sharp,Soldier Field,1,0.0
 00-0040432,Beaux Collins,AT&T Stadium,1,0.0
 00-0040432,Beaux Collins,Empower Field at Mile High,1,0.0
@@ -626,7 +630,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0039912,Ben Sinnott,Mercedes-Benz Superdome,1,1.7
 00-0039912,Ben Sinnott,MetLife Stadium,3,7.0
 00-0039912,Ben Sinnott,Nissan Stadium,1,4.9
-00-0039912,Ben Sinnott,Northwest Stadium,2,0.0
+00-0039912,Ben Sinnott,Northwest Stadium,3,0.0
 00-0039912,Ben Sinnott,State Farm Stadium,1,0.0
 00-0039912,Ben Sinnott,U.S. Bank Stadium,1,1.8
 00-0036862,Ben Skowronek,AT&T Stadium,1,9.0
@@ -660,7 +664,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0040509,Ben Yurosek,Gillette Stadium,1,5.8
 00-0040509,Ben Yurosek,Lambeau Field,1,1.7
 00-0040509,Ben Yurosek,SoFi Stadium,1,1.5
-00-0040509,Ben Yurosek,U.S. Bank Stadium,6,0.68
+00-0040509,Ben Yurosek,U.S. Bank Stadium,7,1.01
 00-0040719,Bhayshul Tuten,Allegiant Stadium,1,9.6
 00-0040719,Bhayshul Tuten,Empower Field at Mile High,1,14.2
 00-0040719,Bhayshul Tuten,EverBank Stadium,4,17.65
@@ -670,6 +674,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0040719,Bhayshul Tuten,NRG Stadium,1,2.0
 00-0040719,Bhayshul Tuten,Nissan Stadium,2,14.6
 00-0040719,Bhayshul Tuten,Paycor Stadium,2,13.25
+00-0040719,Bhayshul Tuten,Reliant Stadium,1,13.9
 00-0040719,Bhayshul Tuten,State Farm Stadium,1,1.7
 00-0040719,Bhayshul Tuten,TIAA Bank Stadium,9,5.31
 00-0040719,Bhayshul Tuten,Tottenham Hotspur Stadium,1,11.6
@@ -692,6 +697,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0038542,Bijan Robinson,Mercedes-Benz Superdome,3,23.4
 00-0038542,Bijan Robinson,MetLife Stadium,2,20.6
 00-0038542,Bijan Robinson,Nissan Stadium,1,12.2
+00-0038542,Bijan Robinson,Northwest Stadium,1,11.5
 00-0038542,Bijan Robinson,Raymond James Stadium,4,15.25
 00-0038542,Bijan Robinson,Soldier Field,1,11.6
 00-0038542,Bijan Robinson,State Farm Stadium,2,23.7
@@ -712,7 +718,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0039738,Blake Corum,MetLife Stadium,1,1.4
 00-0039738,Blake Corum,Nissan Stadium,1,10.4
 00-0039738,Blake Corum,Northwest Stadium,1,11.8
-00-0039738,Blake Corum,SoFi Stadium,22,6.85
+00-0039738,Blake Corum,SoFi Stadium,23,7.57
 00-0039738,Blake Corum,State Farm Stadium,3,16.6
 00-0039738,Blake Corum,TIAA Bank Stadium,1,5.3
 00-0038710,Blake Whiteheart,Acrisure Stadium,3,0.97
@@ -724,7 +730,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0038710,Blake Whiteheart,Ford Field,1,0.0
 00-0038710,Blake Whiteheart,Huntington Bank Field,6,0.3
 00-0038710,Blake Whiteheart,M&T Bank Stadium,1,1.1
-00-0038710,Blake Whiteheart,MetLife Stadium,1,0.0
+00-0038710,Blake Whiteheart,MetLife Stadium,2,0.0
 00-0038710,Blake Whiteheart,Paycor Stadium,1,0.0
 00-0038710,Blake Whiteheart,Raymond James Stadium,1,8.7
 00-0037091,Bo Melton,AT&T Stadium,1,0.0
@@ -735,7 +741,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0037091,Bo Melton,Empower Field at Mile High,1,0.0
 00-0037091,Bo Melton,Ford Field,2,1.45
 00-0037091,Bo Melton,Gillette Stadium,1,0.0
-00-0037091,Bo Melton,Lambeau Field,21,2.78
+00-0037091,Bo Melton,Lambeau Field,22,2.72
 00-0037091,Bo Melton,MetLife Stadium,2,0.85
 00-0037091,Bo Melton,Nissan Stadium,1,0.0
 00-0037091,Bo Melton,Raymond James Stadium,1,0.0
@@ -745,7 +751,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0037091,Bo Melton,TIAA Bank Stadium,1,0.0
 00-0037091,Bo Melton,U.S. Bank Stadium,4,7.33
 00-0039732,Bo Nix,Acrisure Stadium,1,1.46
-00-0039732,Bo Nix,Allegiant Stadium,2,17.7
+00-0039732,Bo Nix,Allegiant Stadium,3,18.81
 00-0039732,Bo Nix,Bank of America Stadium,1,15.68
 00-0039732,Bo Nix,Empower Field at Mile High,23,18.93
 00-0039732,Bo Nix,FedExField,1,16.44
@@ -771,6 +777,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0038488,Brady Russell,Empower Field at Mile High,1,0.0
 00-0038488,Brady Russell,Ford Field,1,0.0
 00-0038488,Brady Russell,Levi's Stadium,1,0.0
+00-0038488,Brady Russell,Lincoln Financial Field,1,0.0
 00-0038488,Brady Russell,Lumen Field,21,0.19
 00-0038488,Brady Russell,Mercedes-Benz Stadium,1,0.0
 00-0038488,Brady Russell,MetLife Stadium,1,0.0
@@ -790,7 +797,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0039794,Braelon Allen,Raymond James Stadium,1,6.7
 00-0039794,Braelon Allen,SoFi Stadium,1,9.4
 00-0039794,Braelon Allen,Soldier Field,1,8.7
-00-0039794,Braelon Allen,State Farm Stadium,1,4.4
+00-0039794,Braelon Allen,State Farm Stadium,2,12.5
 00-0039794,Braelon Allen,TIAA Bank Stadium,1,0.5
 00-0039794,Braelon Allen,Tottenham Stadium,1,3.8
 00-0031236,Brandin Cooks,AT&T Stadium,13,11.27
@@ -887,7 +894,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0038120,Breece Hall,Paycor Stadium,1,32.86
 00-0038120,Breece Hall,Raymond James Stadium,1,9.2
 00-0038120,Breece Hall,SoFi Stadium,1,19.0
-00-0038120,Breece Hall,State Farm Stadium,1,12.3
+00-0038120,Breece Hall,State Farm Stadium,2,9.1
 00-0038120,Breece Hall,TIAA Bank Stadium,2,9.4
 00-0038120,Breece Hall,Tottenham Stadium,1,6.7
 00-0039458,Brenden Bates,FirstEnergy Stadium,2,1.45
@@ -909,6 +916,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0038935,Brenton Strange,New Era Field,1,9.2
 00-0038935,Brenton Strange,Nissan Stadium,4,6.38
 00-0038935,Brenton Strange,Paycor Stadium,2,10.6
+00-0038935,Brenton Strange,Reliant Stadium,1,4.0
 00-0038935,Brenton Strange,State Farm Stadium,1,14.3
 00-0038935,Brenton Strange,TIAA Bank Stadium,17,7.31
 00-0038935,Brenton Strange,Tottenham Hotspur Stadium,1,13.8
@@ -925,7 +933,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0036556,Brevin Jordan,MetLife Stadium,1,6.5
 00-0036556,Brevin Jordan,NRG Stadium,14,3.89
 00-0036556,Brevin Jordan,Nissan Stadium,3,2.17
-00-0036556,Brevin Jordan,Reliant Stadium,2,1.15
+00-0036556,Brevin Jordan,Reliant Stadium,3,0.77
 00-0036556,Brevin Jordan,SoFi Stadium,1,0.0
 00-0036556,Brevin Jordan,TIAA Bank Stadium,1,9.3
 00-0036556,Brevin Jordan,Wembley Stadium,1,0.9
@@ -944,6 +952,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0039530,Brevyn Spann-Ford,Maracana Stadium,1,2.9
 00-0039530,Brevyn Spann-Ford,MetLife Stadium,4,2.1
 00-0039530,Brevyn Spann-Ford,Reliant Stadium,1,0.0
+00-0039530,Brevyn Spann-Ford,SoFi Stadium,1,3.5
 00-0039530,Brevyn Spann-Ford,Soldier Field,1,0.0
 00-0037746,Brian Robinson,AT&T Stadium,2,5.5
 00-0037746,Brian Robinson,Acrisure Stadium,1,3.1
@@ -961,6 +970,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0037746,Brian Robinson,Mercedes-Benz Superdome,2,7.3
 00-0037746,Brian Robinson,MetLife Stadium,3,10.9
 00-0037746,Brian Robinson,NRG Stadium,2,2.85
+00-0037746,Brian Robinson,Northwest Stadium,1,6.8
 00-0037746,Brian Robinson,Paycor Stadium,1,10.7
 00-0037746,Brian Robinson,Raymond James Stadium,2,10.85
 00-0037746,Brian Robinson,SoFi Stadium,1,1.2
@@ -979,6 +989,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0039893,Brian Thomas Jr.,New Era Field,1,9.8
 00-0039893,Brian Thomas Jr.,Nissan Stadium,3,9.1
 00-0039893,Brian Thomas Jr.,Paycor Stadium,2,9.3
+00-0039893,Brian Thomas Jr.,Reliant Stadium,1,0.0
 00-0039893,Brian Thomas Jr.,Soldier Field,1,0.0
 00-0039893,Brian Thomas Jr.,TIAA Bank Stadium,15,14.81
 00-0039893,Brian Thomas Jr.,Tottenham Hotspur Stadium,1,0.0
@@ -990,7 +1001,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0037132,Britain Covey,Ford Field,1,0.0
 00-0037132,Britain Covey,GEHA Field at Arrowhead Stadium,1,0.0
 00-0037132,Britain Covey,Gillette Stadium,1,0.0
-00-0037132,Britain Covey,Lincoln Financial Field,25,0.69
+00-0037132,Britain Covey,Lincoln Financial Field,26,0.7
 00-0037132,Britain Covey,Lucas Oil Stadium,1,0.0
 00-0037132,Britain Covey,Lumen Field,1,0.0
 00-0037132,Britain Covey,M&T Bank Stadium,1,0.0
@@ -1013,7 +1024,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0037329,Brittain Brown,Empower Field at Mile High,1,0.0
 00-0037329,Brittain Brown,Paycor Stadium,1,9.7
 00-0037329,Brittain Brown,Soldier Field,1,0.0
-00-0039338,Brock Bowers,Allegiant Stadium,19,13.08
+00-0039338,Brock Bowers,Allegiant Stadium,20,13.43
 00-0039338,Brock Bowers,Caesars Superdome,1,27.6
 00-0039338,Brock Bowers,Empower Field at Mile High,2,13.7
 00-0039338,Brock Bowers,FedExField,1,9.8
@@ -1047,7 +1058,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0037834,Brock Purdy,MetLife Stadium,1,29.32
 00-0037834,Brock Purdy,New Era Field,1,2.16
 00-0037834,Brock Purdy,Raymond James Stadium,1,23.82
-00-0037834,Brock Purdy,SoFi Stadium,2,20.26
+00-0037834,Brock Purdy,SoFi Stadium,3,21.03
 00-0037834,Brock Purdy,State Farm Stadium,2,22.49
 00-0037834,Brock Purdy,TIAA Bank Stadium,1,23.84
 00-0037834,Brock Purdy,U.S. Bank Stadium,2,13.37
@@ -1081,7 +1092,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0039650,Bryce Oliver,Nissan Stadium,6,1.87
 00-0039650,Bryce Oliver,SoFi Stadium,1,4.3
 00-0039150,Bryce Young,Allianz Arena,1,12.04
-00-0039150,Bryce Young,Bank of America Stadium,27,14.44
+00-0039150,Bryce Young,Bank of America Stadium,28,15.01
 00-0039150,Bryce Young,Caesars Superdome,1,8.1
 00-0039150,Bryce Young,Empower Field at Mile High,1,13.56
 00-0039150,Bryce Young,FedExField,1,-0.16
@@ -1101,7 +1112,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0039150,Bryce Young,State Farm Stadium,1,21.32
 00-0039150,Bryce Young,TIAA Bank Stadium,2,5.42
 00-0039150,Bryce Young,U.S. Bank Stadium,1,20.2
-00-0038840,Brycen Tremayne,Bank of America Stadium,12,1.02
+00-0038840,Brycen Tremayne,Bank of America Stadium,13,1.06
 00-0038840,Brycen Tremayne,Caesars Superdome,1,0.0
 00-0038840,Brycen Tremayne,FedExField,2,0.4
 00-0038840,Brycen Tremayne,Gillette Stadium,1,6.6
@@ -1146,7 +1157,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0039163,C.J. Stroud,Nissan Stadium,2,13.47
 00-0039163,C.J. Stroud,Northwest Stadium,1,13.26
 00-0039163,C.J. Stroud,Paycor Stadium,1,19.04
-00-0039163,C.J. Stroud,Reliant Stadium,6,19.68
+00-0039163,C.J. Stroud,Reliant Stadium,7,18.14
 00-0039163,C.J. Stroud,SoFi Stadium,3,19.28
 00-0039163,C.J. Stroud,TIAA Bank Stadium,3,15.11
 00-0039163,C.J. Stroud,U.S. Bank Stadium,1,9.8
@@ -1154,7 +1165,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0041106,C.J. Williams,EverBank Stadium,1,2.1
 00-0041106,C.J. Williams,Soldier Field,1,0.0
 00-0041399,CJ Daniels,Levi's Stadium,1,3.0
-00-0041399,CJ Daniels,SoFi Stadium,1,0.0
+00-0041399,CJ Daniels,SoFi Stadium,2,1.1
 00-0041399,CJ Daniels,State Farm Stadium,1,3.2
 00-0041326,CJ Donaldson,Caesars Superdome,3,2.6
 00-0041326,CJ Donaldson,Ford Field,1,1.2
@@ -1162,6 +1173,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0041326,CJ Donaldson,MetLife Stadium,1,1.9
 00-0041326,CJ Donaldson,Soldier Field,1,3.7
 00-0041056,Cade Klubnik,MetLife Stadium,1,6.08
+00-0041056,Cade Klubnik,State Farm Stadium,1,5.68
 00-0038129,Cade Otton,AT&T Stadium,2,2.75
 00-0038129,Cade Otton,Acrisure Stadium,1,4.3
 00-0038129,Cade Otton,Allianz Arena,1,6.5
@@ -1181,7 +1193,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0038129,Cade Otton,NRG Stadium,2,15.25
 00-0038129,Cade Otton,New Era Field,2,6.75
 00-0038129,Cade Otton,Paycor Stadium,1,5.6
-00-0038129,Cade Otton,Raymond James Stadium,34,8.47
+00-0038129,Cade Otton,Raymond James Stadium,35,8.37
 00-0038129,Cade Otton,SoFi Stadium,2,5.25
 00-0038129,Cade Otton,Soldier Field,1,6.5
 00-0038129,Cade Otton,State Farm Stadium,1,3.2
@@ -1196,7 +1208,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0039359,Cade Stover,NRG Stadium,11,3.34
 00-0039359,Cade Stover,Nissan Stadium,2,0.0
 00-0039359,Cade Stover,Northwest Stadium,1,0.0
-00-0039359,Cade Stover,Reliant Stadium,4,1.67
+00-0039359,Cade Stover,Reliant Stadium,5,1.34
 00-0039359,Cade Stover,SoFi Stadium,1,6.2
 00-0039359,Cade Stover,TIAA Bank Stadium,1,1.4
 00-0039359,Cade Stover,U.S. Bank Stadium,1,0.0
@@ -1205,6 +1217,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0041523,Caleb Douglas,Empower Field at Mile High,1,11.0
 00-0041523,Caleb Douglas,Hard Rock Stadium,4,10.4
 00-0041523,Caleb Douglas,Highmark Stadium,1,5.0
+00-0041523,Caleb Douglas,Lambeau Field,1,3.6
 00-0041523,Caleb Douglas,Levi's Stadium,1,3.9
 00-0041523,Caleb Douglas,Lucas Oil Stadium,1,10.1
 00-0041523,Caleb Douglas,MetLife Stadium,1,21.0
@@ -1213,6 +1226,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0039918,Caleb Williams,FedExField,2,15.16
 00-0039918,Caleb Williams,Ford Field,3,22.81
 00-0039918,Caleb Williams,Hard Rock Stadium,1,16.88
+00-0039918,Caleb Williams,Highmark Stadium,1,32.54
 00-0039918,Caleb Williams,Lambeau Field,2,12.93
 00-0039918,Caleb Williams,Levi's Stadium,2,18.53
 00-0039918,Caleb Williams,Lincoln Financial Field,1,9.46
@@ -1258,7 +1272,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0034837,Calvin Ridley,MetLife Stadium,1,0.0
 00-0034837,Calvin Ridley,NRG Stadium,3,13.73
 00-0034837,Calvin Ridley,New Era Field,1,7.2
-00-0034837,Calvin Ridley,Nissan Stadium,14,9.28
+00-0034837,Calvin Ridley,Nissan Stadium,15,8.81
 00-0034837,Calvin Ridley,Paycor Stadium,1,2.0
 00-0034837,Calvin Ridley,Raymond James Stadium,1,25.8
 00-0034837,Calvin Ridley,SoFi Stadium,1,25.4
@@ -1298,7 +1312,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0040715,Cam Skattebo,Lucas Oil Stadium,1,7.3
 00-0040715,Cam Skattebo,Lumen Field,1,6.2
 00-0040715,Cam Skattebo,Mercedes-Benz Superdome,1,14.4
-00-0040715,Cam Skattebo,MetLife Stadium,8,16.97
+00-0040715,Cam Skattebo,MetLife Stadium,9,17.22
 00-0040715,Cam Skattebo,Northwest Stadium,1,7.1
 00-0040715,Cam Skattebo,Reliant Stadium,1,19.1
 00-0040715,Cam Skattebo,SoFi Stadium,1,9.5
@@ -1313,7 +1327,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0040676,Cam Ward,M&T Bank Stadium,1,15.58
 00-0040676,Cam Ward,MetLife Stadium,1,9.44
 00-0040676,Cam Ward,NRG Stadium,1,4.52
-00-0040676,Cam Ward,Nissan Stadium,15,13.63
+00-0040676,Cam Ward,Nissan Stadium,16,13.95
 00-0040676,Cam Ward,Paycor Stadium,1,26.26
 00-0040676,Cam Ward,State Farm Stadium,1,8.0
 00-0040676,Cam Ward,TIAA Bank Stadium,1,9.18
@@ -1330,16 +1344,17 @@ gsis_id,name,stadium,games,avg_ppr
 00-0038564,Cameron Latu,SoFi Stadium,1,0.0
 00-0038564,Cameron Latu,U.S. Bank Stadium,1,0.0
 00-0038930,Carlos Washington,Hard Rock Stadium,2,1.75
+00-0038930,Carlos Washington,Lambeau Field,1,0.0
 00-0041438,Carnell Tate,AT&T Stadium,1,13.8
 00-0041438,Carnell Tate,EverBank Stadium,1,22.1
 00-0041438,Carnell Tate,Ford Field,1,23.2
 00-0041438,Carnell Tate,Lucas Oil Stadium,1,19.0
 00-0041438,Carnell Tate,M&T Bank Stadium,1,21.5
 00-0041438,Carnell Tate,MetLife Stadium,1,11.8
-00-0041438,Carnell Tate,Nissan Stadium,5,11.14
+00-0041438,Carnell Tate,Nissan Stadium,6,10.13
 00-0041131,Carsen Ryan,EverBank Stadium,1,0.0
 00-0041131,Carsen Ryan,Huntington Bank Field,3,0.93
-00-0041561,Carson Beck,State Farm Stadium,1,0.42
+00-0041561,Carson Beck,State Farm Stadium,2,6.48
 00-0039325,Carson Steele,Allegiant Stadium,1,2.4
 00-0039325,Carson Steele,Bank of America Stadium,1,2.3
 00-0039325,Carson Steele,Empower Field at Mile High,1,4.7
@@ -1383,6 +1398,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0038979,Cedric Tillman,MetLife Stadium,1,3.1
 00-0038979,Cedric Tillman,NRG Stadium,1,3.3
 00-0038979,Cedric Tillman,Paycor Stadium,2,5.3
+00-0038979,Cedric Tillman,Raymond James Stadium,1,1.2
 00-0038979,Cedric Tillman,SoFi Stadium,1,4.0
 00-0038979,Cedric Tillman,TIAA Bank Stadium,1,1.2
 00-0034418,Cedrick Wilson Jr.,AT&T Stadium,1,0.0
@@ -1403,6 +1419,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0034418,Cedrick Wilson Jr.,Raymond James Stadium,1,5.2
 00-0034418,Cedrick Wilson Jr.,SoFi Stadium,1,3.9
 00-0034418,Cedrick Wilson Jr.,Soldier Field,1,4.3
+00-0034418,Cedrick Wilson Jr.,U.S. Bank Stadium,1,0.0
 00-0036358,CeeDee Lamb,AT&T Stadium,38,19.48
 00-0036358,CeeDee Lamb,Acrisure Stadium,1,11.4
 00-0036358,CeeDee Lamb,Allegiant Stadium,1,17.6
@@ -1423,7 +1440,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0036358,CeeDee Lamb,New Era Field,1,18.6
 00-0036358,CeeDee Lamb,Nissan Stadium,1,21.0
 00-0036358,CeeDee Lamb,Reliant Stadium,1,41.3
-00-0036358,CeeDee Lamb,SoFi Stadium,2,14.5
+00-0036358,CeeDee Lamb,SoFi Stadium,3,11.03
 00-0036358,CeeDee Lamb,State Farm Stadium,1,10.2
 00-0036358,CeeDee Lamb,TIAA Bank Stadium,1,19.7
 00-0036358,CeeDee Lamb,U.S. Bank Stadium,1,9.5
@@ -1453,7 +1470,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0038046,Charlie Kolar,M&T Bank Stadium,20,2.27
 00-0038046,Charlie Kolar,Paycor Stadium,3,8.17
 00-0038046,Charlie Kolar,Raymond James Stadium,2,2.0
-00-0038046,Charlie Kolar,SoFi Stadium,8,2.82
+00-0038046,Charlie Kolar,SoFi Stadium,9,4.31
 00-0038046,Charlie Kolar,TIAA Bank Stadium,1,2.5
 00-0038046,Charlie Kolar,U.S. Bank Stadium,1,3.3
 00-0036429,Charlie Woerner,Acrisure Stadium,1,0.0
@@ -1470,13 +1487,14 @@ gsis_id,name,stadium,games,avg_ppr
 00-0036429,Charlie Woerner,Lumen Field,1,1.9
 00-0036429,Charlie Woerner,Mercedes-Benz Stadium,13,0.57
 00-0036429,Charlie Woerner,Mercedes-Benz Superdome,2,2.7
+00-0036429,Charlie Woerner,Northwest Stadium,1,1.6
 00-0036429,Charlie Woerner,Raymond James Stadium,3,1.83
 00-0036429,Charlie Woerner,SoFi Stadium,1,0.0
 00-0036429,Charlie Woerner,State Farm Stadium,1,1.3
 00-0036429,Charlie Woerner,U.S. Bank Stadium,3,2.07
 00-0038597,Chase Brown,AT&T Stadium,1,24.3
 00-0038597,Chase Brown,Acrisure Stadium,3,10.67
-00-0038597,Chase Brown,Bank of America Stadium,1,23.2
+00-0038597,Chase Brown,Bank of America Stadium,2,17.15
 00-0038597,Chase Brown,Bernabeu,1,10.5
 00-0038597,Chase Brown,Empower Field at Mile High,1,10.1
 00-0038597,Chase Brown,FirstEnergy Stadium,2,10.2
@@ -1531,7 +1549,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0037809,Chig Okonkwo,NRG Stadium,4,5.77
 00-0037809,Chig Okonkwo,New Era Field,2,4.5
 00-0037809,Chig Okonkwo,Nissan Stadium,32,7.08
-00-0037809,Chig Okonkwo,Northwest Stadium,5,7.94
+00-0037809,Chig Okonkwo,Northwest Stadium,6,6.93
 00-0037809,Chig Okonkwo,Raymond James Stadium,1,5.7
 00-0037809,Chig Okonkwo,SoFi Stadium,2,6.2
 00-0037809,Chig Okonkwo,Soldier Field,1,9.5
@@ -1557,6 +1575,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0041525,Chris Bell,Empower Field at Mile High,1,9.9
 00-0041525,Chris Bell,Hard Rock Stadium,6,5.28
 00-0041525,Chris Bell,Highmark Stadium,1,1.8
+00-0041525,Chris Bell,Lambeau Field,1,4.9
 00-0041525,Chris Bell,Levi's Stadium,1,0.0
 00-0041525,Chris Bell,MetLife Stadium,1,5.5
 00-0041525,Chris Bell,U.S. Bank Stadium,1,0.0
@@ -1566,6 +1585,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0036463,Chris Blair,FedExField,1,0.0
 00-0036463,Chris Blair,Lambeau Field,1,2.0
 00-0036463,Chris Blair,Mercedes-Benz Stadium,7,1.69
+00-0036463,Chris Blair,Northwest Stadium,1,5.3
 00-0038685,Chris Brooks,AT&T Stadium,1,1.1
 00-0038685,Chris Brooks,Acrisure Stadium,1,0.0
 00-0038685,Chris Brooks,Caesars Superdome,1,4.6
@@ -1573,7 +1593,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0038685,Chris Brooks,FirstEnergy Stadium,1,0.0
 00-0038685,Chris Brooks,Ford Field,2,1.6
 00-0038685,Chris Brooks,Hard Rock Stadium,2,4.7
-00-0038685,Chris Brooks,Lambeau Field,17,3.49
+00-0038685,Chris Brooks,Lambeau Field,18,4.1
 00-0038685,Chris Brooks,Lumen Field,1,2.5
 00-0038685,Chris Brooks,M&T Bank Stadium,1,1.2
 00-0038685,Chris Brooks,MetLife Stadium,2,2.2
@@ -1600,7 +1620,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0033921,Chris Godwin Jr.,NRG Stadium,1,3.6
 00-0033921,Chris Godwin Jr.,New Era Field,1,17.8
 00-0033921,Chris Godwin Jr.,Paycor Stadium,1,8.3
-00-0033921,Chris Godwin Jr.,Raymond James Stadium,31,11.44
+00-0033921,Chris Godwin Jr.,Raymond James Stadium,32,11.08
 00-0033921,Chris Godwin Jr.,SoFi Stadium,1,2.9
 00-0033921,Chris Godwin Jr.,Soldier Field,1,4.8
 00-0033921,Chris Godwin Jr.,State Farm Stadium,1,14.3
@@ -1666,7 +1686,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0037239,Chris Olave,New Era Field,1,9.0
 00-0037239,Chris Olave,Nissan Stadium,1,25.9
 00-0037239,Chris Olave,Paycor Stadium,1,19.9
-00-0037239,Chris Olave,Raymond James Stadium,3,7.37
+00-0037239,Chris Olave,Raymond James Stadium,4,10.38
 00-0037239,Chris Olave,SoFi Stadium,3,16.9
 00-0037239,Chris Olave,Soldier Field,2,23.0
 00-0037239,Chris Olave,Stade de France,1,11.6
@@ -1687,6 +1707,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0038611,Chris Rodriguez Jr.,MetLife Stadium,4,8.22
 00-0038611,Chris Rodriguez Jr.,Nissan Stadium,1,0.5
 00-0038611,Chris Rodriguez Jr.,Paycor Stadium,1,9.5
+00-0038611,Chris Rodriguez Jr.,Reliant Stadium,1,1.5
 00-0038611,Chris Rodriguez Jr.,SoFi Stadium,2,2.1
 00-0038611,Chris Rodriguez Jr.,Soldier Field,1,3.2
 00-0038611,Chris Rodriguez Jr.,Tottenham Hotspur Stadium,1,2.1
@@ -1729,7 +1750,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0033280,Christian McCaffrey,NRG Stadium,1,9.8
 00-0033280,Christian McCaffrey,New Era Field,1,8.7
 00-0033280,Christian McCaffrey,Raymond James Stadium,2,20.4
-00-0033280,Christian McCaffrey,SoFi Stadium,4,28.37
+00-0033280,Christian McCaffrey,SoFi Stadium,5,28.33
 00-0033280,Christian McCaffrey,State Farm Stadium,2,38.4
 00-0033280,Christian McCaffrey,TIAA Bank Stadium,1,20.2
 00-0033280,Christian McCaffrey,U.S. Bank Stadium,1,22.6
@@ -1741,7 +1762,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0038124,Christian Watson,Ford Field,5,13.44
 00-0038124,Christian Watson,Gillette Stadium,1,30.1
 00-0038124,Christian Watson,Hard Rock Stadium,1,10.9
-00-0038124,Christian Watson,Lambeau Field,31,11.85
+00-0038124,Christian Watson,Lambeau Field,32,12.03
 00-0038124,Christian Watson,Lincoln Financial Field,1,21.0
 00-0038124,Christian Watson,Lumen Field,1,8.6
 00-0038124,Christian Watson,MetLife Stadium,2,17.35
@@ -1755,7 +1776,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0038124,Christian Watson,U.S. Bank Stadium,2,19.4
 00-0036555,Chuba Hubbard,Allegiant Stadium,1,27.9
 00-0036555,Chuba Hubbard,Allianz Arena,1,24.9
-00-0036555,Chuba Hubbard,Bank of America Stadium,36,12.34
+00-0036555,Chuba Hubbard,Bank of America Stadium,37,12.71
 00-0036555,Chuba Hubbard,Caesars Superdome,1,34.2
 00-0036555,Chuba Hubbard,Empower Field at Mile High,1,9.1
 00-0036555,Chuba Hubbard,FedExField,1,11.2
@@ -1812,8 +1833,9 @@ gsis_id,name,stadium,games,avg_ppr
 00-0035891,Cody White,Mercedes-Benz Stadium,1,1.9
 00-0035891,Cody White,Nissan Stadium,1,0.0
 00-0035891,Cody White,SoFi Stadium,2,8.2
-00-0035891,Cody White,U.S. Bank Stadium,1,0.0
+00-0035891,Cody White,U.S. Bank Stadium,2,1.8
 00-0041069,Colbie Young,Acrisure Stadium,1,1.2
+00-0041069,Colbie Young,Bank of America Stadium,1,3.2
 00-0041069,Colbie Young,Huntington Bank Field,1,3.3
 00-0041069,Colbie Young,Northwest Stadium,1,7.4
 00-0041069,Colbie Young,Paycor Stadium,2,4.1
@@ -1835,7 +1857,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0036244,Colby Parkinson,Nissan Stadium,1,10.7
 00-0036244,Colby Parkinson,Northwest Stadium,1,5.3
 00-0036244,Colby Parkinson,Paycor Stadium,1,4.9
-00-0036244,Colby Parkinson,SoFi Stadium,24,5.8
+00-0036244,Colby Parkinson,SoFi Stadium,25,6.18
 00-0036244,Colby Parkinson,Soldier Field,1,7.3
 00-0036244,Colby Parkinson,State Farm Stadium,5,4.78
 00-0036244,Colby Parkinson,TIAA Bank Stadium,1,7.7
@@ -1900,6 +1922,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0033908,Cooper Kupp,Gillette Stadium,1,28.6
 00-0033908,Cooper Kupp,Lambeau Field,1,6.8
 00-0033908,Cooper Kupp,Levi's Stadium,4,11.23
+00-0033908,Cooper Kupp,Lincoln Financial Field,1,16.6
 00-0033908,Cooper Kupp,Lumen Field,17,6.71
 00-0033908,Cooper Kupp,M&T Bank Stadium,1,25.5
 00-0033908,Cooper Kupp,Mercedes-Benz Stadium,1,11.5
@@ -1926,6 +1949,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0033662,Cooper Rush,U.S. Bank Stadium,1,1.24
 00-0040556,Corey Kiner,EverBank Stadium,1,3.7
 00-0040556,Corey Kiner,FC Bayern Munich Stadium,1,2.5
+00-0040556,Corey Kiner,GEHA Field at Arrowhead Stadium,1,2.2
 00-0040556,Corey Kiner,Gillette Stadium,6,4.13
 00-0040556,Corey Kiner,Hard Rock Stadium,1,3.8
 00-0040556,Corey Kiner,Highmark Stadium,1,0.0
@@ -1936,7 +1960,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0040556,Corey Kiner,Soldier Field,1,1.3
 00-0040556,Corey Kiner,State Farm Stadium,1,3.2
 00-0034348,Courtland Sutton,Acrisure Stadium,1,1.4
-00-0034348,Courtland Sutton,Allegiant Stadium,4,14.82
+00-0034348,Courtland Sutton,Allegiant Stadium,5,12.58
 00-0034348,Courtland Sutton,Bank of America Stadium,2,14.5
 00-0034348,Courtland Sutton,Empower Field at Mile High,36,11.71
 00-0034348,Courtland Sutton,FedExField,1,17.2
@@ -1992,7 +2016,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0033282,Curtis Samuel,Soldier Field,1,2.6
 00-0040890,Cyrus Allen,Allegiant Stadium,1,0.0
 00-0040890,Cyrus Allen,Empower Field at Mile High,1,4.0
-00-0040890,Cyrus Allen,GEHA Field at Arrowhead Stadium,4,2.7
+00-0040890,Cyrus Allen,GEHA Field at Arrowhead Stadium,5,2.66
 00-0040890,Cyrus Allen,Highmark Stadium,1,2.9
 00-0040890,Cyrus Allen,Lumen Field,1,2.8
 00-0040890,Cyrus Allen,Mercedes-Benz Stadium,1,12.4
@@ -2005,6 +2029,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0036275,D'Andre Swift,Ford Field,11,16.73
 00-0036275,D'Andre Swift,GEHA Field at Arrowhead Stadium,1,19.7
 00-0036275,D'Andre Swift,Gillette Stadium,1,1.3
+00-0036275,D'Andre Swift,Highmark Stadium,1,16.5
 00-0036275,D'Andre Swift,Lambeau Field,4,14.15
 00-0036275,D'Andre Swift,Levi's Stadium,2,13.45
 00-0036275,D'Andre Swift,Lincoln Financial Field,9,13.54
@@ -2058,7 +2083,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0034827,DJ Moore,Ford Field,3,18.63
 00-0034827,DJ Moore,GEHA Field at Arrowhead Stadium,1,13.1
 00-0034827,DJ Moore,Gillette Stadium,1,7.5
-00-0034827,DJ Moore,Highmark Stadium,6,9.75
+00-0034827,DJ Moore,Highmark Stadium,7,12.54
 00-0034827,DJ Moore,Lambeau Field,4,13.28
 00-0034827,DJ Moore,Levi's Stadium,2,6.3
 00-0034827,DJ Moore,Lincoln Financial Field,1,4.7
@@ -2089,7 +2114,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0036527,DJ Turner,TIAA Bank Stadium,1,0.0
 00-0040464,DJ Uiagalelei,SoFi Stadium,2,4.33
 00-0035640,DK Metcalf,AT&T Stadium,1,37.4
-00-0035640,DK Metcalf,Acrisure Stadium,14,10.94
+00-0035640,DK Metcalf,Acrisure Stadium,15,11.05
 00-0035640,DK Metcalf,Allianz Arena,1,13.1
 00-0035640,DK Metcalf,EverBank Stadium,1,12.1
 00-0035640,DK Metcalf,Ford Field,4,14.75
@@ -2130,7 +2155,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0033077,Dak Prescott,New Era Field,1,6.06
 00-0033077,Dak Prescott,Nissan Stadium,1,14.38
 00-0033077,Dak Prescott,Reliant Stadium,1,18.1
-00-0033077,Dak Prescott,SoFi Stadium,1,24.88
+00-0033077,Dak Prescott,SoFi Stadium,2,26.46
 00-0033077,Dak Prescott,Soldier Field,1,12.04
 00-0033077,Dak Prescott,State Farm Stadium,1,14.36
 00-0033077,Dak Prescott,TIAA Bank Stadium,1,20.24
@@ -2166,7 +2191,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0038933,Dalton Kincaid,GEHA Field at Arrowhead Stadium,1,7.1
 00-0038933,Dalton Kincaid,Gillette Stadium,3,12.0
 00-0038933,Dalton Kincaid,Hard Rock Stadium,3,9.47
-00-0038933,Dalton Kincaid,Highmark Stadium,5,9.98
+00-0038933,Dalton Kincaid,Highmark Stadium,6,8.58
 00-0038933,Dalton Kincaid,Lambeau Field,1,7.8
 00-0038933,Dalton Kincaid,Lincoln Financial Field,1,8.8
 00-0038933,Dalton Kincaid,Lucas Oil Stadium,1,4.4
@@ -2197,7 +2222,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0034383,Dalton Schultz,Nissan Stadium,5,11.48
 00-0034383,Dalton Schultz,Northwest Stadium,1,6.1
 00-0034383,Dalton Schultz,Paycor Stadium,1,11.1
-00-0034383,Dalton Schultz,Reliant Stadium,6,9.93
+00-0034383,Dalton Schultz,Reliant Stadium,7,9.74
 00-0034383,Dalton Schultz,SoFi Stadium,4,4.22
 00-0034383,Dalton Schultz,TIAA Bank Stadium,4,7.85
 00-0034383,Dalton Schultz,U.S. Bank Stadium,2,4.15
@@ -2236,7 +2261,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0038115,Daniel Bellinger,Mercedes-Benz Stadium,1,1.5
 00-0038115,Daniel Bellinger,Mercedes-Benz Superdome,2,6.25
 00-0038115,Daniel Bellinger,MetLife Stadium,27,4.34
-00-0038115,Daniel Bellinger,Nissan Stadium,6,3.08
+00-0038115,Daniel Bellinger,Nissan Stadium,7,2.91
 00-0038115,Daniel Bellinger,Paycor Stadium,1,6.6
 00-0038115,Daniel Bellinger,Soldier Field,1,1.8
 00-0038115,Daniel Bellinger,State Farm Stadium,1,0.0
@@ -2297,7 +2322,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0033854,Dare Ogunbowale,U.S. Bank Stadium,1,4.8
 00-0033854,Dare Ogunbowale,Wembley Stadium,1,0.0
 00-0037093,Dareke Young,Acrisure Stadium,1,0.0
-00-0037093,Dareke Young,Allegiant Stadium,5,0.38
+00-0037093,Dareke Young,Allegiant Stadium,6,0.32
 00-0037093,Dareke Young,Bank of America Stadium,1,0.0
 00-0037093,Dareke Young,Caesars Superdome,1,0.0
 00-0037093,Dareke Young,Ford Field,1,0.0
@@ -2363,7 +2388,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0036309,Darnell Mooney,Soldier Field,12,8.17
 00-0036309,Darnell Mooney,State Farm Stadium,1,4.4
 00-0036309,Darnell Mooney,U.S. Bank Stadium,4,8.5
-00-0038558,Darnell Washington,Acrisure Stadium,23,4.83
+00-0038558,Darnell Washington,Acrisure Stadium,24,4.71
 00-0038558,Darnell Washington,Allegiant Stadium,1,1.9
 00-0038558,Darnell Washington,Empower Field at Mile High,1,7.5
 00-0038558,Darnell Washington,EverBank Stadium,1,1.6
@@ -2455,7 +2480,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0035685,David Montgomery,State Farm Stadium,1,21.2
 00-0035685,David Montgomery,U.S. Bank Stadium,4,11.78
 00-0033589,David Moore,Allianz Arena,1,3.8
-00-0033589,David Moore,Bank of America Stadium,12,4.66
+00-0033589,David Moore,Bank of America Stadium,13,4.3
 00-0033589,David Moore,Empower Field at Mile High,1,7.9
 00-0033589,David Moore,FedExField,1,0.0
 00-0033589,David Moore,Gillette Stadium,1,1.2
@@ -2486,7 +2511,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0033885,David Njoku,NRG Stadium,1,16.4
 00-0033885,David Njoku,Paycor Stadium,2,16.65
 00-0033885,David Njoku,Raymond James Stadium,1,8.8
-00-0033885,David Njoku,SoFi Stadium,5,4.1
+00-0033885,David Njoku,SoFi Stadium,6,5.22
 00-0035359,David Sills,Bank of America Stadium,2,0.95
 00-0035359,David Sills,Gillette Stadium,1,0.0
 00-0035359,David Sills,Lucas Oil Stadium,1,0.0
@@ -2537,7 +2562,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0035689,Dawson Knox,GEHA Field at Arrowhead Stadium,2,9.65
 00-0035689,Dawson Knox,Gillette Stadium,4,6.42
 00-0035689,Dawson Knox,Hard Rock Stadium,3,7.8
-00-0035689,Dawson Knox,Highmark Stadium,6,3.33
+00-0035689,Dawson Knox,Highmark Stadium,7,2.86
 00-0035689,Dawson Knox,Lambeau Field,1,2.6
 00-0035689,Dawson Knox,Lucas Oil Stadium,1,6.0
 00-0035689,Dawson Knox,Lumen Field,1,7.0
@@ -2614,6 +2639,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0038621,DeMario Douglas,Empower Field at Mile High,1,12.4
 00-0038621,DeMario Douglas,EverBank Stadium,1,4.8
 00-0038621,DeMario Douglas,FC Bayern Munich Stadium,1,1.4
+00-0038621,DeMario Douglas,GEHA Field at Arrowhead Stadium,1,4.5
 00-0038621,DeMario Douglas,Gillette Stadium,28,9.01
 00-0038621,DeMario Douglas,Hard Rock Stadium,4,9.4
 00-0038621,DeMario Douglas,Highmark Stadium,1,3.5
@@ -2637,7 +2663,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0036912,DeVonta Smith,GEHA Field at Arrowhead Stadium,2,12.6
 00-0036912,DeVonta Smith,Gillette Stadium,1,17.7
 00-0036912,DeVonta Smith,Lambeau Field,1,16.9
-00-0036912,DeVonta Smith,Lincoln Financial Field,36,14.22
+00-0036912,DeVonta Smith,Lincoln Financial Field,37,14.38
 00-0036912,DeVonta Smith,Lucas Oil Stadium,1,13.8
 00-0036912,DeVonta Smith,Lumen Field,1,10.0
 00-0036912,DeVonta Smith,Mercedes-Benz Superdome,1,14.9
@@ -2695,7 +2721,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0036425,DeeJay Dallas,Soldier Field,1,3.0
 00-0036425,DeeJay Dallas,State Farm Stadium,11,0.62
 00-0036425,DeeJay Dallas,TIAA Bank Stadium,1,0.0
-00-0036425,DeeJay Dallas,U.S. Bank Stadium,6,1.03
+00-0036425,DeeJay Dallas,U.S. Bank Stadium,7,0.89
 00-0035719,Deebo Samuel Sr.,AT&T Stadium,1,25.9
 00-0035719,Deebo Samuel Sr.,Acrisure Stadium,1,11.3
 00-0035719,Deebo Samuel Sr.,Azteca Stadium,1,22.4
@@ -2715,7 +2741,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0035719,Deebo Samuel Sr.,MetLife Stadium,1,7.3
 00-0035719,Deebo Samuel Sr.,New Era Field,1,6.0
 00-0035719,Deebo Samuel Sr.,Raymond James Stadium,1,12.6
-00-0035719,Deebo Samuel Sr.,SoFi Stadium,2,22.85
+00-0035719,Deebo Samuel Sr.,SoFi Stadium,3,18.4
 00-0035719,Deebo Samuel Sr.,Soldier Field,1,12.6
 00-0035719,Deebo Samuel Sr.,State Farm Stadium,1,21.9
 00-0035719,Deebo Samuel Sr.,TIAA Bank Stadium,1,15.9
@@ -2725,6 +2751,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0041132,Deion Burks,GEHA Field at Arrowhead Stadium,1,1.4
 00-0041132,Deion Burks,Lincoln Financial Field,1,0.3
 00-0041132,Deion Burks,Lucas Oil Stadium,4,2.62
+00-0041132,Deion Burks,Nissan Stadium,1,1.5
 00-0041132,Deion Burks,Reliant Stadium,1,0.0
 00-0041132,Deion Burks,Tottenham Hotspur Stadium,1,1.6
 00-0041132,Deion Burks,U.S. Bank Stadium,1,2.1
@@ -2743,7 +2770,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0032775,Demarcus Robinson,NRG Stadium,1,4.5
 00-0032775,Demarcus Robinson,Paycor Stadium,1,4.4
 00-0032775,Demarcus Robinson,Raymond James Stadium,2,9.4
-00-0032775,Demarcus Robinson,SoFi Stadium,14,8.58
+00-0032775,Demarcus Robinson,SoFi Stadium,15,8.01
 00-0032775,Demarcus Robinson,Soldier Field,1,5.7
 00-0032775,Demarcus Robinson,State Farm Stadium,3,4.2
 00-0032775,Demarcus Robinson,TIAA Bank Stadium,1,2.7
@@ -2755,7 +2782,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0041037,Denzel Boston,Caesars Superdome,1,15.8
 00-0041037,Denzel Boston,EverBank Stadium,1,13.9
 00-0041037,Denzel Boston,Huntington Bank Field,6,5.37
-00-0041037,Denzel Boston,MetLife Stadium,1,13.6
+00-0041037,Denzel Boston,MetLife Stadium,2,8.1
 00-0041037,Denzel Boston,Nissan Stadium,1,5.7
 00-0041037,Denzel Boston,Raymond James Stadium,1,20.5
 00-0038573,Derius Davis,Acrisure Stadium,1,0.8
@@ -2772,11 +2799,11 @@ gsis_id,name,stadium,games,avg_ppr
 00-0038573,Derius Davis,Mercedes-Benz Stadium,1,1.6
 00-0038573,Derius Davis,MetLife Stadium,1,7.0
 00-0038573,Derius Davis,Nissan Stadium,2,0.5
-00-0038573,Derius Davis,SoFi Stadium,30,1.79
+00-0038573,Derius Davis,SoFi Stadium,31,2.2
 00-0038573,Derius Davis,TIAA Bank Stadium,1,0.0
 00-0038573,Derius Davis,U.S. Bank Stadium,1,1.3
 00-0032764,Derrick Henry,AT&T Stadium,1,30.4
-00-0032764,Derrick Henry,Acrisure Stadium,3,14.1
+00-0032764,Derrick Henry,Acrisure Stadium,4,13.92
 00-0032764,Derrick Henry,Bank of America Stadium,1,19.1
 00-0032764,Derrick Henry,FedExField,1,27.2
 00-0032764,Derrick Henry,FirstEnergy Stadium,3,12.3
@@ -2829,11 +2856,11 @@ gsis_id,name,stadium,games,avg_ppr
 00-0039424,Devaughn Vele,Mercedes-Benz Superdome,7,5.21
 00-0039424,Devaughn Vele,MetLife Stadium,1,7.2
 00-0039424,Devaughn Vele,Paycor Stadium,2,8.2
-00-0039424,Devaughn Vele,Raymond James Stadium,1,7.0
+00-0039424,Devaughn Vele,Raymond James Stadium,2,3.5
 00-0039424,Devaughn Vele,SoFi Stadium,1,10.1
 00-0039424,Devaughn Vele,Soldier Field,1,14.6
 00-0039424,Devaughn Vele,Stade de France,1,16.4
-00-0037487,Deven Thompkins,Allegiant Stadium,1,4.3
+00-0037487,Deven Thompkins,Allegiant Stadium,2,2.15
 00-0037487,Deven Thompkins,Bank of America Stadium,5,1.22
 00-0037487,Deven Thompkins,Gillette Stadium,1,1.8
 00-0037487,Deven Thompkins,Lambeau Field,1,-0.1
@@ -2850,7 +2877,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0037487,Deven Thompkins,U.S. Bank Stadium,1,3.0
 00-0039754,Devin Culp,Raymond James Stadium,6,3.57
 00-0036331,Devin Duvernay,AT&T Stadium,1,3.4
-00-0036331,Devin Duvernay,Acrisure Stadium,2,0.0
+00-0036331,Devin Duvernay,Acrisure Stadium,3,0.0
 00-0036331,Devin Duvernay,Allegiant Stadium,2,0.65
 00-0036331,Devin Duvernay,FedExField,1,0.0
 00-0036331,Devin Duvernay,FirstEnergy Stadium,2,3.85
@@ -2901,7 +2928,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0035250,Devin Singletary,M&T Bank Stadium,2,6.55
 00-0035250,Devin Singletary,Mercedes-Benz Stadium,2,0.6
 00-0035250,Devin Singletary,Mercedes-Benz Superdome,1,3.4
-00-0035250,Devin Singletary,MetLife Stadium,23,6.46
+00-0035250,Devin Singletary,MetLife Stadium,24,6.19
 00-0035250,Devin Singletary,NRG Stadium,9,9.22
 00-0035250,Devin Singletary,New Era Field,7,7.46
 00-0035250,Devin Singletary,Nissan Stadium,1,21.0
@@ -2928,6 +2955,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0040704,Dillon Gabriel,M&T Bank Stadium,1,4.76
 00-0040704,Dillon Gabriel,MetLife Stadium,1,20.08
 00-0040785,Dohnte Meyers,Acrisure Stadium,1,5.9
+00-0040785,Dohnte Meyers,Bank of America Stadium,1,2.1
 00-0040785,Dohnte Meyers,Bernabeu,1,8.3
 00-0040785,Dohnte Meyers,Hard Rock Stadium,1,3.2
 00-0040785,Dohnte Meyers,Huntington Bank Field,1,2.4
@@ -2986,6 +3014,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0037238,Drake London,Mercedes-Benz Superdome,3,12.6
 00-0037238,Drake London,MetLife Stadium,1,1.8
 00-0037238,Drake London,Nissan Stadium,1,10.5
+00-0037238,Drake London,Northwest Stadium,1,0.0
 00-0037238,Drake London,Paycor Stadium,1,1.9
 00-0037238,Drake London,Raymond James Stadium,4,7.02
 00-0037238,Drake London,SoFi Stadium,1,24.6
@@ -3020,7 +3049,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0035704,Drew Lock,State Farm Stadium,1,21.4
 00-0035631,Drew Sample,AT&T Stadium,2,1.95
 00-0035631,Drew Sample,Acrisure Stadium,3,4.4
-00-0035631,Drew Sample,Bank of America Stadium,1,1.0
+00-0035631,Drew Sample,Bank of America Stadium,2,1.2
 00-0035631,Drew Sample,FirstEnergy Stadium,2,0.0
 00-0035631,Drew Sample,GEHA Field at Arrowhead Stadium,2,5.45
 00-0035631,Drew Sample,Hard Rock Stadium,2,3.3
@@ -3074,7 +3103,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0038953,Dylan Drummond,Mercedes-Benz Superdome,1,4.8
 00-0038953,Dylan Drummond,MetLife Stadium,1,1.3
 00-0038953,Dylan Drummond,Raymond James Stadium,1,0.0
-00-0039407,Dylan Laube,Allegiant Stadium,19,0.23
+00-0039407,Dylan Laube,Allegiant Stadium,20,0.22
 00-0039407,Dylan Laube,Caesars Superdome,1,0.0
 00-0039407,Dylan Laube,Empower Field at Mile High,2,0.0
 00-0039407,Dylan Laube,FedExField,1,0.2
@@ -3097,7 +3126,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0040162,Dylan Sampson,Gillette Stadium,1,7.9
 00-0040162,Dylan Sampson,Huntington Bank Field,4,10.0
 00-0040162,Dylan Sampson,M&T Bank Stadium,1,10.9
-00-0040162,Dylan Sampson,MetLife Stadium,1,0.9
+00-0040162,Dylan Sampson,MetLife Stadium,2,4.55
 00-0040162,Dylan Sampson,Nissan Stadium,1,10.7
 00-0040162,Dylan Sampson,Paycor Stadium,1,6.4
 00-0038498,E.J. Jenkins,Lincoln Financial Field,4,1.93
@@ -3116,13 +3145,14 @@ gsis_id,name,stadium,games,avg_ppr
 00-0041490,Eli Heidenreich,Acrisure Stadium,1,0.0
 00-0041490,Eli Heidenreich,Gillette Stadium,1,0.0
 00-0041395,Eli Raridon,FC Bayern Munich Stadium,1,1.6
+00-0041395,Eli Raridon,GEHA Field at Arrowhead Stadium,1,16.5
 00-0041395,Eli Raridon,Gillette Stadium,5,7.82
 00-0041395,Eli Raridon,Hard Rock Stadium,1,1.5
 00-0041395,Eli Raridon,Highmark Stadium,1,2.2
 00-0041395,Eli Raridon,Lumen Field,1,7.2
 00-0041395,Eli Raridon,SoFi Stadium,1,9.9
 00-0041395,Eli Raridon,Soldier Field,1,14.6
-00-0041483,Eli Stowers,Lincoln Financial Field,3,0.0
+00-0041483,Eli Stowers,Lincoln Financial Field,4,1.95
 00-0041483,Eli Stowers,Northwest Stadium,1,8.3
 00-0041483,Eli Stowers,State Farm Stadium,1,4.7
 00-0040170,Elic Ayomanor,AT&T Stadium,1,5.7
@@ -3136,7 +3166,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0040170,Elic Ayomanor,M&T Bank Stadium,1,3.2
 00-0040170,Elic Ayomanor,MetLife Stadium,1,2.1
 00-0040170,Elic Ayomanor,NRG Stadium,1,6.4
-00-0040170,Elic Ayomanor,Nissan Stadium,14,8.53
+00-0040170,Elic Ayomanor,Nissan Stadium,15,9.23
 00-0040170,Elic Ayomanor,Paycor Stadium,1,6.4
 00-0040170,Elic Ayomanor,State Farm Stadium,1,3.8
 00-0040170,Elic Ayomanor,TIAA Bank Stadium,1,8.0
@@ -3167,7 +3197,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0039041,Elijah Higgins,Raymond James Stadium,1,3.7
 00-0039041,Elijah Higgins,SoFi Stadium,3,5.3
 00-0039041,Elijah Higgins,Soldier Field,1,3.7
-00-0039041,Elijah Higgins,State Farm Stadium,25,3.64
+00-0039041,Elijah Higgins,State Farm Stadium,26,3.63
 00-0039041,Elijah Higgins,U.S. Bank Stadium,1,4.3
 00-0036567,Elijah Mitchell,Acrisure Stadium,1,1.0
 00-0036567,Elijah Mitchell,Azteca Stadium,1,5.9
@@ -3190,7 +3220,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0036980,Elijah Moore,FirstEnergy Stadium,18,7.09
 00-0036980,Elijah Moore,Gillette Stadium,1,3.7
 00-0036980,Elijah Moore,Hard Rock Stadium,2,2.45
-00-0036980,Elijah Moore,Lincoln Financial Field,5,1.32
+00-0036980,Elijah Moore,Lincoln Financial Field,6,1.8
 00-0036980,Elijah Moore,Lucas Oil Stadium,1,9.9
 00-0036980,Elijah Moore,Lumen Field,2,4.4
 00-0036980,Elijah Moore,M&T Bank Stadium,2,11.0
@@ -3211,6 +3241,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0038797,Emanuel Wilson,FirstEnergy Stadium,1,2.5
 00-0038797,Emanuel Wilson,Ford Field,2,1.05
 00-0038797,Emanuel Wilson,Lambeau Field,20,5.12
+00-0038797,Emanuel Wilson,Lincoln Financial Field,1,11.6
 00-0038797,Emanuel Wilson,Lumen Field,7,11.19
 00-0038797,Emanuel Wilson,Mercedes-Benz Stadium,1,0.5
 00-0038797,Emanuel Wilson,MetLife Stadium,1,13.9
@@ -3250,12 +3281,12 @@ gsis_id,name,stadium,games,avg_ppr
 00-0040129,Emeka Egbuka,NRG Stadium,1,12.9
 00-0040129,Emeka Egbuka,New Era Field,1,9.0
 00-0040129,Emeka Egbuka,Paycor Stadium,1,11.3
-00-0040129,Emeka Egbuka,Raymond James Stadium,14,11.44
+00-0040129,Emeka Egbuka,Raymond James Stadium,15,10.95
 00-0040129,Emeka Egbuka,SoFi Stadium,1,6.2
 00-0040129,Emeka Egbuka,Soldier Field,1,6.9
 00-0041013,Emmett Johnson,Allegiant Stadium,1,2.0
 00-0041013,Emmett Johnson,Empower Field at Mile High,1,25.3
-00-0041013,Emmett Johnson,GEHA Field at Arrowhead Stadium,5,10.48
+00-0041013,Emmett Johnson,GEHA Field at Arrowhead Stadium,6,9.05
 00-0041013,Emmett Johnson,Hard Rock Stadium,1,1.7
 00-0041013,Emmett Johnson,Highmark Stadium,1,19.6
 00-0041013,Emmett Johnson,Lumen Field,1,3.7
@@ -3285,6 +3316,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0033576,Eric Saubert,Hard Rock Stadium,1,7.2
 00-0033576,Eric Saubert,Lambeau Field,1,0.0
 00-0033576,Eric Saubert,Levi's Stadium,8,0.76
+00-0033576,Eric Saubert,Lincoln Financial Field,1,1.2
 00-0033576,Eric Saubert,Lucas Oil Stadium,1,1.5
 00-0033576,Eric Saubert,Lumen Field,11,0.98
 00-0033576,Eric Saubert,M&T Bank Stadium,1,0.0
@@ -3306,7 +3338,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0039814,Erick All,Paycor Stadium,4,4.7
 00-0039814,Erick All,Reliant Stadium,1,2.5
 00-0033881,Evan Engram,Acrisure Stadium,2,8.4
-00-0033881,Evan Engram,Allegiant Stadium,1,2.8
+00-0033881,Evan Engram,Allegiant Stadium,2,3.9
 00-0033881,Evan Engram,Bank of America Stadium,1,7.3
 00-0033881,Evan Engram,Empower Field at Mile High,15,5.34
 00-0033881,Evan Engram,FedExField,2,10.35
@@ -3334,7 +3366,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0038397,Evan Hull,Mercedes-Benz Superdome,2,0.75
 00-0038397,Evan Hull,Nissan Stadium,1,0.3
 00-0038397,Evan Hull,Raymond James Stadium,1,2.0
-00-0038397,Evan Hull,State Farm Stadium,2,0.85
+00-0038397,Evan Hull,State Farm Stadium,3,0.7
 00-0036825,Feleipe Franks,Allianz Arena,1,0.0
 00-0036825,Feleipe Franks,Bank of America Stadium,9,0.0
 00-0036825,Feleipe Franks,Caesars Superdome,1,0.0
@@ -3347,7 +3379,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0036825,Feleipe Franks,Paycor Stadium,1,0.0
 00-0036825,Feleipe Franks,Raymond James Stadium,1,0.0
 00-0036825,Feleipe Franks,Soldier Field,1,0.0
-00-0041562,Fernando Mendoza,Allegiant Stadium,2,12.13
+00-0041562,Fernando Mendoza,Allegiant Stadium,3,17.41
 00-0041562,Fernando Mendoza,Empower Field at Mile High,1,22.88
 00-0041562,Fernando Mendoza,Gillette Stadium,1,2.22
 00-0041562,Fernando Mendoza,Huntington Bank Field,1,11.96
@@ -3435,7 +3467,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0037740,Garrett Wilson,Raymond James Stadium,1,24.4
 00-0037740,Garrett Wilson,SoFi Stadium,1,6.9
 00-0037740,Garrett Wilson,Soldier Field,1,5.7
-00-0037740,Garrett Wilson,State Farm Stadium,1,9.1
+00-0037740,Garrett Wilson,State Farm Stadium,2,13.4
 00-0037740,Garrett Wilson,TIAA Bank Stadium,1,14.6
 00-0037740,Garrett Wilson,Tottenham Stadium,1,29.1
 00-0037740,Garrett Wilson,U.S. Bank Stadium,1,24.2
@@ -3477,7 +3509,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0030565,Geno Smith,Paycor Stadium,1,11.04
 00-0030565,Geno Smith,SoFi Stadium,6,17.84
 00-0030565,Geno Smith,Soldier Field,2,8.53
-00-0030565,Geno Smith,State Farm Stadium,3,18.16
+00-0030565,Geno Smith,State Farm Stadium,4,16.7
 00-0039299,George Holani,Acrisure Stadium,1,6.0
 00-0039299,George Holani,Empower Field at Mile High,1,8.0
 00-0039299,George Holani,FedExField,1,0.9
@@ -3508,7 +3540,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0033288,George Kittle,NRG Stadium,1,14.3
 00-0033288,George Kittle,New Era Field,1,1.7
 00-0033288,George Kittle,Raymond James Stadium,1,14.7
-00-0033288,George Kittle,SoFi Stadium,2,9.45
+00-0033288,George Kittle,SoFi Stadium,3,10.9
 00-0033288,George Kittle,State Farm Stadium,3,12.27
 00-0033288,George Kittle,TIAA Bank Stadium,1,20.6
 00-0033288,George Kittle,U.S. Bank Stadium,2,16.8
@@ -3533,9 +3565,9 @@ gsis_id,name,stadium,games,avg_ppr
 00-0037247,George Pickens,New Era Field,1,14.3
 00-0037247,George Pickens,Paycor Stadium,3,8.83
 00-0037247,George Pickens,Reliant Stadium,1,9.5
-00-0037247,George Pickens,SoFi Stadium,1,15.7
+00-0037247,George Pickens,SoFi Stadium,2,14.85
 00-0037247,George Pickens,Soldier Field,1,17.8
-00-0041489,Germie Bernard,Acrisure Stadium,5,6.58
+00-0041489,Germie Bernard,Acrisure Stadium,6,7.25
 00-0041489,Germie Bernard,EverBank Stadium,1,5.6
 00-0041489,Germie Bernard,Gillette Stadium,1,7.5
 00-0041489,Germie Bernard,Huntington Bank Field,1,3.1
@@ -3576,7 +3608,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0035500,Greg Dortch,FirstEnergy Stadium,1,1.2
 00-0035500,Greg Dortch,Gillette Stadium,1,0.7
 00-0035500,Greg Dortch,Hard Rock Stadium,1,1.9
-00-0035500,Greg Dortch,Highmark Stadium,6,0.0
+00-0035500,Greg Dortch,Highmark Stadium,7,0.0
 00-0035500,Greg Dortch,Lambeau Field,2,2.3
 00-0035500,Greg Dortch,Levi's Stadium,4,3.25
 00-0035500,Greg Dortch,Lincoln Financial Field,1,15.2
@@ -3601,6 +3633,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0037252,Greg Dulcich,Gillette Stadium,1,6.1
 00-0037252,Greg Dulcich,Hard Rock Stadium,12,8.34
 00-0037252,Greg Dulcich,Highmark Stadium,1,3.2
+00-0037252,Greg Dulcich,Lambeau Field,1,5.2
 00-0037252,Greg Dulcich,Levi's Stadium,1,3.7
 00-0037252,Greg Dulcich,Lucas Oil Stadium,1,0.0
 00-0037252,Greg Dulcich,Lumen Field,1,3.2
@@ -3623,7 +3656,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0040584,Gunnar Helm,M&T Bank Stadium,1,3.5
 00-0040584,Gunnar Helm,MetLife Stadium,1,3.4
 00-0040584,Gunnar Helm,NRG Stadium,1,2.2
-00-0040584,Gunnar Helm,Nissan Stadium,15,4.72
+00-0040584,Gunnar Helm,Nissan Stadium,16,5.4
 00-0040584,Gunnar Helm,Paycor Stadium,1,14.6
 00-0040584,Gunnar Helm,State Farm Stadium,1,7.4
 00-0035645,Gunner Olszewski,AT&T Stadium,2,0.0
@@ -3653,7 +3686,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0040663,Harold Fannin Jr.,Gillette Stadium,1,18.4
 00-0040663,Harold Fannin Jr.,Huntington Bank Field,7,13.19
 00-0040663,Harold Fannin Jr.,M&T Bank Stadium,1,9.8
-00-0040663,Harold Fannin Jr.,MetLife Stadium,2,4.9
+00-0040663,Harold Fannin Jr.,MetLife Stadium,3,9.4
 00-0040663,Harold Fannin Jr.,Nissan Stadium,1,13.1
 00-0040663,Harold Fannin Jr.,Raymond James Stadium,1,10.4
 00-0040663,Harold Fannin Jr.,Soldier Field,1,12.0
@@ -3673,7 +3706,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0036232,Harrison Bryant,Paycor Stadium,2,3.0
 00-0036232,Harrison Bryant,SoFi Stadium,2,9.9
 00-0041368,Harrison Wallace III,GEHA Field at Arrowhead Stadium,1,9.7
-00-0041368,Harrison Wallace III,State Farm Stadium,3,9.73
+00-0041368,Harrison Wallace III,State Farm Stadium,4,12.15
 00-0037617,Hassan Haskins,AT&T Stadium,1,1.4
 00-0037617,Hassan Haskins,Allegiant Stadium,2,4.65
 00-0037617,Hassan Haskins,Bank of America Stadium,1,1.1
@@ -3693,6 +3726,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0037617,Hassan Haskins,SoFi Stadium,12,2.27
 00-0037617,Hassan Haskins,State Farm Stadium,1,0.2
 00-0037617,Hassan Haskins,TIAA Bank Stadium,1,3.6
+00-0041170,Hayden Large,Highmark Stadium,1,2.6
 00-0039489,Hayden Rucci,GEHA Field at Arrowhead Stadium,1,0.0
 00-0039489,Hayden Rucci,Highmark Stadium,1,0.0
 00-0039489,Hayden Rucci,Mercedes-Benz Stadium,1,0.0
@@ -3704,6 +3738,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0033090,Hunter Henry,EverBank Stadium,1,1.5
 00-0033090,Hunter Henry,FC Bayern Munich Stadium,1,4.2
 00-0033090,Hunter Henry,FirstEnergy Stadium,1,16.1
+00-0033090,Hunter Henry,GEHA Field at Arrowhead Stadium,1,15.0
 00-0033090,Hunter Henry,Gillette Stadium,36,9.71
 00-0033090,Hunter Henry,Hard Rock Stadium,5,5.42
 00-0033090,Hunter Henry,Highmark Stadium,1,11.2
@@ -3730,7 +3765,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0037004,Hunter Long,Mercedes-Benz Superdome,1,0.0
 00-0037004,Hunter Long,MetLife Stadium,2,1.0
 00-0037004,Hunter Long,SoFi Stadium,8,1.74
-00-0037004,Hunter Long,State Farm Stadium,5,0.74
+00-0037004,Hunter Long,State Farm Stadium,6,0.62
 00-0037004,Hunter Long,TIAA Bank Stadium,5,3.92
 00-0038738,Hunter Luepke,AT&T Stadium,23,1.4
 00-0038738,Hunter Luepke,Acrisure Stadium,1,3.4
@@ -3749,6 +3784,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0038738,Hunter Luepke,MetLife Stadium,4,2.38
 00-0038738,Hunter Luepke,New Era Field,1,0.3
 00-0038738,Hunter Luepke,Reliant Stadium,1,1.2
+00-0038738,Hunter Luepke,SoFi Stadium,1,0.0
 00-0038738,Hunter Luepke,State Farm Stadium,1,3.1
 00-0034983,Hunter Renfrow,Acrisure Stadium,1,14.2
 00-0034983,Hunter Renfrow,Allegiant Stadium,13,5.5
@@ -3785,6 +3821,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0037156,Irvin Charles,FirstEnergy Stadium,1,0.0
 00-0037156,Irvin Charles,Gillette Stadium,2,0.0
 00-0037156,Irvin Charles,Levi's Stadium,1,0.0
+00-0037156,Irvin Charles,Lincoln Financial Field,1,0.0
 00-0037156,Irvin Charles,Lumen Field,3,0.0
 00-0037156,Irvin Charles,MetLife Stadium,8,0.0
 00-0037156,Irvin Charles,New Era Field,1,0.0
@@ -3814,7 +3851,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0040669,Isaac TeSlaa,SoFi Stadium,1,0.0
 00-0040669,Isaac TeSlaa,Soldier Field,1,2.8
 00-0040669,Isaac TeSlaa,State Farm Stadium,1,0.0
-00-0040669,Isaac TeSlaa,U.S. Bank Stadium,1,13.9
+00-0040669,Isaac TeSlaa,U.S. Bank Stadium,2,7.85
 00-0040782,Isaiah Bond,Acrisure Stadium,2,1.45
 00-0040782,Isaiah Bond,Allegiant Stadium,1,7.8
 00-0040782,Isaiah Bond,Caesars Superdome,1,0.0
@@ -3840,7 +3877,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0039798,Isaiah Davis,Raymond James Stadium,1,0.0
 00-0039798,Isaiah Davis,SoFi Stadium,1,0.0
 00-0039798,Isaiah Davis,Soldier Field,1,0.0
-00-0039798,Isaiah Davis,State Farm Stadium,1,2.0
+00-0039798,Isaiah Davis,State Farm Stadium,2,1.0
 00-0039798,Isaiah Davis,TIAA Bank Stadium,2,8.55
 00-0039798,Isaiah Davis,Tottenham Stadium,1,0.0
 00-0036165,Isaiah Hodgins,AT&T Stadium,2,3.05
@@ -3869,7 +3906,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0037838,Isaiah Likely,Lumen Field,1,19.6
 00-0037838,Isaiah Likely,M&T Bank Stadium,29,6.1
 00-0037838,Isaiah Likely,Mercedes-Benz Superdome,1,9.4
-00-0037838,Isaiah Likely,MetLife Stadium,10,12.82
+00-0037838,Isaiah Likely,MetLife Stadium,11,12.02
 00-0037838,Isaiah Likely,NRG Stadium,1,7.9
 00-0037838,Isaiah Likely,Northwest Stadium,1,32.4
 00-0037838,Isaiah Likely,Paycor Stadium,3,12.13
@@ -3894,6 +3931,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0039451,Isaiah Williams,Paycor Stadium,4,2.15
 00-0039451,Isaiah Williams,Raymond James Stadium,1,0.0
 00-0039451,Isaiah Williams,Soldier Field,1,15.3
+00-0039451,Isaiah Williams,State Farm Stadium,1,0.0
 00-0039451,Isaiah Williams,TIAA Bank Stadium,1,11.3
 00-0037197,Isiah Pacheco,AT&T Stadium,1,5.3
 00-0037197,Isiah Pacheco,Acrisure Stadium,1,1.8
@@ -3934,7 +3972,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0039923,J.J. McCarthy,Lincoln Financial Field,1,7.28
 00-0039923,J.J. McCarthy,Lucas Oil Stadium,1,12.62
 00-0039923,J.J. McCarthy,Lumen Field,1,12.14
-00-0039923,J.J. McCarthy,MetLife Stadium,5,14.0
+00-0039923,J.J. McCarthy,MetLife Stadium,6,13.09
 00-0039923,J.J. McCarthy,Northwest Stadium,1,0.2
 00-0039923,J.J. McCarthy,Reliant Stadium,1,10.18
 00-0039923,J.J. McCarthy,Soldier Field,1,22.22
@@ -3953,15 +3991,17 @@ gsis_id,name,stadium,games,avg_ppr
 00-0036158,J.K. Dobbins,M&T Bank Stadium,5,10.72
 00-0036158,J.K. Dobbins,MetLife Stadium,2,2.75
 00-0036158,J.K. Dobbins,NRG Stadium,1,6.9
+00-0036158,J.K. Dobbins,Reliant Stadium,1,6.6
 00-0036158,J.K. Dobbins,SoFi Stadium,8,14.49
 00-0036158,J.K. Dobbins,State Farm Stadium,2,8.95
+00-0040870,Ja'Kobi Lane,Acrisure Stadium,1,10.3
 00-0040870,Ja'Kobi Lane,Highmark Stadium,1,2.3
 00-0040870,Ja'Kobi Lane,Huntington Bank Field,1,8.0
 00-0040870,Ja'Kobi Lane,Lucas Oil Stadium,1,2.1
 00-0040870,Ja'Kobi Lane,M&T Bank Stadium,4,6.4
 00-0036900,Ja'Marr Chase,AT&T Stadium,2,27.95
 00-0036900,Ja'Marr Chase,Acrisure Stadium,3,18.8
-00-0036900,Ja'Marr Chase,Bank of America Stadium,1,17.5
+00-0036900,Ja'Marr Chase,Bank of America Stadium,2,22.3
 00-0036900,Ja'Marr Chase,Bernabeu,1,31.5
 00-0036900,Ja'Marr Chase,Empower Field at Mile High,1,7.3
 00-0036900,Ja'Marr Chase,FirstEnergy Stadium,3,10.43
@@ -4001,6 +4041,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0039356,Ja'Tavion Sanders,State Farm Stadium,1,12.4
 00-0039356,Ja'Tavion Sanders,TIAA Bank Stadium,1,4.7
 00-0039652,Jabari Small,Hard Rock Stadium,1,0.0
+00-0039652,Jabari Small,U.S. Bank Stadium,1,0.0
 00-0040067,Jacardia Wright,Lumen Field,1,2.0
 00-0040729,Jack Bech,Allegiant Stadium,9,3.96
 00-0040729,Jack Bech,Empower Field at Mile High,2,11.4
@@ -4013,6 +4054,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0040729,Jack Bech,Lucas Oil Stadium,1,5.7
 00-0040729,Jack Bech,NRG Stadium,1,6.3
 00-0040729,Jack Bech,SoFi Stadium,2,4.35
+00-0041116,Jack Endries,Bank of America Stadium,1,0.0
 00-0041116,Jack Endries,Bernabeu,1,1.4
 00-0041116,Jack Endries,Huntington Bank Field,1,1.4
 00-0041116,Jack Endries,Northwest Stadium,1,7.3
@@ -4041,7 +4083,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0040194,Jackson Hawes,FirstEnergy Stadium,1,4.6
 00-0040194,Jackson Hawes,Gillette Stadium,2,0.95
 00-0040194,Jackson Hawes,Hard Rock Stadium,1,9.6
-00-0040194,Jackson Hawes,Highmark Stadium,2,0.85
+00-0040194,Jackson Hawes,Highmark Stadium,3,0.57
 00-0040194,Jackson Hawes,MetLife Stadium,2,0.75
 00-0040194,Jackson Hawes,NRG Stadium,1,4.6
 00-0040194,Jackson Hawes,New Era Field,6,4.17
@@ -4072,7 +4114,9 @@ gsis_id,name,stadium,games,avg_ppr
 00-0038896,Jacob Saylors,Mercedes-Benz Stadium,1,0.0
 00-0038896,Jacob Saylors,Paycor Stadium,1,0.0
 00-0038896,Jacob Saylors,State Farm Stadium,1,0.0
+00-0038896,Jacob Saylors,U.S. Bank Stadium,1,0.3
 00-0033119,Jacoby Brissett,AT&T Stadium,2,14.15
+00-0033119,Jacoby Brissett,Acrisure Stadium,1,5.34
 00-0033119,Jacoby Brissett,Bank of America Stadium,2,12.31
 00-0033119,Jacoby Brissett,FedExField,1,0.2
 00-0033119,Jacoby Brissett,FirstEnergy Stadium,7,12.87
@@ -4101,7 +4145,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0040242,Jacory Croskey-Merritt,Mercedes-Benz Stadium,1,7.7
 00-0040242,Jacory Croskey-Merritt,MetLife Stadium,1,15.6
 00-0040242,Jacory Croskey-Merritt,Nissan Stadium,1,11.9
-00-0040242,Jacory Croskey-Merritt,Northwest Stadium,4,12.4
+00-0040242,Jacory Croskey-Merritt,Northwest Stadium,5,10.2
 00-0040242,Jacory Croskey-Merritt,SoFi Stadium,1,27.0
 00-0040242,Jacory Croskey-Merritt,State Farm Stadium,1,15.7
 00-0040242,Jacory Croskey-Merritt,Tottenham Hotspur Stadium,1,7.0
@@ -4111,7 +4155,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0041512,Jadarian Price,Lumen Field,3,8.43
 00-0041512,Jadarian Price,Northwest Stadium,1,1.2
 00-0041512,Jadarian Price,State Farm Stadium,1,5.0
-00-0041176,Jaden Bradley,Northwest Stadium,1,2.2
+00-0041176,Jaden Bradley,Northwest Stadium,2,2.0
 00-0037741,Jahan Dotson,AT&T Stadium,4,6.8
 00-0037741,Jahan Dotson,Acrisure Stadium,1,2.9
 00-0037741,Jahan Dotson,Arena Corinthians,1,0.0
@@ -4133,11 +4177,13 @@ gsis_id,name,stadium,games,avg_ppr
 00-0037741,Jahan Dotson,MetLife Stadium,5,6.7
 00-0037741,Jahan Dotson,NRG Stadium,1,2.6
 00-0037741,Jahan Dotson,New Era Field,1,0.0
+00-0037741,Jahan Dotson,Northwest Stadium,1,18.0
 00-0037741,Jahan Dotson,Raymond James Stadium,3,4.87
 00-0037741,Jahan Dotson,SoFi Stadium,3,1.63
 00-0040277,Jahdae Walker,Allegiant Stadium,1,0.0
 00-0040277,Jahdae Walker,Bank of America Stadium,1,7.1
 00-0040277,Jahdae Walker,Ford Field,1,0.0
+00-0040277,Jahdae Walker,Highmark Stadium,1,4.9
 00-0040277,Jahdae Walker,Lambeau Field,1,0.0
 00-0040277,Jahdae Walker,Levi's Stadium,1,5.0
 00-0040277,Jahdae Walker,Lumen Field,1,0.0
@@ -4165,7 +4211,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0039139,Jahmyr Gibbs,SoFi Stadium,2,18.0
 00-0039139,Jahmyr Gibbs,Soldier Field,3,20.97
 00-0039139,Jahmyr Gibbs,State Farm Stadium,2,27.0
-00-0039139,Jahmyr Gibbs,U.S. Bank Stadium,3,20.8
+00-0039139,Jahmyr Gibbs,U.S. Bank Stadium,4,23.15
 00-0038752,Jake Bobo,AT&T Stadium,1,1.9
 00-0038752,Jake Bobo,Bank of America Stadium,1,0.0
 00-0038752,Jake Bobo,Ford Field,2,3.65
@@ -4257,6 +4303,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0034960,Jakobi Meyers,Nissan Stadium,2,13.85
 00-0034960,Jakobi Meyers,Paycor Stadium,2,12.4
 00-0034960,Jakobi Meyers,Raymond James Stadium,1,13.7
+00-0034960,Jakobi Meyers,Reliant Stadium,1,0.0
 00-0034960,Jakobi Meyers,SoFi Stadium,2,7.35
 00-0034960,Jakobi Meyers,Soldier Field,2,17.65
 00-0034960,Jakobi Meyers,State Farm Stadium,1,15.0
@@ -4296,7 +4343,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0038640,Jalen Brooks,SoFi Stadium,2,2.5
 00-0038640,Jalen Brooks,State Farm Stadium,5,2.66
 00-0039491,Jalen Coker,Allianz Arena,1,7.1
-00-0039491,Jalen Coker,Bank of America Stadium,15,9.59
+00-0039491,Jalen Coker,Bank of America Stadium,16,9.29
 00-0039491,Jalen Coker,Caesars Superdome,1,0.3
 00-0039491,Jalen Coker,Empower Field at Mile High,1,17.8
 00-0039491,Jalen Coker,FedExField,1,2.0
@@ -4313,6 +4360,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0038740,Jalen Cropper,Bank of America Stadium,2,0.0
 00-0038740,Jalen Cropper,Caesars Superdome,1,0.0
 00-0038740,Jalen Cropper,MetLife Stadium,1,0.0
+00-0038740,Jalen Cropper,Raymond James Stadium,1,0.0
 00-0036389,Jalen Hurts,AT&T Stadium,3,23.14
 00-0036389,Jalen Hurts,Arena Corinthians,1,16.42
 00-0036389,Jalen Hurts,FedExField,4,19.73
@@ -4343,7 +4391,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0039855,Jalen McMillan,M&T Bank Stadium,1,11.2
 00-0039855,Jalen McMillan,Mercedes-Benz Superdome,1,0.0
 00-0039855,Jalen McMillan,MetLife Stadium,1,2.1
-00-0039855,Jalen McMillan,Raymond James Stadium,11,8.95
+00-0039855,Jalen McMillan,Raymond James Stadium,12,8.57
 00-0039855,Jalen McMillan,SoFi Stadium,1,18.5
 00-0040673,Jalen Milroe,Lumen Field,4,-0.4
 00-0037291,Jalen Nailor,AT&T Stadium,1,19.5
@@ -4397,7 +4445,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0037666,Jalen Tolbert,FirstEnergy Stadium,1,2.2
 00-0037666,Jalen Tolbert,Hard Rock Stadium,5,4.34
 00-0037666,Jalen Tolbert,Highmark Stadium,1,2.7
-00-0037666,Jalen Tolbert,Lambeau Field,1,0.0
+00-0037666,Jalen Tolbert,Lambeau Field,2,0.0
 00-0037666,Jalen Tolbert,Levi's Stadium,1,7.4
 00-0037666,Jalen Tolbert,Lincoln Financial Field,3,8.97
 00-0037666,Jalen Tolbert,Lucas Oil Stadium,1,12.9
@@ -4416,7 +4464,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0038938,Jalin Hyatt,Lucas Oil Stadium,1,0.0
 00-0038938,Jalin Hyatt,Mercedes-Benz Stadium,1,1.9
 00-0038938,Jalin Hyatt,Mercedes-Benz Superdome,2,0.0
-00-0038938,Jalin Hyatt,MetLife Stadium,17,2.95
+00-0038938,Jalin Hyatt,MetLife Stadium,18,2.79
 00-0038938,Jalin Hyatt,New Era Field,1,5.1
 00-0038938,Jalin Hyatt,State Farm Stadium,1,10.9
 00-0041251,Jalon Daniels,AT&T Stadium,1,13.86
@@ -4463,7 +4511,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0031503,Jameis Winston,Lumen Field,1,-1.9
 00-0031503,Jameis Winston,Mercedes-Benz Stadium,1,21.66
 00-0031503,Jameis Winston,Mercedes-Benz Superdome,5,6.74
-00-0031503,Jameis Winston,MetLife Stadium,8,6.82
+00-0031503,Jameis Winston,MetLife Stadium,9,6.08
 00-0031503,Jameis Winston,Northwest Stadium,1,25.74
 00-0031503,Jameis Winston,Reliant Stadium,1,6.4
 00-0031503,Jameis Winston,SoFi Stadium,1,2.54
@@ -4497,7 +4545,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0037248,James Cook,GEHA Field at Arrowhead Stadium,2,12.95
 00-0037248,James Cook,Gillette Stadium,5,17.98
 00-0037248,James Cook,Hard Rock Stadium,4,13.85
-00-0037248,James Cook,Highmark Stadium,6,18.57
+00-0037248,James Cook,Highmark Stadium,7,17.56
 00-0037248,James Cook,Lambeau Field,1,26.7
 00-0037248,James Cook,Lincoln Financial Field,1,16.0
 00-0037248,James Cook,Lucas Oil Stadium,1,15.5
@@ -4557,7 +4605,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0037240,Jameson Williams,SoFi Stadium,2,15.1
 00-0037240,Jameson Williams,Soldier Field,3,13.27
 00-0037240,Jameson Williams,State Farm Stadium,2,9.95
-00-0037240,Jameson Williams,U.S. Bank Stadium,3,5.2
+00-0037240,Jameson Williams,U.S. Bank Stadium,4,7.35
 00-0033106,Jared Goff,AT&T Stadium,3,12.49
 00-0033106,Jared Goff,Bank of America Stadium,2,23.09
 00-0033106,Jared Goff,FC Bayern Munich Stadium,1,20.42
@@ -4581,7 +4629,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0033106,Jared Goff,SoFi Stadium,2,23.32
 00-0033106,Jared Goff,Soldier Field,4,14.97
 00-0033106,Jared Goff,State Farm Stadium,2,21.75
-00-0033106,Jared Goff,U.S. Bank Stadium,4,12.26
+00-0033106,Jared Goff,U.S. Bank Stadium,5,11.12
 00-0038728,Jared Wayne,Hard Rock Stadium,1,0.0
 00-0038728,Jared Wayne,Lucas Oil Stadium,1,3.0
 00-0038728,Jared Wayne,NRG Stadium,1,4.0
@@ -4599,6 +4647,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0035264,Jarrett Stidham,Mercedes-Benz Superdome,2,1.34
 00-0037410,Jashaun Corbin,AT&T Stadium,3,3.7
 00-0037410,Jashaun Corbin,MetLife Stadium,2,0.0
+00-0037410,Jashaun Corbin,SoFi Stadium,1,0.0
 00-0038492,Jason Brownlee,FirstEnergy Stadium,1,4.8
 00-0038492,Jason Brownlee,GEHA Field at Arrowhead Stadium,1,0.0
 00-0038492,Jason Brownlee,Gillette Stadium,1,0.0
@@ -4652,10 +4701,11 @@ gsis_id,name,stadium,games,avg_ppr
 00-0036997,Javonte Williams,Paycor Stadium,1,2.0
 00-0036997,Javonte Williams,Raymond James Stadium,1,6.1
 00-0036997,Javonte Williams,Reliant Stadium,1,31.3
-00-0036997,Javonte Williams,SoFi Stadium,2,15.2
+00-0036997,Javonte Williams,SoFi Stadium,3,13.4
 00-0036997,Javonte Williams,Soldier Field,2,8.05
 00-0039405,Jawhar Jordan,NRG Stadium,3,8.7
 00-0039405,Jawhar Jordan,Northwest Stadium,1,6.6
+00-0039405,Jawhar Jordan,Reliant Stadium,1,2.0
 00-0039405,Jawhar Jordan,SoFi Stadium,1,3.6
 00-0039405,Jawhar Jordan,Wembley Stadium,1,12.0
 00-0038543,Jaxon Smith-Njigba,AT&T Stadium,1,13.2
@@ -4667,6 +4717,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0038543,Jaxon Smith-Njigba,Ford Field,2,10.75
 00-0038543,Jaxon Smith-Njigba,Gillette Stadium,1,23.7
 00-0038543,Jaxon Smith-Njigba,Levi's Stadium,4,17.38
+00-0038543,Jaxon Smith-Njigba,Lincoln Financial Field,1,17.5
 00-0038543,Jaxon Smith-Njigba,Lumen Field,33,16.84
 00-0038543,Jaxon Smith-Njigba,M&T Bank Stadium,1,12.3
 00-0038543,Jaxon Smith-Njigba,Mercedes-Benz Stadium,2,16.7
@@ -4696,7 +4747,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0039910,Jayden Daniels,Mercedes-Benz Superdome,1,23.64
 00-0039910,Jayden Daniels,MetLife Stadium,2,20.31
 00-0039910,Jayden Daniels,Nissan Stadium,1,0.4
-00-0039910,Jayden Daniels,Northwest Stadium,5,18.7
+00-0039910,Jayden Daniels,Northwest Stadium,6,17.88
 00-0039910,Jayden Daniels,Paycor Stadium,1,28.06
 00-0039910,Jayden Daniels,Raymond James Stadium,1,28.16
 00-0039910,Jayden Daniels,SoFi Stadium,1,17.14
@@ -4725,7 +4776,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0039146,Jayden Reed,TIAA Bank Stadium,1,7.5
 00-0039146,Jayden Reed,U.S. Bank Stadium,3,11.17
 00-0040959,Jaydn Ott,Empower Field at Mile High,1,0.0
-00-0040959,Jaydn Ott,GEHA Field at Arrowhead Stadium,2,1.55
+00-0040959,Jaydn Ott,GEHA Field at Arrowhead Stadium,3,1.03
 00-0040959,Jaydn Ott,Highmark Stadium,1,0.0
 00-0040959,Jaydn Ott,Paycor Stadium,1,0.0
 00-0040586,Jaydon Blue,AT&T Stadium,1,4.4
@@ -4735,6 +4786,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0040586,Jaydon Blue,MetLife Stadium,2,6.55
 00-0040586,Jaydon Blue,Northwest Stadium,1,1.9
 00-0036613,Jaylen Waddle,Acrisure Stadium,2,7.45
+00-0036613,Jaylen Waddle,Allegiant Stadium,1,10.4
 00-0036613,Jaylen Waddle,Bank of America Stadium,2,13.1
 00-0036613,Jaylen Waddle,Deutsche Bank Park,1,8.4
 00-0036613,Jaylen Waddle,Empower Field at Mile High,6,11.53
@@ -4758,7 +4810,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0036613,Jaylen Waddle,SoFi Stadium,4,7.58
 00-0036613,Jaylen Waddle,Soldier Field,1,19.5
 00-0036613,Jaylen Waddle,State Farm Stadium,1,8.8
-00-0037228,Jaylen Warren,Acrisure Stadium,38,10.21
+00-0037228,Jaylen Warren,Acrisure Stadium,39,10.07
 00-0037228,Jaylen Warren,Allegiant Stadium,2,6.5
 00-0037228,Jaylen Warren,Bank of America Stadium,1,11.9
 00-0037228,Jaylen Warren,Empower Field at Mile High,1,8.1
@@ -4788,6 +4840,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0039874,Jaylen Wright,Gillette Stadium,2,6.3
 00-0039874,Jaylen Wright,Hard Rock Stadium,15,3.34
 00-0039874,Jaylen Wright,Highmark Stadium,1,1.0
+00-0039874,Jaylen Wright,Lambeau Field,1,3.6
 00-0039874,Jaylen Wright,Levi's Stadium,1,1.1
 00-0039874,Jaylen Wright,Lucas Oil Stadium,2,3.4
 00-0039874,Jaylen Wright,Lumen Field,1,1.7
@@ -4860,7 +4913,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0037805,Jeremy Ruckert,New Era Field,2,2.75
 00-0037805,Jeremy Ruckert,Nissan Stadium,2,0.7
 00-0037805,Jeremy Ruckert,Paycor Stadium,1,3.4
-00-0037805,Jeremy Ruckert,State Farm Stadium,1,3.7
+00-0037805,Jeremy Ruckert,State Farm Stadium,2,5.3
 00-0037805,Jeremy Ruckert,TIAA Bank Stadium,2,2.75
 00-0037267,Jerome Ford,Acrisure Stadium,4,9.95
 00-0037267,Jerome Ford,Allegiant Stadium,2,7.6
@@ -4899,7 +4952,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0036407,Jerry Jeudy,Lumen Field,1,20.2
 00-0036407,Jerry Jeudy,M&T Bank Stadium,3,10.63
 00-0036407,Jerry Jeudy,Mercedes-Benz Superdome,1,26.2
-00-0036407,Jerry Jeudy,MetLife Stadium,2,12.35
+00-0036407,Jerry Jeudy,MetLife Stadium,3,9.03
 00-0036407,Jerry Jeudy,NRG Stadium,1,8.1
 00-0036407,Jerry Jeudy,New Era Field,1,6.5
 00-0036407,Jerry Jeudy,Nissan Stadium,2,3.05
@@ -4932,7 +4985,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0040218,Jimmy Horn Jr.,Raymond James Stadium,1,2.5
 00-0036442,Joe Burrow,AT&T Stadium,2,20.56
 00-0036442,Joe Burrow,Acrisure Stadium,3,20.75
-00-0036442,Joe Burrow,Bank of America Stadium,1,16.28
+00-0036442,Joe Burrow,Bank of America Stadium,2,16.23
 00-0036442,Joe Burrow,Bernabeu,1,29.54
 00-0036442,Joe Burrow,FirstEnergy Stadium,4,10.11
 00-0036442,Joe Burrow,GEHA Field at Arrowhead Stadium,1,17.22
@@ -4954,6 +5007,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0040981,Joe Fagnano,Highmark Stadium,1,-0.06
 00-0040981,Joe Fagnano,M&T Bank Stadium,1,-0.3
 00-0026158,Joe Flacco,Acrisure Stadium,1,9.86
+00-0026158,Joe Flacco,Bank of America Stadium,1,0.48
 00-0026158,Joe Flacco,FirstEnergy Stadium,6,17.1
 00-0026158,Joe Flacco,Ford Field,1,1.26
 00-0026158,Joe Flacco,Hard Rock Stadium,2,2.91
@@ -4972,7 +5026,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0039398,Joe Milton III,AT&T Stadium,2,14.94
 00-0039398,Joe Milton III,Empower Field at Mile High,1,6.32
 00-0039398,Joe Milton III,Gillette Stadium,1,19.24
-00-0039398,Joe Milton III,Lincoln Financial Field,3,7.15
+00-0039398,Joe Milton III,Lincoln Financial Field,4,11.07
 00-0039398,Joe Milton III,MetLife Stadium,1,5.22
 00-0039398,Joe Milton III,Soldier Field,1,-0.36
 00-0039398,Joe Milton III,State Farm Stadium,1,9.8
@@ -4991,7 +5045,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0036628,John Bates,MetLife Stadium,4,1.83
 00-0036628,John Bates,NRG Stadium,1,0.0
 00-0036628,John Bates,Nissan Stadium,1,0.0
-00-0036628,John Bates,Northwest Stadium,5,2.1
+00-0036628,John Bates,Northwest Stadium,6,1.75
 00-0036628,John Bates,Raymond James Stadium,1,0.0
 00-0036628,John Bates,SoFi Stadium,2,0.95
 00-0036628,John Bates,State Farm Stadium,1,1.9
@@ -5007,7 +5061,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0037306,John FitzPatrick,Soldier Field,1,0.0
 00-0037306,John FitzPatrick,State Farm Stadium,1,1.6
 00-0037614,John Metchie III,AT&T Stadium,1,6.3
-00-0037614,John Metchie III,Bank of America Stadium,4,4.9
+00-0037614,John Metchie III,Bank of America Stadium,5,7.38
 00-0037614,John Metchie III,Caesars Superdome,1,1.4
 00-0037614,John Metchie III,GEHA Field at Arrowhead Stadium,1,1.0
 00-0037614,John Metchie III,Gillette Stadium,1,13.5
@@ -5047,6 +5101,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0033246,Johnny Mundt,Tottenham Stadium,2,2.55
 00-0033246,Johnny Mundt,U.S. Bank Stadium,22,3.65
 00-0041496,Jonah Coleman,Acrisure Stadium,1,15.2
+00-0041496,Jonah Coleman,Allegiant Stadium,1,18.2
 00-0041496,Jonah Coleman,Bank of America Stadium,1,18.8
 00-0041496,Jonah Coleman,Empower Field at Mile High,4,21.6
 00-0041496,Jonah Coleman,GEHA Field at Arrowhead Stadium,1,0.0
@@ -5087,13 +5142,13 @@ gsis_id,name,stadium,games,avg_ppr
 00-0036223,Jonathan Taylor,Mercedes-Benz Stadium,1,10.3
 00-0036223,Jonathan Taylor,MetLife Stadium,2,17.3
 00-0036223,Jonathan Taylor,NRG Stadium,3,17.37
-00-0036223,Jonathan Taylor,Nissan Stadium,2,24.15
+00-0036223,Jonathan Taylor,Nissan Stadium,3,19.3
 00-0036223,Jonathan Taylor,Reliant Stadium,1,6.7
 00-0036223,Jonathan Taylor,SoFi Stadium,2,24.4
 00-0036223,Jonathan Taylor,TIAA Bank Stadium,3,10.07
 00-0036223,Jonathan Taylor,Tottenham Hotspur Stadium,1,22.7
 00-0036223,Jonathan Taylor,U.S. Bank Stadium,3,10.07
-00-0039344,Jonathon Brooks,Bank of America Stadium,4,7.47
+00-0039344,Jonathon Brooks,Bank of America Stadium,5,6.88
 00-0039344,Jonathon Brooks,Lincoln Financial Field,1,-0.3
 00-0039344,Jonathon Brooks,Mercedes-Benz Stadium,1,2.1
 00-0039344,Jonathon Brooks,U.S. Bank Stadium,1,2.8
@@ -5104,7 +5159,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0033858,Jonnu Smith,Ford Field,3,4.47
 00-0033858,Jonnu Smith,Gillette Stadium,8,5.7
 00-0033858,Jonnu Smith,Hard Rock Stadium,9,11.41
-00-0033858,Jonnu Smith,Lambeau Field,3,8.3
+00-0033858,Jonnu Smith,Lambeau Field,4,7.05
 00-0033858,Jonnu Smith,Lucas Oil Stadium,1,22.6
 00-0033858,Jonnu Smith,Lumen Field,1,3.8
 00-0033858,Jonnu Smith,M&T Bank Stadium,1,0.0
@@ -5141,7 +5196,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0038994,Jordan Addison,Soldier Field,3,15.37
 00-0038994,Jordan Addison,TIAA Bank Stadium,1,4.9
 00-0038994,Jordan Addison,Tottenham Stadium,1,6.6
-00-0038994,Jordan Addison,U.S. Bank Stadium,25,11.94
+00-0038994,Jordan Addison,U.S. Bank Stadium,26,12.39
 00-0040934,Jordan Hudson,Lucas Oil Stadium,1,0.0
 00-0040177,Jordan James,AT&T Stadium,1,0.0
 00-0040177,Jordan James,Estadio Banorte,1,0.7
@@ -5149,6 +5204,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0040177,Jordan James,Lumen Field,1,0.0
 00-0040177,Jordan James,Mercedes-Benz Stadium,1,2.7
 00-0040177,Jordan James,MetLife Stadium,1,0.0
+00-0040177,Jordan James,SoFi Stadium,1,2.0
 00-0036264,Jordan Love,AT&T Stadium,1,26.28
 00-0036264,Jordan Love,Acrisure Stadium,2,22.48
 00-0036264,Jordan Love,Allegiant Stadium,1,4.98
@@ -5159,7 +5215,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0036264,Jordan Love,FirstEnergy Stadium,1,11.12
 00-0036264,Jordan Love,Ford Field,4,20.97
 00-0036264,Jordan Love,Gillette Stadium,1,36.18
-00-0036264,Jordan Love,Lambeau Field,31,16.17
+00-0036264,Jordan Love,Lambeau Field,32,16.52
 00-0036264,Jordan Love,Lincoln Financial Field,1,8.52
 00-0036264,Jordan Love,Lumen Field,1,17.56
 00-0036264,Jordan Love,Mercedes-Benz Stadium,1,20.34
@@ -5192,7 +5248,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0037525,Jordan Mason,Soldier Field,2,4.25
 00-0037525,Jordan Mason,State Farm Stadium,1,2.0
 00-0037525,Jordan Mason,TIAA Bank Stadium,1,0.0
-00-0037525,Jordan Mason,U.S. Bank Stadium,14,10.26
+00-0037525,Jordan Mason,U.S. Bank Stadium,15,9.83
 00-0038678,Jordan Mims,Bank of America Stadium,1,4.8
 00-0038678,Jordan Mims,Lambeau Field,1,8.2
 00-0038678,Jordan Mims,Mercedes-Benz Superdome,6,1.27
@@ -5205,6 +5261,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0040172,Jordan Watkins,Mercedes-Benz Stadium,1,8.6
 00-0040172,Jordan Watkins,MetLife Stadium,2,4.9
 00-0040172,Jordan Watkins,NRG Stadium,1,1.7
+00-0040172,Jordan Watkins,SoFi Stadium,1,1.4
 00-0039751,Jordan Whittington,Allegiant Stadium,1,0.0
 00-0039751,Jordan Whittington,Bank of America Stadium,1,0.0
 00-0039751,Jordan Whittington,Ford Field,1,0.0
@@ -5226,6 +5283,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0041029,Jordyn Tyson,Bank of America Stadium,1,11.6
 00-0041029,Jordyn Tyson,Caesars Superdome,3,9.93
 00-0041029,Jordyn Tyson,Paycor Stadium,1,6.8
+00-0041029,Jordyn Tyson,Raymond James Stadium,1,7.8
 00-0041029,Jordyn Tyson,Soldier Field,1,2.0
 00-0034857,Josh Allen,Acrisure Stadium,1,16.72
 00-0034857,Josh Allen,Allegiant Stadium,1,18.3
@@ -5236,7 +5294,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0034857,Josh Allen,GEHA Field at Arrowhead Stadium,2,23.44
 00-0034857,Josh Allen,Gillette Stadium,4,21.85
 00-0034857,Josh Allen,Hard Rock Stadium,4,19.71
-00-0034857,Josh Allen,Highmark Stadium,6,19.84
+00-0034857,Josh Allen,Highmark Stadium,7,21.66
 00-0034857,Josh Allen,Lambeau Field,1,35.14
 00-0034857,Josh Allen,Lincoln Financial Field,1,39.66
 00-0034857,Josh Allen,Lucas Oil Stadium,1,18.2
@@ -5258,9 +5316,11 @@ gsis_id,name,stadium,games,avg_ppr
 00-0041100,Josh Cameron,MetLife Stadium,1,7.4
 00-0041100,Josh Cameron,Nissan Stadium,1,15.7
 00-0041100,Josh Cameron,Paycor Stadium,1,6.2
+00-0041100,Josh Cameron,Reliant Stadium,1,4.5
 00-0041100,Josh Cameron,Soldier Field,1,3.5
 00-0041100,Josh Cameron,Tottenham Hotspur Stadium,1,7.3
 00-0041100,Josh Cameron,Wembley Stadium,1,0.0
+00-0040887,Josh Cuevas,Acrisure Stadium,1,0.0
 00-0040887,Josh Cuevas,Bank of America Stadium,1,1.8
 00-0040887,Josh Cuevas,Highmark Stadium,1,2.5
 00-0040887,Josh Cuevas,Huntington Bank Field,1,14.4
@@ -5272,7 +5332,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0038997,Josh Downs,Deutsche Bank Park,1,6.0
 00-0038997,Josh Downs,Empower Field at Mile High,1,6.2
 00-0038997,Josh Downs,EverBank Stadium,1,12.3
-00-0038997,Josh Downs,GEHA Field at Arrowhead Stadium,3,9.03
+00-0038997,Josh Downs,GEHA Field at Arrowhead Stadium,4,7.18
 00-0038997,Josh Downs,Highmark Stadium,1,2.3
 00-0038997,Josh Downs,Lucas Oil Stadium,29,9.98
 00-0038997,Josh Downs,Lumen Field,1,10.3
@@ -5297,7 +5357,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0035700,Josh Jacobs,GEHA Field at Arrowhead Stadium,1,30.3
 00-0035700,Josh Jacobs,Gillette Stadium,1,0.5
 00-0035700,Josh Jacobs,Hard Rock Stadium,1,6.1
-00-0035700,Josh Jacobs,Lambeau Field,18,17.36
+00-0035700,Josh Jacobs,Lambeau Field,19,17.36
 00-0035700,Josh Jacobs,Lumen Field,2,34.95
 00-0035700,Josh Jacobs,Mercedes-Benz Superdome,1,7.4
 00-0035700,Josh Jacobs,MetLife Stadium,1,4.0
@@ -5395,7 +5455,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0040429,Josh Williams,M&T Bank Stadium,1,7.7
 00-0040429,Josh Williams,Mercedes-Benz Superdome,1,1.1
 00-0040429,Josh Williams,Paycor Stadium,1,0.0
-00-0040429,Josh Williams,Raymond James Stadium,1,0.0
+00-0040429,Josh Williams,Raymond James Stadium,2,4.1
 00-0033949,Joshua Dobbs,Allegiant Stadium,1,4.62
 00-0033949,Joshua Dobbs,Empower Field at Mile High,1,16.94
 00-0033949,Joshua Dobbs,FC Bayern Munich Stadium,1,0.08
@@ -5477,14 +5537,14 @@ gsis_id,name,stadium,games,avg_ppr
 00-0037594,Julius Chestnut,MetLife Stadium,1,0.0
 00-0037594,Julius Chestnut,NRG Stadium,2,0.75
 00-0037594,Julius Chestnut,New Era Field,1,3.4
-00-0037594,Julius Chestnut,Nissan Stadium,19,0.71
+00-0037594,Julius Chestnut,Nissan Stadium,20,0.68
 00-0037594,Julius Chestnut,Paycor Stadium,1,0.0
 00-0037594,Julius Chestnut,SoFi Stadium,2,0.0
 00-0037594,Julius Chestnut,Soldier Field,1,0.0
 00-0037594,Julius Chestnut,State Farm Stadium,1,0.3
 00-0037594,Julius Chestnut,TIAA Bank Stadium,3,0.57
 00-0034975,Justice Hill,AT&T Stadium,1,7.4
-00-0034975,Justice Hill,Acrisure Stadium,3,6.87
+00-0034975,Justice Hill,Acrisure Stadium,4,8.4
 00-0034975,Justice Hill,Bank of America Stadium,1,17.6
 00-0034975,Justice Hill,FirstEnergy Stadium,3,3.0
 00-0034975,Justice Hill,GEHA Field at Arrowhead Stadium,2,20.1
@@ -5547,7 +5607,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0036355,Justin Herbert,NRG Stadium,1,21.1
 00-0036355,Justin Herbert,Nissan Stadium,2,24.95
 00-0036355,Justin Herbert,Raymond James Stadium,1,4.96
-00-0036355,Justin Herbert,SoFi Stadium,38,16.8
+00-0036355,Justin Herbert,SoFi Stadium,39,16.95
 00-0036355,Justin Herbert,State Farm Stadium,2,21.76
 00-0036355,Justin Herbert,TIAA Bank Stadium,1,3.34
 00-0036355,Justin Herbert,U.S. Bank Stadium,1,29.3
@@ -5574,7 +5634,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0036322,Justin Jefferson,Soldier Field,4,8.95
 00-0036322,Justin Jefferson,TIAA Bank Stadium,1,9.8
 00-0036322,Justin Jefferson,Tottenham Stadium,2,23.1
-00-0036322,Justin Jefferson,U.S. Bank Stadium,35,18.91
+00-0036322,Justin Jefferson,U.S. Bank Stadium,36,18.93
 00-0038590,Justin Shorter,Allegiant Stadium,2,0.0
 00-0038590,Justin Shorter,GEHA Field at Arrowhead Stadium,1,0.0
 00-0038590,Justin Shorter,Gillette Stadium,1,0.0
@@ -5617,7 +5677,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0036040,Juwan Johnson,MetLife Stadium,2,7.5
 00-0036040,Juwan Johnson,New Era Field,1,5.8
 00-0036040,Juwan Johnson,Nissan Stadium,1,13.5
-00-0036040,Juwan Johnson,Raymond James Stadium,3,14.93
+00-0036040,Juwan Johnson,Raymond James Stadium,4,14.07
 00-0036040,Juwan Johnson,SoFi Stadium,3,11.57
 00-0036040,Juwan Johnson,Soldier Field,2,6.45
 00-0036040,Juwan Johnson,Stade de France,1,1.7
@@ -5636,7 +5696,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0036345,K.J. Osborn,Lincoln Financial Field,2,8.45
 00-0036345,K.J. Osborn,Mercedes-Benz Stadium,1,3.7
 00-0036345,K.J. Osborn,New Era Field,1,7.7
-00-0036345,K.J. Osborn,Nissan Stadium,1,0.0
+00-0036345,K.J. Osborn,Nissan Stadium,2,0.0
 00-0036345,K.J. Osborn,Paycor Stadium,2,3.2
 00-0036345,K.J. Osborn,Soldier Field,3,8.5
 00-0036345,K.J. Osborn,Tottenham Stadium,1,1.5
@@ -5646,7 +5706,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0041547,KC Concepcion,Caesars Superdome,1,18.8
 00-0041547,KC Concepcion,EverBank Stadium,1,7.8
 00-0041547,KC Concepcion,Huntington Bank Field,7,11.36
-00-0041547,KC Concepcion,MetLife Stadium,1,1.5
+00-0041547,KC Concepcion,MetLife Stadium,2,3.55
 00-0041547,KC Concepcion,Nissan Stadium,1,23.2
 00-0041547,KC Concepcion,Raymond James Stadium,1,8.2
 00-0037801,KaVontae Turpin,AT&T Stadium,38,4.42
@@ -5667,7 +5727,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0037801,KaVontae Turpin,New Era Field,1,0.0
 00-0037801,KaVontae Turpin,Nissan Stadium,1,0.0
 00-0037801,KaVontae Turpin,Reliant Stadium,1,0.0
-00-0037801,KaVontae Turpin,SoFi Stadium,2,0.0
+00-0037801,KaVontae Turpin,SoFi Stadium,3,0.07
 00-0037801,KaVontae Turpin,Soldier Field,1,8.8
 00-0037801,KaVontae Turpin,State Farm Stadium,1,0.0
 00-0037801,KaVontae Turpin,TIAA Bank Stadium,1,0.0
@@ -5688,10 +5748,11 @@ gsis_id,name,stadium,games,avg_ppr
 00-0041052,Kaelon Black,Melbourne Cricket Ground,1,8.0
 00-0041052,Kaelon Black,Mercedes-Benz Stadium,1,10.9
 00-0041052,Kaelon Black,MetLife Stadium,1,4.1
+00-0041052,Kaelon Black,SoFi Stadium,1,9.1
 00-0040142,Kaleb Johnson,Acrisure Stadium,7,1.19
 00-0040142,Kaleb Johnson,Caesars Superdome,1,1.2
 00-0040142,Kaleb Johnson,Gillette Stadium,1,12.8
-00-0040142,Kaleb Johnson,Lambeau Field,4,2.3
+00-0040142,Kaleb Johnson,Lambeau Field,5,1.9
 00-0040142,Kaleb Johnson,M&T Bank Stadium,1,0.4
 00-0040142,Kaleb Johnson,MetLife Stadium,2,1.5
 00-0040142,Kaleb Johnson,Raymond James Stadium,1,2.2
@@ -5706,6 +5767,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0032464,Kalif Raymond,GEHA Field at Arrowhead Stadium,2,1.5
 00-0032464,Kalif Raymond,Gillette Stadium,1,9.5
 00-0032464,Kalif Raymond,Hard Rock Stadium,1,15.5
+00-0032464,Kalif Raymond,Highmark Stadium,1,7.6
 00-0032464,Kalif Raymond,Lambeau Field,5,4.68
 00-0032464,Kalif Raymond,Lincoln Financial Field,1,0.0
 00-0032464,Kalif Raymond,Lucas Oil Stadium,1,0.0
@@ -5732,7 +5794,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0039589,Kameron Johnson,NRG Stadium,1,0.0
 00-0039589,Kameron Johnson,New Era Field,1,0.0
 00-0039589,Kameron Johnson,Paycor Stadium,1,0.0
-00-0039589,Kameron Johnson,Raymond James Stadium,16,1.24
+00-0039589,Kameron Johnson,Raymond James Stadium,17,1.17
 00-0039589,Kameron Johnson,SoFi Stadium,1,0.0
 00-0039589,Kameron Johnson,Soldier Field,1,0.0
 00-0033923,Kareem Hunt,AT&T Stadium,1,9.0
@@ -5778,6 +5840,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0041096,Kaytron Allen,Empower Field at Mile High,1,3.1
 00-0041096,Kaytron Allen,Hard Rock Stadium,4,3.25
 00-0041096,Kaytron Allen,Highmark Stadium,1,0.0
+00-0041096,Kaytron Allen,Lambeau Field,1,0.7
 00-0041096,Kaytron Allen,Lincoln Financial Field,1,1.6
 00-0041096,Kaytron Allen,Lucas Oil Stadium,1,0.6
 00-0041096,Kaytron Allen,Tottenham Hotspur Stadium,1,0.1
@@ -5786,7 +5849,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0040534,Ke'Shawn Williams,Paycor Stadium,3,0.8
 00-0040534,Ke'Shawn Williams,SoFi Stadium,1,0.0
 00-0040534,Ke'Shawn Williams,Soldier Field,1,0.0
-00-0040534,Ke'Shawn Williams,State Farm Stadium,1,0.0
+00-0040534,Ke'Shawn Williams,State Farm Stadium,2,0.0
 00-0040184,KeAndre Lambert-Smith,AT&T Stadium,1,2.0
 00-0040184,KeAndre Lambert-Smith,Allegiant Stadium,2,0.0
 00-0040184,KeAndre Lambert-Smith,Empower Field at Mile High,1,4.4
@@ -5795,7 +5858,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0040184,KeAndre Lambert-Smith,MetLife Stadium,1,0.0
 00-0040184,KeAndre Lambert-Smith,Nissan Stadium,1,0.0
 00-0040184,KeAndre Lambert-Smith,Raymond James Stadium,1,0.0
-00-0040184,KeAndre Lambert-Smith,SoFi Stadium,6,1.57
+00-0040184,KeAndre Lambert-Smith,SoFi Stadium,7,1.77
 00-0038454,Keaton Mitchell,Acrisure Stadium,2,0.1
 00-0038454,Keaton Mitchell,Allegiant Stadium,1,0.0
 00-0038454,Keaton Mitchell,FirstEnergy Stadium,1,7.4
@@ -5808,11 +5871,11 @@ gsis_id,name,stadium,games,avg_ppr
 00-0038454,Keaton Mitchell,NRG Stadium,1,5.8
 00-0038454,Keaton Mitchell,Paycor Stadium,1,6.6
 00-0038454,Keaton Mitchell,Raymond James Stadium,1,1.8
-00-0038454,Keaton Mitchell,SoFi Stadium,7,5.31
+00-0038454,Keaton Mitchell,SoFi Stadium,8,4.89
 00-0038454,Keaton Mitchell,TIAA Bank Stadium,1,10.8
 00-0038454,Keaton Mitchell,U.S. Bank Stadium,1,3.1
 00-0039577,Kedon Slovis,Lumen Field,1,0.0
-00-0039577,Kedon Slovis,State Farm Stadium,3,9.37
+00-0039577,Kedon Slovis,State Farm Stadium,4,7.7
 00-0030279,Keenan Allen,AT&T Stadium,2,10.25
 00-0030279,Keenan Allen,Acrisure Stadium,1,9.5
 00-0030279,Keenan Allen,Allegiant Stadium,2,18.95
@@ -5829,7 +5892,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0030279,Keenan Allen,Lucas Oil Stadium,5,14.34
 00-0030279,Keenan Allen,MetLife Stadium,3,15.77
 00-0030279,Keenan Allen,Nissan Stadium,2,18.6
-00-0030279,Keenan Allen,SoFi Stadium,22,14.57
+00-0030279,Keenan Allen,SoFi Stadium,23,14.08
 00-0030279,Keenan Allen,Soldier Field,8,11.98
 00-0030279,Keenan Allen,State Farm Stadium,2,11.75
 00-0030279,Keenan Allen,TIAA Bank Stadium,1,9.3
@@ -5892,6 +5955,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0036842,Kene Nwangwu,Paycor Stadium,1,0.1
 00-0036842,Kene Nwangwu,SoFi Stadium,1,0.0
 00-0036842,Kene Nwangwu,Soldier Field,2,1.95
+00-0036842,Kene Nwangwu,State Farm Stadium,1,0.0
 00-0036842,Kene Nwangwu,Tottenham Stadium,1,0.0
 00-0036842,Kene Nwangwu,U.S. Bank Stadium,12,0.71
 00-0038134,Kenneth Walker III,Acrisure Stadium,1,18.8
@@ -5901,7 +5965,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0038134,Kenneth Walker III,Empower Field at Mile High,1,12.4
 00-0038134,Kenneth Walker III,FedExField,1,8.1
 00-0038134,Kenneth Walker III,Ford Field,3,18.47
-00-0038134,Kenneth Walker III,GEHA Field at Arrowhead Stadium,5,26.92
+00-0038134,Kenneth Walker III,GEHA Field at Arrowhead Stadium,6,26.57
 00-0038134,Kenneth Walker III,Hard Rock Stadium,1,21.3
 00-0038134,Kenneth Walker III,Levi's Stadium,4,11.03
 00-0038134,Kenneth Walker III,Lumen Field,30,13.78
@@ -5938,7 +6002,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0038102,Kenny Pickett,AT&T Stadium,1,0.3
 00-0038102,Kenny Pickett,Acrisure Stadium,14,10.01
 00-0038102,Kenny Pickett,Allegiant Stadium,4,6.66
-00-0038102,Kenny Pickett,Bank of America Stadium,2,2.89
+00-0038102,Kenny Pickett,Bank of America Stadium,3,2.09
 00-0038102,Kenny Pickett,Empower Field at Mile High,1,0.0
 00-0038102,Kenny Pickett,FedExField,1,9.02
 00-0038102,Kenny Pickett,FirstEnergy Stadium,1,5.14
@@ -5967,13 +6031,14 @@ gsis_id,name,stadium,games,avg_ppr
 00-0041032,Kenyon Sadiq,Nissan Stadium,1,11.4
 00-0041032,Kenyon Sadiq,SoFi Stadium,1,6.0
 00-0041032,Kenyon Sadiq,Soldier Field,1,0.0
+00-0041032,Kenyon Sadiq,State Farm Stadium,1,14.8
 00-0039901,Keon Coleman,Acrisure Stadium,1,8.9
 00-0039901,Keon Coleman,Allegiant Stadium,1,15.9
 00-0039901,Keon Coleman,Bank of America Stadium,1,6.0
 00-0039901,Keon Coleman,Ford Field,1,7.4
 00-0039901,Keon Coleman,Gillette Stadium,1,6.0
 00-0039901,Keon Coleman,Hard Rock Stadium,2,6.8
-00-0039901,Keon Coleman,Highmark Stadium,6,7.62
+00-0039901,Keon Coleman,Highmark Stadium,7,8.14
 00-0039901,Keon Coleman,Lambeau Field,1,2.5
 00-0039901,Keon Coleman,Lumen Field,1,18.0
 00-0039901,Keon Coleman,M&T Bank Stadium,1,8.1
@@ -5996,6 +6061,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0041529,Kevin Coleman Jr.,Empower Field at Mile High,1,3.9
 00-0041529,Kevin Coleman Jr.,Hard Rock Stadium,6,6.78
 00-0041529,Kevin Coleman Jr.,Highmark Stadium,1,0.0
+00-0041529,Kevin Coleman Jr.,Lambeau Field,1,12.3
 00-0041529,Kevin Coleman Jr.,Lucas Oil Stadium,1,1.6
 00-0041529,Kevin Coleman Jr.,MetLife Stadium,1,0.0
 00-0041529,Kevin Coleman Jr.,U.S. Bank Stadium,1,1.3
@@ -6036,6 +6102,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0036906,Khalil Herbert,NRG Stadium,1,8.7
 00-0036906,Khalil Herbert,New Era Field,1,5.6
 00-0036906,Khalil Herbert,Nissan Stadium,1,0.4
+00-0036906,Khalil Herbert,Northwest Stadium,1,3.9
 00-0036906,Khalil Herbert,Paycor Stadium,2,1.85
 00-0036906,Khalil Herbert,Raymond James Stadium,2,4.65
 00-0036906,Khalil Herbert,SoFi Stadium,1,0.0
@@ -6051,7 +6118,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0037261,Khalil Shakir,GEHA Field at Arrowhead Stadium,2,2.3
 00-0037261,Khalil Shakir,Gillette Stadium,4,10.25
 00-0037261,Khalil Shakir,Hard Rock Stadium,3,13.3
-00-0037261,Khalil Shakir,Highmark Stadium,6,9.1
+00-0037261,Khalil Shakir,Highmark Stadium,7,11.37
 00-0037261,Khalil Shakir,Lambeau Field,1,21.3
 00-0037261,Khalil Shakir,Lincoln Financial Field,1,7.7
 00-0037261,Khalil Shakir,Lucas Oil Stadium,1,11.8
@@ -6103,7 +6170,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0029604,Kirk Cousins,Soldier Field,2,10.87
 00-0029604,Kirk Cousins,State Farm Stadium,1,17.58
 00-0029604,Kirk Cousins,Tottenham Stadium,1,12.92
-00-0029604,Kirk Cousins,U.S. Bank Stadium,16,18.7
+00-0029604,Kirk Cousins,U.S. Bank Stadium,17,18.71
 00-0037311,Ko Kieft,Acrisure Stadium,1,0.0
 00-0037311,Ko Kieft,Bank of America Stadium,2,1.4
 00-0037311,Ko Kieft,FirstEnergy Stadium,1,7.5
@@ -6129,7 +6196,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0040590,Konata Mumpfield,Melbourne Cricket Ground,1,0.0
 00-0040590,Konata Mumpfield,Mercedes-Benz Stadium,1,3.0
 00-0040590,Konata Mumpfield,Northwest Stadium,1,4.0
-00-0040590,Konata Mumpfield,SoFi Stadium,8,3.43
+00-0040590,Konata Mumpfield,SoFi Stadium,9,4.92
 00-0040590,Konata Mumpfield,State Farm Stadium,2,6.3
 00-0040590,Konata Mumpfield,TIAA Bank Stadium,1,7.5
 00-0034577,Kyle Allen,Acrisure Stadium,1,0.76
@@ -6150,6 +6217,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0040236,Kyle Monangai,FedExField,1,5.4
 00-0040236,Kyle Monangai,Ford Field,2,10.25
 00-0040236,Kyle Monangai,Hard Rock Stadium,1,16.2
+00-0040236,Kyle Monangai,Highmark Stadium,1,12.9
 00-0040236,Kyle Monangai,Lambeau Field,1,8.7
 00-0040236,Kyle Monangai,Levi's Stadium,1,7.7
 00-0040236,Kyle Monangai,Lincoln Financial Field,1,19.0
@@ -6176,6 +6244,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0036970,Kyle Pitts,Mercedes-Benz Superdome,3,6.23
 00-0036970,Kyle Pitts,MetLife Stadium,2,12.15
 00-0036970,Kyle Pitts,Nissan Stadium,1,6.5
+00-0036970,Kyle Pitts,Northwest Stadium,1,17.7
 00-0036970,Kyle Pitts,Paycor Stadium,1,3.9
 00-0036970,Kyle Pitts,Raymond James Stadium,4,20.25
 00-0036970,Kyle Pitts,SoFi Stadium,1,3.9
@@ -6185,6 +6254,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0036970,Kyle Pitts,Wembley Stadium,1,4.1
 00-0040131,Kyle Williams,EverBank Stadium,1,4.4
 00-0040131,Kyle Williams,FC Bayern Munich Stadium,1,0.0
+00-0040131,Kyle Williams,GEHA Field at Arrowhead Stadium,1,3.3
 00-0040131,Kyle Williams,Gillette Stadium,13,2.84
 00-0040131,Kyle Williams,Hard Rock Stadium,1,11.3
 00-0040131,Kyle Williams,Highmark Stadium,1,0.0
@@ -6257,7 +6327,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0037840,Kyren Williams,Nissan Stadium,1,10.0
 00-0037840,Kyren Williams,Northwest Stadium,1,9.1
 00-0037840,Kyren Williams,Paycor Stadium,1,8.5
-00-0037840,Kyren Williams,SoFi Stadium,33,14.87
+00-0037840,Kyren Williams,SoFi Stadium,34,14.84
 00-0037840,Kyren Williams,Soldier Field,1,20.4
 00-0037840,Kyren Williams,State Farm Stadium,4,19.12
 00-0037840,Kyren Williams,TIAA Bank Stadium,1,8.5
@@ -6290,7 +6360,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0039915,Ladd McConkey,MetLife Stadium,1,2.1
 00-0039915,Ladd McConkey,Nissan Stadium,1,9.6
 00-0039915,Ladd McConkey,Raymond James Stadium,1,17.2
-00-0039915,Ladd McConkey,SoFi Stadium,22,14.16
+00-0039915,Ladd McConkey,SoFi Stadium,23,13.73
 00-0039915,Ladd McConkey,State Farm Stadium,1,9.6
 00-0039915,Ladd McConkey,TIAA Bank Stadium,1,4.3
 00-0034796,Lamar Jackson,AT&T Stadium,1,25.98
@@ -6316,6 +6386,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0034796,Lamar Jackson,Tottenham Stadium,1,17.12
 00-0034796,Lamar Jackson,U.S. Bank Stadium,1,16.64
 00-0040568,Lan Larison,FC Bayern Munich Stadium,1,9.7
+00-0040568,Lan Larison,GEHA Field at Arrowhead Stadium,1,0.2
 00-0040568,Lan Larison,Gillette Stadium,3,0.33
 00-0040568,Lan Larison,Hard Rock Stadium,1,0.6
 00-0040568,Lan Larison,Lumen Field,1,2.9
@@ -6328,6 +6399,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0032951,Laquon Treadwell,Lucas Oil Stadium,9,2.3
 00-0032951,Laquon Treadwell,Lumen Field,1,3.5
 00-0032951,Laquon Treadwell,M&T Bank Stadium,1,2.6
+00-0032951,Laquon Treadwell,Nissan Stadium,1,2.2
 00-0032951,Laquon Treadwell,Reliant Stadium,1,0.0
 00-0032951,Laquon Treadwell,SoFi Stadium,2,0.55
 00-0032951,Laquon Treadwell,TIAA Bank Stadium,1,0.0
@@ -6347,7 +6419,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0040238,LeQuint Allen Jr.,TIAA Bank Stadium,8,2.08
 00-0040238,LeQuint Allen Jr.,Tottenham Hotspur Stadium,1,0.0
 00-0040238,LeQuint Allen Jr.,Wembley Stadium,1,0.1
-00-0038409,Lew Nichols III,Acrisure Stadium,5,0.18
+00-0038409,Lew Nichols III,Acrisure Stadium,6,0.15
 00-0038409,Lew Nichols III,EverBank Stadium,1,0.0
 00-0038409,Lew Nichols III,Huntington Bank Field,1,0.0
 00-0038409,Lew Nichols III,Lincoln Financial Field,1,0.0
@@ -6452,6 +6524,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0040735,Luther Burden III,FedExField,1,9.1
 00-0040735,Luther Burden III,Ford Field,2,4.5
 00-0040735,Luther Burden III,Hard Rock Stadium,1,14.1
+00-0040735,Luther Burden III,Highmark Stadium,1,21.2
 00-0040735,Luther Burden III,Lambeau Field,2,9.95
 00-0040735,Luther Burden III,Levi's Stadium,1,27.8
 00-0040735,Luther Burden III,Lincoln Financial Field,1,7.6
@@ -6477,7 +6550,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0036972,Mac Jones,New Era Field,2,7.55
 00-0036972,Mac Jones,Nissan Stadium,1,5.1
 00-0036972,Mac Jones,Raymond James Stadium,1,11.18
-00-0036972,Mac Jones,SoFi Stadium,1,22.18
+00-0036972,Mac Jones,SoFi Stadium,2,10.99
 00-0036972,Mac Jones,State Farm Stadium,2,3.5
 00-0036972,Mac Jones,TIAA Bank Stadium,4,15.27
 00-0036972,Mac Jones,Tottenham Stadium,1,0.24
@@ -6488,7 +6561,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0033555,Mack Hollins,EverBank Stadium,1,14.7
 00-0033555,Mack Hollins,FC Bayern Munich Stadium,1,9.8
 00-0033555,Mack Hollins,Ford Field,2,2.5
-00-0033555,Mack Hollins,GEHA Field at Arrowhead Stadium,1,0.0
+00-0033555,Mack Hollins,GEHA Field at Arrowhead Stadium,2,4.1
 00-0033555,Mack Hollins,Gillette Stadium,13,7.12
 00-0033555,Mack Hollins,Hard Rock Stadium,2,3.9
 00-0033555,Mack Hollins,Highmark Stadium,1,8.3
@@ -6508,7 +6581,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0033555,Mack Hollins,TIAA Bank Stadium,1,3.7
 00-0033555,Mack Hollins,Wembley Stadium,1,0.0
 00-0040867,Makai Lemon,AT&T Stadium,1,16.1
-00-0040867,Makai Lemon,Lincoln Financial Field,7,7.84
+00-0040867,Makai Lemon,Lincoln Financial Field,8,8.16
 00-0040867,Makai Lemon,Nissan Stadium,1,1.9
 00-0040867,Makai Lemon,Northwest Stadium,1,11.7
 00-0040867,Makai Lemon,Soldier Field,1,5.9
@@ -6521,7 +6594,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0039920,Malachi Corley,FirstEnergy Stadium,7,2.33
 00-0039920,Malachi Corley,Gillette Stadium,1,3.1
 00-0039920,Malachi Corley,Huntington Bank Field,6,1.37
-00-0039920,Malachi Corley,MetLife Stadium,5,1.16
+00-0039920,Malachi Corley,MetLife Stadium,6,0.97
 00-0039920,Malachi Corley,Nissan Stadium,2,0.7
 00-0039920,Malachi Corley,Paycor Stadium,1,5.8
 00-0039920,Malachi Corley,Raymond James Stadium,1,0.0
@@ -6530,7 +6603,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0041042,Malachi Fields,Lincoln Financial Field,1,7.0
 00-0041042,Malachi Fields,Lucas Oil Stadium,1,24.0
 00-0041042,Malachi Fields,Lumen Field,1,0.0
-00-0041042,Malachi Fields,MetLife Stadium,7,6.23
+00-0041042,Malachi Fields,MetLife Stadium,8,5.64
 00-0041042,Malachi Fields,Northwest Stadium,1,4.0
 00-0041042,Malachi Fields,Reliant Stadium,1,12.3
 00-0041042,Malachi Fields,SoFi Stadium,1,5.0
@@ -6575,7 +6648,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0039337,Malik Nabers,Lucas Oil Stadium,1,11.7
 00-0039337,Malik Nabers,Lumen Field,1,13.6
 00-0039337,Malik Nabers,Mercedes-Benz Stadium,1,13.8
-00-0039337,Malik Nabers,MetLife Stadium,17,15.02
+00-0039337,Malik Nabers,MetLife Stadium,18,15.38
 00-0039337,Malik Nabers,Northwest Stadium,1,29.1
 00-0039337,Malik Nabers,Reliant Stadium,1,18.1
 00-0039337,Malik Nabers,SoFi Stadium,1,1.1
@@ -6602,7 +6675,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0038128,Malik Willis,Arena Corinthians,1,0.0
 00-0038128,Malik Willis,GEHA Field at Arrowhead Stadium,1,7.2
 00-0038128,Malik Willis,Hard Rock Stadium,4,11.83
-00-0038128,Malik Willis,Lambeau Field,5,10.0
+00-0038128,Malik Willis,Lambeau Field,6,10.36
 00-0038128,Malik Willis,Levi's Stadium,1,12.48
 00-0038128,Malik Willis,Lincoln Financial Field,1,1.44
 00-0038128,Malik Willis,MetLife Stadium,2,15.93
@@ -6640,7 +6713,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0032268,Marcus Mariota,Mercedes-Benz Stadium,8,15.27
 00-0032268,Marcus Mariota,MetLife Stadium,2,12.63
 00-0032268,Marcus Mariota,Nissan Stadium,1,19.5
-00-0032268,Marcus Mariota,Northwest Stadium,1,20.42
+00-0032268,Marcus Mariota,Northwest Stadium,2,10.67
 00-0032268,Marcus Mariota,Paycor Stadium,1,12.06
 00-0032268,Marcus Mariota,Raymond James Stadium,1,17.98
 00-0032268,Marcus Mariota,SoFi Stadium,1,13.44
@@ -6648,7 +6721,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0032268,Marcus Mariota,Tottenham Hotspur Stadium,1,5.34
 00-0032268,Marcus Mariota,U.S. Bank Stadium,1,-2.1
 00-0034753,Mark Andrews,AT&T Stadium,1,0.0
-00-0034753,Mark Andrews,Acrisure Stadium,4,5.95
+00-0034753,Mark Andrews,Acrisure Stadium,5,5.82
 00-0034753,Mark Andrews,Bank of America Stadium,1,3.4
 00-0034753,Mark Andrews,FirstEnergy Stadium,4,15.35
 00-0034753,Mark Andrews,GEHA Field at Arrowhead Stadium,2,6.7
@@ -6738,13 +6811,13 @@ gsis_id,name,stadium,games,avg_ppr
 00-0039849,Marvin Harrison Jr.,Northwest Stadium,1,8.8
 00-0039849,Marvin Harrison Jr.,Paycor Stadium,1,0.0
 00-0039849,Marvin Harrison Jr.,Raymond James Stadium,1,12.9
-00-0039849,Marvin Harrison Jr.,Reliant Stadium,2,11.95
+00-0039849,Marvin Harrison Jr.,Reliant Stadium,3,13.23
 00-0039849,Marvin Harrison Jr.,SoFi Stadium,3,7.97
 00-0039849,Marvin Harrison Jr.,State Farm Stadium,15,11.03
 00-0039849,Marvin Harrison Jr.,U.S. Bank Stadium,1,17.0
 00-0039849,Marvin Harrison Jr.,Wembley Stadium,1,6.4
 00-0038976,Marvin Mims Jr.,Acrisure Stadium,1,-0.2
-00-0038976,Marvin Mims Jr.,Allegiant Stadium,3,5.87
+00-0038976,Marvin Mims Jr.,Allegiant Stadium,4,4.4
 00-0038976,Marvin Mims Jr.,Bank of America Stadium,1,1.5
 00-0038976,Marvin Mims Jr.,Empower Field at Mile High,28,6.78
 00-0038976,Marvin Mims Jr.,FedExField,1,3.7
@@ -6772,7 +6845,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0036176,Mason Kinsey,Nissan Stadium,13,0.91
 00-0036176,Mason Kinsey,SoFi Stadium,1,0.0
 00-0036176,Mason Kinsey,TIAA Bank Stadium,2,0.0
-00-0034771,Mason Rudolph,Acrisure Stadium,8,6.32
+00-0034771,Mason Rudolph,Acrisure Stadium,9,7.43
 00-0034771,Mason Rudolph,EverBank Stadium,1,7.84
 00-0034771,Mason Rudolph,Ford Field,1,19.54
 00-0034771,Mason Rudolph,Gillette Stadium,1,0.3
@@ -6794,6 +6867,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0040736,Mason Taylor,Paycor Stadium,1,14.4
 00-0040736,Mason Taylor,Raymond James Stadium,1,5.8
 00-0040736,Mason Taylor,SoFi Stadium,1,4.5
+00-0040736,Mason Taylor,State Farm Stadium,1,13.7
 00-0039623,Mason Tipton,Bank of America Stadium,1,0.0
 00-0039623,Mason Tipton,GEHA Field at Arrowhead Stadium,1,1.2
 00-0039623,Mason Tipton,Hard Rock Stadium,1,4.9
@@ -6810,13 +6884,14 @@ gsis_id,name,stadium,games,avg_ppr
 00-0040667,Matthew Golden,FirstEnergy Stadium,1,10.1
 00-0040667,Matthew Golden,Ford Field,1,9.9
 00-0040667,Matthew Golden,Gillette Stadium,1,32.4
-00-0040667,Matthew Golden,Lambeau Field,12,12.12
+00-0040667,Matthew Golden,Lambeau Field,13,11.83
 00-0040667,Matthew Golden,MetLife Stadium,2,6.6
 00-0040667,Matthew Golden,Raymond James Stadium,1,11.7
 00-0040667,Matthew Golden,SoFi Stadium,1,4.9
 00-0040667,Matthew Golden,Soldier Field,1,0.4
 00-0040667,Matthew Golden,State Farm Stadium,1,7.7
 00-0040667,Matthew Golden,U.S. Bank Stadium,2,8.65
+00-0040879,Matthew Hibner,Acrisure Stadium,1,1.8
 00-0040879,Matthew Hibner,Bank of America Stadium,1,3.2
 00-0040879,Matthew Hibner,Highmark Stadium,1,0.0
 00-0040879,Matthew Hibner,Lucas Oil Stadium,1,2.3
@@ -6842,7 +6917,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0026498,Matthew Stafford,Northwest Stadium,1,11.22
 00-0026498,Matthew Stafford,Paycor Stadium,1,11.46
 00-0026498,Matthew Stafford,Raymond James Stadium,1,10.5
-00-0026498,Matthew Stafford,SoFi Stadium,35,16.56
+00-0026498,Matthew Stafford,SoFi Stadium,36,16.51
 00-0026498,Matthew Stafford,Soldier Field,1,4.86
 00-0026498,Matthew Stafford,State Farm Stadium,5,16.63
 00-0026498,Matthew Stafford,TIAA Bank Stadium,1,27.38
@@ -6854,11 +6929,11 @@ gsis_id,name,stadium,games,avg_ppr
 00-0040494,Max Brosmer,MetLife Stadium,1,1.78
 00-0040494,Max Brosmer,SoFi Stadium,1,0.52
 00-0040494,Max Brosmer,U.S. Bank Stadium,4,1.85
-00-0040618,Max Hurleman,Acrisure Stadium,2,3.8
+00-0040618,Max Hurleman,Acrisure Stadium,3,3.23
 00-0040618,Max Hurleman,EverBank Stadium,1,0.0
 00-0040618,Max Hurleman,Lincoln Financial Field,1,18.1
 00-0041510,Max Klare,Levi's Stadium,1,2.1
-00-0041510,Max Klare,SoFi Stadium,1,8.6
+00-0041510,Max Klare,SoFi Stadium,2,6.55
 00-0035140,Mecole Hardman,AT&T Stadium,1,1.6
 00-0035140,Mecole Hardman,Allegiant Stadium,1,1.8
 00-0035140,Mecole Hardman,Bank of America Stadium,1,1.5
@@ -6903,7 +6978,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0036924,Michael Carter,SoFi Stadium,2,8.5
 00-0036924,Michael Carter,Soldier Field,1,0.0
 00-0036924,Michael Carter,State Farm Stadium,11,7.74
-00-0039066,Michael Mayer,Allegiant Stadium,26,7.03
+00-0039066,Michael Mayer,Allegiant Stadium,27,6.91
 00-0039066,Michael Mayer,Caesars Superdome,1,12.2
 00-0039066,Michael Mayer,Empower Field at Mile High,3,2.2
 00-0039066,Michael Mayer,FedExField,1,0.0
@@ -6935,7 +7010,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0039917,Michael Penix Jr.,Raymond James Stadium,1,-1.9
 00-0039917,Michael Penix Jr.,U.S. Bank Stadium,2,6.0
 00-0036252,Michael Pittman,AT&T Stadium,1,3.6
-00-0036252,Michael Pittman,Acrisure Stadium,5,7.9
+00-0036252,Michael Pittman,Acrisure Stadium,6,6.73
 00-0036252,Michael Pittman,Allegiant Stadium,1,12.3
 00-0036252,Michael Pittman,Bank of America Stadium,1,14.4
 00-0036252,Michael Pittman,Deutsche Bank Park,1,16.4
@@ -6993,13 +7068,13 @@ gsis_id,name,stadium,games,avg_ppr
 00-0031408,Mike Evans,NRG Stadium,2,11.65
 00-0031408,Mike Evans,New Era Field,1,12.9
 00-0031408,Mike Evans,Raymond James Stadium,25,18.64
-00-0031408,Mike Evans,SoFi Stadium,1,36.9
+00-0031408,Mike Evans,SoFi Stadium,2,26.25
 00-0031408,Mike Evans,State Farm Stadium,1,5.9
 00-0031408,Mike Evans,U.S. Bank Stadium,1,18.6
 00-0034829,Mike Gesicki,AT&T Stadium,2,3.8
 00-0034829,Mike Gesicki,Acrisure Stadium,2,13.75
 00-0034829,Mike Gesicki,Allegiant Stadium,1,5.8
-00-0034829,Mike Gesicki,Bank of America Stadium,1,0.1
+00-0034829,Mike Gesicki,Bank of America Stadium,2,0.05
 00-0034829,Mike Gesicki,Bernabeu,1,3.1
 00-0034829,Mike Gesicki,Deutsche Bank Park,1,4.2
 00-0034829,Mike Gesicki,Empower Field at Mile High,2,5.65
@@ -7019,7 +7094,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0034829,Mike Gesicki,SoFi Stadium,2,0.0
 00-0034829,Mike Gesicki,Soldier Field,1,1.3
 00-0034829,Mike Gesicki,U.S. Bank Stadium,1,1.6
-00-0040878,Mike Washington Jr.,Allegiant Stadium,6,4.17
+00-0040878,Mike Washington Jr.,Allegiant Stadium,7,4.49
 00-0040878,Mike Washington Jr.,Caesars Superdome,1,11.4
 00-0040878,Mike Washington Jr.,Empower Field at Mile High,1,4.2
 00-0040878,Mike Washington Jr.,Gillette Stadium,1,2.0
@@ -7046,7 +7121,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0035243,Miles Sanders,Soldier Field,4,4.62
 00-0035243,Miles Sanders,State Farm Stadium,1,8.4
 00-0035243,Miles Sanders,TIAA Bank Stadium,1,4.2
-00-0040187,Mitchell Evans,Bank of America Stadium,13,4.25
+00-0040187,Mitchell Evans,Bank of America Stadium,14,4.29
 00-0040187,Mitchell Evans,Caesars Superdome,1,0.0
 00-0040187,Mitchell Evans,Gillette Stadium,1,11.3
 00-0040187,Mitchell Evans,Huntington Bank Field,1,6.6
@@ -7115,7 +7190,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0040506,Myles Price,Raymond James Stadium,1,6.0
 00-0040506,Myles Price,SoFi Stadium,1,0.0
 00-0040506,Myles Price,Soldier Field,2,0.0
-00-0040506,Myles Price,U.S. Bank Stadium,12,0.87
+00-0040506,Myles Price,U.S. Bank Stadium,13,1.34
 00-0036893,Najee Harris,Acrisure Stadium,25,12.47
 00-0036893,Najee Harris,Allegiant Stadium,3,11.17
 00-0036893,Najee Harris,Bank of America Stadium,1,14.6
@@ -7153,6 +7228,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0041503,Nate Boerkircher,M&T Bank Stadium,1,8.1
 00-0041503,Nate Boerkircher,Nissan Stadium,1,2.2
 00-0041503,Nate Boerkircher,Paycor Stadium,1,2.5
+00-0041503,Nate Boerkircher,Reliant Stadium,1,0.0
 00-0041503,Nate Boerkircher,Soldier Field,1,3.0
 00-0041503,Nate Boerkircher,Tottenham Hotspur Stadium,1,4.0
 00-0041503,Nate Boerkircher,Wembley Stadium,1,8.8
@@ -7183,6 +7259,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0034791,Nick Chubb,SoFi Stadium,2,3.05
 00-0034791,Nick Chubb,TIAA Bank Stadium,1,7.0
 00-0041317,Nick DeGennaro,Nissan Stadium,1,0.0
+00-0040058,Nick Kallerup,Lincoln Financial Field,1,1.7
 00-0040058,Nick Kallerup,Lumen Field,5,0.0
 00-0040058,Nick Kallerup,SoFi Stadium,1,0.0
 00-0033319,Nick Mullens,Allegiant Stadium,1,3.32
@@ -7201,6 +7278,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0037317,Nick Muse,Ford Field,1,3.2
 00-0037317,Nick Muse,Lambeau Field,1,0.0
 00-0037317,Nick Muse,Mercedes-Benz Stadium,3,2.73
+00-0037317,Nick Muse,Northwest Stadium,1,0.0
 00-0037317,Nick Muse,Raymond James Stadium,1,0.0
 00-0036182,Nick Westbrook-Ikhine,Acrisure Stadium,3,1.1
 00-0036182,Nick Westbrook-Ikhine,FedExField,2,15.15
@@ -7240,7 +7318,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0036554,Nico Collins,NRG Stadium,26,17.57
 00-0036554,Nico Collins,Nissan Stadium,3,16.53
 00-0036554,Nico Collins,Northwest Stadium,1,15.3
-00-0036554,Nico Collins,Reliant Stadium,5,17.12
+00-0036554,Nico Collins,Reliant Stadium,6,15.72
 00-0036554,Nico Collins,SoFi Stadium,3,9.9
 00-0036554,Nico Collins,Soldier Field,1,6.1
 00-0036554,Nico Collins,TIAA Bank Stadium,4,14.55
@@ -7259,7 +7337,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0038519,Nikko Remigio,New Era Field,1,0.0
 00-0038519,Nikko Remigio,Nissan Stadium,1,0.0
 00-0038519,Nikko Remigio,Northwest Stadium,1,0.0
-00-0038519,Nikko Remigio,Reliant Stadium,2,0.6
+00-0038519,Nikko Remigio,Reliant Stadium,3,0.4
 00-0038519,Nikko Remigio,SoFi Stadium,1,0.0
 00-0038519,Nikko Remigio,TIAA Bank Stadium,1,0.0
 00-0037031,Nikola Kalinic,MetLife Stadium,1,0.0
@@ -7297,6 +7375,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0035644,Noah Fant,New Era Field,1,2.5
 00-0035644,Noah Fant,Nissan Stadium,1,0.0
 00-0035644,Noah Fant,Paycor Stadium,9,4.81
+00-0035644,Noah Fant,Raymond James Stadium,1,2.7
 00-0035644,Noah Fant,SoFi Stadium,4,8.65
 00-0035644,Noah Fant,Soldier Field,2,6.1
 00-0035644,Noah Fant,Stade de France,1,3.1
@@ -7308,7 +7387,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0036637,Noah Gray,Deutsche Bank Park,1,6.4
 00-0036637,Noah Gray,Empower Field at Mile High,5,5.02
 00-0036637,Noah Gray,FirstEnergy Stadium,1,10.1
-00-0036637,Noah Gray,GEHA Field at Arrowhead Stadium,35,3.67
+00-0036637,Noah Gray,GEHA Field at Arrowhead Stadium,36,3.65
 00-0036637,Noah Gray,Gillette Stadium,1,5.7
 00-0036637,Noah Gray,Hard Rock Stadium,1,6.9
 00-0036637,Noah Gray,Highmark Stadium,1,5.3
@@ -7393,6 +7472,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0041511,Omar Cooper Jr.,Gillette Stadium,1,22.3
 00-0041511,Omar Cooper Jr.,MetLife Stadium,2,13.7
 00-0041511,Omar Cooper Jr.,Nissan Stadium,1,4.0
+00-0041511,Omar Cooper Jr.,State Farm Stadium,1,2.4
 00-0040666,Omarion Hampton,AT&T Stadium,1,16.5
 00-0040666,Omarion Hampton,Allegiant Stadium,2,8.2
 00-0040666,Omarion Hampton,GEHA Field at Arrowhead Stadium,2,7.7
@@ -7401,7 +7481,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0040666,Omarion Hampton,M&T Bank Stadium,1,17.5
 00-0040666,Omarion Hampton,MetLife Stadium,1,27.5
 00-0040666,Omarion Hampton,Raymond James Stadium,1,4.9
-00-0040666,Omarion Hampton,SoFi Stadium,12,12.69
+00-0040666,Omarion Hampton,SoFi Stadium,13,12.38
 00-0040189,Oronde Gadsden II,AT&T Stadium,1,1.7
 00-0040189,Oronde Gadsden II,Allegiant Stadium,1,10.3
 00-0040189,Oronde Gadsden II,Empower Field at Mile High,1,4.3
@@ -7413,13 +7493,14 @@ gsis_id,name,stadium,games,avg_ppr
 00-0040189,Oronde Gadsden II,MetLife Stadium,1,3.6
 00-0040189,Oronde Gadsden II,Nissan Stadium,1,11.8
 00-0040189,Oronde Gadsden II,Raymond James Stadium,1,0.0
-00-0040189,Oronde Gadsden II,SoFi Stadium,14,7.92
+00-0040189,Oronde Gadsden II,SoFi Stadium,15,7.51
 00-0040189,Oronde Gadsden II,TIAA Bank Stadium,1,6.1
 00-0041041,Oscar Delp,Bank of America Stadium,1,2.2
 00-0041041,Oscar Delp,Caesars Superdome,3,0.0
 00-0041041,Oscar Delp,M&T Bank Stadium,1,1.8
 00-0041041,Oscar Delp,MetLife Stadium,1,3.0
 00-0041041,Oscar Delp,Paycor Stadium,1,0.0
+00-0041041,Oscar Delp,Raymond James Stadium,1,2.0
 00-0041041,Oscar Delp,Soldier Field,1,1.6
 00-0041041,Oscar Delp,Stade de France,1,1.2
 00-0038458,Owen Wright,New Era Field,1,0.0
@@ -7440,6 +7521,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0038606,Parker Washington,Nissan Stadium,4,9.35
 00-0038606,Parker Washington,Paycor Stadium,2,7.3
 00-0038606,Parker Washington,Raymond James Stadium,1,3.9
+00-0038606,Parker Washington,Reliant Stadium,1,8.3
 00-0038606,Parker Washington,State Farm Stadium,1,18.1
 00-0038606,Parker Washington,TIAA Bank Stadium,16,8.81
 00-0038606,Parker Washington,Tottenham Hotspur Stadium,1,30.4
@@ -7464,7 +7546,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0035639,Parris Campbell,TIAA Bank Stadium,1,0.0
 00-0035639,Parris Campbell,U.S. Bank Stadium,1,3.3
 00-0040134,Pat Bryant,Acrisure Stadium,1,8.2
-00-0040134,Pat Bryant,Allegiant Stadium,1,7.2
+00-0040134,Pat Bryant,Allegiant Stadium,2,14.3
 00-0040134,Pat Bryant,Bank of America Stadium,1,15.6
 00-0040134,Pat Bryant,Empower Field at Mile High,11,9.28
 00-0040134,Pat Bryant,FedExField,1,7.2
@@ -7474,7 +7556,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0040134,Pat Bryant,Lucas Oil Stadium,1,3.8
 00-0040134,Pat Bryant,MetLife Stadium,2,11.05
 00-0040134,Pat Bryant,NRG Stadium,1,4.0
-00-0036894,Pat Freiermuth,Acrisure Stadium,32,9.03
+00-0036894,Pat Freiermuth,Acrisure Stadium,33,9.04
 00-0036894,Pat Freiermuth,Allegiant Stadium,2,8.35
 00-0036894,Pat Freiermuth,Empower Field at Mile High,1,7.9
 00-0036894,Pat Freiermuth,EverBank Stadium,1,9.2
@@ -7505,7 +7587,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0033873,Patrick Mahomes,Deutsche Bank Park,1,15.8
 00-0033873,Patrick Mahomes,Empower Field at Mile High,4,16.04
 00-0033873,Patrick Mahomes,FirstEnergy Stadium,1,15.76
-00-0033873,Patrick Mahomes,GEHA Field at Arrowhead Stadium,37,20.6
+00-0033873,Patrick Mahomes,GEHA Field at Arrowhead Stadium,38,20.23
 00-0033873,Patrick Mahomes,Gillette Stadium,1,15.7
 00-0033873,Patrick Mahomes,Hard Rock Stadium,1,15.94
 00-0033873,Patrick Mahomes,Highmark Stadium,1,7.16
@@ -7550,7 +7632,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0039050,Payne Durham,MetLife Stadium,1,3.6
 00-0039050,Payne Durham,NRG Stadium,1,0.0
 00-0039050,Payne Durham,New Era Field,1,0.0
-00-0039050,Payne Durham,Raymond James Stadium,15,2.03
+00-0039050,Payne Durham,Raymond James Stadium,16,1.99
 00-0039050,Payne Durham,Soldier Field,1,0.0
 00-0033439,Pharaoh Brown,Acrisure Stadium,1,1.4
 00-0033439,Pharaoh Brown,Allegiant Stadium,1,2.5
@@ -7567,12 +7649,23 @@ gsis_id,name,stadium,games,avg_ppr
 00-0033439,Pharaoh Brown,MetLife Stadium,2,7.55
 00-0033439,Pharaoh Brown,NRG Stadium,3,2.3
 00-0033439,Pharaoh Brown,New Era Field,1,-0.5
+00-0033439,Pharaoh Brown,Nissan Stadium,1,0.0
 00-0033439,Pharaoh Brown,SoFi Stadium,1,0.0
 00-0033439,Pharaoh Brown,Soldier Field,2,2.75
 00-0033439,Pharaoh Brown,State Farm Stadium,4,0.4
 00-0040021,Phil Mafah,MetLife Stadium,2,6.5
 00-0022942,Philip Rivers,Lucas Oil Stadium,2,12.43
 00-0022942,Philip Rivers,Lumen Field,1,6.8
+00-0032208,Phillip Dorsett,AT&T Stadium,1,3.8
+00-0032208,Phillip Dorsett,Allegiant Stadium,1,12.5
+00-0032208,Phillip Dorsett,Empower Field at Mile High,2,0.0
+00-0032208,Phillip Dorsett,Hard Rock Stadium,1,1.5
+00-0032208,Phillip Dorsett,MetLife Stadium,1,4.2
+00-0032208,Phillip Dorsett,NRG Stadium,8,2.46
+00-0032208,Phillip Dorsett,Nissan Stadium,1,7.5
+00-0032208,Phillip Dorsett,Soldier Field,1,2.5
+00-0032208,Phillip Dorsett,State Farm Stadium,1,0.0
+00-0032208,Phillip Dorsett,TIAA Bank Stadium,1,0.0
 00-0038098,Pierre Strong,Acrisure Stadium,3,3.0
 00-0038098,Pierre Strong,Allegiant Stadium,1,6.7
 00-0038098,Pierre Strong,Empower Field at Mile High,1,0.0
@@ -7630,7 +7723,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0038544,Quentin Johnston,MetLife Stadium,2,13.7
 00-0038544,Quentin Johnston,Nissan Stadium,2,8.5
 00-0038544,Quentin Johnston,Raymond James Stadium,1,3.9
-00-0038544,Quentin Johnston,SoFi Stadium,30,7.76
+00-0038544,Quentin Johnston,SoFi Stadium,31,7.91
 00-0038544,Quentin Johnston,TIAA Bank Stadium,1,0.0
 00-0038544,Quentin Johnston,U.S. Bank Stadium,1,3.0
 00-0040406,Quentin Skinner,New Era Field,1,4.0
@@ -7651,6 +7744,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0040234,Quinn Ewers,FirstEnergy Stadium,1,2.12
 00-0040234,Quinn Ewers,Gillette Stadium,1,8.38
 00-0040234,Quinn Ewers,Hard Rock Stadium,2,11.34
+00-0040234,Quinn Ewers,Reliant Stadium,1,1.9
 00-0040784,Quinshon Judkins,Acrisure Stadium,2,5.25
 00-0040784,Quinshon Judkins,Allegiant Stadium,1,16.7
 00-0040784,Quinshon Judkins,Caesars Superdome,1,5.5
@@ -7677,11 +7771,12 @@ gsis_id,name,stadium,games,avg_ppr
 00-0036590,Quintin Morris,New Era Field,13,2.7
 00-0036590,Quintin Morris,Nissan Stadium,2,1.2
 00-0036590,Quintin Morris,Paycor Stadium,2,0.0
+00-0036590,Quintin Morris,Reliant Stadium,1,0.0
 00-0036590,Quintin Morris,Soldier Field,1,0.0
 00-0036590,Quintin Morris,State Farm Stadium,1,0.0
 00-0036590,Quintin Morris,TIAA Bank Stadium,5,2.72
 00-0036590,Quintin Morris,Tottenham Hotspur Stadium,1,0.0
-00-0040730,RJ Harvey,Allegiant Stadium,1,22.0
+00-0040730,RJ Harvey,Allegiant Stadium,2,16.85
 00-0040730,RJ Harvey,Empower Field at Mile High,12,12.55
 00-0040730,RJ Harvey,FedExField,1,21.2
 00-0040730,RJ Harvey,GEHA Field at Arrowhead Stadium,2,13.35
@@ -7711,7 +7806,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0037256,Rachaad White,NRG Stadium,2,21.25
 00-0037256,Rachaad White,New Era Field,2,13.05
 00-0037256,Rachaad White,Nissan Stadium,1,0.0
-00-0037256,Rachaad White,Northwest Stadium,6,6.75
+00-0037256,Rachaad White,Northwest Stadium,7,6.56
 00-0037256,Rachaad White,Raymond James Stadium,32,11.75
 00-0037256,Rachaad White,SoFi Stadium,2,9.65
 00-0037256,Rachaad White,State Farm Stadium,2,8.95
@@ -7739,14 +7834,14 @@ gsis_id,name,stadium,games,avg_ppr
 00-0040466,Raheim Sanders,EverBank Stadium,1,5.6
 00-0040466,Raheim Sanders,FirstEnergy Stadium,3,5.33
 00-0040466,Raheim Sanders,Huntington Bank Field,5,7.34
-00-0040466,Raheim Sanders,MetLife Stadium,1,2.3
+00-0040466,Raheim Sanders,MetLife Stadium,2,7.25
 00-0040466,Raheim Sanders,Paycor Stadium,1,4.3
 00-0040466,Raheim Sanders,Raymond James Stadium,1,2.1
 00-0039067,Rashee Rice,AT&T Stadium,1,29.4
 00-0039067,Rashee Rice,Allegiant Stadium,1,24.7
 00-0039067,Rashee Rice,Deutsche Bank Park,1,9.7
 00-0039067,Rashee Rice,Empower Field at Mile High,3,12.57
-00-0039067,Rashee Rice,GEHA Field at Arrowhead Stadium,19,14.63
+00-0039067,Rashee Rice,GEHA Field at Arrowhead Stadium,20,14.04
 00-0039067,Rashee Rice,Gillette Stadium,1,24.1
 00-0039067,Rashee Rice,Hard Rock Stadium,1,15.8
 00-0039067,Rashee Rice,Highmark Stadium,1,3.9
@@ -7784,7 +7879,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0037545,Rashid Shaheed,Gillette Stadium,1,4.8
 00-0037545,Rashid Shaheed,Lambeau Field,1,6.0
 00-0037545,Rashid Shaheed,Levi's Stadium,3,3.03
-00-0037545,Rashid Shaheed,Lincoln Financial Field,1,13.9
+00-0037545,Rashid Shaheed,Lincoln Financial Field,2,7.85
 00-0037545,Rashid Shaheed,Lucas Oil Stadium,1,24.3
 00-0037545,Rashid Shaheed,Lumen Field,11,5.75
 00-0037545,Rashid Shaheed,Mercedes-Benz Stadium,3,12.43
@@ -7799,7 +7894,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0037545,Rashid Shaheed,State Farm Stadium,2,9.6
 00-0037545,Rashid Shaheed,U.S. Bank Stadium,1,7.4
 00-0036550,Rashod Bateman,AT&T Stadium,1,11.8
-00-0036550,Rashod Bateman,Acrisure Stadium,2,3.4
+00-0036550,Rashod Bateman,Acrisure Stadium,3,2.27
 00-0036550,Rashod Bateman,Bank of America Stadium,1,14.7
 00-0036550,Rashod Bateman,FirstEnergy Stadium,1,3.8
 00-0036550,Rashod Bateman,GEHA Field at Arrowhead Stadium,2,5.35
@@ -7831,7 +7926,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0039875,Ray Davis,Ford Field,1,10.9
 00-0039875,Ray Davis,Gillette Stadium,3,5.6
 00-0039875,Ray Davis,Hard Rock Stadium,2,2.3
-00-0039875,Ray Davis,Highmark Stadium,5,1.44
+00-0039875,Ray Davis,Highmark Stadium,6,1.15
 00-0039875,Ray Davis,Lambeau Field,1,0.6
 00-0039875,Ray Davis,Lucas Oil Stadium,1,0.6
 00-0039875,Ray Davis,Lumen Field,1,2.9
@@ -7866,7 +7961,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0036187,Reggie Gilliam,FC Bayern Munich Stadium,1,1.6
 00-0036187,Reggie Gilliam,FedExField,1,0.0
 00-0036187,Reggie Gilliam,Ford Field,2,0.0
-00-0036187,Reggie Gilliam,GEHA Field at Arrowhead Stadium,1,4.8
+00-0036187,Reggie Gilliam,GEHA Field at Arrowhead Stadium,2,2.4
 00-0036187,Reggie Gilliam,Gillette Stadium,4,0.45
 00-0036187,Reggie Gilliam,Hard Rock Stadium,1,4.2
 00-0036187,Reggie Gilliam,Lumen Field,1,0.0
@@ -7878,7 +7973,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0036187,Reggie Gilliam,Soldier Field,1,2.2
 00-0041070,Reggie Virgil,AT&T Stadium,1,0.0
 00-0041070,Reggie Virgil,Lumen Field,1,3.5
-00-0041070,Reggie Virgil,State Farm Stadium,2,15.15
+00-0041070,Reggie Virgil,State Farm Stadium,3,16.4
 00-0036875,Rhamondre Stevenson,AT&T Stadium,1,6.0
 00-0036875,Rhamondre Stevenson,Acrisure Stadium,1,6.1
 00-0036875,Rhamondre Stevenson,Allegiant Stadium,2,21.4
@@ -7886,6 +7981,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0036875,Rhamondre Stevenson,EverBank Stadium,1,6.8
 00-0036875,Rhamondre Stevenson,FC Bayern Munich Stadium,1,1.5
 00-0036875,Rhamondre Stevenson,FirstEnergy Stadium,1,25.1
+00-0036875,Rhamondre Stevenson,GEHA Field at Arrowhead Stadium,1,16.4
 00-0036875,Rhamondre Stevenson,Gillette Stadium,33,12.59
 00-0036875,Rhamondre Stevenson,Hard Rock Stadium,5,9.64
 00-0036875,Rhamondre Stevenson,Highmark Stadium,1,18.4
@@ -7913,7 +8009,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0039916,Ricky Pearsall,Raymond James Stadium,1,17.3
 00-0039916,Ricky Pearsall,State Farm Stadium,2,9.95
 00-0036139,Rico Dowdle,AT&T Stadium,18,8.63
-00-0036139,Rico Dowdle,Acrisure Stadium,5,8.36
+00-0036139,Rico Dowdle,Acrisure Stadium,6,8.1
 00-0036139,Rico Dowdle,Bank of America Stadium,10,14.42
 00-0036139,Rico Dowdle,EverBank Stadium,1,4.5
 00-0036139,Rico Dowdle,FedExField,2,11.9
@@ -7963,7 +8059,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0040649,Robbie Ouzts,Lumen Field,1,0.0
 00-0040649,Robbie Ouzts,Mercedes-Benz Stadium,1,0.0
 00-0041178,Robert Henry Jr.,MetLife Stadium,1,0.4
-00-0033757,Robert Tonyan,Acrisure Stadium,2,1.35
+00-0033757,Robert Tonyan,Acrisure Stadium,3,1.37
 00-0033757,Robert Tonyan,Empower Field at Mile High,1,1.1
 00-0033757,Robert Tonyan,FedExField,2,4.6
 00-0033757,Robert Tonyan,FirstEnergy Stadium,1,0.0
@@ -7980,7 +8076,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0033757,Robert Tonyan,Soldier Field,6,2.88
 00-0033757,Robert Tonyan,Tottenham Stadium,1,6.3
 00-0033757,Robert Tonyan,U.S. Bank Stadium,2,3.3
-00-0039739,Roman Wilson,Acrisure Stadium,11,4.8
+00-0039739,Roman Wilson,Acrisure Stadium,12,4.4
 00-0039739,Roman Wilson,EverBank Stadium,1,3.0
 00-0039739,Roman Wilson,Gillette Stadium,1,7.8
 00-0039739,Roman Wilson,Huntington Bank Field,1,16.4
@@ -7993,6 +8089,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0039919,Rome Odunze,FedExField,2,6.8
 00-0039919,Rome Odunze,Ford Field,3,21.0
 00-0039919,Rome Odunze,Hard Rock Stadium,1,10.3
+00-0039919,Rome Odunze,Highmark Stadium,1,15.2
 00-0039919,Rome Odunze,Lambeau Field,2,4.4
 00-0039919,Rome Odunze,Levi's Stadium,1,20.2
 00-0039919,Rome Odunze,Lincoln Financial Field,1,2.8
@@ -8016,6 +8113,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0037816,Romeo Doubs,FedExField,1,0.0
 00-0037816,Romeo Doubs,FirstEnergy Stadium,1,4.5
 00-0037816,Romeo Doubs,Ford Field,3,7.17
+00-0037816,Romeo Doubs,GEHA Field at Arrowhead Stadium,1,5.7
 00-0037816,Romeo Doubs,Gillette Stadium,5,7.94
 00-0037816,Romeo Doubs,Hard Rock Stadium,1,6.6
 00-0037816,Romeo Doubs,Highmark Stadium,1,23.8
@@ -8052,7 +8150,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0037557,Ronnie Rivers,MetLife Stadium,1,1.4
 00-0037557,Ronnie Rivers,Northwest Stadium,1,0.0
 00-0037557,Ronnie Rivers,Paycor Stadium,1,0.0
-00-0037557,Ronnie Rivers,SoFi Stadium,12,2.41
+00-0037557,Ronnie Rivers,SoFi Stadium,13,2.22
 00-0037557,Ronnie Rivers,Soldier Field,1,2.6
 00-0037557,Ronnie Rivers,State Farm Stadium,3,4.4
 00-0039021,Roschon Johnson,Allegiant Stadium,1,0.0
@@ -8061,6 +8159,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0039021,Roschon Johnson,FirstEnergy Stadium,1,10.0
 00-0039021,Roschon Johnson,Ford Field,3,1.0
 00-0039021,Roschon Johnson,GEHA Field at Arrowhead Stadium,1,6.9
+00-0039021,Roschon Johnson,Highmark Stadium,1,0.0
 00-0039021,Roschon Johnson,Lambeau Field,3,5.97
 00-0039021,Roschon Johnson,Lucas Oil Stadium,1,10.2
 00-0039021,Roschon Johnson,Lumen Field,1,3.8
@@ -8118,6 +8217,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0039410,Ryan Flournoy,Mercedes-Benz Stadium,1,2.3
 00-0039410,Ryan Flournoy,MetLife Stadium,3,11.47
 00-0039410,Ryan Flournoy,Reliant Stadium,1,7.7
+00-0039410,Ryan Flournoy,SoFi Stadium,1,8.2
 00-0039410,Ryan Flournoy,Soldier Field,1,4.1
 00-0038824,Ryan Miller,AT&T Stadium,1,9.7
 00-0038824,Ryan Miller,Ford Field,1,2.4
@@ -8149,7 +8249,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0034869,Sam Darnold,Ford Field,1,7.64
 00-0034869,Sam Darnold,Lambeau Field,1,20.5
 00-0034869,Sam Darnold,Levi's Stadium,7,6.74
-00-0034869,Sam Darnold,Lincoln Financial Field,1,-0.1
+00-0034869,Sam Darnold,Lincoln Financial Field,2,8.32
 00-0034869,Sam Darnold,Lumen Field,17,13.02
 00-0034869,Sam Darnold,Mercedes-Benz Stadium,1,22.26
 00-0034869,Sam Darnold,Mercedes-Benz Superdome,1,0.92
@@ -8192,16 +8292,17 @@ gsis_id,name,stadium,games,avg_ppr
 00-0039065,Sam LaPorta,SoFi Stadium,1,8.0
 00-0039065,Sam LaPorta,Soldier Field,2,9.5
 00-0039065,Sam LaPorta,State Farm Stadium,2,12.7
-00-0039065,Sam LaPorta,U.S. Bank Stadium,2,4.15
+00-0039065,Sam LaPorta,U.S. Bank Stadium,3,4.87
 00-0041558,Sam Roush,Ford Field,1,8.1
 00-0041558,Sam Roush,Hard Rock Stadium,1,3.8
+00-0041558,Sam Roush,Highmark Stadium,1,5.2
 00-0041558,Sam Roush,Lambeau Field,1,0.0
 00-0041558,Sam Roush,Mercedes-Benz Stadium,1,0.0
 00-0041558,Sam Roush,Soldier Field,6,2.25
 00-0033526,Samaje Perine,AT&T Stadium,1,2.0
 00-0033526,Samaje Perine,Acrisure Stadium,3,12.5
 00-0033526,Samaje Perine,Allegiant Stadium,2,5.5
-00-0033526,Samaje Perine,Bank of America Stadium,1,4.4
+00-0033526,Samaje Perine,Bank of America Stadium,2,4.0
 00-0033526,Samaje Perine,Bernabeu,1,4.3
 00-0033526,Samaje Perine,Empower Field at Mile High,11,7.41
 00-0033526,Samaje Perine,FirstEnergy Stadium,3,3.9
@@ -8242,7 +8343,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0034844,Saquon Barkley,FedExField,4,25.3
 00-0034844,Saquon Barkley,GEHA Field at Arrowhead Stadium,1,17.4
 00-0034844,Saquon Barkley,Lambeau Field,1,13.1
-00-0034844,Saquon Barkley,Lincoln Financial Field,21,15.22
+00-0034844,Saquon Barkley,Lincoln Financial Field,22,14.87
 00-0034844,Saquon Barkley,Lumen Field,1,15.2
 00-0034844,Saquon Barkley,M&T Bank Stadium,1,19.7
 00-0034844,Saquon Barkley,Mercedes-Benz Superdome,2,19.65
@@ -8264,7 +8365,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0040009,Savion Williams,FirstEnergy Stadium,1,-0.1
 00-0040009,Savion Williams,Ford Field,1,8.1
 00-0040009,Savion Williams,Gillette Stadium,1,12.8
-00-0040009,Savion Williams,Lambeau Field,10,3.25
+00-0040009,Savion Williams,Lambeau Field,11,3.97
 00-0040009,Savion Williams,MetLife Stadium,1,4.3
 00-0040009,Savion Williams,SoFi Stadium,1,3.1
 00-0040009,Savion Williams,Soldier Field,1,0.9
@@ -8306,7 +8407,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0038951,Sean Tucker,MetLife Stadium,1,8.0
 00-0038951,Sean Tucker,NRG Stadium,1,0.0
 00-0038951,Sean Tucker,New Era Field,1,34.0
-00-0038951,Sean Tucker,Raymond James Stadium,23,2.68
+00-0038951,Sean Tucker,Raymond James Stadium,24,3.45
 00-0038951,Sean Tucker,SoFi Stadium,2,3.65
 00-0038951,Sean Tucker,Soldier Field,1,0.0
 00-0038951,Sean Tucker,U.S. Bank Stadium,1,4.4
@@ -8314,6 +8415,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0041125,Seth McGowan,EverBank Stadium,1,2.9
 00-0041125,Seth McGowan,GEHA Field at Arrowhead Stadium,1,0.0
 00-0041125,Seth McGowan,Lucas Oil Stadium,5,6.0
+00-0041125,Seth McGowan,Nissan Stadium,1,11.5
 00-0041125,Seth McGowan,Reliant Stadium,1,1.8
 00-0041125,Seth McGowan,Tottenham Hotspur Stadium,1,4.8
 00-0041125,Seth McGowan,U.S. Bank Stadium,1,5.8
@@ -8331,6 +8433,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0040668,Shedeur Sanders,Caesars Superdome,1,22.68
 00-0040668,Shedeur Sanders,FirstEnergy Stadium,5,13.22
 00-0040668,Shedeur Sanders,Huntington Bank Field,4,9.39
+00-0040668,Shedeur Sanders,MetLife Stadium,1,4.52
 00-0040668,Shedeur Sanders,Paycor Stadium,1,5.04
 00-0040668,Shedeur Sanders,Soldier Field,1,3.48
 00-0038891,Shedrick Jackson,Allegiant Stadium,3,5.3
@@ -8346,7 +8449,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0036646,Simi Fehoko,Lumen Field,2,0.0
 00-0036646,Simi Fehoko,MetLife Stadium,2,1.1
 00-0036646,Simi Fehoko,SoFi Stadium,6,1.32
-00-0036646,Simi Fehoko,State Farm Stadium,8,2.64
+00-0036646,Simi Fehoko,State Farm Stadium,9,2.81
 00-0039364,Sione Vaki,AT&T Stadium,1,0.5
 00-0039364,Sione Vaki,Bank of America Stadium,1,2.7
 00-0039364,Sione Vaki,FC Bayern Munich Stadium,1,5.5
@@ -8371,7 +8474,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0038090,Skyy Moore,Empower Field at Mile High,2,1.75
 00-0038090,Skyy Moore,FirstEnergy Stadium,1,0.0
 00-0038090,Skyy Moore,GEHA Field at Arrowhead Stadium,15,2.84
-00-0038090,Skyy Moore,Lambeau Field,4,2.15
+00-0038090,Skyy Moore,Lambeau Field,5,1.72
 00-0038090,Skyy Moore,Levi's Stadium,10,0.83
 00-0038090,Skyy Moore,Lucas Oil Stadium,2,1.65
 00-0038090,Skyy Moore,Lumen Field,1,0.0
@@ -8391,7 +8494,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0039376,Spencer Rattler,Mercedes-Benz Superdome,10,10.44
 00-0039376,Spencer Rattler,New Era Field,1,13.94
 00-0039376,Spencer Rattler,Paycor Stadium,1,0.0
-00-0039376,Spencer Rattler,Raymond James Stadium,1,14.7
+00-0039376,Spencer Rattler,Raymond James Stadium,2,14.27
 00-0039376,Spencer Rattler,SoFi Stadium,1,6.24
 00-0039376,Spencer Rattler,Soldier Field,1,10.52
 00-0031588,Stefon Diggs,AT&T Stadium,1,21.7
@@ -8410,7 +8513,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0031588,Stefon Diggs,NRG Stadium,4,13.27
 00-0031588,Stefon Diggs,New Era Field,16,18.54
 00-0031588,Stefon Diggs,Nissan Stadium,2,9.95
-00-0031588,Stefon Diggs,Northwest Stadium,5,9.1
+00-0031588,Stefon Diggs,Northwest Stadium,6,9.65
 00-0031588,Stefon Diggs,Paycor Stadium,2,13.3
 00-0031588,Stefon Diggs,Raymond James Stadium,1,15.6
 00-0031588,Stefon Diggs,SoFi Stadium,2,17.05
@@ -8491,8 +8594,9 @@ gsis_id,name,stadium,games,avg_ppr
 00-0035229,T.J. Hockenson,SoFi Stadium,1,4.6
 00-0035229,T.J. Hockenson,Soldier Field,5,8.48
 00-0035229,T.J. Hockenson,TIAA Bank Stadium,1,15.2
-00-0035229,T.J. Hockenson,U.S. Bank Stadium,30,12.5
+00-0035229,T.J. Hockenson,U.S. Bank Stadium,31,12.58
 00-0040208,Tahj Brooks,Acrisure Stadium,2,0.25
+00-0040208,Tahj Brooks,Bank of America Stadium,1,0.3
 00-0040208,Tahj Brooks,Bernabeu,1,0.0
 00-0040208,Tahj Brooks,Empower Field at Mile High,1,0.0
 00-0040208,Tahj Brooks,FirstEnergy Stadium,1,0.0
@@ -8515,14 +8619,14 @@ gsis_id,name,stadium,games,avg_ppr
 00-0040154,Tai Felton,MetLife Stadium,1,1.6
 00-0040154,Tai Felton,Raymond James Stadium,1,0.0
 00-0040154,Tai Felton,Soldier Field,1,0.0
-00-0040154,Tai Felton,U.S. Bank Stadium,9,1.77
+00-0040154,Tai Felton,U.S. Bank Stadium,10,1.75
 00-0038555,Tank Bigsby,AT&T Stadium,1,0.8
 00-0038555,Tank Bigsby,Acrisure Stadium,1,-1.1
 00-0038555,Tank Bigsby,Allegiant Stadium,1,10.1
 00-0038555,Tank Bigsby,FedExField,1,9.7
 00-0038555,Tank Bigsby,Hard Rock Stadium,1,7.3
 00-0038555,Tank Bigsby,Lambeau Field,1,0.7
-00-0038555,Tank Bigsby,Lincoln Financial Field,10,4.56
+00-0038555,Tank Bigsby,Lincoln Financial Field,11,4.26
 00-0038555,Tank Bigsby,Lucas Oil Stadium,2,9.25
 00-0038555,Tank Bigsby,Mercedes-Benz Superdome,1,0.2
 00-0038555,Tank Bigsby,MetLife Stadium,1,0.0
@@ -8550,7 +8654,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0038977,Tank Dell,NRG Stadium,11,13.41
 00-0038977,Tank Dell,Northwest Stadium,1,6.0
 00-0038977,Tank Dell,Paycor Stadium,1,18.9
-00-0038977,Tank Dell,Reliant Stadium,3,7.2
+00-0038977,Tank Dell,Reliant Stadium,4,8.35
 00-0038977,Tank Dell,SoFi Stadium,1,20.5
 00-0038977,Tank Dell,TIAA Bank Stadium,2,14.4
 00-0038977,Tank Dell,U.S. Bank Stadium,1,11.2
@@ -8584,7 +8688,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0041084,Tanner Koziol,Nissan Stadium,1,1.8
 00-0041084,Tanner Koziol,Soldier Field,1,3.8
 00-0038400,Tanner McKee,FedExField,1,-0.2
-00-0038400,Tanner McKee,Lincoln Financial Field,8,8.47
+00-0038400,Tanner McKee,Lincoln Financial Field,9,7.62
 00-0038400,Tanner McKee,Northwest Stadium,1,6.98
 00-0037524,Tay Martin,Allegiant Stadium,1,0.0
 00-0037524,Tay Martin,Bank of America Stadium,1,0.0
@@ -8596,6 +8700,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0037524,Tay Martin,Nissan Stadium,1,11.9
 00-0037524,Tay Martin,SoFi Stadium,1,1.9
 00-0037524,Tay Martin,State Farm Stadium,1,0.0
+00-0037524,Tay Martin,U.S. Bank Stadium,1,0.0
 00-0033357,Taysom Hill,AT&T Stadium,1,2.9
 00-0033357,Taysom Hill,Acrisure Stadium,1,0.1
 00-0033357,Taysom Hill,Bank of America Stadium,3,8.91
@@ -8630,7 +8735,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0041048,Ted Hurst III,Ford Field,1,22.6
 00-0041048,Ted Hurst III,M&T Bank Stadium,1,25.5
 00-0041048,Ted Hurst III,Paycor Stadium,1,6.6
-00-0041048,Ted Hurst III,Raymond James Stadium,7,5.79
+00-0041048,Ted Hurst III,Raymond James Stadium,8,5.55
 00-0041048,Ted Hurst III,Soldier Field,1,0.0
 00-0031237,Teddy Bridgewater,Ford Field,2,-0.15
 00-0031237,Teddy Bridgewater,Gillette Stadium,1,9.04
@@ -8641,7 +8746,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0031237,Teddy Bridgewater,SoFi Stadium,1,3.08
 00-0036410,Tee Higgins,AT&T Stadium,2,11.7
 00-0036410,Tee Higgins,Acrisure Stadium,5,18.88
-00-0036410,Tee Higgins,Bank of America Stadium,1,12.0
+00-0036410,Tee Higgins,Bank of America Stadium,2,16.8
 00-0036410,Tee Higgins,Bernabeu,1,20.2
 00-0036410,Tee Higgins,Empower Field at Mile High,1,6.2
 00-0036410,Tee Higgins,FirstEnergy Stadium,4,9.6
@@ -8699,7 +8804,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0035659,Terry McLaurin,Soldier Field,1,8.2
 00-0035659,Terry McLaurin,State Farm Stadium,1,18.2
 00-0035659,Terry McLaurin,U.S. Bank Stadium,1,7.1
-00-0040124,Tetairoa McMillan,Bank of America Stadium,14,15.39
+00-0040124,Tetairoa McMillan,Bank of America Stadium,15,16.64
 00-0040124,Tetairoa McMillan,Caesars Superdome,1,6.5
 00-0040124,Tetairoa McMillan,Gillette Stadium,1,10.2
 00-0040124,Tetairoa McMillan,Huntington Bank Field,1,3.7
@@ -8723,7 +8828,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0040237,Tez Johnson,Mercedes-Benz Superdome,1,9.3
 00-0040237,Tez Johnson,New Era Field,1,1.6
 00-0040237,Tez Johnson,Paycor Stadium,1,-0.4
-00-0040237,Tez Johnson,Raymond James Stadium,14,4.01
+00-0040237,Tez Johnson,Raymond James Stadium,15,4.03
 00-0040237,Tez Johnson,SoFi Stadium,1,12.3
 00-0040237,Tez Johnson,Soldier Field,1,9.6
 00-0039847,Theo Johnson,AT&T Stadium,2,8.9
@@ -8802,13 +8907,14 @@ gsis_id,name,stadium,games,avg_ppr
 00-0038476,Tommy DeVito,EverBank Stadium,1,1.4
 00-0038476,Tommy DeVito,FC Bayern Munich Stadium,1,7.14
 00-0038476,Tommy DeVito,FedExField,1,22.54
+00-0038476,Tommy DeVito,GEHA Field at Arrowhead Stadium,1,16.4
 00-0038476,Tommy DeVito,Gillette Stadium,3,8.45
 00-0038476,Tommy DeVito,Lincoln Financial Field,1,2.7
 00-0038476,Tommy DeVito,Mercedes-Benz Superdome,1,10.68
 00-0038476,Tommy DeVito,MetLife Stadium,6,8.14
 00-0038476,Tommy DeVito,SoFi Stadium,1,14.72
 00-0037005,Tommy Tremble,Allegiant Stadium,1,5.9
-00-0037005,Tommy Tremble,Bank of America Stadium,34,4.91
+00-0037005,Tommy Tremble,Bank of America Stadium,35,5.25
 00-0037005,Tommy Tremble,Caesars Superdome,1,8.8
 00-0037005,Tommy Tremble,Empower Field at Mile High,1,3.3
 00-0037005,Tommy Tremble,Ford Field,1,7.1
@@ -8846,7 +8952,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0035261,Tony Pollard,MetLife Stadium,3,15.43
 00-0035261,Tony Pollard,NRG Stadium,2,16.25
 00-0035261,Tony Pollard,New Era Field,2,8.1
-00-0035261,Tony Pollard,Nissan Stadium,23,11.49
+00-0035261,Tony Pollard,Nissan Stadium,24,11.75
 00-0035261,Tony Pollard,Paycor Stadium,1,28.7
 00-0035261,Tony Pollard,SoFi Stadium,3,13.97
 00-0035261,Tony Pollard,Soldier Field,1,18.4
@@ -8856,6 +8962,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0040648,Tory Horton,Acrisure Stadium,1,11.2
 00-0040648,Tory Horton,Empower Field at Mile High,1,2.3
 00-0040648,Tory Horton,FedExField,1,20.8
+00-0040648,Tory Horton,Lincoln Financial Field,1,1.9
 00-0040648,Tory Horton,Lumen Field,9,5.61
 00-0040648,Tory Horton,Northwest Stadium,1,7.8
 00-0040648,Tory Horton,State Farm Stadium,1,2.0
@@ -8880,7 +8987,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0036973,Travis Etienne,New Era Field,1,12.5
 00-0036973,Travis Etienne,Nissan Stadium,4,8.25
 00-0036973,Travis Etienne,Paycor Stadium,2,14.4
-00-0036973,Travis Etienne,Raymond James Stadium,1,6.1
+00-0036973,Travis Etienne,Raymond James Stadium,2,10.25
 00-0036973,Travis Etienne,SoFi Stadium,1,10.5
 00-0036973,Travis Etienne,Soldier Field,1,7.6
 00-0036973,Travis Etienne,State Farm Stadium,1,20.6
@@ -8912,7 +9019,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0030506,Travis Kelce,Deutsche Bank Park,1,4.4
 00-0030506,Travis Kelce,Empower Field at Mile High,4,14.68
 00-0030506,Travis Kelce,FirstEnergy Stadium,1,6.7
-00-0030506,Travis Kelce,GEHA Field at Arrowhead Stadium,37,14.88
+00-0030506,Travis Kelce,GEHA Field at Arrowhead Stadium,38,14.78
 00-0030506,Travis Kelce,Gillette Stadium,1,7.8
 00-0030506,Travis Kelce,Hard Rock Stadium,1,13.9
 00-0030506,Travis Kelce,Highmark Stadium,1,11.1
@@ -8959,7 +9066,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0040727,Tre Harris,Raymond James Stadium,1,2.9
 00-0040727,Tre Harris,SoFi Stadium,15,4.69
 00-0040727,Tre Harris,TIAA Bank Stadium,1,2.2
-00-0038563,Tre Tucker,Allegiant Stadium,31,8.93
+00-0038563,Tre Tucker,Allegiant Stadium,32,8.94
 00-0038563,Tre Tucker,Caesars Superdome,1,8.3
 00-0038563,Tre Tucker,Empower Field at Mile High,3,5.7
 00-0038563,Tre Tucker,FedExField,1,40.9
@@ -9013,7 +9120,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0034487,Trent Sherfield,TIAA Bank Stadium,1,2.1
 00-0034487,Trent Sherfield,Tottenham Stadium,1,1.3
 00-0034487,Trent Sherfield,U.S. Bank Stadium,6,1.3
-00-0040644,Trevor Etienne,Bank of America Stadium,12,1.53
+00-0040644,Trevor Etienne,Bank of America Stadium,13,1.42
 00-0040644,Trevor Etienne,Caesars Superdome,1,3.0
 00-0040644,Trevor Etienne,Gillette Stadium,1,3.3
 00-0040644,Trevor Etienne,Lambeau Field,2,0.05
@@ -9092,7 +9199,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0037744,Trey McBride,Raymond James Stadium,1,22.2
 00-0037744,Trey McBride,SoFi Stadium,6,15.42
 00-0037744,Trey McBride,Soldier Field,1,9.1
-00-0037744,Trey McBride,State Farm Stadium,34,13.27
+00-0037744,Trey McBride,State Farm Stadium,35,13.27
 00-0037744,Trey McBride,U.S. Bank Stadium,2,10.8
 00-0036984,Trey Sermon,Acrisure Stadium,2,0.0
 00-0036984,Trey Sermon,Empower Field at Mile High,1,3.2
@@ -9123,7 +9230,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0037742,Treylon Burks,NRG Stadium,1,3.1
 00-0037742,Treylon Burks,New Era Field,1,8.7
 00-0037742,Treylon Burks,Nissan Stadium,14,5.7
-00-0037742,Treylon Burks,Northwest Stadium,5,6.0
+00-0037742,Treylon Burks,Northwest Stadium,6,7.23
 00-0037742,Treylon Burks,Soldier Field,1,1.3
 00-0037742,Treylon Burks,State Farm Stadium,1,2.8
 00-0037742,Treylon Burks,TIAA Bank Stadium,1,5.9
@@ -9132,7 +9239,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0039518,Treyton Welch,Caesars Superdome,1,0.0
 00-0039518,Treyton Welch,Ford Field,1,0.0
 00-0039868,Troy Franklin,Acrisure Stadium,1,1.1
-00-0039868,Troy Franklin,Allegiant Stadium,2,4.6
+00-0039868,Troy Franklin,Allegiant Stadium,3,7.93
 00-0039868,Troy Franklin,Bank of America Stadium,1,6.1
 00-0039868,Troy Franklin,Empower Field at Mile High,23,7.18
 00-0039868,Troy Franklin,FedExField,1,4.1
@@ -9210,7 +9317,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0036849,Tutu Atwell,Nissan Stadium,1,0.0
 00-0036849,Tutu Atwell,Northwest Stadium,1,3.6
 00-0036849,Tutu Atwell,Paycor Stadium,1,17.2
-00-0036849,Tutu Atwell,SoFi Stadium,30,6.11
+00-0036849,Tutu Atwell,SoFi Stadium,31,5.92
 00-0036849,Tutu Atwell,Soldier Field,1,12.2
 00-0036849,Tutu Atwell,State Farm Stadium,4,5.62
 00-0037276,Ty Chandler,Allegiant Stadium,1,7.2
@@ -9236,7 +9343,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0035537,Ty Johnson,GEHA Field at Arrowhead Stadium,1,4.1
 00-0035537,Ty Johnson,Gillette Stadium,5,2.24
 00-0035537,Ty Johnson,Hard Rock Stadium,4,3.93
-00-0035537,Ty Johnson,Highmark Stadium,5,6.68
+00-0035537,Ty Johnson,Highmark Stadium,6,6.3
 00-0035537,Ty Johnson,Lambeau Field,1,1.1
 00-0035537,Ty Johnson,Lincoln Financial Field,1,1.9
 00-0035537,Ty Johnson,Lucas Oil Stadium,1,6.2
@@ -9275,7 +9382,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0036630,Tylan Wallace,Huntington Bank Field,6,2.3
 00-0036630,Tylan Wallace,Levi's Stadium,1,0.0
 00-0036630,Tylan Wallace,M&T Bank Stadium,16,2.99
-00-0036630,Tylan Wallace,MetLife Stadium,3,1.07
+00-0036630,Tylan Wallace,MetLife Stadium,4,0.8
 00-0036630,Tylan Wallace,NRG Stadium,1,1.2
 00-0036630,Tylan Wallace,New Era Field,1,0.0
 00-0036630,Tylan Wallace,Paycor Stadium,3,2.43
@@ -9304,11 +9411,11 @@ gsis_id,name,stadium,games,avg_ppr
 00-0037263,Tyler Allgeier,Raymond James Stadium,4,5.95
 00-0037263,Tyler Allgeier,SoFi Stadium,3,5.93
 00-0037263,Tyler Allgeier,Soldier Field,1,15.8
-00-0037263,Tyler Allgeier,State Farm Stadium,8,8.54
+00-0037263,Tyler Allgeier,State Farm Stadium,9,8.3
 00-0037263,Tyler Allgeier,U.S. Bank Stadium,2,13.65
 00-0037263,Tyler Allgeier,Wembley Stadium,1,2.2
 00-0037085,Tyler Badie,Acrisure Stadium,1,1.1
-00-0037085,Tyler Badie,Allegiant Stadium,1,3.1
+00-0037085,Tyler Badie,Allegiant Stadium,2,1.55
 00-0037085,Tyler Badie,Empower Field at Mile High,15,2.71
 00-0037085,Tyler Badie,FedExField,1,4.8
 00-0037085,Tyler Badie,GEHA Field at Arrowhead Stadium,1,0.0
@@ -9337,7 +9444,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0034270,Tyler Conklin,SoFi Stadium,4,3.6
 00-0034270,Tyler Conklin,State Farm Stadium,1,1.8
 00-0034270,Tyler Conklin,Tottenham Stadium,1,11.5
-00-0034270,Tyler Conklin,U.S. Bank Stadium,1,2.9
+00-0034270,Tyler Conklin,U.S. Bank Stadium,2,2.7
 00-0037120,Tyler Goodson,AT&T Stadium,1,5.3
 00-0037120,Tyler Goodson,Acrisure Stadium,1,1.8
 00-0037120,Tyler Goodson,Empower Field at Mile High,1,0.3
@@ -9373,7 +9480,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0033110,Tyler Higbee,Northwest Stadium,1,2.3
 00-0033110,Tyler Higbee,Paycor Stadium,1,12.1
 00-0033110,Tyler Higbee,Raymond James Stadium,1,0.0
-00-0033110,Tyler Higbee,SoFi Stadium,30,7.2
+00-0033110,Tyler Higbee,SoFi Stadium,31,7.01
 00-0033110,Tyler Higbee,State Farm Stadium,3,13.57
 00-0033110,Tyler Higbee,TIAA Bank Stadium,1,4.9
 00-0035993,Tyler Huntley,Acrisure Stadium,1,6.62
@@ -9439,7 +9546,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0040128,Tyler Warren,Lucas Oil Stadium,14,11.52
 00-0040128,Tyler Warren,Lumen Field,1,4.9
 00-0040128,Tyler Warren,NRG Stadium,1,7.6
-00-0040128,Tyler Warren,Nissan Stadium,1,6.8
+00-0040128,Tyler Warren,Nissan Stadium,2,9.65
 00-0040128,Tyler Warren,Reliant Stadium,1,3.2
 00-0040128,Tyler Warren,SoFi Stadium,2,17.6
 00-0040128,Tyler Warren,TIAA Bank Stadium,1,3.7
@@ -9480,13 +9587,13 @@ gsis_id,name,stadium,games,avg_ppr
 00-0038679,Tyrell Shavers,FirstEnergy Stadium,1,3.1
 00-0038679,Tyrell Shavers,Gillette Stadium,1,2.0
 00-0038679,Tyrell Shavers,Hard Rock Stadium,1,3.4
-00-0038679,Tyrell Shavers,Highmark Stadium,2,0.0
+00-0038679,Tyrell Shavers,Highmark Stadium,3,0.0
 00-0038679,Tyrell Shavers,Lambeau Field,1,8.0
 00-0038679,Tyrell Shavers,Mercedes-Benz Stadium,1,5.7
 00-0038679,Tyrell Shavers,MetLife Stadium,1,0.0
 00-0038679,Tyrell Shavers,New Era Field,8,5.9
 00-0028118,Tyrod Taylor,Hard Rock Stadium,1,4.84
-00-0028118,Tyrod Taylor,Lambeau Field,2,-0.04
+00-0028118,Tyrod Taylor,Lambeau Field,3,0.12
 00-0028118,Tyrod Taylor,Levi's Stadium,2,3.17
 00-0028118,Tyrod Taylor,Lincoln Financial Field,1,9.42
 00-0028118,Tyrod Taylor,M&T Bank Stadium,1,12.78
@@ -9506,7 +9613,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0039384,Tyrone Tracy Jr.,Lincoln Financial Field,2,7.95
 00-0039384,Tyrone Tracy Jr.,Lumen Field,2,8.1
 00-0039384,Tyrone Tracy Jr.,Mercedes-Benz Stadium,1,16.9
-00-0039384,Tyrone Tracy Jr.,MetLife Stadium,20,9.75
+00-0039384,Tyrone Tracy Jr.,MetLife Stadium,21,9.91
 00-0039384,Tyrone Tracy Jr.,Northwest Stadium,1,5.1
 00-0039384,Tyrone Tracy Jr.,Reliant Stadium,1,8.7
 00-0039384,Tyrone Tracy Jr.,SoFi Stadium,1,0.0
@@ -9538,7 +9645,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0036415,Van Jefferson,Mercedes-Benz Superdome,2,5.2
 00-0036415,Van Jefferson,NRG Stadium,1,1.6
 00-0036415,Van Jefferson,Nissan Stadium,11,5.04
-00-0036415,Van Jefferson,Northwest Stadium,4,4.55
+00-0036415,Van Jefferson,Northwest Stadium,5,3.64
 00-0036415,Van Jefferson,Paycor Stadium,2,5.65
 00-0036415,Van Jefferson,Raymond James Stadium,2,0.75
 00-0036415,Van Jefferson,SoFi Stadium,6,7.92
@@ -9550,6 +9657,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0037745,Velus Jones Jr.,Ford Field,1,1.3
 00-0037745,Velus Jones Jr.,GEHA Field at Arrowhead Stadium,1,0.0
 00-0037745,Velus Jones Jr.,Lambeau Field,1,0.0
+00-0037745,Velus Jones Jr.,Lincoln Financial Field,1,0.0
 00-0037745,Velus Jones Jr.,Lumen Field,5,0.5
 00-0037745,Velus Jones Jr.,Mercedes-Benz Stadium,2,1.6
 00-0037745,Velus Jones Jr.,Mercedes-Benz Superdome,3,0.0
@@ -9622,7 +9730,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0039746,Will Shipley,Arena Corinthians,1,0.0
 00-0039746,Will Shipley,FedExField,1,1.3
 00-0039746,Will Shipley,Lambeau Field,1,5.4
-00-0039746,Will Shipley,Lincoln Financial Field,16,1.61
+00-0039746,Will Shipley,Lincoln Financial Field,17,1.61
 00-0039746,Will Shipley,M&T Bank Stadium,1,0.4
 00-0039746,Will Shipley,Mercedes-Benz Superdome,1,0.0
 00-0039746,Will Shipley,MetLife Stadium,2,0.75
@@ -9644,7 +9752,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0040583,Woody Marks,NRG Stadium,8,10.93
 00-0040583,Woody Marks,Nissan Stadium,2,9.3
 00-0040583,Woody Marks,Northwest Stadium,1,8.5
-00-0040583,Woody Marks,Reliant Stadium,5,7.92
+00-0040583,Woody Marks,Reliant Stadium,6,7.37
 00-0040583,Woody Marks,SoFi Stadium,3,5.73
 00-0040583,Woody Marks,TIAA Bank Stadium,1,4.6
 00-0040583,Woody Marks,Wembley Stadium,1,10.1
@@ -9660,7 +9768,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0038496,Xavier Gipson,Lincoln Financial Field,2,0.65
 00-0038496,Xavier Gipson,Lucas Oil Stadium,1,16.9
 00-0038496,Xavier Gipson,Lumen Field,1,3.1
-00-0038496,Xavier Gipson,MetLife Stadium,21,2.68
+00-0038496,Xavier Gipson,MetLife Stadium,22,2.56
 00-0038496,Xavier Gipson,New Era Field,2,0.85
 00-0038496,Xavier Gipson,Nissan Stadium,1,0.0
 00-0038496,Xavier Gipson,State Farm Stadium,1,0.0
@@ -9680,7 +9788,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0038618,Xavier Hutchinson,Nissan Stadium,4,4.92
 00-0038618,Xavier Hutchinson,Northwest Stadium,1,16.7
 00-0038618,Xavier Hutchinson,Paycor Stadium,1,1.7
-00-0038618,Xavier Hutchinson,Reliant Stadium,6,6.3
+00-0038618,Xavier Hutchinson,Reliant Stadium,7,6.31
 00-0038618,Xavier Hutchinson,SoFi Stadium,3,7.43
 00-0038618,Xavier Hutchinson,TIAA Bank Stadium,1,4.6
 00-0038618,Xavier Hutchinson,U.S. Bank Stadium,1,0.0
@@ -9703,7 +9811,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0040522,Xavier Restrepo,AT&T Stadium,1,1.5
 00-0040522,Xavier Restrepo,EverBank Stadium,1,1.7
 00-0040522,Xavier Restrepo,Ford Field,1,5.9
-00-0040522,Xavier Restrepo,Nissan Stadium,4,6.28
+00-0040522,Xavier Restrepo,Nissan Stadium,5,7.94
 00-0040522,Xavier Restrepo,Paycor Stadium,1,0.0
 00-0038359,Xavier Smith,Bank of America Stadium,1,11.2
 00-0038359,Xavier Smith,Empower Field at Mile High,1,0.0
@@ -9716,7 +9824,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0038359,Xavier Smith,Mercedes-Benz Stadium,1,10.7
 00-0038359,Xavier Smith,Mercedes-Benz Superdome,1,0.0
 00-0038359,Xavier Smith,Nissan Stadium,1,0.0
-00-0038359,Xavier Smith,SoFi Stadium,19,1.06
+00-0038359,Xavier Smith,SoFi Stadium,20,1.4
 00-0038359,Xavier Smith,Soldier Field,1,0.0
 00-0038359,Xavier Smith,State Farm Stadium,2,6.8
 00-0038359,Xavier Smith,TIAA Bank Stadium,1,3.5
@@ -9730,7 +9838,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0039894,Xavier Worthy,Bank of America Stadium,1,9.1
 00-0039894,Xavier Worthy,Empower Field at Mile High,2,4.9
 00-0039894,Xavier Worthy,FirstEnergy Stadium,1,19.6
-00-0039894,Xavier Worthy,GEHA Field at Arrowhead Stadium,21,9.69
+00-0039894,Xavier Worthy,GEHA Field at Arrowhead Stadium,22,9.35
 00-0039894,Xavier Worthy,Hard Rock Stadium,1,4.0
 00-0039894,Xavier Worthy,Highmark Stadium,1,0.0
 00-0039894,Xavier Worthy,Levi's Stadium,1,5.4
@@ -9749,6 +9857,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0039165,Zach Charbonnet,Ford Field,2,7.7
 00-0039165,Zach Charbonnet,Gillette Stadium,1,17.9
 00-0039165,Zach Charbonnet,Levi's Stadium,4,9.25
+00-0039165,Zach Charbonnet,Lincoln Financial Field,1,7.7
 00-0039165,Zach Charbonnet,Lumen Field,27,10.25
 00-0039165,Zach Charbonnet,M&T Bank Stadium,1,2.3
 00-0039165,Zach Charbonnet,Mercedes-Benz Stadium,2,5.25
@@ -9767,7 +9876,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0030061,Zach Ertz,Hard Rock Stadium,1,8.2
 00-0030061,Zach Ertz,Lambeau Field,1,18.4
 00-0030061,Zach Ertz,Levi's Stadium,1,11.3
-00-0030061,Zach Ertz,Lincoln Financial Field,3,10.0
+00-0030061,Zach Ertz,Lincoln Financial Field,4,8.3
 00-0030061,Zach Ertz,Lumen Field,2,9.45
 00-0030061,Zach Ertz,M&T Bank Stadium,1,10.8
 00-0030061,Zach Ertz,Mercedes-Benz Stadium,1,6.1
@@ -9796,10 +9905,12 @@ gsis_id,name,stadium,games,avg_ppr
 00-0041044,Zachariah Branch,Huntington Bank Field,1,5.2
 00-0041044,Zachariah Branch,Lambeau Field,1,1.7
 00-0041044,Zachariah Branch,Mercedes-Benz Stadium,5,3.74
+00-0041044,Zachariah Branch,Northwest Stadium,1,17.1
 00-0041044,Zachariah Branch,Raymond James Stadium,1,0.0
 00-0037340,Zaire Mitchell-Paden,Bank of America Stadium,1,2.4
 00-0037340,Zaire Mitchell-Paden,Huntington Bank Field,4,0.0
 00-0037340,Zaire Mitchell-Paden,M&T Bank Stadium,2,0.65
+00-0037340,Zaire Mitchell-Paden,MetLife Stadium,1,0.0
 00-0038040,Zamir White,Allegiant Stadium,20,2.52
 00-0038040,Zamir White,Caesars Superdome,1,0.5
 00-0038040,Zamir White,Empower Field at Mile High,1,1.7
@@ -9812,6 +9923,7 @@ gsis_id,name,stadium,games,avg_ppr
 00-0038040,Zamir White,M&T Bank Stadium,1,6.8
 00-0038040,Zamir White,New Era Field,1,0.2
 00-0038040,Zamir White,Paycor Stadium,1,7.0
+00-0038040,Zamir White,Raymond James Stadium,1,0.0
 00-0038040,Zamir White,SoFi Stadium,4,2.67
 00-0038040,Zamir White,Soldier Field,1,5.8
 00-0038040,Zamir White,TIAA Bank Stadium,1,-0.1
@@ -9826,12 +9938,13 @@ gsis_id,name,stadium,games,avg_ppr
 00-0038440,Zavier Scott,Soldier Field,1,0.0
 00-0038440,Zavier Scott,U.S. Bank Stadium,5,2.66
 00-0041051,Zavion Thomas,Ford Field,1,0.0
+00-0041051,Zavion Thomas,Highmark Stadium,1,1.6
 00-0041051,Zavion Thomas,Lambeau Field,1,3.2
 00-0041051,Zavion Thomas,Lumen Field,1,1.4
 00-0041051,Zavion Thomas,Mercedes-Benz Stadium,1,5.5
 00-0041051,Zavion Thomas,Soldier Field,7,3.7
 00-0039064,Zay Flowers,AT&T Stadium,1,5.3
-00-0039064,Zay Flowers,Acrisure Stadium,3,18.0
+00-0039064,Zay Flowers,Acrisure Stadium,4,16.1
 00-0039064,Zay Flowers,Bank of America Stadium,1,16.4
 00-0039064,Zay Flowers,FirstEnergy Stadium,3,12.6
 00-0039064,Zay Flowers,GEHA Field at Arrowhead Stadium,2,12.75
