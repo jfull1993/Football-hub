@@ -5,7 +5,7 @@ Writes:
   data/bias_report.csv   per stat and per source: how often the source said Over, how often Over really hit,
                          and a score (Brier, lower is better) next to the sportsbook's score on the same props
 
-Sources: Model A (at its own line), Model B and Model B+ (at the sportsbook's line), and the Sportsbook itself
+Sources: Model A (at its own line), Model B, Model B+ and Model C (at the sportsbook's line), and the Sportsbook itself
 (its price with the margin removed). A prop where the player did not play, or landed exactly on the line, is skipped.
 Playoff games are not included because the stat files used here cover the regular season only."""
 import csv
@@ -24,11 +24,12 @@ LINE_STATS = ["pass_yds", "completions", "pass_tds", "rush_yds", "carries", "rec
 ALL_STATS = LINE_STATS + ["anytime_td"]
 GRADED_FIELDS = ["gameday", "game_id", "gsis_id", "name", "pos", "team", "stat", "saved_on", "actual",
                  "a_line", "a_p", "a_over", "b_line", "b_p", "b_over", "book_line", "bk_over",
-                 "b_book_p", "bp_book_p", "book_p", "a_mean", "b_mean"]
+                 "b_book_p", "bp_book_p", "c_book_p", "book_p", "a_mean", "b_mean", "c_mean"]
 REPORT_FIELDS = ["stat", "source", "n", "avg_pred_over", "actual_over", "gap", "brier", "book_brier_same_props",
                  "pick_hit_rate", "first_gameday", "last_gameday", "updated"]
 SOURCES = [("Model A", "a_p", "a_over"), ("Model B", "b_book_p", "bk_over"),
-           ("Model B+", "bp_book_p", "bk_over"), ("Sportsbook", "book_p", "bk_over")]
+           ("Model B+", "bp_book_p", "bk_over"), ("Model C", "c_book_p", "bk_over"),
+           ("Sportsbook", "book_p", "bk_over")]
 
 
 def read(path):
@@ -99,7 +100,8 @@ def grade(history, actuals, today):
                "a_line": r.get("a_line", ""), "a_p": r.get("a_p_over", ""), "b_line": r.get("b_line", ""),
                "b_p": r.get("b_p_over", ""), "book_line": r.get("book_line", ""),
                "b_book_p": r.get("b_p_over", "") if td else r.get("b_p_at_book", ""),
-               "bp_book_p": "" if td else r.get("bp_p_at_book", ""), "book_p": r.get("book_p_over", ""),
+               "bp_book_p": "" if td else r.get("bp_p_at_book", ""),
+               "c_book_p": "" if td else r.get("c_p_at_book", ""), "c_mean": r.get("c_mean", ""), "book_p": r.get("book_p_over", ""),
                "a_mean": r.get("a_mean", ""), "b_mean": r.get("b_mean", "")}
         row["a_over"] = a if td else outcome(a, a_line)
         row["b_over"] = a if td else outcome(a, b_line)
@@ -117,7 +119,7 @@ def report(graded, updated):
         pool = [r for r in graded if (r["stat"] in LINE_STATS if stat == "ALL lines" else r["stat"] == stat)]
         for name, pcol, ocol in SOURCES:
             rows = [r for r in pool if num(r.get(pcol)) is not None and num(r.get(ocol)) is not None]
-            if name in ("Model B", "Model B+"):
+            if name in ("Model B", "Model B+", "Model C"):
                 # judge the models on exactly the props the sportsbook also priced, so the comparison is fair
                 rows = [r for r in rows if num(r.get("book_p")) is not None and num(r.get("bk_over")) is not None]
             if not rows:
@@ -127,7 +129,7 @@ def report(graded, updated):
             n = len(rows)
             brier = sum((p - o) ** 2 for p, o in zip(ps, os_)) / n
             bb = ""
-            if name in ("Model B", "Model B+"):
+            if name in ("Model B", "Model B+", "Model C"):
                 bb = round(sum((num(r["book_p"]) - num(r["bk_over"])) ** 2 for r in rows) / n, 4)
             elif name == "Sportsbook":
                 bb = round(brier, 4)
@@ -140,8 +142,8 @@ def report(graded, updated):
     return out
 
 
-DIAG_FIELDS = ["stat", "n", "avg_book_line", "avg_actual", "avg_model_a_mean", "avg_model_b_mean",
-               "a_mean_vs_actual", "b_mean_vs_actual", "book_line_vs_actual", "avg_book_over_p", "avg_b_over_p",
+DIAG_FIELDS = ["stat", "n", "avg_book_line", "avg_actual", "avg_model_a_mean", "avg_model_b_mean", "avg_model_c_mean",
+               "a_mean_vs_actual", "b_mean_vs_actual", "c_mean_vs_actual", "book_line_vs_actual", "avg_book_over_p", "avg_b_over_p",
                "updated"]
 
 
@@ -160,10 +162,14 @@ def diagnose(graded, updated):
         avg = lambda k: sum(num(r[k]) for r in rows) / n
         a_rows = [r for r in rows if num(r.get("a_mean")) is not None]
         bl, ac, bm = avg("book_line"), avg("actual"), avg("b_mean")
+        c_rows = [r for r in rows if num(r.get("c_mean")) is not None]
+        cm = sum(num(r["c_mean"]) for r in c_rows) / len(c_rows) if c_rows else None
         am = sum(num(r["a_mean"]) for r in a_rows) / len(a_rows) if a_rows else None
         bp = [r for r in rows if num(r.get("b_book_p")) is not None and num(r.get("book_p")) is not None]
         out.append({"stat": stat, "n": n, "avg_book_line": round(bl, 2), "avg_actual": round(ac, 2),
                     "avg_model_a_mean": "" if am is None else round(am, 2), "avg_model_b_mean": round(bm, 2),
+                    "avg_model_c_mean": "" if cm is None else round(cm, 2),
+                    "c_mean_vs_actual": "" if cm is None else round(cm - sum(num(r["actual"]) for r in c_rows) / len(c_rows), 2),
                     "a_mean_vs_actual": "" if am is None else round(am - ac, 2),
                     "b_mean_vs_actual": round(bm - ac, 2), "book_line_vs_actual": round(bl - ac, 2),
                     "avg_book_over_p": round(sum(num(r["book_p"]) for r in bp) / len(bp), 4) if bp else "",
