@@ -72,6 +72,7 @@ input.tl2{width:72px;min-height:38px}
       <label class="muted"><input type="checkbox" id="oAgree" checked> every model must agree (each at least 55% on the same side)</label>
       <label class="muted"><input type="checkbox" id="oBp" checked> count Model B+ only on stats where it tested better than B</label>
       <label class="muted"><input type="checkbox" id="oCal" checked> correct chances using the backtest (models have been overconfident before)</label>
+      <label class="muted"><input type="checkbox" id="oCap" checked> skip legs where the models and the sportsbook are more than 15 points apart (usually the models missing something)</label>
     </div>
     <div class="muted" id="poolInfo"></div>
     <div class="muted" id="wxInfo"></div>
@@ -237,11 +238,13 @@ function calAdj(model, stat, p) {
 }
 
 /* Build every possible leg (each player-stat, over and under) with the model chances on the same line. */
-let GSEL = "", BLEND = 0.5;
+let GSEL = "", BLEND = 0.5, SKIPPED = 0;
 function winOK(id) { if (GSEL && id !== GSEL) return false; return typeof hubOK !== "function" || hubOK(id); }
 function buildLegs() {
   BLEND = +$("blend").value;
   const useCal = $("oCal").checked, useBp = $("oBp").checked, needBook = $("oBook").checked, agree = $("oAgree").checked, minP = +$("minP").value;
+  const capOn = $("oCap").checked;
+  SKIPPED = 0;
   const legs = [];
   ROWS.forEach(r => {
     if (isOut(r.statusNow)) return;
@@ -275,6 +278,8 @@ function buildLegs() {
       const ps = m.map(x => side === "over" ? x.p : 1 - x.p);
       const pModel = ps.reduce((a, c) => a + c, 0) / ps.length;
       const pBook = b && b.pBook !== null ? (side === "over" ? b.pBook : 1 - b.pBook) : null;
+      /* A model chance far from the sportsbook's is more often the model missing something than a real edge. */
+      if (capOn && pBook !== null && Math.abs(pModel - pBook) > 0.15) { if (side === "over") SKIPPED++; return; }
       /* Blend: pull the models' chance toward the sportsbook's own chance, which cancels a one-sided lean in the models. */
       const p = pBook === null ? pModel : BLEND * pModel + (1 - BLEND) * pBook;
       if (p < minP) return;
@@ -517,7 +522,7 @@ function render() {
   const pool = dedupe(all, rank);
   pool.forEach(l => { l._rankKey = rank === "value" ? (l.edge === null ? -1 : l.edge) : l.p; });
   const games = new Set(pool.map(l => l.r.game_id)).size;
-  $("poolInfo").textContent = pool.length + " legs qualify across " + games + " games.";
+  $("poolInfo").textContent = pool.length + " legs qualify across " + games + " games." + (SKIPPED ? " " + SKIPPED + " skipped because the models and the sportsbook were more than 15 points apart." : "");
   wxSummary();
   TICKETS = makeTickets(pool, n, cap);
   $("tickets").innerHTML = TICKETS.length ? TICKETS.map((t, i) => ticketHTML(t, i)).join("")
@@ -525,7 +530,6 @@ function render() {
   $("pool").innerHTML = pool.length ? '<table class="stack"><thead><tr><th>Leg</th><th>Chance</th><th>Models</th><th>Book</th><th>Edge</th></tr></thead><tbody>' + pool.slice(0, 60).map(l =>
     "<tr><td>" + esc(legText(l)) + '<div class="muted">' + esc(l.r.team) + " " + (l.r.home === "Y" ? "vs " : "@ ") + esc(l.r.opp) + wxHTML(l) + "</div></td><td>" + pct(l.p) + "</td><td>" + esc(l.models.join(" · ")) + "</td><td>" + (l.pBook === null ? "n/a" : pct(l.pBook)) + "</td><td>" + (l.edge === null ? "n/a" : signed(Math.round(l.edge * 100)) + " pts") + "</td></tr>").join("") + "</tbody></table>" : '<div class="muted">None.</div>';
 }
-
 /* ---------- Team winner parlays (market chances) ---------- */
 let WGAMES = [], WCTX = [], WTICKETS = [];
 const abbr = t => ({ WAS: "WSH", JAC: "JAX", LA: "LAR", OAK: "LV", SD: "LAC", STL: "LAR" }[t] || t);
@@ -900,7 +904,7 @@ async function init() {
   const bs = lsGet("hubBlend");
   if (bs && Array.from($("blend").options).some(o => o.value === bs)) $("blend").value = bs;
   $("blend").addEventListener("change", () => lsSet("hubBlend", $("blend").value));
-  ["nLegs", "perGame", "blend", "minP", "rank", "oBook", "oAgree", "oBp", "oCal"].forEach(id => $(id).addEventListener("change", render));
+  ["nLegs", "perGame", "blend", "minP", "rank", "oBook", "oAgree", "oBp", "oCal", "oCap"].forEach(id => $(id).addEventListener("change", render));
   document.body.addEventListener("click", ev => {
     const t = ev.target;
     if (!(t instanceof HTMLElement)) return;
@@ -988,4 +992,4 @@ async function init() {
 init();
 </script>
 </body>
-</html>
+</html>  
