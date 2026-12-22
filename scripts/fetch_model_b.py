@@ -20,6 +20,7 @@ from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler
 
 import ctx_features as cx
+import script_features as sfx
 from fetch_splits import YEARS_BACK, current_season, load_games, load_stats, norm_team, to_float
 from fetch_coordinators import load_stints
 from fetch_props import (MIN_RECENT, PASS_TYPE, POS_STATS, POSITIONS, TD_PRIOR, build_logs, half_line,
@@ -43,7 +44,10 @@ FEATURES = ["w8", "m3", "sp", "career", "n_prior", "sd8", "tgt4", "car4", "att4"
             "indoor", "temp", "wind", "opp_rel", "opp_n", "pos_qb", "pos_rb", "pos_wr", "pos_te", "vo_rel",
             "miss_tgt", "miss_car", "miss_att"]
 NBASE = len(FEATURES)
-MODELS = ["Baseline", "Model A", "Model B", "Model B+"]   # Model B+ = Model B plus the extra context in ctx_features.py
+NPLUS = NBASE + len(cx.CTX_FEATURES)      # Model B+ = base columns + the context columns
+# Model C = base columns + the game-script columns only (not the B+ context columns); tracking only
+C_COLS = list(range(NBASE)) + list(range(NPLUS, NPLUS + sfx.NSCRIPT))
+MODELS = ["Baseline", "Model A", "Model B", "Model B+", "Model C"]   # B+ = B plus ctx_features.py; C = B plus script_features.py
 MARGIN = 0.002           # Model B+ must beat Model B's Brier score by this much to be used for a stat
 BLOCK_WEEKS = 6          # retrain every this many weeks during the backtest
 MIN_TRAIN = 1500         # rows needed before a stat gets a model
@@ -207,7 +211,8 @@ def make_row(c, pid, i, stat, pos, g_ctx, opp, key, team, missing, gkey=None):
          "opp_n": float(len(window)), "pos_qb": 1.0 if pos == "QB" else 0.0, "pos_rb": 1.0 if pos == "RB" else 0.0,
          "pos_wr": 1.0 if pos == "WR" else 0.0, "pos_te": 1.0 if pos == "TE" else 0.0, "vo_rel": vo_rel,
          "miss_tgt": missing[0], "miss_car": missing[1], "miss_att": missing[2]}
-    x = [f[n] for n in FEATURES] + cx.features(c, pid, pos, stat, team, opp, key, i, gkey or key)
+    x = ([f[n] for n in FEATURES] + cx.features(c, pid, pos, stat, team, opp, key, i, gkey or key)
+         + sfx.features(c, f, pos, team, opp, key, fav))
     return {"x": x, "f": f, "last10": vals[-10:], "key": key, "pid": pid, "stat": stat,
             "vs": vs, "flags12": [1.0 if g["tds"] > 0 else 0.0 for g in prior[-12:]], "pos": pos}
 
@@ -289,11 +294,12 @@ def baseline_td(r):
 
 # ---------------------------------------------------------------- Model B
 class ModelB:
-    def __init__(self, stat, rows, ncols=None):
+    def __init__(self, stat, rows, ncols=None, cols=None):
         self.stat = stat
         self.td = stat == "anytime_td"
         self.ncols = ncols or NBASE
-        X = np.array([r["x"][:self.ncols] for r in rows], dtype=float)
+        self.cols = list(cols) if cols is not None else list(range(self.ncols))
+        X = np.array([[r["x"][j] for j in self.cols] for r in rows], dtype=float)
         y = np.array([r["y"] for r in rows], dtype=float)
         if self.td:
             self.lin = make_pipeline(StandardScaler(), LogisticRegression(C=0.3, max_iter=400))
@@ -326,7 +332,7 @@ class ModelB:
                                              l2_regularization=2.0, random_state=0)
 
     def mean(self, xs):
-        X = np.array([x[:self.ncols] for x in xs], dtype=float)
+        X = np.array([[x[j] for j in self.cols] for x in xs], dtype=float)
         if self.td:
             return (self.lin.predict_proba(X)[:, 1] + self.gb.predict_proba(X)[:, 1]) / 2
         return np.clip((self.lin.predict(X) + self.gb.predict(X)) / 2, 0.0, None)
@@ -375,12 +381,14 @@ def run_backtest(c, rows):
                 continue
             mb = ModelB(stat, train, NBASE)
             mus = mb.mean([r["x"] for r in test])
-            mbp = ModelB(stat, train, len(train[0]["x"])) if "Model B+" in MODELS else None
+            mbp = ModelB(stat, train, NPLUS) if "Model B+" in MODELS else None
             if mbp is not None:
                 musp = mbp.mean([r["x"] for r in test])
             else:
                 musp = [None] * len(test)
-            for r, mub, mup in zip(test, mus, musp):
+            mbc = ModelB(stat, train, cols=C_COLS) if "Model C" in MODELS else None
+            musc = mbc.mean([r["x"] for r in test]) if mbc is not None else [None] * len(test)
+            for r, mub, mup, muc in zip(test, mus, musp, musc):
                 y = r["y"]
                 if stat == "anytime_td":
                     acc[(stat, "Baseline")].append((None, y, baseline_td(r), y))
@@ -388,6 +396,8 @@ def run_backtest(c, rows):
                     acc[(stat, "Model B")].append((None, y, float(mub), y))
                     if mup is not None:
                         acc[(stat, "Model B+")].append((None, y, float(mup), y))
+                    if muc is not None:
+                        acc[(stat, "Model C")].append((None, y, float(muc), y))
                     continue
                 nl = naive_line(r["f"])
                 hit = 1.0 if y > nl else 0.0
@@ -397,6 +407,8 @@ def run_backtest(c, rows):
                 acc[(stat, "Model B")].append((float(mub), y, mb.p_over(float(mub), nl), hit))
                 if mup is not None:
                     acc[(stat, "Model B+")].append((float(mup), y, mbp.p_over(float(mup), nl), hit))
+                if muc is not None:
+                    acc[(stat, "Model C")].append((float(muc), y, mbc.p_over(float(muc), nl), hit))
     span = f"{test_keys[0][0]} wk {test_keys[0][1]} to {test_keys[-1][0]} wk {test_keys[-1][1]}"
     return acc, span
 
@@ -470,8 +482,11 @@ def predict_upcoming(c, rows, variants):
     models = {}
     for stat in STATS:
         if len(rows[stat]) >= MIN_TRAIN:
-            plus = variants.get(stat) == "B+"
-            models[stat] = ModelB(stat, rows[stat], len(rows[stat][0]["x"]) if plus else NBASE)
+            v = variants.get(stat)
+            if v == "C":
+                models[stat] = ModelB(stat, rows[stat], cols=C_COLS)
+            else:
+                models[stat] = ModelB(stat, rows[stat], NPLUS if v == "B+" else NBASE)
     last_key = max((k for gl in c.keys.values() for k in gl), default=(0, 0))
     far = (last_key[0], last_key[1] + 1)
     out = []
@@ -546,8 +561,8 @@ def main():
     c = build_context(logs, info, games)
     global MODELS
     if not c.ctx_ok:
-        MODELS = [m for m in MODELS if m != "Model B+"]
-        print("No context files found (run scripts/fetch_context.py first); skipping Model B+.")
+        MODELS = [m for m in MODELS if m not in ("Model B+", "Model C")]
+        print("No context files found (run scripts/fetch_context.py first); skipping Model B+ and Model C.")
     else:
         print("Context files loaded; Model B+ will be tested against Model B.")
     rows = dataset(c)
