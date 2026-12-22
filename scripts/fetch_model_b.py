@@ -21,6 +21,7 @@ from sklearn.preprocessing import StandardScaler
 
 import ctx_features as cx
 import script_features as sfx
+import ref_features as rfx
 from fetch_splits import YEARS_BACK, current_season, load_games, load_stats, norm_team, to_float
 from fetch_coordinators import load_stints
 from fetch_props import (MIN_RECENT, PASS_TYPE, POS_STATS, POSITIONS, TD_PRIOR, build_logs, half_line,
@@ -47,7 +48,10 @@ NBASE = len(FEATURES)
 NPLUS = NBASE + len(cx.CTX_FEATURES)      # Model B+ = base columns + the context columns
 # Model C = base columns + the game-script columns only (not the B+ context columns); tracking only
 C_COLS = list(range(NBASE)) + list(range(NPLUS, NPLUS + sfx.NSCRIPT))
-MODELS = ["Baseline", "Model A", "Model B", "Model B+", "Model C"]   # B+ = B plus ctx_features.py; C = B plus script_features.py
+# Model D = base columns + the referee columns only; tracking only
+D_START = NPLUS + sfx.NSCRIPT
+D_COLS = list(range(NBASE)) + list(range(D_START, D_START + rfx.NREF))
+MODELS = ["Baseline", "Model A", "Model B", "Model B+", "Model C", "Model D"]   # B+ = B + ctx_features.py; C = B + script_features.py; D = B + ref_features.py
 MARGIN = 0.002           # Model B+ must beat Model B's Brier score by this much to be used for a stat
 BLOCK_WEEKS = 6          # retrain every this many weeks during the backtest
 MIN_TRAIN = 1500         # rows needed before a stat gets a model
@@ -212,7 +216,8 @@ def make_row(c, pid, i, stat, pos, g_ctx, opp, key, team, missing, gkey=None):
          "pos_wr": 1.0 if pos == "WR" else 0.0, "pos_te": 1.0 if pos == "TE" else 0.0, "vo_rel": vo_rel,
          "miss_tgt": missing[0], "miss_car": missing[1], "miss_att": missing[2]}
     x = ([f[n] for n in FEATURES] + cx.features(c, pid, pos, stat, team, opp, key, i, gkey or key)
-         + sfx.features(c, f, pos, team, opp, key, fav))
+         + sfx.features(c, f, pos, team, opp, key, fav)
+         + rfx.features(c, f, pos, team, opp, key, gkey or key))
     return {"x": x, "f": f, "last10": vals[-10:], "key": key, "pid": pid, "stat": stat,
             "vs": vs, "flags12": [1.0 if g["tds"] > 0 else 0.0 for g in prior[-12:]], "pos": pos}
 
@@ -290,7 +295,9 @@ def baseline_td(r):
     flags = r["flags12"]
     prior = TD_PRIOR.get(r["pos"], 0.2)
     return (sum(flags) + 4 * prior) / (len(flags) + 4)
-  # ---------------------------------------------------------------- Model B
+
+
+# ---------------------------------------------------------------- Model B
 class ModelB:
     def __init__(self, stat, rows, ncols=None, cols=None):
         self.stat = stat
@@ -386,7 +393,9 @@ def run_backtest(c, rows):
                 musp = [None] * len(test)
             mbc = ModelB(stat, train, cols=C_COLS) if "Model C" in MODELS else None
             musc = mbc.mean([r["x"] for r in test]) if mbc is not None else [None] * len(test)
-            for r, mub, mup, muc in zip(test, mus, musp, musc):
+            mbd = ModelB(stat, train, cols=D_COLS) if "Model D" in MODELS else None
+            musd = mbd.mean([r["x"] for r in test]) if mbd is not None else [None] * len(test)
+            for r, mub, mup, muc, mud in zip(test, mus, musp, musc, musd):
                 y = r["y"]
                 if stat == "anytime_td":
                     acc[(stat, "Baseline")].append((None, y, baseline_td(r), y))
@@ -396,6 +405,8 @@ def run_backtest(c, rows):
                         acc[(stat, "Model B+")].append((None, y, float(mup), y))
                     if muc is not None:
                         acc[(stat, "Model C")].append((None, y, float(muc), y))
+                    if mud is not None:
+                        acc[(stat, "Model D")].append((None, y, float(mud), y))
                     continue
                 nl = naive_line(r["f"])
                 hit = 1.0 if y > nl else 0.0
@@ -407,6 +418,8 @@ def run_backtest(c, rows):
                     acc[(stat, "Model B+")].append((float(mup), y, mbp.p_over(float(mup), nl), hit))
                 if muc is not None:
                     acc[(stat, "Model C")].append((float(muc), y, mbc.p_over(float(muc), nl), hit))
+                if mud is not None:
+                    acc[(stat, "Model D")].append((float(mud), y, mbd.p_over(float(mud), nl), hit))
     span = f"{test_keys[0][0]} wk {test_keys[0][1]} to {test_keys[-1][0]} wk {test_keys[-1][1]}"
     return acc, span
 
@@ -483,6 +496,8 @@ def predict_upcoming(c, rows, variants):
             v = variants.get(stat)
             if v == "C":
                 models[stat] = ModelB(stat, rows[stat], cols=C_COLS)
+            elif v == "D":
+                models[stat] = ModelB(stat, rows[stat], cols=D_COLS)
             else:
                 models[stat] = ModelB(stat, rows[stat], NPLUS if v == "B+" else NBASE)
     last_key = max((k for gl in c.keys.values() for k in gl), default=(0, 0))
@@ -559,8 +574,8 @@ def main():
     c = build_context(logs, info, games)
     global MODELS
     if not c.ctx_ok:
-        MODELS = [m for m in MODELS if m not in ("Model B+", "Model C")]
-        print("No context files found (run scripts/fetch_context.py first); skipping Model B+ and Model C.")
+        MODELS = [m for m in MODELS if m not in ("Model B+", "Model C", "Model D")]
+        print("No context files found (run scripts/fetch_context.py first); skipping Model B+, Model C and Model D.")
     else:
         print("Context files loaded; Model B+ will be tested against Model B.")
     rows = dataset(c)
