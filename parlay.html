@@ -71,6 +71,7 @@ input.tl2{width:72px;min-height:38px}
       <label class="muted"><input type="checkbox" id="oBook" checked> only legs with a sportsbook line</label>
       <label class="muted"><input type="checkbox" id="oAgree" checked> every model must agree (each at least 55% on the same side)</label>
       <label class="muted"><input type="checkbox" id="oBp" checked> count Model B+ only on stats where it tested better than B</label>
+      <label class="muted"><input type="checkbox" id="oCd" checked> also count Models C and D, only on stats where they tested better than B</label>
       <label class="muted"><input type="checkbox" id="oCal" checked> correct chances using the backtest (models have been overconfident before)</label>
       <label class="muted"><input type="checkbox" id="oCap" checked> skip legs where the models and the sportsbook are more than 15 points apart (usually the models missing something)</label>
     </div>
@@ -133,12 +134,12 @@ input.tl2{width:72px;min-height:38px}
 <script>
 const FILES = {
   games: "data/games_upcoming.csv", props: "data/props.csv", book: "data/book_props.csv",
-  pb: "data/props_b.csv", bp: "data/props_bplus.csv", inj: "data/injuries_latest.csv", cal: "data/backtest_calibration.csv",
+  pb: "data/props_b.csv", bp: "data/props_bplus.csv", pc: "data/props_c.csv", pd: "data/props_d.csv", inj: "data/injuries_latest.csv", cal: "data/backtest_calibration.csv",
   inact: "data/inactives_latest.csv", ctx: "data/game_context.csv",
   pts: "data/pts_upcoming.csv", ptsb: "data/pts_backtest.csv"
 };
 let PTS = {}, PBACK = [], TSRC = "model";
-let GAMES = [], PROPS = [], BOOK = {}, PB = {}, BP = {}, INJ = {}, ROWS = [], CAL = {}, BETS = [];
+let GAMES = [], PROPS = [], BOOK = {}, PB = {}, BP = {}, PC = {}, PD = {}, INJ = {}, ROWS = [], CAL = {}, BETS = [];
 
 function parseCSV(text) {
   const rows = [];
@@ -242,7 +243,7 @@ let GSEL = "", BLEND = 0.5, SKIPPED = 0;
 function winOK(id) { if (GSEL && id !== GSEL) return false; return typeof hubOK !== "function" || hubOK(id); }
 function buildLegs() {
   BLEND = +$("blend").value;
-  const useCal = $("oCal").checked, useBp = $("oBp").checked, needBook = $("oBook").checked, agree = $("oAgree").checked, minP = +$("minP").value;
+  const useCal = $("oCal").checked, useBp = $("oBp").checked, useCd = $("oCd").checked, needBook = $("oBook").checked, agree = $("oAgree").checked, minP = +$("minP").value;
   const capOn = $("oCap").checked;
   SKIPPED = 0;
   const legs = [];
@@ -273,6 +274,12 @@ function buildLegs() {
       else if (atBook) v = num(pp.bp_p_at_book);
       if (v !== null) m.push({ name: "B+", p: adj("Model B+", v) });
     }
+    /* Models C and D count only on stats where the backtest says they beat Model B, the same rule as B+. */
+    [["C", PC[r.id], "c"], ["D", PD[r.id], "d"]].forEach(([nm, pq, k]) => {
+      if (!useCd || !pq || pq[k + "_better"] !== "Y") return;
+      const v = r.isTD ? num(pq[k + "_p_over"]) : (atBook ? num(pq[k + "_p_at_book"]) : null);
+      if (v !== null) m.push({ name: nm, p: adj("Model " + nm, v) });
+    });
     if (m.length < 2) return;
     (r.isTD ? ["over"] : ["over", "under"]).forEach(side => {
       const ps = m.map(x => side === "over" ? x.p : 1 - x.p);
@@ -457,7 +464,7 @@ function makeTickets(pool, n, cap) {
   }
   return tickets;
 }
-function ticketHTML(legs, idx) {
+ function ticketHTML(legs, idx) {
   const prodInd = legs.reduce((a, l) => a * l.p, 1);
   const prod = jointAll(legs);
   const games = new Set(legs.map(l => l.r.game_id)).size;
@@ -530,6 +537,7 @@ function render() {
   $("pool").innerHTML = pool.length ? '<table class="stack"><thead><tr><th>Leg</th><th>Chance</th><th>Models</th><th>Book</th><th>Edge</th></tr></thead><tbody>' + pool.slice(0, 60).map(l =>
     "<tr><td>" + esc(legText(l)) + '<div class="muted">' + esc(l.r.team) + " " + (l.r.home === "Y" ? "vs " : "@ ") + esc(l.r.opp) + wxHTML(l) + "</div></td><td>" + pct(l.p) + "</td><td>" + esc(l.models.join(" · ")) + "</td><td>" + (l.pBook === null ? "n/a" : pct(l.pBook)) + "</td><td>" + (l.edge === null ? "n/a" : signed(Math.round(l.edge * 100)) + " pts") + "</td></tr>").join("") + "</tbody></table>" : '<div class="muted">None.</div>';
 }
+
 /* ---------- Team winner parlays (market chances) ---------- */
 let WGAMES = [], WCTX = [], WTICKETS = [];
 const abbr = t => ({ WAS: "WSH", JAC: "JAX", LA: "LAR", OAK: "LV", SD: "LAC", STL: "LAR" }[t] || t);
@@ -697,29 +705,7 @@ function jointTeamGame(legs, seedText) {
   const N = 40000; let hits = 0;
   const z = new Array(n);
   for (let t = 0; t < N; t++) {
-    for (let i = 0; i < n; i += 2) {
-      const u = Math.sqrt(-2 * Math.log(rnd() || 1e-12)), v = 2 * Math.PI * rnd();
-      z[i] = u * Math.cos(v); if (i + 1 < n) z[i + 1] = u * Math.sin(v);
-    }
-    let ok = true;
-    for (let i = 0; i < n && ok; i++) { let x = 0; for (let k = 0; k <= i; k++) x += L[i][k] * z[k]; if (x >= thr[i]) ok = false; }
-    if (ok) hits++;
-  }
-  return hits / N;
-}
-function jointTeamAll(legs) {
-  const by = {};
-  legs.forEach(l => { (by[l.tg.id] = by[l.tg.id] || []).push(l); });
-  let p = 1;
-  Object.keys(by).forEach(g => { p *= jointTeamGame(by[g], g + by[g].map(l => l.key).sort().join(",")); });
-  return p;
-}
-function saveTSlip() { lsSet("hubTeamSlip", JSON.stringify(TSLIP)); }
-function tBtn(l, label) {
-  if (!l) return "";
-  const on = TSLIP.indexOf(l.key) >= 0;
-  return '<button type="button" class="tb" data-tleg="' + esc(l.key) + '" aria-pressed="' + on + '">' + esc(label) + "<span>" + pct(l.p) + "</span></button>";
-}
+    for (let i = 0; i
 function renderTeamGames() {
   const el = $("tGames"), tgs = teamGames();
   if (!tgs.length) { el.innerHTML = '<div class="muted">No upcoming games to show' + (WGAMES.length ? " in this game window." : ".") + "</div>"; return; }
@@ -871,6 +857,8 @@ async function init() {
   GAMES = R.games; PROPS = R.props;
   R.pb.forEach(r => { PB[r.gsis_id + "|" + r.stat] = r; });
   R.bp.forEach(r => { BP[r.gsis_id + "|" + r.stat] = r; });
+  R.pc.forEach(r => { PC[r.gsis_id + "|" + r.stat] = r; });
+  R.pd.forEach(r => { PD[r.gsis_id + "|" + r.stat] = r; });
   R.inj.forEach(r => { INJ[normName(r.player)] = r; });
   const INACT = inactiveMap(R.inact, R.ctx);
   WGAMES = R.games; WCTX = R.ctx;
@@ -904,7 +892,7 @@ async function init() {
   const bs = lsGet("hubBlend");
   if (bs && Array.from($("blend").options).some(o => o.value === bs)) $("blend").value = bs;
   $("blend").addEventListener("change", () => lsSet("hubBlend", $("blend").value));
-  ["nLegs", "perGame", "blend", "minP", "rank", "oBook", "oAgree", "oBp", "oCal", "oCap"].forEach(id => $(id).addEventListener("change", render));
+  ["nLegs", "perGame", "blend", "minP", "rank", "oBook", "oAgree", "oBp", "oCd", "oCal", "oCap"].forEach(id => $(id).addEventListener("change", render));
   document.body.addEventListener("click", ev => {
     const t = ev.target;
     if (!(t instanceof HTMLElement)) return;
@@ -992,4 +980,4 @@ async function init() {
 init();
 </script>
 </body>
-</html>  
+</html>
