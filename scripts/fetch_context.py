@@ -4,6 +4,8 @@ Writes (all small CSVs, rebuilt each run from free nflverse data):
   data/ctx_player_week.csv  per player-week: snap share, target share, air-yards share, red-zone and goal-line work
   data/ctx_team_week.csv    per team-week: plays, pass rate, neutral pass rate, sacks and QB hits allowed/generated
   data/ctx_game_team.csv    per team-game (including upcoming): rest days, time-zone shift, referee penalty tendency
+  data/ctx_ref_game.csv     per team-game: flags against the team, penalty yards, pass-friendly calls (defensive pass
+                            interference, defensive holding, illegal contact) and offensive holding (used by Model D)
 
 If a source cannot be loaded the matching file is simply left out and Model B carries on without it.
 """
@@ -24,6 +26,7 @@ PLAYERS_URLS = [BASE + "players/players.csv", BASE + "players/players.csv.gz"]
 OUT_PLAYER = "data/ctx_player_week.csv"
 OUT_TEAM = "data/ctx_team_week.csv"
 OUT_GAME = "data/ctx_game_team.csv"
+OUT_REF = "data/ctx_ref_game.csv"
 
 # hours behind Eastern time (home team's time zone is used as the game's time zone)
 TZ = {"BUF": 0, "MIA": 0, "NE": 0, "NYJ": 0, "NYG": 0, "PHI": 0, "WAS": 0, "BAL": 0, "CLE": 0, "CIN": 0, "PIT": 0,
@@ -91,13 +94,25 @@ def build_game_rows(games, game_pen, seasons):
 
 
 # ------------------------------------------------------------------ play by play
-def process_pbp(text, team_week, player_week, game_pen):
+PASS_FRIENDLY = ("defensive pass interference", "defensive holding", "illegal contact")
+
+
+def process_pbp(text, team_week, player_week, game_pen, pen_detail=None):
     for row in csv.DictReader(io.StringIO(text)):
         if row.get("season_type") not in (None, "", "REG") or row.get("play_deleted") == "1":
             continue
         gid = row.get("game_id")
         if row.get("penalty") == "1" and gid:
             game_pen[gid] += 1
+            if pen_detail is not None and row.get("penalty_team") and row.get("week"):
+                d = pen_detail[(row.get("season"), row.get("week"), norm_team(row["penalty_team"]))]
+                ptype = (row.get("penalty_type") or "").strip().lower()
+                d["flags"] += 1
+                d["yds"] += abs(flt(row.get("penalty_yards")))
+                if ptype in PASS_FRIENDLY:
+                    d["pf"] += 1
+                if ptype == "offensive holding":
+                    d["oh"] += 1
         pos, dfn = norm_team(row.get("posteam") or ""), norm_team(row.get("defteam") or "")
         week, season = row.get("week"), row.get("season")
         if not pos or not week or row.get("two_point_attempt") == "1":
@@ -155,18 +170,24 @@ def main():
     team_week = defaultdict(Counter)
     player_week = defaultdict(Counter)
     game_pen = Counter()
+    pen_detail = defaultdict(Counter)
     for y in seasons:
         try:
             text = download(PBP_URLS, y)
         except Exception as e:
             print(f"  {y}: play-by-play not available ({e})")
             continue
-        process_pbp(text, team_week, player_week, game_pen)
+        process_pbp(text, team_week, player_week, game_pen, pen_detail)
         print(f"  {y}: play-by-play processed")
 
     # rest, travel, referee: needs the schedule; referee tendency also needs play-by-play penalty counts
     write_csv(OUT_GAME, build_game_rows(games, game_pen, set(seasons)),
               ["team", "season", "week", "rest", "tz_shift", "ref_pen", "referee"])
+
+    if pen_detail:
+        write_csv(OUT_REF, [{"team": t, "season": s_, "week": w, "flags": c["flags"], "pen_yds": c["yds"],
+                             "pf": c["pf"], "oh": c["oh"]} for (s_, w, t), c in pen_detail.items()],
+                  ["team", "season", "week", "flags", "pen_yds", "pf", "oh"])
 
     if team_week:
         rows = []
