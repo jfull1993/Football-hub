@@ -11,11 +11,12 @@ from datetime import datetime, timezone
 PROPS = "data/props.csv"
 PROPS_B = "data/props_b.csv"
 PROPS_BP = "data/props_bplus.csv"
+PROPS_C = "data/props_c.csv"
 BOOK = "data/book_props.csv"
 OUT = "data/pick_history.csv"
 FIELDS = ["saved_on", "game_id", "gameday", "gsis_id", "name", "pos", "team", "opp", "stat",
           "a_line", "a_mean", "a_p_over", "b_line", "b_mean", "b_p_over", "book_line",
-          "b_p_at_book", "bp_p_at_book", "book_p_over"]
+          "b_p_at_book", "bp_p_at_book", "book_p_over", "c_mean", "c_p_at_book"]
 
 
 def read(path):
@@ -81,12 +82,14 @@ def main():
         sys.exit(0)
     pb = {(r["gsis_id"], r["stat"]): r for r in read(PROPS_B)}
     pp = {(r["gsis_id"], r["stat"]): r for r in read(PROPS_BP)}
+    pc = {(r["gsis_id"], r["stat"]): r for r in read(PROPS_C)}
     bk = book_chances()
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     new = []
     for p in props:
         b = pb.get((p["gsis_id"], p["stat"]), {})
         q = pp.get((p["gsis_id"], p["stat"]), {})
+        m = pc.get((p["gsis_id"], p["stat"]), {})
         bc = bk.get((norm(p["name"]), p["stat"]))
         new.append({"saved_on": today, "game_id": p["game_id"], "gameday": p["gameday"], "gsis_id": p["gsis_id"],
                     "name": p["name"], "pos": p["pos"], "team": p["team"], "opp": p["opp"], "stat": p["stat"],
@@ -94,6 +97,7 @@ def main():
                     "b_line": b.get("b_line", ""), "b_mean": b.get("b_mean", ""), "b_p_over": b.get("b_p_over", ""),
                     "book_line": b.get("book_line", ""),
                     "b_p_at_book": b.get("b_p_at_book", ""), "bp_p_at_book": q.get("bp_p_at_book", ""),
+                    "c_mean": m.get("c_mean", ""), "c_p_at_book": m.get("c_p_at_book", ""),
                     "book_p_over": "" if bc is None else round(bc, 4)})
     old = [r for r in read(OUT) if r.get("saved_on") != today]
     os.makedirs("data", exist_ok=True)
