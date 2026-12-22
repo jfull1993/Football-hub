@@ -51,6 +51,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0039793,AJ Barner,TE,NO,1,3.3
 00-0039793,AJ Barner,TE,NYG,2,2.15
 00-0039793,AJ Barner,TE,NYJ,1,9.4
+00-0039793,AJ Barner,TE,PHI,1,8.0
 00-0039793,AJ Barner,TE,PIT,1,10.8
 00-0039793,AJ Barner,TE,SF,6,3.5
 00-0039793,AJ Barner,TE,TB,1,24.3
@@ -88,7 +89,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0033293,Aaron Jones,RB,CHI,9,18.18
 00-0033293,Aaron Jones,RB,DAL,2,16.55
 00-0033293,Aaron Jones,RB,DEN,1,8.7
-00-0033293,Aaron Jones,RB,DET,8,10.36
+00-0033293,Aaron Jones,RB,DET,9,10.24
 00-0033293,Aaron Jones,RB,GB,5,12.16
 00-0033293,Aaron Jones,RB,HOU,1,25.8
 00-0033293,Aaron Jones,RB,IND,2,7.9
@@ -182,7 +183,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0036422,Adam Trautman,TE,KC,6,3.33
 00-0036422,Adam Trautman,TE,LA,1,4.2
 00-0036422,Adam Trautman,TE,LAC,4,3.33
-00-0036422,Adam Trautman,TE,LV,7,3.96
+00-0036422,Adam Trautman,TE,LV,8,4.5
 00-0036422,Adam Trautman,TE,MIA,2,0.0
 00-0036422,Adam Trautman,TE,MIN,2,6.0
 00-0036422,Adam Trautman,TE,NE,1,0.0
@@ -195,6 +196,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0036422,Adam Trautman,TE,TB,2,3.55
 00-0036422,Adam Trautman,TE,TEN,1,1.5
 00-0036422,Adam Trautman,TE,WAS,2,3.85
+00-0039890,Adonai Mitchell,WR,ARI,1,6.9
 00-0039890,Adonai Mitchell,WR,ATL,1,24.2
 00-0039890,Adonai Mitchell,WR,BAL,1,6.2
 00-0039890,Adonai Mitchell,WR,BUF,3,7.33
@@ -337,7 +339,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0033906,Alvin Kamara,RB,PIT,2,10.35
 00-0033906,Alvin Kamara,RB,SEA,2,15.0
 00-0033906,Alvin Kamara,RB,SF,2,11.5
-00-0033906,Alvin Kamara,RB,TB,5,11.58
+00-0033906,Alvin Kamara,RB,TB,6,9.97
 00-0033906,Alvin Kamara,RB,WAS,1,17.0
 00-0040039,Amar Johnson,RB,JAX,1,0.8
 00-0040039,Amar Johnson,RB,LV,1,0.0
@@ -391,7 +393,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0036963,Amon-Ra St. Brown,WR,LAC,1,30.5
 00-0036963,Amon-Ra St. Brown,WR,LV,1,16.8
 00-0036963,Amon-Ra St. Brown,WR,MIA,2,15.25
-00-0036963,Amon-Ra St. Brown,WR,MIN,9,18.63
+00-0036963,Amon-Ra St. Brown,WR,MIN,10,17.41
 00-0036963,Amon-Ra St. Brown,WR,NE,2,15.8
 00-0036963,Amon-Ra St. Brown,WR,NO,2,20.8
 00-0036963,Amon-Ra St. Brown,WR,NYG,2,22.45
@@ -414,7 +416,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0038619,Andrei Iosivas,WR,ARI,2,5.0
 00-0038619,Andrei Iosivas,WR,BAL,4,4.93
 00-0038619,Andrei Iosivas,WR,BUF,2,2.8
-00-0038619,Andrei Iosivas,WR,CAR,1,3.9
+00-0038619,Andrei Iosivas,WR,CAR,2,3.05
 00-0038619,Andrei Iosivas,WR,CHI,1,18.0
 00-0038619,Andrei Iosivas,WR,CLE,5,9.08
 00-0038619,Andrei Iosivas,WR,DAL,1,8.1
@@ -446,6 +448,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0040298,Andrew Armstrong,WR,DEN,1,0.0
 00-0040298,Andrew Armstrong,WR,LA,1,0.0
 00-0040298,Andrew Armstrong,WR,LAC,1,2.3
+00-0040298,Andrew Armstrong,WR,NE,1,0.0
 00-0040298,Andrew Armstrong,WR,NYJ,1,0.0
 00-0040298,Andrew Armstrong,WR,SEA,1,1.3
 00-0037292,Andrew Ogletree,TE,ATL,1,0.0
@@ -494,7 +497,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0027973,Andy Dalton,QB,SEA,2,16.71
 00-0027973,Andy Dalton,QB,SF,1,10.26
 00-0027973,Andy Dalton,QB,TB,1,13.26
-00-0027973,Andy Dalton,QB,WAS,1,0.02
+00-0027973,Andy Dalton,QB,WAS,2,12.14
 00-0033455,Anthony Firkser,TE,BAL,1,3.0
 00-0033455,Anthony Firkser,TE,CHI,1,2.2
 00-0033455,Anthony Firkser,TE,DAL,1,1.7
@@ -522,7 +525,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0039816,Anthony Gould,WR,NYG,2,3.55
 00-0039816,Anthony Gould,WR,PHI,1,11.4
 00-0039816,Anthony Gould,WR,PIT,1,0.0
-00-0039816,Anthony Gould,WR,TEN,4,0.0
+00-0039816,Anthony Gould,WR,TEN,5,1.0
 00-0039816,Anthony Gould,WR,WAS,1,0.0
 00-0039164,Anthony Richardson,QB,CHI,1,5.08
 00-0039164,Anthony Richardson,QB,DEN,1,14.38
@@ -538,8 +541,9 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0039164,Anthony Richardson,QB,NYJ,1,28.08
 00-0039164,Anthony Richardson,QB,PHI,1,26.5
 00-0039164,Anthony Richardson,QB,PIT,1,5.24
-00-0039164,Anthony Richardson,QB,TEN,3,8.19
+00-0039164,Anthony Richardson,QB,TEN,4,10.24
 00-0040394,Anthony Tyus III,RB,BAL,1,0.0
+00-0040394,Anthony Tyus III,RB,CIN,1,0.0
 00-0040394,Anthony Tyus III,RB,CLE,1,0.0
 00-0040394,Anthony Tyus III,RB,DEN,1,0.0
 00-0040394,Anthony Tyus III,RB,DET,1,0.0
@@ -574,6 +578,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0036328,Antonio Gibson,RB,SF,3,7.2
 00-0036328,Antonio Gibson,RB,TEN,2,4.5
 00-0041040,Antonio Williams,WR,ARI,1,7.2
+00-0041040,Antonio Williams,WR,ATL,1,14.6
 00-0041040,Antonio Williams,WR,CIN,1,21.2
 00-0041040,Antonio Williams,WR,DAL,1,5.4
 00-0041040,Antonio Williams,WR,IND,1,5.1
@@ -617,13 +622,13 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0035021,Ashton Dulin,WR,NYJ,1,0.0
 00-0035021,Ashton Dulin,WR,PHI,2,1.9
 00-0035021,Ashton Dulin,WR,PIT,2,0.0
-00-0035021,Ashton Dulin,WR,TEN,5,0.8
+00-0035021,Ashton Dulin,WR,TEN,6,0.95
 00-0035021,Ashton Dulin,WR,WAS,1,5.9
 00-0040122,Ashton Jeanty,RB,BUF,1,15.8
 00-0040122,Ashton Jeanty,RB,CHI,1,33.5
 00-0040122,Ashton Jeanty,RB,CLE,2,19.3
 00-0040122,Ashton Jeanty,RB,DAL,1,9.4
-00-0040122,Ashton Jeanty,RB,DEN,3,16.33
+00-0040122,Ashton Jeanty,RB,DEN,4,17.88
 00-0040122,Ashton Jeanty,RB,HOU,1,31.8
 00-0040122,Ashton Jeanty,RB,IND,1,15.9
 00-0040122,Ashton Jeanty,RB,JAX,1,19.9
@@ -654,10 +659,10 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0039373,Audric Estime,RB,NO,1,0.9
 00-0039373,Audric Estime,RB,NYJ,1,6.6
 00-0039373,Audric Estime,RB,SEA,1,1.4
-00-0039373,Audric Estime,RB,TB,1,1.1
+00-0039373,Audric Estime,RB,TB,2,11.2
 00-0039373,Audric Estime,RB,TEN,1,16.8
 00-0033699,Austin Ekeler,RB,ARI,2,15.45
-00-0033699,Austin Ekeler,RB,ATL,1,24.1
+00-0033699,Austin Ekeler,RB,ATL,2,13.3
 00-0033699,Austin Ekeler,RB,BAL,2,10.1
 00-0033699,Austin Ekeler,RB,BUF,1,11.6
 00-0033699,Austin Ekeler,RB,CAR,1,4.0
@@ -715,7 +720,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0032392,Austin Hooper,TE,SF,2,6.7
 00-0032392,Austin Hooper,TE,TB,2,0.95
 00-0032392,Austin Hooper,TE,TEN,2,5.45
-00-0032392,Austin Hooper,TE,WAS,1,1.7
+00-0032392,Austin Hooper,TE,WAS,2,1.55
 00-0036841,Austin Trammell,WR,ARI,3,0.0
 00-0036841,Austin Trammell,WR,BAL,1,0.0
 00-0036841,Austin Trammell,WR,CLE,1,0.0
@@ -776,7 +781,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0034855,Baker Mayfield,QB,MIA,1,17.44
 00-0034855,Baker Mayfield,QB,MIN,2,13.65
 00-0034855,Baker Mayfield,QB,NE,1,22.92
-00-0034855,Baker Mayfield,QB,NO,7,16.09
+00-0034855,Baker Mayfield,QB,NO,8,14.56
 00-0034855,Baker Mayfield,QB,NYG,2,15.98
 00-0034855,Baker Mayfield,QB,NYJ,1,17.72
 00-0034855,Baker Mayfield,QB,PHI,3,19.26
@@ -799,6 +804,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0037157,Bam Knight,RB,LA,3,6.7
 00-0037157,Bam Knight,RB,MIA,1,2.2
 00-0037157,Bam Knight,RB,MIN,1,16.8
+00-0037157,Bam Knight,RB,NYJ,1,3.4
 00-0037157,Bam Knight,RB,SEA,4,3.27
 00-0037157,Bam Knight,RB,SF,1,14.5
 00-0037157,Bam Knight,RB,TB,1,16.8
@@ -824,6 +830,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0041094,Bauer Sharp,TE,GB,1,0.0
 00-0041094,Bauer Sharp,TE,LAC,1,2.5
 00-0041094,Bauer Sharp,TE,MIN,1,0.0
+00-0041094,Bauer Sharp,TE,NO,1,1.4
 00-0041094,Bauer Sharp,TE,PIT,1,3.1
 00-0040432,Beaux Collins,WR,DAL,1,0.0
 00-0040432,Beaux Collins,WR,DEN,1,0.0
@@ -845,7 +852,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0038809,Ben Sims,TE,TB,1,0.0
 00-0038809,Ben Sims,TE,WAS,1,1.9
 00-0039912,Ben Sinnott,TE,ARI,1,0.0
-00-0039912,Ben Sinnott,TE,ATL,1,0.0
+00-0039912,Ben Sinnott,TE,ATL,2,0.0
 00-0039912,Ben Sinnott,TE,CAR,1,8.6
 00-0039912,Ben Sinnott,TE,DAL,3,2.5
 00-0039912,Ben Sinnott,TE,DET,1,7.4
@@ -897,7 +904,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0040509,Ben Yurosek,TE,BAL,1,0.0
 00-0040509,Ben Yurosek,TE,BUF,1,0.0
 00-0040509,Ben Yurosek,TE,CIN,1,0.0
-00-0040509,Ben Yurosek,TE,DET,2,1.7
+00-0040509,Ben Yurosek,TE,DET,3,2.13
 00-0040509,Ben Yurosek,TE,GB,2,1.8
 00-0040509,Ben Yurosek,TE,LAC,1,1.5
 00-0040509,Ben Yurosek,TE,NE,1,5.8
@@ -908,7 +915,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0040719,Bhayshul Tuten,RB,CIN,2,13.25
 00-0040719,Bhayshul Tuten,RB,CLE,1,9.8
 00-0040719,Bhayshul Tuten,RB,DEN,1,14.2
-00-0040719,Bhayshul Tuten,RB,HOU,3,11.6
+00-0040719,Bhayshul Tuten,RB,HOU,4,12.17
 00-0040719,Bhayshul Tuten,RB,IND,2,14.2
 00-0040719,Bhayshul Tuten,RB,KC,1,2.1
 00-0040719,Bhayshul Tuten,RB,LA,1,2.2
@@ -952,12 +959,13 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0038542,Bijan Robinson,RB,SF,2,19.2
 00-0038542,Bijan Robinson,RB,TB,7,16.56
 00-0038542,Bijan Robinson,RB,TEN,1,12.2
-00-0038542,Bijan Robinson,RB,WAS,3,21.97
+00-0038542,Bijan Robinson,RB,WAS,4,19.35
 00-0039738,Blake Corum,RB,ARI,6,11.88
 00-0039738,Blake Corum,RB,ATL,1,1.8
 00-0039738,Blake Corum,RB,BAL,1,2.3
 00-0039738,Blake Corum,RB,BUF,2,9.8
 00-0039738,Blake Corum,RB,CAR,1,14.1
+00-0039738,Blake Corum,RB,DAL,1,23.4
 00-0039738,Blake Corum,RB,DEN,1,3.5
 00-0039738,Blake Corum,RB,DET,2,6.55
 00-0039738,Blake Corum,RB,GB,2,16.4
@@ -991,6 +999,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0038710,Blake Whiteheart,TE,LV,2,5.15
 00-0038710,Blake Whiteheart,TE,MIA,2,1.6
 00-0038710,Blake Whiteheart,TE,NO,1,0.0
+00-0038710,Blake Whiteheart,TE,NYG,1,0.0
 00-0038710,Blake Whiteheart,TE,NYJ,1,0.0
 00-0038710,Blake Whiteheart,TE,PIT,6,1.13
 00-0038710,Blake Whiteheart,TE,SF,1,0.0
@@ -1010,6 +1019,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0037091,Bo Melton,WR,IND,1,0.8
 00-0037091,Bo Melton,WR,JAX,1,0.0
 00-0037091,Bo Melton,WR,LA,2,3.25
+00-0037091,Bo Melton,WR,MIA,1,1.5
 00-0037091,Bo Melton,WR,MIN,6,5.52
 00-0037091,Bo Melton,WR,NE,1,0.0
 00-0037091,Bo Melton,WR,NO,2,4.95
@@ -1034,7 +1044,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0039732,Bo Nix,QB,KC,6,17.74
 00-0039732,Bo Nix,QB,LA,1,24.14
 00-0039732,Bo Nix,QB,LAC,5,14.73
-00-0039732,Bo Nix,QB,LV,5,15.17
+00-0039732,Bo Nix,QB,LV,6,16.15
 00-0039732,Bo Nix,QB,MIA,1,22.42
 00-0039732,Bo Nix,QB,NO,1,14.06
 00-0039732,Bo Nix,QB,NYG,1,39.96
@@ -1070,11 +1080,12 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0038488,Brady Russell,RB,NO,1,0.0
 00-0038488,Brady Russell,RB,NYG,2,0.0
 00-0038488,Brady Russell,RB,NYJ,1,0.0
+00-0038488,Brady Russell,RB,PHI,1,0.0
 00-0038488,Brady Russell,RB,PIT,1,0.0
 00-0038488,Brady Russell,RB,SF,4,0.0
 00-0038488,Brady Russell,RB,TEN,2,0.0
 00-0038488,Brady Russell,RB,WAS,2,1.5
-00-0039794,Braelon Allen,RB,ARI,1,4.4
+00-0039794,Braelon Allen,RB,ARI,2,12.5
 00-0039794,Braelon Allen,RB,BUF,4,2.52
 00-0039794,Braelon Allen,RB,CHI,1,8.7
 00-0039794,Braelon Allen,RB,CLE,1,18.6
@@ -1199,7 +1210,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0038643,Brayden Willis,TE,NYG,1,0.0
 00-0038643,Brayden Willis,TE,SEA,3,0.0
 00-0038643,Brayden Willis,TE,TB,1,0.0
-00-0038120,Breece Hall,RB,ARI,1,12.3
+00-0038120,Breece Hall,RB,ARI,2,9.1
 00-0038120,Breece Hall,RB,ATL,2,13.05
 00-0038120,Breece Hall,RB,BAL,2,12.0
 00-0038120,Breece Hall,RB,BUF,6,13.8
@@ -1248,7 +1259,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0038935,Brenton Strange,TE,DEN,2,9.3
 00-0038935,Brenton Strange,TE,DET,1,1.6
 00-0038935,Brenton Strange,TE,GB,1,10.9
-00-0038935,Brenton Strange,TE,HOU,5,6.3
+00-0038935,Brenton Strange,TE,HOU,6,5.92
 00-0038935,Brenton Strange,TE,IND,6,9.12
 00-0038935,Brenton Strange,TE,KC,1,3.2
 00-0038935,Brenton Strange,TE,LV,1,2.2
@@ -1272,7 +1283,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0036556,Brevin Jordan,TE,DAL,1,2.3
 00-0036556,Brevin Jordan,TE,DEN,2,5.85
 00-0036556,Brevin Jordan,TE,IND,3,2.5
-00-0036556,Brevin Jordan,TE,JAX,4,3.78
+00-0036556,Brevin Jordan,TE,JAX,5,3.02
 00-0036556,Brevin Jordan,TE,KC,1,1.9
 00-0036556,Brevin Jordan,TE,LAC,1,0.0
 00-0036556,Brevin Jordan,TE,LV,1,0.0
@@ -1293,6 +1304,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0039530,Brevyn Spann-Ford,TE,HOU,2,4.1
 00-0039530,Brevyn Spann-Ford,TE,IND,1,4.0
 00-0039530,Brevyn Spann-Ford,TE,KC,1,0.0
+00-0039530,Brevyn Spann-Ford,TE,LA,1,3.5
 00-0039530,Brevyn Spann-Ford,TE,LAC,1,0.0
 00-0039530,Brevyn Spann-Ford,TE,LV,1,1.4
 00-0039530,Brevyn Spann-Ford,TE,MIN,1,0.0
@@ -1332,6 +1344,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0037746,Brian Robinson,RB,SF,2,8.7
 00-0037746,Brian Robinson,RB,TB,2,10.85
 00-0037746,Brian Robinson,RB,TEN,3,7.4
+00-0037746,Brian Robinson,RB,WAS,1,6.8
 00-0039893,Brian Thomas Jr.,WR,BUF,1,9.8
 00-0039893,Brian Thomas Jr.,WR,CAR,1,9.0
 00-0039893,Brian Thomas Jr.,WR,CHI,2,2.85
@@ -1340,7 +1353,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0039893,Brian Thomas Jr.,WR,DEN,2,5.4
 00-0039893,Brian Thomas Jr.,WR,DET,1,13.6
 00-0039893,Brian Thomas Jr.,WR,GB,1,15.0
-00-0039893,Brian Thomas Jr.,WR,HOU,4,12.02
+00-0039893,Brian Thomas Jr.,WR,HOU,5,9.62
 00-0039893,Brian Thomas Jr.,WR,IND,5,13.66
 00-0039893,Brian Thomas Jr.,WR,KC,1,12.0
 00-0039893,Brian Thomas Jr.,WR,LA,1,6.1
@@ -1377,7 +1390,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0037132,Britain Covey,WR,NYG,4,2.05
 00-0037132,Britain Covey,WR,NYJ,1,0.0
 00-0037132,Britain Covey,WR,PIT,2,0.0
-00-0037132,Britain Covey,WR,SEA,1,0.0
+00-0037132,Britain Covey,WR,SEA,2,0.55
 00-0037132,Britain Covey,WR,SF,1,0.0
 00-0037132,Britain Covey,WR,TB,1,0.0
 00-0037132,Britain Covey,WR,TEN,2,0.0
@@ -1403,7 +1416,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0039338,Brock Bowers,TE,CIN,1,15.5
 00-0039338,Brock Bowers,TE,CLE,2,8.3
 00-0039338,Brock Bowers,TE,DAL,1,14.2
-00-0039338,Brock Bowers,TE,DEN,4,12.45
+00-0039338,Brock Bowers,TE,DEN,5,13.96
 00-0039338,Brock Bowers,TE,HOU,1,14.3
 00-0039338,Brock Bowers,TE,JAX,2,32.1
 00-0039338,Brock Bowers,TE,KC,3,20.53
@@ -1434,6 +1447,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0037834,Brock Purdy,QB,JAX,2,20.75
 00-0037834,Brock Purdy,QB,KC,2,8.96
 00-0037834,Brock Purdy,QB,LA,5,17.02
+00-0037834,Brock Purdy,QB,LAC,1,22.58
 00-0037834,Brock Purdy,QB,LV,2,21.17
 00-0037834,Brock Purdy,QB,MIA,3,21.3
 00-0037834,Brock Purdy,QB,MIN,3,16.31
@@ -1496,6 +1510,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0039150,Bryce Young,QB,ATL,6,19.85
 00-0039150,Bryce Young,QB,BAL,1,15.96
 00-0039150,Bryce Young,QB,CHI,3,14.59
+00-0039150,Bryce Young,QB,CIN,1,30.5
 00-0039150,Bryce Young,QB,CLE,1,13.64
 00-0039150,Bryce Young,QB,DAL,3,11.88
 00-0039150,Bryce Young,QB,DEN,2,16.95
@@ -1524,6 +1539,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0038840,Brycen Tremayne,WR,BAL,1,1.6
 00-0038840,Brycen Tremayne,WR,BUF,1,0.0
 00-0038840,Brycen Tremayne,WR,CHI,1,0.0
+00-0038840,Brycen Tremayne,WR,CIN,1,1.6
 00-0038840,Brycen Tremayne,WR,CLE,2,6.55
 00-0038840,Brycen Tremayne,WR,DEN,1,0.0
 00-0038840,Brycen Tremayne,WR,DET,1,5.2
@@ -1576,7 +1592,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0039163,C.J. Stroud,QB,DET,1,9.78
 00-0039163,C.J. Stroud,QB,GB,1,5.34
 00-0039163,C.J. Stroud,QB,IND,8,16.44
-00-0039163,C.J. Stroud,QB,JAX,6,20.45
+00-0039163,C.J. Stroud,QB,JAX,7,18.8
 00-0039163,C.J. Stroud,QB,KC,2,14.34
 00-0039163,C.J. Stroud,QB,LA,1,8.72
 00-0039163,C.J. Stroud,QB,LAC,2,24.56
@@ -1596,6 +1612,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0041106,C.J. Williams,WR,CHI,1,0.0
 00-0041106,C.J. Williams,WR,TEN,1,2.1
 00-0041399,CJ Daniels,WR,ARI,1,3.2
+00-0041399,CJ Daniels,WR,DAL,1,2.2
 00-0041399,CJ Daniels,WR,KC,1,0.0
 00-0041399,CJ Daniels,WR,SF,1,3.0
 00-0041326,CJ Donaldson,RB,ATL,1,4.3
@@ -1605,6 +1622,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0041326,CJ Donaldson,RB,LV,1,0.5
 00-0041326,CJ Donaldson,RB,MIN,1,3.0
 00-0041326,CJ Donaldson,RB,NYG,1,1.9
+00-0041056,Cade Klubnik,QB,ARI,1,5.68
 00-0041056,Cade Klubnik,QB,BUF,1,6.08
 00-0038129,Cade Otton,TE,ARI,2,3.05
 00-0038129,Cade Otton,TE,ATL,7,9.6
@@ -1628,7 +1646,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0038129,Cade Otton,TE,MIA,1,7.3
 00-0038129,Cade Otton,TE,MIN,2,6.25
 00-0038129,Cade Otton,TE,NE,1,17.2
-00-0038129,Cade Otton,TE,NO,7,7.41
+00-0038129,Cade Otton,TE,NO,8,7.14
 00-0038129,Cade Otton,TE,NYG,1,4.0
 00-0038129,Cade Otton,TE,PHI,3,5.9
 00-0038129,Cade Otton,TE,PIT,2,2.85
@@ -1645,7 +1663,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0039359,Cade Stover,TE,DET,1,1.2
 00-0039359,Cade Stover,TE,GB,1,2.5
 00-0039359,Cade Stover,TE,IND,3,3.23
-00-0039359,Cade Stover,TE,JAX,3,1.87
+00-0039359,Cade Stover,TE,JAX,4,1.4
 00-0039359,Cade Stover,TE,LA,1,6.2
 00-0039359,Cade Stover,TE,LV,1,2.7
 00-0039359,Cade Stover,TE,MIN,1,0.0
@@ -1659,6 +1677,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0041523,Caleb Douglas,WR,CHI,1,12.4
 00-0041523,Caleb Douglas,WR,DEN,1,11.0
 00-0041523,Caleb Douglas,WR,DET,1,13.0
+00-0041523,Caleb Douglas,WR,GB,1,3.6
 00-0041523,Caleb Douglas,WR,IND,1,10.1
 00-0041523,Caleb Douglas,WR,LV,1,14.4
 00-0041523,Caleb Douglas,WR,NE,1,8.3
@@ -1667,6 +1686,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0039918,Caleb Williams,QB,ARI,1,9.18
 00-0039918,Caleb Williams,QB,ATL,1,16.5
 00-0039918,Caleb Williams,QB,BAL,1,11.8
+00-0039918,Caleb Williams,QB,BUF,1,32.54
 00-0039918,Caleb Williams,QB,CAR,2,30.41
 00-0039918,Caleb Williams,QB,CIN,1,38.7
 00-0039918,Caleb Williams,QB,CLE,1,18.98
@@ -1731,7 +1751,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0034837,Calvin Ridley,WR,DET,2,11.3
 00-0034837,Calvin Ridley,WR,GB,1,1.9
 00-0034837,Calvin Ridley,WR,HOU,7,9.44
-00-0034837,Calvin Ridley,WR,IND,6,8.68
+00-0034837,Calvin Ridley,WR,IND,7,7.76
 00-0034837,Calvin Ridley,WR,JAX,3,9.63
 00-0034837,Calvin Ridley,WR,KC,1,5.2
 00-0034837,Calvin Ridley,WR,LA,1,8.7
@@ -1779,6 +1799,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0039631,Cam Grandy,TE,PIT,1,1.9
 00-0039631,Cam Grandy,TE,TEN,1,3.2
 00-0040715,Cam Skattebo,RB,ARI,1,7.6
+00-0040715,Cam Skattebo,RB,CLE,1,19.2
 00-0040715,Cam Skattebo,RB,DAL,2,14.0
 00-0040715,Cam Skattebo,RB,DEN,1,18.4
 00-0040715,Cam Skattebo,RB,HOU,1,19.1
@@ -1800,7 +1821,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0040676,Cam Ward,QB,DEN,1,2.48
 00-0040676,Cam Ward,QB,DET,1,21.54
 00-0040676,Cam Ward,QB,HOU,3,7.53
-00-0040676,Cam Ward,QB,IND,3,10.5
+00-0040676,Cam Ward,QB,IND,4,12.57
 00-0040676,Cam Ward,QB,JAX,4,14.77
 00-0040676,Cam Ward,QB,KC,1,18.02
 00-0040676,Cam Ward,QB,LA,1,9.8
@@ -1834,12 +1855,13 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0038564,Cameron Latu,TE,WAS,1,0.0
 00-0038930,Carlos Washington,RB,CHI,1,1.7
 00-0038930,Carlos Washington,RB,DET,1,1.8
+00-0038930,Carlos Washington,RB,GB,1,0.0
 00-0041438,Carnell Tate,WR,BAL,1,21.5
 00-0041438,Carnell Tate,WR,CLE,1,9.9
 00-0041438,Carnell Tate,WR,DAL,1,13.8
 00-0041438,Carnell Tate,WR,DET,1,23.2
 00-0041438,Carnell Tate,WR,HOU,1,1.6
-00-0041438,Carnell Tate,WR,IND,1,19.0
+00-0041438,Carnell Tate,WR,IND,2,12.05
 00-0041438,Carnell Tate,WR,JAX,1,22.1
 00-0041438,Carnell Tate,WR,NYG,1,11.8
 00-0041438,Carnell Tate,WR,NYJ,1,7.8
@@ -1850,6 +1872,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0041131,Carsen Ryan,TE,CIN,1,0.0
 00-0041131,Carsen Ryan,TE,JAX,1,0.0
 00-0041561,Carson Beck,QB,LA,1,0.42
+00-0041561,Carson Beck,QB,NYJ,1,12.54
 00-0039325,Carson Steele,RB,ATL,1,8.4
 00-0039325,Carson Steele,RB,BAL,1,0.3
 00-0039325,Carson Steele,RB,BUF,1,1.7
@@ -1912,6 +1935,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0038979,Cedric Tillman,WR,PHI,1,-0.5
 00-0038979,Cedric Tillman,WR,PIT,3,3.33
 00-0038979,Cedric Tillman,WR,SF,1,0.0
+00-0038979,Cedric Tillman,WR,TB,1,1.2
 00-0038979,Cedric Tillman,WR,TEN,1,3.3
 00-0034418,Cedrick Wilson Jr.,WR,ATL,1,1.2
 00-0034418,Cedrick Wilson Jr.,WR,BAL,3,4.13
@@ -1929,6 +1953,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0034418,Cedrick Wilson Jr.,WR,LA,1,2.9
 00-0034418,Cedrick Wilson Jr.,WR,LAC,1,3.9
 00-0034418,Cedrick Wilson Jr.,WR,LV,2,5.0
+00-0034418,Cedrick Wilson Jr.,WR,MIN,1,0.0
 00-0034418,Cedrick Wilson Jr.,WR,NE,4,2.97
 00-0034418,Cedrick Wilson Jr.,WR,NO,1,2.6
 00-0034418,Cedrick Wilson Jr.,WR,NYG,2,6.0
@@ -1954,7 +1979,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0036358,CeeDee Lamb,WR,IND,2,26.95
 00-0036358,CeeDee Lamb,WR,JAX,1,19.7
 00-0036358,CeeDee Lamb,WR,KC,1,24.2
-00-0036358,CeeDee Lamb,WR,LA,2,25.65
+00-0036358,CeeDee Lamb,WR,LA,3,18.47
 00-0036358,CeeDee Lamb,WR,LAC,2,14.9
 00-0036358,CeeDee Lamb,WR,LV,1,17.6
 00-0036358,CeeDee Lamb,WR,MIA,1,25.2
@@ -2014,7 +2039,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0038046,Charlie Kolar,TE,NYJ,2,0.9
 00-0038046,Charlie Kolar,TE,PIT,3,2.73
 00-0038046,Charlie Kolar,TE,SEA,1,0.0
-00-0038046,Charlie Kolar,TE,SF,1,2.7
+00-0038046,Charlie Kolar,TE,SF,2,9.45
 00-0038046,Charlie Kolar,TE,TB,2,2.0
 00-0038046,Charlie Kolar,TE,WAS,1,0.0
 00-0036429,Charlie Woerner,TE,ARI,1,1.3
@@ -2038,12 +2063,12 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0036429,Charlie Woerner,TE,SEA,3,1.07
 00-0036429,Charlie Woerner,TE,SF,2,1.1
 00-0036429,Charlie Woerner,TE,TB,5,1.1
-00-0036429,Charlie Woerner,TE,WAS,1,1.6
+00-0036429,Charlie Woerner,TE,WAS,2,1.6
 00-0038597,Chase Brown,RB,ARI,2,15.15
 00-0038597,Chase Brown,RB,ATL,1,10.5
 00-0038597,Chase Brown,RB,BAL,6,13.85
 00-0038597,Chase Brown,RB,BUF,1,18.5
-00-0038597,Chase Brown,RB,CAR,1,23.2
+00-0038597,Chase Brown,RB,CAR,2,17.15
 00-0038597,Chase Brown,RB,CHI,1,19.2
 00-0038597,Chase Brown,RB,CLE,6,11.65
 00-0038597,Chase Brown,RB,DAL,1,24.3
@@ -2095,7 +2120,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0034681,Chase Edmonds,RB,SF,1,2.9
 00-0034681,Chase Edmonds,RB,TEN,2,1.8
 00-0037809,Chig Okonkwo,TE,ARI,2,7.8
-00-0037809,Chig Okonkwo,TE,ATL,1,6.7
+00-0037809,Chig Okonkwo,TE,ATL,2,4.3
 00-0037809,Chig Okonkwo,TE,BAL,1,3.8
 00-0037809,Chig Okonkwo,TE,BUF,2,4.5
 00-0037809,Chig Okonkwo,TE,CAR,1,8.5
@@ -2151,6 +2176,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0041525,Chris Bell,WR,CIN,1,2.6
 00-0041525,Chris Bell,WR,DEN,1,9.9
 00-0041525,Chris Bell,WR,DET,1,0.0
+00-0041525,Chris Bell,WR,GB,1,4.9
 00-0041525,Chris Bell,WR,KC,1,10.7
 00-0041525,Chris Bell,WR,LV,1,3.5
 00-0041525,Chris Bell,WR,MIN,1,0.0
@@ -2168,7 +2194,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0036463,Chris Blair,WR,NYG,1,2.7
 00-0036463,Chris Blair,WR,PIT,1,0.0
 00-0036463,Chris Blair,WR,SF,1,0.0
-00-0036463,Chris Blair,WR,WAS,1,0.0
+00-0036463,Chris Blair,WR,WAS,2,2.65
 00-0038685,Chris Brooks,RB,ARI,2,1.05
 00-0038685,Chris Brooks,RB,ATL,1,1.4
 00-0038685,Chris Brooks,RB,BAL,2,1.65
@@ -2182,7 +2208,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0038685,Chris Brooks,RB,DET,4,2.9
 00-0038685,Chris Brooks,RB,JAX,1,2.7
 00-0038685,Chris Brooks,RB,LA,1,6.6
-00-0038685,Chris Brooks,RB,MIA,1,4.9
+00-0038685,Chris Brooks,RB,MIA,2,9.65
 00-0038685,Chris Brooks,RB,MIN,4,3.48
 00-0038685,Chris Brooks,RB,NO,2,7.05
 00-0038685,Chris Brooks,RB,NYG,1,0.8
@@ -2214,7 +2240,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0033921,Chris Godwin Jr.,WR,LAC,1,5.4
 00-0033921,Chris Godwin Jr.,WR,MIA,1,23.8
 00-0033921,Chris Godwin Jr.,WR,MIN,2,7.8
-00-0033921,Chris Godwin Jr.,WR,NO,5,19.36
+00-0033921,Chris Godwin Jr.,WR,NO,6,16.13
 00-0033921,Chris Godwin Jr.,WR,PHI,3,8.9
 00-0033921,Chris Godwin Jr.,WR,PIT,2,11.6
 00-0033921,Chris Godwin Jr.,WR,SEA,2,12.35
@@ -2298,7 +2324,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0037239,Chris Olave,WR,PIT,2,9.3
 00-0037239,Chris Olave,WR,SEA,2,15.55
 00-0037239,Chris Olave,WR,SF,2,11.3
-00-0037239,Chris Olave,WR,TB,7,6.86
+00-0037239,Chris Olave,WR,TB,8,8.43
 00-0037239,Chris Olave,WR,TEN,2,22.55
 00-0038611,Chris Rodriguez Jr.,RB,ARI,1,0.7
 00-0038611,Chris Rodriguez Jr.,RB,ATL,3,6.0
@@ -2309,7 +2335,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0038611,Chris Rodriguez Jr.,RB,DAL,3,3.1
 00-0038611,Chris Rodriguez Jr.,RB,DEN,2,5.7
 00-0038611,Chris Rodriguez Jr.,RB,DET,1,7.6
-00-0038611,Chris Rodriguez Jr.,RB,HOU,1,5.5
+00-0038611,Chris Rodriguez Jr.,RB,HOU,2,3.5
 00-0038611,Chris Rodriguez Jr.,RB,IND,1,12.8
 00-0038611,Chris Rodriguez Jr.,RB,KC,1,0.2
 00-0038611,Chris Rodriguez Jr.,RB,LA,1,3.5
@@ -2367,7 +2393,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0033280,Christian McCaffrey,RB,JAX,2,23.15
 00-0033280,Christian McCaffrey,RB,KC,1,8.2
 00-0033280,Christian McCaffrey,RB,LA,7,22.64
-00-0033280,Christian McCaffrey,RB,LAC,1,17.7
+00-0033280,Christian McCaffrey,RB,LAC,2,22.95
 00-0033280,Christian McCaffrey,RB,LV,2,27.0
 00-0033280,Christian McCaffrey,RB,MIA,2,25.6
 00-0033280,Christian McCaffrey,RB,MIN,2,18.4
@@ -2395,7 +2421,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0038124,Christian Watson,WR,LA,3,9.93
 00-0038124,Christian Watson,WR,LAC,1,10.2
 00-0038124,Christian Watson,WR,LV,1,11.6
-00-0038124,Christian Watson,WR,MIA,2,9.8
+00-0038124,Christian Watson,WR,MIA,3,12.4
 00-0038124,Christian Watson,WR,MIN,7,9.11
 00-0038124,Christian Watson,WR,NE,2,19.7
 00-0038124,Christian Watson,WR,NO,2,11.3
@@ -2412,7 +2438,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0036555,Chuba Hubbard,RB,BAL,2,15.25
 00-0036555,Chuba Hubbard,RB,BUF,1,9.4
 00-0036555,Chuba Hubbard,RB,CHI,3,15.7
-00-0036555,Chuba Hubbard,RB,CIN,1,22.1
+00-0036555,Chuba Hubbard,RB,CIN,2,24.05
 00-0036555,Chuba Hubbard,RB,CLE,2,7.65
 00-0036555,Chuba Hubbard,RB,DAL,2,8.7
 00-0036555,Chuba Hubbard,RB,DEN,3,9.73
@@ -2475,6 +2501,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0035891,Cody White,WR,BUF,1,0.0
 00-0035891,Cody White,WR,CAR,1,0.0
 00-0035891,Cody White,WR,DEN,1,0.0
+00-0035891,Cody White,WR,DET,1,3.6
 00-0035891,Cody White,WR,IND,1,1.2
 00-0035891,Cody White,WR,KC,1,7.6
 00-0035891,Cody White,WR,LA,4,1.95
@@ -2487,6 +2514,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0035891,Cody White,WR,SF,1,0.0
 00-0035891,Cody White,WR,TEN,1,0.0
 00-0035891,Cody White,WR,WAS,1,13.0
+00-0041069,Colbie Young,WR,CAR,1,3.2
 00-0041069,Colbie Young,WR,CLE,1,3.3
 00-0041069,Colbie Young,WR,HOU,1,1.7
 00-0041069,Colbie Young,WR,KC,1,1.1
@@ -2500,6 +2528,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0036244,Colby Parkinson,TE,CAR,3,5.17
 00-0036244,Colby Parkinson,TE,CHI,1,7.3
 00-0036244,Colby Parkinson,TE,CIN,1,4.9
+00-0036244,Colby Parkinson,TE,DAL,1,15.1
 00-0036244,Colby Parkinson,TE,DEN,2,6.15
 00-0036244,Colby Parkinson,TE,DET,4,11.02
 00-0036244,Colby Parkinson,TE,GB,2,7.05
@@ -2622,7 +2651,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0033908,Cooper Kupp,WR,NO,3,6.9
 00-0033908,Cooper Kupp,WR,NYG,2,9.95
 00-0033908,Cooper Kupp,WR,NYJ,1,5.4
-00-0033908,Cooper Kupp,WR,PHI,2,19.9
+00-0033908,Cooper Kupp,WR,PHI,3,18.8
 00-0033908,Cooper Kupp,WR,PIT,2,11.45
 00-0033908,Cooper Kupp,WR,SEA,2,11.75
 00-0033908,Cooper Kupp,WR,SF,7,10.69
@@ -2654,6 +2683,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0040556,Corey Kiner,RB,GB,1,11.5
 00-0040556,Corey Kiner,RB,HOU,1,1.1
 00-0040556,Corey Kiner,RB,JAX,1,3.7
+00-0040556,Corey Kiner,RB,KC,1,2.2
 00-0040556,Corey Kiner,RB,LA,1,4.8
 00-0040556,Corey Kiner,RB,LAC,1,2.8
 00-0040556,Corey Kiner,RB,LV,1,4.9
@@ -2679,7 +2709,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0034348,Courtland Sutton,WR,KC,9,11.56
 00-0034348,Courtland Sutton,WR,LA,2,9.5
 00-0034348,Courtland Sutton,WR,LAC,8,11.41
-00-0034348,Courtland Sutton,WR,LV,9,10.68
+00-0034348,Courtland Sutton,WR,LV,10,9.97
 00-0034348,Courtland Sutton,WR,MIA,1,19.1
 00-0034348,Courtland Sutton,WR,MIN,1,16.6
 00-0034348,Courtland Sutton,WR,NE,1,0.0
@@ -2750,12 +2780,13 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0040890,Cyrus Allen,WR,LA,1,3.5
 00-0040890,Cyrus Allen,WR,LAC,1,4.7
 00-0040890,Cyrus Allen,WR,LV,1,0.0
+00-0040890,Cyrus Allen,WR,NE,1,2.5
 00-0040890,Cyrus Allen,WR,NYJ,1,0.0
 00-0040890,Cyrus Allen,WR,SEA,1,2.8
 00-0036275,D'Andre Swift,RB,ARI,2,10.9
 00-0036275,D'Andre Swift,RB,ATL,1,23.0
 00-0036275,D'Andre Swift,RB,BAL,1,15.1
-00-0036275,D'Andre Swift,RB,BUF,2,9.85
+00-0036275,D'Andre Swift,RB,BUF,3,12.07
 00-0036275,D'Andre Swift,RB,CAR,3,18.63
 00-0036275,D'Andre Swift,RB,CHI,2,17.95
 00-0036275,D'Andre Swift,RB,CLE,1,22.6
@@ -2823,6 +2854,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0034827,DJ Moore,WR,ATL,3,21.77
 00-0034827,DJ Moore,WR,BAL,3,11.2
 00-0034827,DJ Moore,WR,CAR,2,19.2
+00-0034827,DJ Moore,WR,CHI,1,29.3
 00-0034827,DJ Moore,WR,CIN,2,13.69
 00-0034827,DJ Moore,WR,CLE,3,13.37
 00-0034827,DJ Moore,WR,DAL,1,12.8
@@ -2869,7 +2901,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0040464,DJ Uiagalelei,QB,NE,1,3.7
 00-0035640,DK Metcalf,WR,ARI,5,8.18
 00-0035640,DK Metcalf,WR,ATL,3,15.1
-00-0035640,DK Metcalf,WR,BAL,2,13.9
+00-0035640,DK Metcalf,WR,BAL,3,13.5
 00-0035640,DK Metcalf,WR,BUF,1,6.2
 00-0035640,DK Metcalf,WR,CAR,2,17.65
 00-0035640,DK Metcalf,WR,CHI,2,10.8
@@ -2913,7 +2945,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0033077,Dak Prescott,QB,IND,2,18.15
 00-0033077,Dak Prescott,QB,JAX,1,20.24
 00-0033077,Dak Prescott,QB,KC,1,20.6
-00-0033077,Dak Prescott,QB,LA,1,28.06
+00-0033077,Dak Prescott,QB,LA,2,28.05
 00-0033077,Dak Prescott,QB,LAC,2,22.02
 00-0033077,Dak Prescott,QB,LV,1,24.32
 00-0033077,Dak Prescott,QB,MIA,1,18.62
@@ -2963,6 +2995,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0038933,Dalton Kincaid,TE,ARI,1,2.1
 00-0038933,Dalton Kincaid,TE,BAL,3,14.37
 00-0038933,Dalton Kincaid,TE,CAR,1,3.3
+00-0038933,Dalton Kincaid,TE,CHI,1,1.6
 00-0038933,Dalton Kincaid,TE,CIN,2,15.1
 00-0038933,Dalton Kincaid,TE,CLE,1,0.0
 00-0038933,Dalton Kincaid,TE,DAL,1,0.0
@@ -3000,7 +3033,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0034383,Dalton Schultz,TE,GB,2,10.6
 00-0034383,Dalton Schultz,TE,HOU,1,14.7
 00-0034383,Dalton Schultz,TE,IND,9,7.51
-00-0034383,Dalton Schultz,TE,JAX,8,8.07
+00-0034383,Dalton Schultz,TE,JAX,9,8.13
 00-0034383,Dalton Schultz,TE,KC,2,10.35
 00-0034383,Dalton Schultz,TE,LA,2,2.9
 00-0034383,Dalton Schultz,TE,LAC,2,5.55
@@ -3054,7 +3087,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0038115,Daniel Bellinger,TE,DET,2,0.65
 00-0038115,Daniel Bellinger,TE,GB,3,4.63
 00-0038115,Daniel Bellinger,TE,HOU,1,1.5
-00-0038115,Daniel Bellinger,TE,IND,3,2.4
+00-0038115,Daniel Bellinger,TE,IND,4,2.27
 00-0038115,Daniel Bellinger,TE,JAX,3,3.93
 00-0038115,Daniel Bellinger,TE,KC,1,1.6
 00-0038115,Daniel Bellinger,TE,LA,1,7.9
@@ -3149,7 +3182,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0037093,Dareke Young,WR,CAR,1,0.0
 00-0037093,Dareke Young,WR,CHI,1,0.0
 00-0037093,Dareke Young,WR,CLE,1,0.0
-00-0037093,Dareke Young,WR,DEN,1,0.0
+00-0037093,Dareke Young,WR,DEN,2,0.0
 00-0037093,Dareke Young,WR,DET,1,0.0
 00-0037093,Dareke Young,WR,GB,1,0.0
 00-0037093,Dareke Young,WR,HOU,1,0.0
@@ -3238,7 +3271,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0036309,Darnell Mooney,WR,TEN,1,4.9
 00-0036309,Darnell Mooney,WR,WAS,6,4.7
 00-0038558,Darnell Washington,TE,ATL,2,2.65
-00-0038558,Darnell Washington,TE,BAL,3,2.8
+00-0038558,Darnell Washington,TE,BAL,4,2.6
 00-0038558,Darnell Washington,TE,BUF,1,6.5
 00-0038558,Darnell Washington,TE,CHI,1,4.2
 00-0038558,Darnell Washington,TE,CIN,7,5.27
@@ -3364,6 +3397,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0033589,David Moore,WR,ATL,4,3.8
 00-0033589,David Moore,WR,CAR,1,1.8
 00-0033589,David Moore,WR,CHI,1,3.3
+00-0033589,David Moore,WR,CIN,1,0.0
 00-0033589,David Moore,WR,CLE,1,0.0
 00-0033589,David Moore,WR,DAL,1,3.9
 00-0033589,David Moore,WR,DEN,2,3.95
@@ -3403,7 +3437,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0033885,David Njoku,TE,PHI,1,8.1
 00-0033885,David Njoku,TE,PIT,7,12.06
 00-0033885,David Njoku,TE,SEA,1,17.7
-00-0033885,David Njoku,TE,SF,2,3.9
+00-0033885,David Njoku,TE,SF,3,6.2
 00-0033885,David Njoku,TE,TB,2,11.35
 00-0033885,David Njoku,TE,TEN,2,6.55
 00-0033885,David Njoku,TE,WAS,2,2.75
@@ -3467,7 +3501,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0035689,Dawson Knox,TE,ATL,1,8.9
 00-0035689,Dawson Knox,TE,BAL,4,3.4
 00-0035689,Dawson Knox,TE,CAR,1,2.5
-00-0035689,Dawson Knox,TE,CHI,1,12.8
+00-0035689,Dawson Knox,TE,CHI,2,6.4
 00-0035689,Dawson Knox,TE,CIN,1,17.3
 00-0035689,Dawson Knox,TE,CLE,2,8.0
 00-0035689,Dawson Knox,TE,DET,3,6.13
@@ -3588,7 +3622,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0038621,DeMario Douglas,WR,HOU,1,21.2
 00-0038621,DeMario Douglas,WR,IND,2,10.2
 00-0038621,DeMario Douglas,WR,JAX,2,4.1
-00-0038621,DeMario Douglas,WR,KC,1,6.3
+00-0038621,DeMario Douglas,WR,KC,2,5.4
 00-0038621,DeMario Douglas,WR,LA,1,9.9
 00-0038621,DeMario Douglas,WR,LAC,2,9.3
 00-0038621,DeMario Douglas,WR,LV,2,15.35
@@ -3629,7 +3663,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0036912,DeVonta Smith,WR,NYG,6,12.18
 00-0036912,DeVonta Smith,WR,NYJ,1,9.4
 00-0036912,DeVonta Smith,WR,PIT,3,14.8
-00-0036912,DeVonta Smith,WR,SEA,1,10.0
+00-0036912,DeVonta Smith,WR,SEA,2,14.95
 00-0036912,DeVonta Smith,WR,SF,1,24.6
 00-0036912,DeVonta Smith,WR,TB,2,5.85
 00-0036912,DeVonta Smith,WR,TEN,2,24.45
@@ -3667,7 +3701,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0036425,DeeJay Dallas,RB,CLE,1,0.0
 00-0036425,DeeJay Dallas,RB,DAL,2,0.3
 00-0036425,DeeJay Dallas,RB,DEN,2,0.0
-00-0036425,DeeJay Dallas,RB,DET,4,0.17
+00-0036425,DeeJay Dallas,RB,DET,5,0.14
 00-0036425,DeeJay Dallas,RB,GB,3,0.37
 00-0036425,DeeJay Dallas,RB,IND,2,1.05
 00-0036425,DeeJay Dallas,RB,KC,1,10.2
@@ -3700,7 +3734,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0035719,Deebo Samuel Sr.,WR,JAX,1,15.9
 00-0035719,Deebo Samuel Sr.,WR,KC,3,4.53
 00-0035719,Deebo Samuel Sr.,WR,LA,6,14.68
-00-0035719,Deebo Samuel Sr.,WR,LAC,2,15.35
+00-0035719,Deebo Samuel Sr.,WR,LAC,3,13.4
 00-0035719,Deebo Samuel Sr.,WR,LV,1,4.9
 00-0035719,Deebo Samuel Sr.,WR,MIA,4,16.15
 00-0035719,Deebo Samuel Sr.,WR,MIN,3,10.8
@@ -3722,7 +3756,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0041132,Deion Burks,WR,NYG,1,2.7
 00-0041132,Deion Burks,WR,PHI,1,0.3
 00-0041132,Deion Burks,WR,PIT,1,0.0
-00-0041132,Deion Burks,WR,TEN,1,6.8
+00-0041132,Deion Burks,WR,TEN,2,4.15
 00-0041132,Deion Burks,WR,WAS,1,1.6
 00-0032775,Demarcus Robinson,WR,ARI,4,3.15
 00-0032775,Demarcus Robinson,WR,ATL,2,3.8
@@ -3739,6 +3773,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0032775,Demarcus Robinson,WR,IND,1,10.3
 00-0032775,Demarcus Robinson,WR,JAX,2,2.85
 00-0032775,Demarcus Robinson,WR,LA,4,7.23
+00-0032775,Demarcus Robinson,WR,LAC,1,0.0
 00-0032775,Demarcus Robinson,WR,LV,2,3.55
 00-0032775,Demarcus Robinson,WR,MIA,3,5.97
 00-0032775,Demarcus Robinson,WR,MIN,1,17.5
@@ -3764,6 +3799,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0041037,Denzel Boston,WR,HOU,1,2.6
 00-0041037,Denzel Boston,WR,JAX,1,13.9
 00-0041037,Denzel Boston,WR,NO,1,15.8
+00-0041037,Denzel Boston,WR,NYG,1,2.6
 00-0041037,Denzel Boston,WR,NYJ,1,13.6
 00-0041037,Denzel Boston,WR,PIT,2,11.3
 00-0041037,Denzel Boston,WR,TB,1,20.5
@@ -3793,6 +3829,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0038573,Derius Davis,WR,PHI,1,0.0
 00-0038573,Derius Davis,WR,PIT,2,1.05
 00-0038573,Derius Davis,WR,SEA,1,1.6
+00-0038573,Derius Davis,WR,SF,1,14.4
 00-0038573,Derius Davis,WR,TB,1,0.0
 00-0038573,Derius Davis,WR,TEN,3,1.43
 00-0032764,Derrick Henry,RB,ATL,2,18.6
@@ -3820,7 +3857,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0032764,Derrick Henry,RB,NYG,2,7.45
 00-0032764,Derrick Henry,RB,NYJ,1,22.8
 00-0032764,Derrick Henry,RB,PHI,2,9.95
-00-0032764,Derrick Henry,RB,PIT,5,14.88
+00-0032764,Derrick Henry,RB,PIT,6,14.63
 00-0032764,Derrick Henry,RB,SEA,1,21.38
 00-0032764,Derrick Henry,RB,TB,3,12.27
 00-0032764,Derrick Henry,RB,TEN,1,15.9
@@ -3862,7 +3899,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0039424,Devaughn Vele,WR,PIT,1,16.4
 00-0039424,Devaughn Vele,WR,SEA,1,11.9
 00-0039424,Devaughn Vele,WR,SF,1,7.3
-00-0039424,Devaughn Vele,WR,TB,2,4.5
+00-0039424,Devaughn Vele,WR,TB,3,3.0
 00-0037487,Deven Thompkins,WR,ARI,3,0.3
 00-0037487,Deven Thompkins,WR,ATL,3,3.53
 00-0037487,Deven Thompkins,WR,BUF,2,0.0
@@ -3870,6 +3907,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0037487,Deven Thompkins,WR,CHI,1,1.1
 00-0037487,Deven Thompkins,WR,CIN,1,2.6
 00-0037487,Deven Thompkins,WR,DAL,1,0.0
+00-0037487,Deven Thompkins,WR,DEN,1,0.0
 00-0037487,Deven Thompkins,WR,DET,1,2.3
 00-0037487,Deven Thompkins,WR,GB,1,-0.1
 00-0037487,Deven Thompkins,WR,HOU,1,0.0
@@ -3917,7 +3955,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0036331,Devin Duvernay,WR,NYG,3,0.8
 00-0036331,Devin Duvernay,WR,NYJ,2,14.3
 00-0036331,Devin Duvernay,WR,PHI,1,0.0
-00-0036331,Devin Duvernay,WR,PIT,3,0.0
+00-0036331,Devin Duvernay,WR,PIT,4,0.0
 00-0036331,Devin Duvernay,WR,SEA,3,1.93
 00-0036331,Devin Duvernay,WR,SF,2,0.0
 00-0036331,Devin Duvernay,WR,TB,1,16.4
@@ -3936,7 +3974,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0035250,Devin Singletary,RB,CAR,2,5.9
 00-0035250,Devin Singletary,RB,CHI,2,15.4
 00-0035250,Devin Singletary,RB,CIN,1,23.1
-00-0035250,Devin Singletary,RB,CLE,3,15.27
+00-0035250,Devin Singletary,RB,CLE,4,11.45
 00-0035250,Devin Singletary,RB,DAL,5,6.5
 00-0035250,Devin Singletary,RB,DEN,2,2.6
 00-0035250,Devin Singletary,RB,DET,2,6.85
@@ -3986,6 +4024,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0040704,Dillon Gabriel,QB,SF,1,0.0
 00-0040785,Dohnte Meyers,WR,ATL,1,8.3
 00-0040785,Dohnte Meyers,WR,BAL,1,0.0
+00-0040785,Dohnte Meyers,WR,CAR,1,2.1
 00-0040785,Dohnte Meyers,WR,CLE,1,2.4
 00-0040785,Dohnte Meyers,WR,HOU,1,0.0
 00-0040785,Dohnte Meyers,WR,JAX,1,15.2
@@ -4066,7 +4105,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0037238,Drake London,WR,SF,3,11.6
 00-0037238,Drake London,WR,TB,8,15.28
 00-0037238,Drake London,WR,TEN,1,10.5
-00-0037238,Drake London,WR,WAS,4,17.25
+00-0037238,Drake London,WR,WAS,5,13.8
 00-0039851,Drake Maye,QB,ARI,1,17.48
 00-0039851,Drake Maye,QB,ATL,1,16.36
 00-0039851,Drake Maye,QB,BAL,1,23.7
@@ -4106,7 +4145,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0035631,Drew Sample,TE,ARI,1,1.8
 00-0035631,Drew Sample,TE,BAL,4,5.05
 00-0035631,Drew Sample,TE,BUF,1,12.0
-00-0035631,Drew Sample,TE,CAR,1,1.0
+00-0035631,Drew Sample,TE,CAR,2,1.2
 00-0035631,Drew Sample,TE,CLE,6,2.3
 00-0035631,Drew Sample,TE,DAL,2,1.95
 00-0035631,Drew Sample,TE,DEN,1,1.3
@@ -4191,7 +4230,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0039407,Dylan Laube,RB,CHI,1,0.0
 00-0039407,Dylan Laube,RB,CLE,2,0.0
 00-0039407,Dylan Laube,RB,DAL,1,0.0
-00-0039407,Dylan Laube,RB,DEN,4,0.0
+00-0039407,Dylan Laube,RB,DEN,5,0.0
 00-0039407,Dylan Laube,RB,HOU,1,0.0
 00-0039407,Dylan Laube,RB,IND,1,0.0
 00-0039407,Dylan Laube,RB,JAX,1,0.0
@@ -4221,6 +4260,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0040162,Dylan Sampson,RB,MIN,1,1.2
 00-0040162,Dylan Sampson,RB,NE,1,7.9
 00-0040162,Dylan Sampson,RB,NO,1,7.8
+00-0040162,Dylan Sampson,RB,NYG,1,8.2
 00-0040162,Dylan Sampson,RB,NYJ,1,0.9
 00-0040162,Dylan Sampson,RB,PIT,3,7.67
 00-0040162,Dylan Sampson,RB,SF,1,2.3
@@ -4252,6 +4292,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0041395,Eli Raridon,TE,CHI,1,14.6
 00-0041395,Eli Raridon,TE,DET,1,1.6
 00-0041395,Eli Raridon,TE,GB,1,8.2
+00-0041395,Eli Raridon,TE,KC,1,16.5
 00-0041395,Eli Raridon,TE,LAC,1,9.9
 00-0041395,Eli Raridon,TE,LV,1,10.7
 00-0041395,Eli Raridon,TE,MIA,1,1.5
@@ -4262,6 +4303,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0041483,Eli Stowers,TE,DAL,1,0.0
 00-0041483,Eli Stowers,TE,IND,1,0.0
 00-0041483,Eli Stowers,TE,NYG,1,0.0
+00-0041483,Eli Stowers,TE,SEA,1,7.8
 00-0041483,Eli Stowers,TE,WAS,1,8.3
 00-0040170,Elic Ayomanor,WR,ARI,1,3.8
 00-0040170,Elic Ayomanor,WR,BAL,1,3.2
@@ -4271,7 +4313,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0040170,Elic Ayomanor,WR,DEN,1,3.3
 00-0040170,Elic Ayomanor,WR,DET,1,7.9
 00-0040170,Elic Ayomanor,WR,HOU,3,4.07
-00-0040170,Elic Ayomanor,WR,IND,3,8.1
+00-0040170,Elic Ayomanor,WR,IND,4,10.82
 00-0040170,Elic Ayomanor,WR,JAX,4,8.3
 00-0040170,Elic Ayomanor,WR,KC,1,8.8
 00-0040170,Elic Ayomanor,WR,LA,1,15.6
@@ -4318,7 +4360,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0039041,Elijah Higgins,TE,NE,1,1.5
 00-0039041,Elijah Higgins,TE,NO,1,1.3
 00-0039041,Elijah Higgins,TE,NYG,1,9.9
-00-0039041,Elijah Higgins,TE,NYJ,1,3.3
+00-0039041,Elijah Higgins,TE,NYJ,2,3.3
 00-0039041,Elijah Higgins,TE,PHI,2,2.05
 00-0039041,Elijah Higgins,TE,PIT,1,3.1
 00-0039041,Elijah Higgins,TE,SEA,7,2.1
@@ -4369,7 +4411,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0036980,Elijah Moore,WR,NYJ,2,13.9
 00-0036980,Elijah Moore,WR,PHI,1,1.3
 00-0036980,Elijah Moore,WR,PIT,5,7.82
-00-0036980,Elijah Moore,WR,SEA,2,4.4
+00-0036980,Elijah Moore,WR,SEA,3,4.33
 00-0036980,Elijah Moore,WR,SF,1,6.7
 00-0036980,Elijah Moore,WR,TEN,1,11.8
 00-0036980,Elijah Moore,WR,WAS,1,4.1
@@ -4396,7 +4438,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0038797,Emanuel Wilson,RB,NE,1,0.3
 00-0038797,Emanuel Wilson,RB,NO,2,7.4
 00-0038797,Emanuel Wilson,RB,NYG,2,10.55
-00-0038797,Emanuel Wilson,RB,PHI,2,4.1
+00-0038797,Emanuel Wilson,RB,PHI,3,6.6
 00-0038797,Emanuel Wilson,RB,PIT,1,11.7
 00-0038797,Emanuel Wilson,RB,SEA,1,0.9
 00-0038797,Emanuel Wilson,RB,SF,2,8.65
@@ -4442,7 +4484,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0040129,Emeka Egbuka,WR,MIA,1,5.0
 00-0040129,Emeka Egbuka,WR,MIN,1,11.2
 00-0040129,Emeka Egbuka,WR,NE,1,23.5
-00-0040129,Emeka Egbuka,WR,NO,2,5.0
+00-0040129,Emeka Egbuka,WR,NO,3,4.7
 00-0040129,Emeka Egbuka,WR,NYJ,1,14.5
 00-0040129,Emeka Egbuka,WR,PHI,1,20.1
 00-0040129,Emeka Egbuka,WR,PIT,1,17.8
@@ -4458,6 +4500,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0041013,Emmett Johnson,RB,LAC,1,4.4
 00-0041013,Emmett Johnson,RB,LV,1,2.0
 00-0041013,Emmett Johnson,RB,MIA,1,1.7
+00-0041013,Emmett Johnson,RB,NE,1,1.9
 00-0041013,Emmett Johnson,RB,NYJ,1,9.4
 00-0041013,Emmett Johnson,RB,SEA,1,3.7
 00-0038396,Eric Gray,RB,ARI,1,0.0
@@ -4499,6 +4542,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0033576,Eric Saubert,TE,NO,1,2.2
 00-0033576,Eric Saubert,TE,NYG,1,2.0
 00-0033576,Eric Saubert,TE,NYJ,2,0.0
+00-0033576,Eric Saubert,TE,PHI,1,1.2
 00-0033576,Eric Saubert,TE,PIT,1,0.0
 00-0033576,Eric Saubert,TE,SEA,2,0.85
 00-0033576,Eric Saubert,TE,SF,5,0.6
@@ -4533,7 +4577,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0033881,Evan Engram,TE,KC,6,7.3
 00-0033881,Evan Engram,TE,LA,1,0.0
 00-0033881,Evan Engram,TE,LAC,3,6.97
-00-0033881,Evan Engram,TE,LV,4,5.3
+00-0033881,Evan Engram,TE,LV,5,5.24
 00-0033881,Evan Engram,TE,MIA,2,3.8
 00-0033881,Evan Engram,TE,MIN,1,10.0
 00-0033881,Evan Engram,TE,NE,1,8.5
@@ -4551,7 +4595,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0038397,Evan Hull,RB,CAR,1,1.2
 00-0038397,Evan Hull,RB,JAX,1,1.7
 00-0038397,Evan Hull,RB,MIA,1,1.5
-00-0038397,Evan Hull,RB,NYJ,1,0.3
+00-0038397,Evan Hull,RB,NYJ,2,0.35
 00-0038397,Evan Hull,RB,PHI,1,1.4
 00-0038397,Evan Hull,RB,SEA,1,0.0
 00-0038397,Evan Hull,RB,TB,1,2.0
@@ -4578,7 +4622,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0036825,Feleipe Franks,TE,TB,3,0.0
 00-0036825,Feleipe Franks,TE,WAS,1,0.0
 00-0041562,Fernando Mendoza,QB,CLE,1,11.96
-00-0041562,Fernando Mendoza,QB,DEN,1,22.88
+00-0041562,Fernando Mendoza,QB,DEN,2,25.42
 00-0041562,Fernando Mendoza,QB,LAC,1,10.34
 00-0041562,Fernando Mendoza,QB,NE,1,2.22
 00-0041562,Fernando Mendoza,QB,SEA,1,13.92
@@ -4674,7 +4718,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0035289,Gardner Minshew,QB,SEA,1,7.04
 00-0035289,Gardner Minshew,QB,TB,1,14.64
 00-0035289,Gardner Minshew,QB,TEN,4,6.71
-00-0037740,Garrett Wilson,WR,ARI,1,9.1
+00-0037740,Garrett Wilson,WR,ARI,2,13.4
 00-0037740,Garrett Wilson,WR,ATL,1,8.0
 00-0037740,Garrett Wilson,WR,BAL,1,9.2
 00-0037740,Garrett Wilson,WR,BUF,8,14.24
@@ -4726,7 +4770,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0040215,Gavin Bartholomew,TE,MIA,1,1.4
 00-0040215,Gavin Bartholomew,TE,NO,1,8.3
 00-0040215,Gavin Bartholomew,TE,SF,1,1.5
-00-0030565,Geno Smith,QB,ARI,6,15.55
+00-0030565,Geno Smith,QB,ARI,7,15.09
 00-0030565,Geno Smith,QB,ATL,2,18.34
 00-0030565,Geno Smith,QB,BAL,1,2.68
 00-0030565,Geno Smith,QB,BUF,2,7.0
@@ -4788,7 +4832,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0033288,George Kittle,TE,JAX,1,20.6
 00-0033288,George Kittle,TE,KC,2,18.5
 00-0033288,George Kittle,TE,LA,7,10.14
-00-0033288,George Kittle,TE,LAC,1,3.1
+00-0033288,George Kittle,TE,LAC,2,8.45
 00-0033288,George Kittle,TE,LV,2,11.05
 00-0033288,George Kittle,TE,MIA,3,13.6
 00-0033288,George Kittle,TE,MIN,3,17.33
@@ -4818,7 +4862,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0037247,George Pickens,WR,IND,3,11.57
 00-0037247,George Pickens,WR,JAX,1,9.2
 00-0037247,George Pickens,WR,KC,2,12.4
-00-0037247,George Pickens,WR,LA,1,15.7
+00-0037247,George Pickens,WR,LA,2,14.85
 00-0037247,George Pickens,WR,LAC,2,18.35
 00-0037247,George Pickens,WR,LV,4,16.48
 00-0037247,George Pickens,WR,MIA,1,18.1
@@ -4833,6 +4877,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0037247,George Pickens,WR,TB,2,16.9
 00-0037247,George Pickens,WR,TEN,2,12.85
 00-0037247,George Pickens,WR,WAS,4,13.62
+00-0041489,Germie Bernard,WR,BAL,1,10.6
 00-0041489,Germie Bernard,WR,CIN,2,1.7
 00-0041489,Germie Bernard,WR,CLE,2,5.55
 00-0041489,Germie Bernard,WR,DEN,1,6.8
@@ -4878,7 +4923,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0035500,Greg Dortch,WR,BAL,1,0.0
 00-0035500,Greg Dortch,WR,BUF,1,11.1
 00-0035500,Greg Dortch,WR,CAR,3,2.47
-00-0035500,Greg Dortch,WR,CHI,2,6.25
+00-0035500,Greg Dortch,WR,CHI,3,4.17
 00-0035500,Greg Dortch,WR,CIN,1,0.0
 00-0035500,Greg Dortch,WR,CLE,1,1.2
 00-0035500,Greg Dortch,WR,DAL,2,0.45
@@ -4913,6 +4958,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0037252,Greg Dulcich,TE,CIN,2,7.65
 00-0037252,Greg Dulcich,TE,DEN,1,4.0
 00-0037252,Greg Dulcich,TE,DET,1,3.4
+00-0037252,Greg Dulcich,TE,GB,1,5.2
 00-0037252,Greg Dulcich,TE,IND,1,0.0
 00-0037252,Greg Dulcich,TE,JAX,1,12.7
 00-0037252,Greg Dulcich,TE,KC,3,6.33
@@ -4940,7 +4986,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0040584,Gunnar Helm,TE,DEN,1,2.6
 00-0040584,Gunnar Helm,TE,DET,1,14.3
 00-0040584,Gunnar Helm,TE,HOU,3,3.03
-00-0040584,Gunnar Helm,TE,IND,2,8.0
+00-0040584,Gunnar Helm,TE,IND,3,10.53
 00-0040584,Gunnar Helm,TE,JAX,3,6.7
 00-0040584,Gunnar Helm,TE,KC,1,2.9
 00-0040584,Gunnar Helm,TE,LA,1,2.9
@@ -4993,6 +5039,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0040663,Harold Fannin Jr.,TE,MIN,1,11.3
 00-0040663,Harold Fannin Jr.,TE,NE,1,18.4
 00-0040663,Harold Fannin Jr.,TE,NO,1,12.2
+00-0040663,Harold Fannin Jr.,TE,NYG,1,18.4
 00-0040663,Harold Fannin Jr.,TE,NYJ,2,4.9
 00-0040663,Harold Fannin Jr.,TE,PIT,4,15.3
 00-0040663,Harold Fannin Jr.,TE,SF,1,11.3
@@ -5022,6 +5069,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0036232,Harrison Bryant,TE,WAS,1,3.9
 00-0041368,Harrison Wallace III,WR,KC,1,9.7
 00-0041368,Harrison Wallace III,WR,LA,1,1.9
+00-0041368,Harrison Wallace III,WR,NYJ,1,19.4
 00-0041368,Harrison Wallace III,WR,PHI,1,21.4
 00-0041368,Harrison Wallace III,WR,WAS,1,5.9
 00-0037617,Hassan Haskins,RB,ARI,1,0.2
@@ -5047,6 +5095,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0037617,Hassan Haskins,RB,PHI,1,0.0
 00-0037617,Hassan Haskins,RB,TEN,1,6.4
 00-0037617,Hassan Haskins,RB,WAS,2,1.25
+00-0041170,Hayden Large,TE,BUF,1,2.6
 00-0039489,Hayden Rucci,TE,ATL,1,0.0
 00-0039489,Hayden Rucci,TE,BUF,1,0.0
 00-0039489,Hayden Rucci,TE,DEN,1,7.7
@@ -5066,7 +5115,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0033090,Hunter Henry,TE,HOU,1,13.1
 00-0033090,Hunter Henry,TE,IND,3,9.53
 00-0033090,Hunter Henry,TE,JAX,2,9.35
-00-0033090,Hunter Henry,TE,KC,1,19.6
+00-0033090,Hunter Henry,TE,KC,2,17.3
 00-0033090,Hunter Henry,TE,LA,1,12.3
 00-0033090,Hunter Henry,TE,LAC,3,4.1
 00-0033090,Hunter Henry,TE,LV,4,7.15
@@ -5095,7 +5144,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0037004,Hunter Long,TE,MIN,2,1.4
 00-0037004,Hunter Long,TE,NO,1,0.0
 00-0037004,Hunter Long,TE,NYG,1,2.0
-00-0037004,Hunter Long,TE,NYJ,1,0.0
+00-0037004,Hunter Long,TE,NYJ,2,0.0
 00-0037004,Hunter Long,TE,PHI,1,2.0
 00-0037004,Hunter Long,TE,SEA,3,1.77
 00-0037004,Hunter Long,TE,SF,4,4.12
@@ -5111,7 +5160,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0038738,Hunter Luepke,RB,DET,1,0.0
 00-0038738,Hunter Luepke,RB,GB,2,2.25
 00-0038738,Hunter Luepke,RB,HOU,1,1.2
-00-0038738,Hunter Luepke,RB,LA,1,0.8
+00-0038738,Hunter Luepke,RB,LA,2,0.4
 00-0038738,Hunter Luepke,RB,LAC,1,2.4
 00-0038738,Hunter Luepke,RB,LV,1,7.1
 00-0038738,Hunter Luepke,RB,MIA,1,2.1
@@ -5178,7 +5227,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0037156,Irvin Charles,WR,MIA,1,0.0
 00-0037156,Irvin Charles,WR,NE,3,0.0
 00-0037156,Irvin Charles,WR,NYG,1,0.0
-00-0037156,Irvin Charles,WR,PHI,1,0.0
+00-0037156,Irvin Charles,WR,PHI,2,0.0
 00-0037156,Irvin Charles,WR,PIT,1,0.0
 00-0037156,Irvin Charles,WR,SEA,1,0.0
 00-0037156,Irvin Charles,WR,SF,1,0.0
@@ -5212,7 +5261,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0040669,Isaac TeSlaa,WR,GB,3,7.27
 00-0040669,Isaac TeSlaa,WR,LA,1,0.0
 00-0040669,Isaac TeSlaa,WR,MIA,1,1.9
-00-0040669,Isaac TeSlaa,WR,MIN,1,13.9
+00-0040669,Isaac TeSlaa,WR,MIN,2,7.85
 00-0040669,Isaac TeSlaa,WR,NE,1,9.9
 00-0040669,Isaac TeSlaa,WR,NO,1,0.0
 00-0040669,Isaac TeSlaa,WR,NYG,1,0.0
@@ -5238,7 +5287,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0040782,Isaiah Bond,WR,SF,1,3.7
 00-0040782,Isaiah Bond,WR,TB,1,2.0
 00-0040782,Isaiah Bond,WR,TEN,1,0.0
-00-0039798,Isaiah Davis,RB,ARI,1,2.0
+00-0039798,Isaiah Davis,RB,ARI,2,1.0
 00-0039798,Isaiah Davis,RB,ATL,1,0.0
 00-0039798,Isaiah Davis,RB,BAL,1,0.7
 00-0039798,Isaiah Davis,RB,BUF,4,1.73
@@ -5288,7 +5337,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0037838,Isaiah Likely,TE,CAR,1,1.1
 00-0037838,Isaiah Likely,TE,CHI,1,2.8
 00-0037838,Isaiah Likely,TE,CIN,6,8.6
-00-0037838,Isaiah Likely,TE,CLE,7,3.84
+00-0037838,Isaiah Likely,TE,CLE,8,3.86
 00-0037838,Isaiah Likely,TE,DAL,2,14.6
 00-0037838,Isaiah Likely,TE,DEN,2,3.5
 00-0037838,Isaiah Likely,TE,GB,1,5.7
@@ -5312,6 +5361,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0037838,Isaiah Likely,TE,TB,2,11.7
 00-0037838,Isaiah Likely,TE,TEN,1,3.3
 00-0037838,Isaiah Likely,TE,WAS,3,21.6
+00-0039451,Isaiah Williams,WR,ARI,1,0.0
 00-0039451,Isaiah Williams,WR,ATL,1,0.0
 00-0039451,Isaiah Williams,WR,BAL,1,0.0
 00-0039451,Isaiah Williams,WR,BUF,3,4.6
@@ -5381,6 +5431,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0039923,J.J. McCarthy,QB,ATL,1,2.82
 00-0039923,J.J. McCarthy,QB,BAL,1,14.72
 00-0039923,J.J. McCarthy,QB,CHI,2,14.11
+00-0039923,J.J. McCarthy,QB,CLE,1,8.52
 00-0039923,J.J. McCarthy,QB,DAL,1,23.5
 00-0039923,J.J. McCarthy,QB,DET,1,18.92
 00-0039923,J.J. McCarthy,QB,GB,2,4.23
@@ -5402,7 +5453,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0036158,J.K. Dobbins,RB,CLE,2,19.15
 00-0036158,J.K. Dobbins,RB,DAL,1,14.1
 00-0036158,J.K. Dobbins,RB,DEN,1,18.2
-00-0036158,J.K. Dobbins,RB,HOU,2,9.3
+00-0036158,J.K. Dobbins,RB,HOU,3,8.4
 00-0036158,J.K. Dobbins,RB,IND,1,15.5
 00-0036158,J.K. Dobbins,RB,JAX,1,3.6
 00-0036158,J.K. Dobbins,RB,KC,3,4.7
@@ -5424,12 +5475,13 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0040870,Ja'Kobi Lane,WR,IND,1,2.1
 00-0040870,Ja'Kobi Lane,WR,JAX,1,0.0
 00-0040870,Ja'Kobi Lane,WR,LAC,1,9.1
+00-0040870,Ja'Kobi Lane,WR,PIT,1,10.3
 00-0040870,Ja'Kobi Lane,WR,TB,1,11.0
 00-0036900,Ja'Marr Chase,WR,ARI,2,38.6
 00-0036900,Ja'Marr Chase,WR,ATL,2,32.25
 00-0036900,Ja'Marr Chase,WR,BAL,9,23.0
 00-0036900,Ja'Marr Chase,WR,BUF,2,9.15
-00-0036900,Ja'Marr Chase,WR,CAR,1,17.5
+00-0036900,Ja'Marr Chase,WR,CAR,2,22.3
 00-0036900,Ja'Marr Chase,WR,CHI,1,17.1
 00-0036900,Ja'Marr Chase,WR,CLE,8,17.61
 00-0036900,Ja'Marr Chase,WR,DAL,2,27.95
@@ -5478,6 +5530,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0039356,Ja'Tavion Sanders,TE,TB,2,5.2
 00-0039356,Ja'Tavion Sanders,TE,WAS,1,12.1
 00-0039652,Jabari Small,RB,MIA,1,0.0
+00-0039652,Jabari Small,RB,MIN,1,0.0
 00-0040067,Jacardia Wright,RB,NO,1,2.0
 00-0040729,Jack Bech,WR,CHI,1,0.0
 00-0040729,Jack Bech,WR,CLE,1,1.3
@@ -5496,6 +5549,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0040729,Jack Bech,WR,TEN,1,0.0
 00-0040729,Jack Bech,WR,WAS,1,2.0
 00-0041116,Jack Endries,TE,ATL,1,1.4
+00-0041116,Jack Endries,TE,CAR,1,0.0
 00-0041116,Jack Endries,TE,CLE,1,1.4
 00-0041116,Jack Endries,TE,KC,1,3.4
 00-0041116,Jack Endries,TE,NO,1,7.5
@@ -5531,6 +5585,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0039305,Jack Westover,TE,TB,1,0.0
 00-0040194,Jackson Hawes,TE,BAL,2,2.8
 00-0040194,Jackson Hawes,TE,CAR,1,3.5
+00-0040194,Jackson Hawes,TE,CHI,1,0.0
 00-0040194,Jackson Hawes,TE,CIN,1,7.3
 00-0040194,Jackson Hawes,TE,CLE,1,4.6
 00-0040194,Jackson Hawes,TE,HOU,1,4.6
@@ -5574,7 +5629,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0038896,Jacob Saylors,RB,CLE,1,1.1
 00-0038896,Jacob Saylors,RB,DAL,1,0.0
 00-0038896,Jacob Saylors,RB,GB,2,0.0
-00-0038896,Jacob Saylors,RB,MIN,2,0.0
+00-0038896,Jacob Saylors,RB,MIN,3,0.1
 00-0038896,Jacob Saylors,RB,NE,1,0.9
 00-0038896,Jacob Saylors,RB,NO,1,0.0
 00-0038896,Jacob Saylors,RB,NYG,1,0.0
@@ -5601,7 +5656,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0033119,Jacoby Brissett,QB,NE,1,8.64
 00-0033119,Jacoby Brissett,QB,NYG,1,10.44
 00-0033119,Jacoby Brissett,QB,NYJ,4,9.19
-00-0033119,Jacoby Brissett,QB,PIT,1,17.9
+00-0033119,Jacoby Brissett,QB,PIT,2,11.62
 00-0033119,Jacoby Brissett,QB,SEA,3,12.16
 00-0033119,Jacoby Brissett,QB,SF,3,18.17
 00-0033119,Jacoby Brissett,QB,TB,3,18.09
@@ -5609,7 +5664,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0033119,Jacoby Brissett,QB,WAS,1,0.2
 00-0040317,Jacoby Jones,WR,MIA,1,3.5
 00-0040242,Jacory Croskey-Merritt,RB,ARI,1,15.7
-00-0040242,Jacory Croskey-Merritt,RB,ATL,1,7.7
+00-0040242,Jacory Croskey-Merritt,RB,ATL,2,4.55
 00-0040242,Jacory Croskey-Merritt,RB,CHI,1,5.8
 00-0040242,Jacory Croskey-Merritt,RB,CIN,1,15.7
 00-0040242,Jacory Croskey-Merritt,RB,DAL,3,10.83
@@ -5633,6 +5688,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0041512,Jadarian Price,RB,NE,1,7.8
 00-0041512,Jadarian Price,RB,SF,1,4.4
 00-0041512,Jadarian Price,RB,WAS,1,1.2
+00-0041176,Jaden Bradley,WR,ATL,1,1.8
 00-0041176,Jaden Bradley,WR,LA,1,2.2
 00-0037741,Jahan Dotson,WR,ARI,1,9.0
 00-0037741,Jahan Dotson,WR,ATL,3,0.53
@@ -5661,9 +5717,10 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0037741,Jahan Dotson,WR,SEA,1,0.0
 00-0037741,Jahan Dotson,WR,SF,3,7.07
 00-0037741,Jahan Dotson,WR,TB,3,4.87
-00-0037741,Jahan Dotson,WR,WAS,3,4.37
+00-0037741,Jahan Dotson,WR,WAS,4,7.78
 00-0040277,Jahdae Walker,WR,ATL,1,0.0
 00-0040277,Jahdae Walker,WR,BAL,1,0.0
+00-0040277,Jahdae Walker,WR,BUF,1,4.9
 00-0040277,Jahdae Walker,WR,CAR,1,7.1
 00-0040277,Jahdae Walker,WR,CIN,1,0.0
 00-0040277,Jahdae Walker,WR,DET,2,5.8
@@ -5693,7 +5750,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0039139,Jahmyr Gibbs,RB,LAC,1,26.2
 00-0039139,Jahmyr Gibbs,RB,LV,1,29.9
 00-0039139,Jahmyr Gibbs,RB,MIA,1,13.4
-00-0039139,Jahmyr Gibbs,RB,MIN,7,21.14
+00-0039139,Jahmyr Gibbs,RB,MIN,8,22.27
 00-0039139,Jahmyr Gibbs,RB,NE,1,44.2
 00-0039139,Jahmyr Gibbs,RB,NO,2,20.0
 00-0039139,Jahmyr Gibbs,RB,NYG,1,55.4
@@ -5812,7 +5869,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0034960,Jakobi Meyers,WR,DEN,6,16.4
 00-0034960,Jakobi Meyers,WR,DET,2,13.5
 00-0034960,Jakobi Meyers,WR,GB,1,20.5
-00-0034960,Jakobi Meyers,WR,HOU,2,10.2
+00-0034960,Jakobi Meyers,WR,HOU,3,6.8
 00-0034960,Jakobi Meyers,WR,IND,6,8.88
 00-0034960,Jakobi Meyers,WR,JAX,2,6.2
 00-0034960,Jakobi Meyers,WR,KC,4,15.05
@@ -5876,7 +5933,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0039491,Jalen Coker,WR,BAL,1,8.7
 00-0039491,Jalen Coker,WR,BUF,1,6.6
 00-0039491,Jalen Coker,WR,CHI,2,22.3
-00-0039491,Jalen Coker,WR,CIN,1,0.0
+00-0039491,Jalen Coker,WR,CIN,2,2.4
 00-0039491,Jalen Coker,WR,CLE,1,3.8
 00-0039491,Jalen Coker,WR,DAL,1,21.0
 00-0039491,Jalen Coker,WR,DEN,2,12.2
@@ -5894,6 +5951,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0038740,Jalen Cropper,WR,CAR,2,0.0
 00-0038740,Jalen Cropper,WR,LV,1,0.0
 00-0038740,Jalen Cropper,WR,NYJ,1,0.0
+00-0038740,Jalen Cropper,WR,TB,1,0.0
 00-0036389,Jalen Hurts,QB,ARI,2,23.42
 00-0036389,Jalen Hurts,QB,ATL,1,23.82
 00-0036389,Jalen Hurts,QB,BAL,1,17.62
@@ -5935,7 +5993,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0039855,Jalen McMillan,WR,LV,1,21.9
 00-0039855,Jalen McMillan,WR,MIA,1,18.4
 00-0039855,Jalen McMillan,WR,MIN,1,0.0
-00-0039855,Jalen McMillan,WR,NO,2,9.5
+00-0039855,Jalen McMillan,WR,NO,3,7.83
 00-0039855,Jalen McMillan,WR,NYG,1,2.1
 00-0039855,Jalen McMillan,WR,WAS,1,10.2
 00-0040673,Jalen Milroe,QB,NO,1,0.3
@@ -6013,7 +6071,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0037666,Jalen Tolbert,WR,CLE,1,2.2
 00-0037666,Jalen Tolbert,WR,DEN,2,7.45
 00-0037666,Jalen Tolbert,WR,DET,2,5.1
-00-0037666,Jalen Tolbert,WR,GB,2,5.05
+00-0037666,Jalen Tolbert,WR,GB,3,3.37
 00-0037666,Jalen Tolbert,WR,HOU,1,4.1
 00-0037666,Jalen Tolbert,WR,IND,1,12.9
 00-0037666,Jalen Tolbert,WR,KC,1,0.0
@@ -6037,7 +6095,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0038938,Jalin Hyatt,WR,BUF,1,5.1
 00-0038938,Jalin Hyatt,WR,CAR,1,7.9
 00-0038938,Jalin Hyatt,WR,CIN,1,1.6
-00-0038938,Jalin Hyatt,WR,CLE,1,0.0
+00-0038938,Jalin Hyatt,WR,CLE,2,0.0
 00-0038938,Jalin Hyatt,WR,DAL,4,0.7
 00-0038938,Jalin Hyatt,WR,DEN,1,0.0
 00-0038938,Jalin Hyatt,WR,GB,2,3.55
@@ -6097,6 +6155,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0031503,Jameis Winston,QB,BAL,1,23.56
 00-0031503,Jameis Winston,QB,CAR,2,7.21
 00-0031503,Jameis Winston,QB,CIN,1,8.68
+00-0031503,Jameis Winston,QB,CLE,1,0.2
 00-0031503,Jameis Winston,QB,DEN,1,32.98
 00-0031503,Jameis Winston,QB,DET,2,16.94
 00-0031503,Jameis Winston,QB,GB,2,7.54
@@ -6147,7 +6206,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0037248,James Cook,RB,ATL,1,8.7
 00-0037248,James Cook,RB,BAL,4,11.28
 00-0037248,James Cook,RB,CAR,1,33.6
-00-0037248,James Cook,RB,CHI,1,17.8
+00-0037248,James Cook,RB,CHI,2,14.65
 00-0037248,James Cook,RB,CIN,2,9.5
 00-0037248,James Cook,RB,CLE,2,17.5
 00-0037248,James Cook,RB,DAL,1,36.1
@@ -6226,7 +6285,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0037240,Jameson Williams,WR,LAC,1,3.8
 00-0037240,Jameson Williams,WR,LV,1,3.6
 00-0037240,Jameson Williams,WR,MIA,1,5.0
-00-0037240,Jameson Williams,WR,MIN,7,9.96
+00-0037240,Jameson Williams,WR,MIN,8,10.44
 00-0037240,Jameson Williams,WR,NE,1,9.0
 00-0037240,Jameson Williams,WR,NO,2,9.25
 00-0037240,Jameson Williams,WR,NYG,1,0.0
@@ -6257,7 +6316,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0033106,Jared Goff,QB,LAC,1,21.12
 00-0033106,Jared Goff,QB,LV,1,12.68
 00-0033106,Jared Goff,QB,MIA,2,11.97
-00-0033106,Jared Goff,QB,MIN,9,14.84
+00-0033106,Jared Goff,QB,MIN,10,14.02
 00-0033106,Jared Goff,QB,NE,2,13.14
 00-0033106,Jared Goff,QB,NO,2,16.38
 00-0033106,Jared Goff,QB,NYG,2,11.83
@@ -6294,6 +6353,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0035264,Jarrett Stidham,QB,NO,2,1.34
 00-0035264,Jarrett Stidham,QB,SF,1,26.0
 00-0037410,Jashaun Corbin,RB,DAL,1,4.3
+00-0037410,Jashaun Corbin,RB,LA,1,0.0
 00-0037410,Jashaun Corbin,RB,NYJ,1,0.0
 00-0037410,Jashaun Corbin,RB,PHI,2,1.05
 00-0037410,Jashaun Corbin,RB,TEN,1,4.7
@@ -6349,6 +6409,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0036997,Javonte Williams,RB,HOU,3,16.93
 00-0036997,Javonte Williams,RB,IND,2,13.35
 00-0036997,Javonte Williams,RB,KC,5,11.3
+00-0036997,Javonte Williams,RB,LA,1,9.8
 00-0036997,Javonte Williams,RB,LAC,5,10.02
 00-0036997,Javonte Williams,RB,LV,6,10.45
 00-0036997,Javonte Williams,RB,MIA,1,8.5
@@ -6366,7 +6427,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0036997,Javonte Williams,RB,WAS,4,11.5
 00-0039405,Jawhar Jordan,RB,ARI,1,13.8
 00-0039405,Jawhar Jordan,RB,IND,1,0.3
-00-0039405,Jawhar Jordan,RB,JAX,1,12.0
+00-0039405,Jawhar Jordan,RB,JAX,2,7.0
 00-0039405,Jawhar Jordan,RB,LAC,1,3.6
 00-0039405,Jawhar Jordan,RB,LV,1,12.0
 00-0039405,Jawhar Jordan,RB,WAS,1,6.6
@@ -6395,7 +6456,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0038543,Jaxon Smith-Njigba,WR,NO,1,20.6
 00-0038543,Jaxon Smith-Njigba,WR,NYG,3,19.57
 00-0038543,Jaxon Smith-Njigba,WR,NYJ,1,11.9
-00-0038543,Jaxon Smith-Njigba,WR,PHI,1,14.8
+00-0038543,Jaxon Smith-Njigba,WR,PHI,2,16.15
 00-0038543,Jaxon Smith-Njigba,WR,PIT,2,13.25
 00-0038543,Jaxon Smith-Njigba,WR,SF,8,16.01
 00-0038543,Jaxon Smith-Njigba,WR,TB,1,27.2
@@ -6415,7 +6476,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0040691,Jaxson Dart,QB,SF,1,27.24
 00-0040691,Jaxson Dart,QB,WAS,1,22.14
 00-0039910,Jayden Daniels,QB,ARI,2,15.56
-00-0039910,Jayden Daniels,QB,ATL,1,31.78
+00-0039910,Jayden Daniels,QB,ATL,2,22.78
 00-0039910,Jayden Daniels,QB,BAL,1,20.96
 00-0039910,Jayden Daniels,QB,CAR,1,5.24
 00-0039910,Jayden Daniels,QB,CHI,2,21.94
@@ -6477,6 +6538,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0040959,Jaydn Ott,RB,BUF,1,0.0
 00-0040959,Jaydn Ott,RB,CIN,1,0.0
 00-0040959,Jaydn Ott,RB,DEN,1,0.0
+00-0040959,Jaydn Ott,RB,NE,1,0.0
 00-0040959,Jaydn Ott,RB,NYJ,1,1.9
 00-0040586,Jaydon Blue,RB,CAR,1,0.0
 00-0040586,Jaydon Blue,RB,DEN,1,2.9
@@ -6501,7 +6563,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0036613,Jaylen Waddle,WR,KC,3,8.17
 00-0036613,Jaylen Waddle,WR,LA,2,7.5
 00-0036613,Jaylen Waddle,WR,LAC,4,9.38
-00-0036613,Jaylen Waddle,WR,LV,3,8.1
+00-0036613,Jaylen Waddle,WR,LV,4,8.67
 00-0036613,Jaylen Waddle,WR,MIA,1,10.6
 00-0036613,Jaylen Waddle,WR,MIN,1,16.9
 00-0036613,Jaylen Waddle,WR,NE,7,16.89
@@ -6517,7 +6579,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0036613,Jaylen Waddle,WR,WAS,2,9.2
 00-0037228,Jaylen Warren,RB,ARI,1,6.5
 00-0037228,Jaylen Warren,RB,ATL,3,6.07
-00-0037228,Jaylen Warren,RB,BAL,8,11.44
+00-0037228,Jaylen Warren,RB,BAL,9,10.71
 00-0037228,Jaylen Warren,RB,BUF,2,11.35
 00-0037228,Jaylen Warren,RB,CAR,1,11.9
 00-0037228,Jaylen Warren,RB,CHI,1,12.8
@@ -6550,6 +6612,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0039874,Jaylen Wright,RB,CHI,1,14.7
 00-0039874,Jaylen Wright,RB,CIN,2,6.7
 00-0039874,Jaylen Wright,RB,DEN,1,2.4
+00-0039874,Jaylen Wright,RB,GB,1,3.6
 00-0039874,Jaylen Wright,RB,HOU,1,0.3
 00-0039874,Jaylen Wright,RB,IND,2,3.4
 00-0039874,Jaylen Wright,RB,LA,1,0.3
@@ -6643,7 +6706,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0033955,Jeremy McNichols,RB,SF,1,1.3
 00-0033955,Jeremy McNichols,RB,TB,1,0.0
 00-0033955,Jeremy McNichols,RB,TEN,1,3.2
-00-0037805,Jeremy Ruckert,TE,ARI,1,3.7
+00-0037805,Jeremy Ruckert,TE,ARI,2,5.3
 00-0037805,Jeremy Ruckert,TE,ATL,2,2.7
 00-0037805,Jeremy Ruckert,TE,BUF,5,3.14
 00-0037805,Jeremy Ruckert,TE,CAR,1,0.0
@@ -6720,7 +6783,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0036407,Jerry Jeudy,WR,MIN,2,7.15
 00-0036407,Jerry Jeudy,WR,NE,2,3.7
 00-0036407,Jerry Jeudy,WR,NO,2,15.95
-00-0036407,Jerry Jeudy,WR,NYG,1,8.7
+00-0036407,Jerry Jeudy,WR,NYG,2,5.55
 00-0036407,Jerry Jeudy,WR,NYJ,4,13.08
 00-0036407,Jerry Jeudy,WR,PHI,1,4.5
 00-0036407,Jerry Jeudy,WR,PIT,6,9.7
@@ -6763,7 +6826,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0036442,Joe Burrow,QB,ATL,2,34.39
 00-0036442,Joe Burrow,QB,BAL,9,19.35
 00-0036442,Joe Burrow,QB,BUF,2,22.84
-00-0036442,Joe Burrow,QB,CAR,2,17.71
+00-0036442,Joe Burrow,QB,CAR,3,17.2
 00-0036442,Joe Burrow,QB,CLE,8,13.79
 00-0036442,Joe Burrow,QB,DAL,2,20.56
 00-0036442,Joe Burrow,QB,DEN,1,36.98
@@ -6790,6 +6853,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0026158,Joe Flacco,QB,ARI,1,1.16
 00-0026158,Joe Flacco,QB,BAL,2,11.56
 00-0026158,Joe Flacco,QB,BUF,2,4.46
+00-0026158,Joe Flacco,QB,CAR,1,0.48
 00-0026158,Joe Flacco,QB,CHI,2,23.78
 00-0026158,Joe Flacco,QB,CIN,2,7.8
 00-0026158,Joe Flacco,QB,CLE,3,9.33
@@ -6814,8 +6878,9 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0039398,Joe Milton III,QB,LAC,1,-0.86
 00-0039398,Joe Milton III,QB,NYG,2,9.19
 00-0039398,Joe Milton III,QB,PIT,1,6.34
+00-0039398,Joe Milton III,QB,SEA,1,22.8
 00-0036628,John Bates,TE,ARI,2,0.95
-00-0036628,John Bates,TE,ATL,2,6.9
+00-0036628,John Bates,TE,ATL,3,4.6
 00-0036628,John Bates,TE,BAL,1,0.0
 00-0036628,John Bates,TE,BUF,1,3.2
 00-0036628,John Bates,TE,CAR,1,0.0
@@ -6858,7 +6923,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0037614,John Metchie III,WR,ATL,3,3.23
 00-0037614,John Metchie III,WR,BAL,3,10.4
 00-0037614,John Metchie III,WR,BUF,1,5.0
-00-0037614,John Metchie III,WR,CIN,1,4.5
+00-0037614,John Metchie III,WR,CIN,2,10.9
 00-0037614,John Metchie III,WR,CLE,3,3.5
 00-0037614,John Metchie III,WR,DAL,2,3.15
 00-0037614,John Metchie III,WR,DEN,2,3.95
@@ -6906,7 +6971,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0041496,Jonah Coleman,RB,CAR,1,18.8
 00-0041496,Jonah Coleman,RB,JAX,1,14.8
 00-0041496,Jonah Coleman,RB,KC,2,10.2
-00-0041496,Jonah Coleman,RB,LV,1,34.9
+00-0041496,Jonah Coleman,RB,LV,2,26.55
 00-0041496,Jonah Coleman,RB,MIA,1,16.3
 00-0041496,Jonah Coleman,RB,NYJ,1,10.9
 00-0041496,Jonah Coleman,RB,PIT,1,15.2
@@ -6960,10 +7025,11 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0036223,Jonathan Taylor,RB,SEA,1,13.1
 00-0036223,Jonathan Taylor,RB,SF,1,16.9
 00-0036223,Jonathan Taylor,RB,TB,1,21.1
-00-0036223,Jonathan Taylor,RB,TEN,7,22.04
+00-0036223,Jonathan Taylor,RB,TEN,8,20.49
 00-0036223,Jonathan Taylor,RB,WAS,2,14.15
 00-0039344,Jonathon Brooks,RB,ATL,1,2.1
 00-0039344,Jonathon Brooks,RB,CHI,1,7.2
+00-0039344,Jonathon Brooks,RB,CIN,1,4.5
 00-0039344,Jonathon Brooks,RB,KC,1,0.7
 00-0039344,Jonathon Brooks,RB,MIN,1,2.8
 00-0039344,Jonathon Brooks,RB,NO,1,14.9
@@ -6985,7 +7051,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0033858,Jonnu Smith,TE,LA,1,7.5
 00-0033858,Jonnu Smith,TE,LAC,1,1.4
 00-0033858,Jonnu Smith,TE,LV,2,16.25
-00-0033858,Jonnu Smith,TE,MIA,2,8.45
+00-0033858,Jonnu Smith,TE,MIA,3,6.73
 00-0033858,Jonnu Smith,TE,MIN,3,10.2
 00-0033858,Jonnu Smith,TE,NE,3,13.37
 00-0033858,Jonnu Smith,TE,NO,2,5.95
@@ -7006,7 +7072,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0038994,Jordan Addison,WR,CLE,1,15.1
 00-0038994,Jordan Addison,WR,DAL,1,8.6
 00-0038994,Jordan Addison,WR,DEN,1,7.4
-00-0038994,Jordan Addison,WR,DET,7,8.57
+00-0038994,Jordan Addison,WR,DET,8,10.45
 00-0038994,Jordan Addison,WR,GB,7,10.11
 00-0038994,Jordan Addison,WR,IND,2,10.2
 00-0038994,Jordan Addison,WR,JAX,1,4.9
@@ -7030,6 +7096,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0040177,Jordan James,RB,ATL,1,2.7
 00-0040177,Jordan James,RB,DAL,1,0.0
 00-0040177,Jordan James,RB,LA,1,0.0
+00-0040177,Jordan James,RB,LAC,1,2.0
 00-0040177,Jordan James,RB,LV,1,1.1
 00-0040177,Jordan James,RB,MIA,1,1.5
 00-0040177,Jordan James,RB,MIN,1,0.7
@@ -7052,7 +7119,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0036264,Jordan Love,QB,LA,3,12.8
 00-0036264,Jordan Love,QB,LAC,1,20.88
 00-0036264,Jordan Love,QB,LV,1,4.98
-00-0036264,Jordan Love,QB,MIA,1,18.96
+00-0036264,Jordan Love,QB,MIA,2,23.13
 00-0036264,Jordan Love,QB,MIN,9,13.93
 00-0036264,Jordan Love,QB,NE,1,36.18
 00-0036264,Jordan Love,QB,NO,3,19.83
@@ -7074,7 +7141,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0037525,Jordan Mason,RB,CLE,2,10.65
 00-0037525,Jordan Mason,RB,DAL,3,5.87
 00-0037525,Jordan Mason,RB,DEN,1,0.7
-00-0037525,Jordan Mason,RB,DET,2,3.35
+00-0037525,Jordan Mason,RB,DET,3,3.5
 00-0037525,Jordan Mason,RB,GB,5,6.74
 00-0037525,Jordan Mason,RB,IND,1,6.8
 00-0037525,Jordan Mason,RB,JAX,1,0.0
@@ -7107,6 +7174,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0040172,Jordan Watkins,WR,DAL,1,6.9
 00-0040172,Jordan Watkins,WR,HOU,1,1.7
 00-0040172,Jordan Watkins,WR,LA,1,0.0
+00-0040172,Jordan Watkins,WR,LAC,1,1.4
 00-0040172,Jordan Watkins,WR,LV,1,18.6
 00-0040172,Jordan Watkins,WR,MIN,1,2.9
 00-0040172,Jordan Watkins,WR,NYG,2,4.9
@@ -7139,11 +7207,12 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0041029,Jordyn Tyson,WR,CIN,1,6.8
 00-0041029,Jordyn Tyson,WR,CLE,1,5.0
 00-0041029,Jordyn Tyson,WR,GB,1,5.8
+00-0041029,Jordyn Tyson,WR,TB,1,7.8
 00-0034857,Josh Allen,QB,ARI,1,31.18
 00-0034857,Josh Allen,QB,ATL,1,15.4
 00-0034857,Josh Allen,QB,BAL,4,24.04
 00-0034857,Josh Allen,QB,CAR,1,23.22
-00-0034857,Josh Allen,QB,CHI,1,22.98
+00-0034857,Josh Allen,QB,CHI,2,27.76
 00-0034857,Josh Allen,QB,CIN,2,31.28
 00-0034857,Josh Allen,QB,CLE,2,9.74
 00-0034857,Josh Allen,QB,DAL,1,16.16
@@ -7175,7 +7244,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0041100,Josh Cameron,WR,CIN,1,6.2
 00-0041100,Josh Cameron,WR,CLE,1,10.0
 00-0041100,Josh Cameron,WR,DEN,1,0.0
-00-0041100,Josh Cameron,WR,HOU,1,0.0
+00-0041100,Josh Cameron,WR,HOU,2,2.25
 00-0041100,Josh Cameron,WR,IND,1,0.0
 00-0041100,Josh Cameron,WR,NE,1,8.2
 00-0041100,Josh Cameron,WR,NYG,1,7.4
@@ -7190,6 +7259,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0040887,Josh Cuevas,TE,DAL,1,2.4
 00-0040887,Josh Cuevas,TE,JAX,1,0.0
 00-0040887,Josh Cuevas,TE,LAC,1,6.7
+00-0040887,Josh Cuevas,TE,PIT,1,0.0
 00-0040887,Josh Cuevas,TE,TB,1,18.5
 00-0040887,Josh Cuevas,TE,TEN,1,0.0
 00-0038997,Josh Downs,WR,ARI,2,13.05
@@ -7210,7 +7280,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0038997,Josh Downs,WR,LV,2,9.35
 00-0038997,Josh Downs,WR,MIA,2,2.25
 00-0038997,Josh Downs,WR,MIN,2,7.9
-00-0038997,Josh Downs,WR,NE,1,6.0
+00-0038997,Josh Downs,WR,NE,2,3.8
 00-0038997,Josh Downs,WR,NO,1,14.2
 00-0038997,Josh Downs,WR,NYG,1,5.2
 00-0038997,Josh Downs,WR,NYJ,1,19.4
@@ -7237,7 +7307,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0035700,Josh Jacobs,RB,KC,3,19.93
 00-0035700,Josh Jacobs,RB,LA,2,17.9
 00-0035700,Josh Jacobs,RB,LAC,3,19.07
-00-0035700,Josh Jacobs,RB,MIA,2,13.9
+00-0035700,Josh Jacobs,RB,MIA,3,15.1
 00-0035700,Josh Jacobs,RB,MIN,3,9.9
 00-0035700,Josh Jacobs,RB,NE,3,8.27
 00-0035700,Josh Jacobs,RB,NO,3,12.93
@@ -7354,7 +7424,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0040429,Josh Williams,RB,BAL,1,7.7
 00-0040429,Josh Williams,RB,CIN,1,0.0
 00-0040429,Josh Williams,RB,LAC,1,0.0
-00-0040429,Josh Williams,RB,NO,1,1.1
+00-0040429,Josh Williams,RB,NO,2,4.65
 00-0040429,Josh Williams,RB,SEA,1,0.0
 00-0033949,Joshua Dobbs,QB,ARI,1,22.74
 00-0033949,Joshua Dobbs,QB,ATL,1,24.92
@@ -7455,7 +7525,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0037594,Julius Chestnut,RB,DEN,1,0.2
 00-0037594,Julius Chestnut,RB,DET,2,1.6
 00-0037594,Julius Chestnut,RB,HOU,5,0.52
-00-0037594,Julius Chestnut,RB,IND,5,0.66
+00-0037594,Julius Chestnut,RB,IND,6,0.55
 00-0037594,Julius Chestnut,RB,JAX,6,0.75
 00-0037594,Julius Chestnut,RB,KC,1,0.1
 00-0037594,Julius Chestnut,RB,LAC,4,0.0
@@ -7492,7 +7562,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0034975,Justice Hill,RB,NYG,1,17.8
 00-0034975,Justice Hill,RB,NYJ,2,1.55
 00-0034975,Justice Hill,RB,PHI,1,6.1
-00-0034975,Justice Hill,RB,PIT,6,4.87
+00-0034975,Justice Hill,RB,PIT,7,6.03
 00-0034975,Justice Hill,RB,SEA,1,4.0
 00-0034975,Justice Hill,RB,SF,1,8.7
 00-0034975,Justice Hill,RB,TB,3,9.83
@@ -7551,7 +7621,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0036355,Justin Herbert,QB,PHI,1,12.16
 00-0036355,Justin Herbert,QB,PIT,2,11.85
 00-0036355,Justin Herbert,QB,SEA,2,13.84
-00-0036355,Justin Herbert,QB,SF,1,12.04
+00-0036355,Justin Herbert,QB,SF,2,17.24
 00-0036355,Justin Herbert,QB,TB,2,9.38
 00-0036355,Justin Herbert,QB,TEN,4,19.6
 00-0036355,Justin Herbert,QB,WAS,1,14.64
@@ -7564,7 +7634,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0036322,Justin Jefferson,WR,CIN,2,13.95
 00-0036322,Justin Jefferson,WR,CLE,1,19.3
 00-0036322,Justin Jefferson,WR,DAL,2,5.25
-00-0036322,Justin Jefferson,WR,DET,9,18.62
+00-0036322,Justin Jefferson,WR,DET,10,18.7
 00-0036322,Justin Jefferson,WR,GB,9,18.37
 00-0036322,Justin Jefferson,WR,HOU,1,20.1
 00-0036322,Justin Jefferson,WR,IND,3,20.09
@@ -7585,10 +7655,10 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0036322,Justin Jefferson,WR,TB,2,14.6
 00-0036322,Justin Jefferson,WR,TEN,1,14.1
 00-0036322,Justin Jefferson,WR,WAS,2,14.3
-00-0038590,Justin Shorter,TE,CHI,1,0.0
-00-0038590,Justin Shorter,TE,KC,1,0.0
-00-0038590,Justin Shorter,TE,NE,1,0.0
-00-0038590,Justin Shorter,TE,TEN,1,0.0
+00-0038590,Justin Shorter,WR,CHI,1,0.0
+00-0038590,Justin Shorter,WR,KC,1,0.0
+00-0038590,Justin Shorter,WR,NE,1,0.0
+00-0038590,Justin Shorter,WR,TEN,1,0.0
 00-0034386,Justin Watson,WR,ARI,1,0.0
 00-0034386,Justin Watson,WR,ATL,1,2.3
 00-0034386,Justin Watson,WR,BAL,1,3.5
@@ -7640,7 +7710,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0036040,Juwan Johnson,TE,PIT,2,8.55
 00-0036040,Juwan Johnson,TE,SEA,2,6.7
 00-0036040,Juwan Johnson,TE,SF,2,7.95
-00-0036040,Juwan Johnson,TE,TB,6,11.82
+00-0036040,Juwan Johnson,TE,TB,7,11.77
 00-0036040,Juwan Johnson,TE,TEN,2,10.05
 00-0036040,Juwan Johnson,TE,WAS,1,3.2
 00-0036345,K.J. Osborn,WR,ARI,1,8.8
@@ -7653,7 +7723,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0036345,K.J. Osborn,WR,DEN,1,1.7
 00-0036345,K.J. Osborn,WR,DET,5,11.3
 00-0036345,K.J. Osborn,WR,GB,3,13.73
-00-0036345,K.J. Osborn,WR,IND,1,31.7
+00-0036345,K.J. Osborn,WR,IND,2,15.85
 00-0036345,K.J. Osborn,WR,JAX,1,10.6
 00-0036345,K.J. Osborn,WR,KC,1,9.9
 00-0036345,K.J. Osborn,WR,LAC,1,10.6
@@ -7676,6 +7746,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0041547,KC Concepcion,WR,JAX,1,7.8
 00-0041547,KC Concepcion,WR,LV,1,11.3
 00-0041547,KC Concepcion,WR,NO,1,18.8
+00-0041547,KC Concepcion,WR,NYG,1,5.6
 00-0041547,KC Concepcion,WR,NYJ,1,1.5
 00-0041547,KC Concepcion,WR,PIT,2,9.05
 00-0041547,KC Concepcion,WR,TB,1,8.2
@@ -7695,7 +7766,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0037801,KaVontae Turpin,WR,IND,1,0.0
 00-0037801,KaVontae Turpin,WR,JAX,1,0.0
 00-0037801,KaVontae Turpin,WR,KC,1,8.1
-00-0037801,KaVontae Turpin,WR,LA,2,1.15
+00-0037801,KaVontae Turpin,WR,LA,3,0.83
 00-0037801,KaVontae Turpin,WR,LAC,2,2.35
 00-0037801,KaVontae Turpin,WR,LV,1,1.0
 00-0037801,KaVontae Turpin,WR,MIA,1,1.8
@@ -7726,6 +7797,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0041052,Kaelon Black,RB,DAL,1,14.6
 00-0041052,Kaelon Black,RB,DEN,1,1.3
 00-0041052,Kaelon Black,RB,LA,2,10.5
+00-0041052,Kaelon Black,RB,LAC,1,9.1
 00-0041052,Kaelon Black,RB,LV,1,7.0
 00-0041052,Kaelon Black,RB,MIA,1,2.5
 00-0041052,Kaelon Black,RB,MIN,1,2.5
@@ -7742,7 +7814,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0040142,Kaleb Johnson,RB,IND,1,2.3
 00-0040142,Kaleb Johnson,RB,LA,1,4.2
 00-0040142,Kaleb Johnson,RB,LAC,1,0.3
-00-0040142,Kaleb Johnson,RB,MIA,1,0.4
+00-0040142,Kaleb Johnson,RB,MIA,2,0.35
 00-0040142,Kaleb Johnson,RB,MIN,3,2.13
 00-0040142,Kaleb Johnson,RB,NE,1,12.8
 00-0040142,Kaleb Johnson,RB,NO,1,1.2
@@ -7757,7 +7829,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0032464,Kalif Raymond,WR,ARI,1,0.0
 00-0032464,Kalif Raymond,WR,ATL,2,6.65
 00-0032464,Kalif Raymond,WR,BAL,2,2.7
-00-0032464,Kalif Raymond,WR,BUF,1,7.5
+00-0032464,Kalif Raymond,WR,BUF,2,7.55
 00-0032464,Kalif Raymond,WR,CAR,3,10.43
 00-0032464,Kalif Raymond,WR,CHI,6,5.43
 00-0032464,Kalif Raymond,WR,CIN,1,0.0
@@ -7802,7 +7874,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0039589,Kameron Johnson,WR,MIA,1,0.0
 00-0039589,Kameron Johnson,WR,MIN,1,0.0
 00-0039589,Kameron Johnson,WR,NE,1,1.1
-00-0039589,Kameron Johnson,WR,NO,2,0.0
+00-0039589,Kameron Johnson,WR,NO,3,0.0
 00-0039589,Kameron Johnson,WR,NYJ,1,0.0
 00-0039589,Kameron Johnson,WR,PHI,2,0.0
 00-0039589,Kameron Johnson,WR,PIT,1,0.0
@@ -7866,6 +7938,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0041096,Kaytron Allen,RB,DAL,1,2.4
 00-0041096,Kaytron Allen,RB,DEN,1,3.1
 00-0041096,Kaytron Allen,RB,DET,1,5.5
+00-0041096,Kaytron Allen,RB,GB,1,0.7
 00-0041096,Kaytron Allen,RB,IND,2,0.35
 00-0041096,Kaytron Allen,RB,NE,1,0.0
 00-0041096,Kaytron Allen,RB,NYJ,1,0.0
@@ -7879,6 +7952,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0040534,Ke'Shawn Williams,WR,IND,1,0.0
 00-0040534,Ke'Shawn Williams,WR,LAC,1,0.0
 00-0040534,Ke'Shawn Williams,WR,MIA,1,0.1
+00-0040534,Ke'Shawn Williams,WR,NYJ,1,0.0
 00-0040534,Ke'Shawn Williams,WR,PHI,1,0.0
 00-0040534,Ke'Shawn Williams,WR,PIT,1,0.0
 00-0040184,KeAndre Lambert-Smith,WR,DAL,1,2.0
@@ -7890,6 +7964,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0040184,KeAndre Lambert-Smith,WR,MIA,1,1.1
 00-0040184,KeAndre Lambert-Smith,WR,NE,1,3.4
 00-0040184,KeAndre Lambert-Smith,WR,NYG,1,0.0
+00-0040184,KeAndre Lambert-Smith,WR,SF,1,3.0
 00-0040184,KeAndre Lambert-Smith,WR,TB,1,0.0
 00-0040184,KeAndre Lambert-Smith,WR,TEN,1,0.0
 00-0040184,KeAndre Lambert-Smith,WR,WAS,1,0.0
@@ -7914,8 +7989,10 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0038454,Keaton Mitchell,RB,NYJ,2,2.25
 00-0038454,Keaton Mitchell,RB,PIT,3,2.6
 00-0038454,Keaton Mitchell,RB,SEA,2,15.85
+00-0038454,Keaton Mitchell,RB,SF,1,1.9
 00-0038454,Keaton Mitchell,RB,TB,1,1.8
 00-0039577,Kedon Slovis,QB,JAX,1,-0.08
+00-0039577,Kedon Slovis,QB,NYJ,1,2.68
 00-0039577,Kedon Slovis,QB,PHI,1,21.36
 00-0039577,Kedon Slovis,QB,SEA,1,0.0
 00-0039577,Kedon Slovis,QB,WAS,1,6.82
@@ -7932,6 +8009,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0030279,Keenan Allen,WR,JAX,3,14.7
 00-0030279,Keenan Allen,WR,KC,5,10.36
 00-0030279,Keenan Allen,WR,LA,3,7.53
+00-0030279,Keenan Allen,WR,LAC,1,3.3
 00-0030279,Keenan Allen,WR,LV,5,13.54
 00-0030279,Keenan Allen,WR,MIA,3,14.03
 00-0030279,Keenan Allen,WR,MIN,6,18.43
@@ -8004,7 +8082,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0033307,Kendrick Bourne,WR,SF,1,4.2
 00-0033307,Kendrick Bourne,WR,TB,1,19.2
 00-0033307,Kendrick Bourne,WR,TEN,2,5.9
-00-0036842,Kene Nwangwu,RB,ARI,1,0.0
+00-0036842,Kene Nwangwu,RB,ARI,2,0.0
 00-0036842,Kene Nwangwu,RB,BAL,1,0.0
 00-0036842,Kene Nwangwu,RB,BUF,3,0.6
 00-0036842,Kene Nwangwu,RB,CAR,1,0.0
@@ -8045,6 +8123,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0038134,Kenneth Walker III,RB,LV,2,23.9
 00-0038134,Kenneth Walker III,RB,MIA,1,21.3
 00-0038134,Kenneth Walker III,RB,MIN,2,12.15
+00-0038134,Kenneth Walker III,RB,NE,1,24.8
 00-0038134,Kenneth Walker III,RB,NO,2,16.4
 00-0038134,Kenneth Walker III,RB,NYG,3,13.57
 00-0038134,Kenneth Walker III,RB,NYJ,3,19.37
@@ -8089,7 +8168,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0038102,Kenny Pickett,QB,BAL,3,8.29
 00-0038102,Kenny Pickett,QB,BUF,1,12.08
 00-0038102,Kenny Pickett,QB,CHI,1,2.4
-00-0038102,Kenny Pickett,QB,CIN,2,13.81
+00-0038102,Kenny Pickett,QB,CIN,3,9.37
 00-0038102,Kenny Pickett,QB,CLE,3,9.77
 00-0038102,Kenny Pickett,QB,DAL,2,8.16
 00-0038102,Kenny Pickett,QB,DEN,2,4.24
@@ -8119,6 +8198,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0036510,Kenny Yeboah,TE,LA,1,0.0
 00-0036510,Kenny Yeboah,TE,MIA,3,1.33
 00-0036510,Kenny Yeboah,TE,WAS,1,0.0
+00-0041032,Kenyon Sadiq,TE,ARI,1,14.8
 00-0041032,Kenyon Sadiq,TE,BUF,1,1.3
 00-0041032,Kenyon Sadiq,TE,CHI,1,0.0
 00-0041032,Kenyon Sadiq,TE,CLE,1,0.3
@@ -8135,6 +8215,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0039901,Keon Coleman,WR,ATL,1,4.1
 00-0039901,Keon Coleman,WR,BAL,3,11.57
 00-0039901,Keon Coleman,WR,CAR,1,6.0
+00-0039901,Keon Coleman,WR,CHI,1,11.3
 00-0039901,Keon Coleman,WR,CIN,1,3.6
 00-0039901,Keon Coleman,WR,DET,2,9.85
 00-0039901,Keon Coleman,WR,GB,1,2.5
@@ -8170,6 +8251,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0041529,Kevin Coleman Jr.,WR,CIN,1,12.0
 00-0041529,Kevin Coleman Jr.,WR,DEN,1,3.9
 00-0041529,Kevin Coleman Jr.,WR,DET,1,1.6
+00-0041529,Kevin Coleman Jr.,WR,GB,1,12.3
 00-0041529,Kevin Coleman Jr.,WR,IND,1,1.6
 00-0041529,Kevin Coleman Jr.,WR,KC,1,1.3
 00-0041529,Kevin Coleman Jr.,WR,LV,1,0.0
@@ -8228,12 +8310,12 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0036906,Khalil Herbert,RB,SF,2,7.55
 00-0036906,Khalil Herbert,RB,TB,2,4.65
 00-0036906,Khalil Herbert,RB,TEN,2,0.4
-00-0036906,Khalil Herbert,RB,WAS,2,7.5
+00-0036906,Khalil Herbert,RB,WAS,3,6.3
 00-0037261,Khalil Shakir,WR,ARI,1,13.2
 00-0037261,Khalil Shakir,WR,ATL,1,6.3
 00-0037261,Khalil Shakir,WR,BAL,4,9.57
 00-0037261,Khalil Shakir,WR,CAR,1,20.8
-00-0037261,Khalil Shakir,WR,CHI,1,3.5
+00-0037261,Khalil Shakir,WR,CHI,2,14.25
 00-0037261,Khalil Shakir,WR,CIN,2,9.65
 00-0037261,Khalil Shakir,WR,CLE,1,7.4
 00-0037261,Khalil Shakir,WR,DAL,1,0.0
@@ -8292,7 +8374,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0029604,Kirk Cousins,QB,CHI,3,14.66
 00-0029604,Kirk Cousins,QB,DAL,2,9.99
 00-0029604,Kirk Cousins,QB,DEN,1,4.92
-00-0029604,Kirk Cousins,QB,DET,2,21.65
+00-0029604,Kirk Cousins,QB,DET,3,20.69
 00-0029604,Kirk Cousins,QB,GB,4,15.55
 00-0029604,Kirk Cousins,QB,IND,1,32.4
 00-0029604,Kirk Cousins,QB,KC,3,17.85
@@ -8336,6 +8418,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0040590,Konata Mumpfield,WR,ATL,1,3.0
 00-0040590,Konata Mumpfield,WR,BAL,1,1.7
 00-0040590,Konata Mumpfield,WR,CAR,1,0.0
+00-0040590,Konata Mumpfield,WR,DAL,1,16.9
 00-0040590,Konata Mumpfield,WR,DEN,1,19.3
 00-0040590,Konata Mumpfield,WR,DET,1,0.0
 00-0040590,Konata Mumpfield,WR,GB,1,10.9
@@ -8364,6 +8447,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0040014,Kyle McCord,QB,IND,1,12.76
 00-0040014,Kyle McCord,QB,NYJ,1,9.82
 00-0040236,Kyle Monangai,RB,BAL,1,2.4
+00-0040236,Kyle Monangai,RB,BUF,1,12.9
 00-0040236,Kyle Monangai,RB,CAR,1,20.4
 00-0040236,Kyle Monangai,RB,CIN,1,22.8
 00-0040236,Kyle Monangai,RB,CLE,1,3.3
@@ -8411,7 +8495,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0036970,Kyle Pitts,TE,SF,3,12.43
 00-0036970,Kyle Pitts,TE,TB,7,17.77
 00-0036970,Kyle Pitts,TE,TEN,1,6.5
-00-0036970,Kyle Pitts,TE,WAS,3,15.57
+00-0036970,Kyle Pitts,TE,WAS,4,16.1
 00-0040131,Kyle Williams,WR,ATL,1,0.0
 00-0040131,Kyle Williams,WR,BAL,1,12.6
 00-0040131,Kyle Williams,WR,BUF,3,0.0
@@ -8421,6 +8505,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0040131,Kyle Williams,WR,DET,1,0.0
 00-0040131,Kyle Williams,WR,GB,1,0.0
 00-0040131,Kyle Williams,WR,JAX,1,4.4
+00-0040131,Kyle Williams,WR,KC,1,3.3
 00-0040131,Kyle Williams,WR,LAC,1,0.0
 00-0040131,Kyle Williams,WR,LV,2,10.15
 00-0040131,Kyle Williams,WR,MIA,2,5.9
@@ -8489,6 +8574,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0037840,Kyren Williams,RB,CHI,1,20.4
 00-0037840,Kyren Williams,RB,CIN,1,8.5
 00-0037840,Kyren Williams,RB,CLE,1,20.2
+00-0037840,Kyren Williams,RB,DAL,1,13.9
 00-0037840,Kyren Williams,RB,DEN,2,12.45
 00-0037840,Kyren Williams,RB,DET,2,18.1
 00-0037840,Kyren Williams,RB,GB,3,10.9
@@ -8554,6 +8640,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0039915,Ladd McConkey,WR,PHI,1,2.2
 00-0039915,Ladd McConkey,WR,PIT,2,14.05
 00-0039915,Ladd McConkey,WR,SEA,1,0.0
+00-0039915,Ladd McConkey,WR,SF,1,4.3
 00-0039915,Ladd McConkey,WR,TB,2,17.0
 00-0039915,Ladd McConkey,WR,TEN,2,8.4
 00-0039915,Ladd McConkey,WR,WAS,1,14.9
@@ -8588,6 +8675,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0040568,Lan Larison,RB,BUF,1,0.0
 00-0040568,Lan Larison,RB,DET,1,9.7
 00-0040568,Lan Larison,RB,GB,1,0.4
+00-0040568,Lan Larison,RB,KC,1,0.2
 00-0040568,Lan Larison,RB,LAC,1,0.4
 00-0040568,Lan Larison,RB,MIA,1,0.6
 00-0040568,Lan Larison,RB,MIN,1,0.6
@@ -8607,7 +8695,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0032951,Laquon Treadwell,WR,NYJ,1,3.5
 00-0032951,Laquon Treadwell,WR,PHI,1,10.6
 00-0032951,Laquon Treadwell,WR,PIT,3,2.67
-00-0032951,Laquon Treadwell,WR,TEN,1,4.1
+00-0032951,Laquon Treadwell,WR,TEN,2,3.15
 00-0032951,Laquon Treadwell,WR,WAS,1,9.2
 00-0040238,LeQuint Allen Jr.,RB,ARI,1,0.2
 00-0040238,LeQuint Allen Jr.,RB,BAL,1,0.0
@@ -8628,6 +8716,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0040238,LeQuint Allen Jr.,RB,SEA,1,2.2
 00-0040238,LeQuint Allen Jr.,RB,SF,1,1.7
 00-0040238,LeQuint Allen Jr.,RB,TEN,3,1.03
+00-0038409,Lew Nichols III,RB,BAL,1,0.0
 00-0038409,Lew Nichols III,RB,CIN,2,2.75
 00-0038409,Lew Nichols III,RB,CLE,1,0.0
 00-0038409,Lew Nichols III,RB,DEN,1,0.0
@@ -8766,6 +8855,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0038547,Luke Schoonmaker,TE,WAS,4,5.95
 00-0040735,Luther Burden III,WR,ATL,1,17.5
 00-0040735,Luther Burden III,WR,BAL,1,0.9
+00-0040735,Luther Burden III,WR,BUF,1,21.2
 00-0040735,Luther Burden III,WR,CAR,1,9.5
 00-0040735,Luther Burden III,WR,CLE,1,14.4
 00-0040735,Luther Burden III,WR,DAL,1,19.8
@@ -8797,6 +8887,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0036972,Mac Jones,QB,HOU,2,19.01
 00-0036972,Mac Jones,QB,IND,4,7.34
 00-0036972,Mac Jones,QB,LA,2,22.62
+00-0036972,Mac Jones,QB,LAC,1,-0.2
 00-0036972,Mac Jones,QB,LV,4,6.74
 00-0036972,Mac Jones,QB,MIA,5,10.11
 00-0036972,Mac Jones,QB,MIN,3,9.54
@@ -8823,7 +8914,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0033555,Mack Hollins,WR,HOU,3,7.33
 00-0033555,Mack Hollins,WR,IND,2,8.2
 00-0033555,Mack Hollins,WR,JAX,4,5.25
-00-0033555,Mack Hollins,WR,KC,3,2.73
+00-0033555,Mack Hollins,WR,KC,4,4.1
 00-0033555,Mack Hollins,WR,LA,2,11.95
 00-0033555,Mack Hollins,WR,LAC,3,7.77
 00-0033555,Mack Hollins,WR,LV,1,1.3
@@ -8848,6 +8939,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0040867,Makai Lemon,WR,LA,1,5.7
 00-0040867,Makai Lemon,WR,NYG,1,12.1
 00-0040867,Makai Lemon,WR,PIT,1,1.3
+00-0040867,Makai Lemon,WR,SEA,1,10.4
 00-0040867,Makai Lemon,WR,TEN,1,1.9
 00-0040867,Makai Lemon,WR,WAS,2,7.1
 00-0039920,Malachi Corley,WR,ARI,1,1.2
@@ -8865,6 +8957,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0039920,Malachi Corley,WR,MIN,1,1.1
 00-0039920,Malachi Corley,WR,NE,1,3.1
 00-0039920,Malachi Corley,WR,NO,1,0.0
+00-0039920,Malachi Corley,WR,NYG,1,0.0
 00-0039920,Malachi Corley,WR,NYJ,2,1.6
 00-0039920,Malachi Corley,WR,PIT,3,0.47
 00-0039920,Malachi Corley,WR,SEA,1,0.8
@@ -8872,6 +8965,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0039920,Malachi Corley,WR,TB,1,0.0
 00-0039920,Malachi Corley,WR,TEN,3,0.53
 00-0041042,Malachi Fields,WR,ARI,1,13.2
+00-0041042,Malachi Fields,WR,CLE,1,1.5
 00-0041042,Malachi Fields,WR,DAL,1,4.5
 00-0041042,Malachi Fields,WR,HOU,1,12.3
 00-0041042,Malachi Fields,WR,IND,1,24.0
@@ -8933,7 +9027,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0039337,Malik Nabers,WR,ATL,1,13.8
 00-0039337,Malik Nabers,WR,BAL,1,24.2
 00-0039337,Malik Nabers,WR,CAR,1,10.8
-00-0039337,Malik Nabers,WR,CLE,1,28.2
+00-0039337,Malik Nabers,WR,CLE,2,24.8
 00-0039337,Malik Nabers,WR,DAL,4,22.25
 00-0039337,Malik Nabers,WR,HOU,1,18.1
 00-0039337,Malik Nabers,WR,IND,2,23.9
@@ -8984,6 +9078,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0038128,Malik Willis,QB,CIN,1,18.88
 00-0038128,Malik Willis,QB,DEN,1,-2.4
 00-0038128,Malik Willis,QB,DET,1,3.82
+00-0038128,Malik Willis,QB,GB,1,12.2
 00-0038128,Malik Willis,QB,HOU,2,5.83
 00-0038128,Malik Willis,QB,IND,1,12.98
 00-0038128,Malik Willis,QB,JAX,1,8.54
@@ -9023,7 +9118,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0024243,Marcedes Lewis,TE,MIA,1,11.2
 00-0024243,Marcedes Lewis,TE,NYG,1,7.2
 00-0032268,Marcus Mariota,QB,ARI,1,-0.3
-00-0032268,Marcus Mariota,QB,ATL,1,16.24
+00-0032268,Marcus Mariota,QB,ATL,2,8.58
 00-0032268,Marcus Mariota,QB,CAR,3,19.92
 00-0032268,Marcus Mariota,QB,CHI,1,17.74
 00-0032268,Marcus Mariota,QB,CIN,1,12.06
@@ -9072,7 +9167,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0034753,Mark Andrews,TE,NYG,2,17.0
 00-0034753,Mark Andrews,TE,NYJ,2,6.15
 00-0034753,Mark Andrews,TE,PHI,1,18.9
-00-0034753,Mark Andrews,TE,PIT,7,8.36
+00-0034753,Mark Andrews,TE,PIT,8,7.97
 00-0034753,Mark Andrews,TE,SEA,1,17.0
 00-0034753,Mark Andrews,TE,TB,3,9.43
 00-0034753,Mark Andrews,TE,TEN,2,12.3
@@ -9150,7 +9245,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0039849,Marvin Harrison Jr.,WR,DET,1,17.4
 00-0039849,Marvin Harrison Jr.,WR,GB,2,3.9
 00-0039849,Marvin Harrison Jr.,WR,IND,1,5.2
-00-0039849,Marvin Harrison Jr.,WR,JAX,1,6.4
+00-0039849,Marvin Harrison Jr.,WR,JAX,2,11.1
 00-0039849,Marvin Harrison Jr.,WR,LA,2,22.3
 00-0039849,Marvin Harrison Jr.,WR,LAC,3,4.47
 00-0039849,Marvin Harrison Jr.,WR,MIA,1,23.1
@@ -9181,7 +9276,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0038976,Marvin Mims Jr.,WR,JAX,1,5.9
 00-0038976,Marvin Mims Jr.,WR,KC,8,4.9
 00-0038976,Marvin Mims Jr.,WR,LAC,6,3.32
-00-0038976,Marvin Mims Jr.,WR,LV,6,4.93
+00-0038976,Marvin Mims Jr.,WR,LV,7,4.23
 00-0038976,Marvin Mims Jr.,WR,MIA,2,11.2
 00-0038976,Marvin Mims Jr.,WR,MIN,1,3.2
 00-0038976,Marvin Mims Jr.,WR,NE,1,9.3
@@ -9205,7 +9300,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0036176,Mason Kinsey,WR,NE,1,0.0
 00-0036176,Mason Kinsey,WR,NO,1,4.4
 00-0036176,Mason Kinsey,WR,SEA,2,0.8
-00-0034771,Mason Rudolph,QB,BAL,1,7.98
+00-0034771,Mason Rudolph,QB,BAL,2,12.12
 00-0034771,Mason Rudolph,QB,BUF,2,3.95
 00-0034771,Mason Rudolph,QB,CHI,1,7.54
 00-0034771,Mason Rudolph,QB,CIN,4,11.43
@@ -9218,6 +9313,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0034771,Mason Rudolph,QB,MIA,1,3.4
 00-0034771,Mason Rudolph,QB,NE,2,8.9
 00-0034771,Mason Rudolph,QB,SEA,2,5.97
+00-0040736,Mason Taylor,TE,ARI,1,13.7
 00-0040736,Mason Taylor,TE,ATL,1,4.1
 00-0040736,Mason Taylor,TE,BAL,1,5.1
 00-0040736,Mason Taylor,TE,BUF,2,3.75
@@ -9258,6 +9354,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0040667,Matthew Golden,WR,DEN,1,8.5
 00-0040667,Matthew Golden,WR,DET,2,6.75
 00-0040667,Matthew Golden,WR,LA,1,4.9
+00-0040667,Matthew Golden,WR,MIA,1,8.4
 00-0040667,Matthew Golden,WR,MIN,3,9.77
 00-0040667,Matthew Golden,WR,NE,1,32.4
 00-0040667,Matthew Golden,WR,NO,1,25.6
@@ -9273,6 +9370,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0040879,Matthew Hibner,TE,HOU,1,5.7
 00-0040879,Matthew Hibner,TE,IND,1,2.3
 00-0040879,Matthew Hibner,TE,JAX,1,1.5
+00-0040879,Matthew Hibner,TE,PIT,1,1.8
 00-0040879,Matthew Hibner,TE,TB,1,6.7
 00-0040879,Matthew Hibner,TE,TEN,1,5.4
 00-0026498,Matthew Stafford,QB,ARI,9,16.57
@@ -9283,7 +9381,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0026498,Matthew Stafford,QB,CHI,1,4.86
 00-0026498,Matthew Stafford,QB,CIN,1,11.46
 00-0026498,Matthew Stafford,QB,CLE,1,22.96
-00-0026498,Matthew Stafford,QB,DAL,2,10.85
+00-0026498,Matthew Stafford,QB,DAL,3,12.23
 00-0026498,Matthew Stafford,QB,DEN,1,20.9
 00-0026498,Matthew Stafford,QB,DET,2,17.8
 00-0026498,Matthew Stafford,QB,GB,2,8.0
@@ -9318,10 +9416,12 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0040494,Max Brosmer,QB,LAC,1,0.52
 00-0040494,Max Brosmer,QB,NYG,1,1.78
 00-0040494,Max Brosmer,QB,SEA,1,-3.06
+00-0040618,Max Hurleman,WR,BAL,1,2.1
 00-0040618,Max Hurleman,WR,DEN,1,0.0
 00-0040618,Max Hurleman,WR,HOU,1,7.6
 00-0040618,Max Hurleman,WR,JAX,1,0.0
 00-0040618,Max Hurleman,WR,PHI,1,18.1
+00-0041510,Max Klare,TE,DAL,1,4.5
 00-0041510,Max Klare,TE,KC,1,8.6
 00-0041510,Max Klare,TE,SF,1,2.1
 00-0035140,Mecole Hardman,WR,ARI,1,10.6
@@ -9386,7 +9486,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0039066,Michael Mayer,TE,CHI,1,3.3
 00-0039066,Michael Mayer,TE,CLE,2,10.35
 00-0039066,Michael Mayer,TE,DAL,1,4.3
-00-0039066,Michael Mayer,TE,DEN,4,2.43
+00-0039066,Michael Mayer,TE,DEN,5,2.7
 00-0039066,Michael Mayer,TE,DET,1,2.9
 00-0039066,Michael Mayer,TE,GB,1,5.9
 00-0039066,Michael Mayer,TE,HOU,1,2.0
@@ -9427,7 +9527,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0039917,Michael Penix Jr.,QB,WAS,2,14.97
 00-0036252,Michael Pittman,WR,ARI,1,4.0
 00-0036252,Michael Pittman,WR,ATL,2,6.35
-00-0036252,Michael Pittman,WR,BAL,1,16.7
+00-0036252,Michael Pittman,WR,BAL,2,8.8
 00-0036252,Michael Pittman,WR,CAR,1,14.4
 00-0036252,Michael Pittman,WR,CHI,1,7.6
 00-0036252,Michael Pittman,WR,CIN,2,11.55
@@ -9499,7 +9599,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0031408,Mike Evans,WR,JAX,1,27.6
 00-0031408,Mike Evans,WR,KC,1,30.3
 00-0031408,Mike Evans,WR,LA,3,9.57
-00-0031408,Mike Evans,WR,LAC,1,36.9
+00-0031408,Mike Evans,WR,LAC,2,26.25
 00-0031408,Mike Evans,WR,LV,1,10.9
 00-0031408,Mike Evans,WR,MIA,2,10.25
 00-0031408,Mike Evans,WR,MIN,2,20.75
@@ -9516,7 +9616,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0034829,Mike Gesicki,TE,ATL,1,3.1
 00-0034829,Mike Gesicki,TE,BAL,6,6.63
 00-0034829,Mike Gesicki,TE,BUF,5,7.94
-00-0034829,Mike Gesicki,TE,CAR,1,0.1
+00-0034829,Mike Gesicki,TE,CAR,2,0.05
 00-0034829,Mike Gesicki,TE,CHI,1,1.3
 00-0034829,Mike Gesicki,TE,CIN,1,4.3
 00-0034829,Mike Gesicki,TE,CLE,6,2.93
@@ -9544,7 +9644,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0034829,Mike Gesicki,TE,WAS,3,7.13
 00-0040878,Mike Washington Jr.,RB,BUF,1,6.0
 00-0040878,Mike Washington Jr.,RB,CLE,1,1.9
-00-0040878,Mike Washington Jr.,RB,DEN,1,4.2
+00-0040878,Mike Washington Jr.,RB,DEN,2,5.3
 00-0040878,Mike Washington Jr.,RB,KC,1,2.7
 00-0040878,Mike Washington Jr.,RB,LA,1,2.7
 00-0040878,Mike Washington Jr.,RB,LAC,2,3.25
@@ -9580,6 +9680,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0040187,Mitchell Evans,TE,ATL,3,3.0
 00-0040187,Mitchell Evans,TE,BAL,1,15.4
 00-0040187,Mitchell Evans,TE,CHI,1,1.9
+00-0040187,Mitchell Evans,TE,CIN,1,4.9
 00-0040187,Mitchell Evans,TE,CLE,1,6.6
 00-0040187,Mitchell Evans,TE,DAL,1,3.1
 00-0040187,Mitchell Evans,TE,DEN,1,4.0
@@ -9659,7 +9760,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0040506,Myles Price,WR,CIN,1,0.0
 00-0040506,Myles Price,WR,CLE,1,0.0
 00-0040506,Myles Price,WR,DAL,1,0.0
-00-0040506,Myles Price,WR,DET,3,0.0
+00-0040506,Myles Price,WR,DET,4,1.75
 00-0040506,Myles Price,WR,GB,3,5.37
 00-0040506,Myles Price,WR,IND,1,0.0
 00-0040506,Myles Price,WR,LAC,1,0.0
@@ -9727,7 +9828,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0041503,Nate Boerkircher,TE,CHI,1,3.0
 00-0041503,Nate Boerkircher,TE,CIN,1,2.5
 00-0041503,Nate Boerkircher,TE,CLE,1,1.9
-00-0041503,Nate Boerkircher,TE,HOU,1,8.8
+00-0041503,Nate Boerkircher,TE,HOU,2,4.4
 00-0041503,Nate Boerkircher,TE,IND,1,10.1
 00-0041503,Nate Boerkircher,TE,NE,1,0.0
 00-0041503,Nate Boerkircher,TE,PHI,1,4.0
@@ -9773,6 +9874,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0040058,Nick Kallerup,TE,LA,1,0.0
 00-0040058,Nick Kallerup,TE,MIN,1,0.0
 00-0040058,Nick Kallerup,TE,NYG,1,0.0
+00-0040058,Nick Kallerup,TE,PHI,1,1.7
 00-0033319,Nick Mullens,QB,ATL,1,-0.2
 00-0033319,Nick Mullens,QB,CHI,2,2.0
 00-0033319,Nick Mullens,QB,CIN,1,17.12
@@ -9794,6 +9896,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0037317,Nick Muse,TE,PIT,1,0.0
 00-0037317,Nick Muse,TE,SF,1,8.2
 00-0037317,Nick Muse,TE,TB,1,0.0
+00-0037317,Nick Muse,TE,WAS,1,0.0
 00-0036182,Nick Westbrook-Ikhine,WR,ATL,2,6.55
 00-0036182,Nick Westbrook-Ikhine,WR,BAL,2,4.85
 00-0036182,Nick Westbrook-Ikhine,WR,BUF,4,3.25
@@ -9831,7 +9934,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0036554,Nico Collins,WR,DAL,2,20.1
 00-0036554,Nico Collins,WR,DEN,3,19.47
 00-0036554,Nico Collins,WR,IND,6,20.12
-00-0036554,Nico Collins,WR,JAX,8,18.53
+00-0036554,Nico Collins,WR,JAX,9,17.43
 00-0036554,Nico Collins,WR,KC,2,14.55
 00-0036554,Nico Collins,WR,LA,1,5.5
 00-0036554,Nico Collins,WR,LAC,3,11.8
@@ -9854,7 +9957,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0038519,Nikko Remigio,WR,DET,1,0.0
 00-0038519,Nikko Remigio,WR,HOU,1,0.0
 00-0038519,Nikko Remigio,WR,IND,3,0.0
-00-0038519,Nikko Remigio,WR,JAX,1,0.0
+00-0038519,Nikko Remigio,WR,JAX,2,0.0
 00-0038519,Nikko Remigio,WR,LAC,4,0.0
 00-0038519,Nikko Remigio,WR,LV,2,0.0
 00-0038519,Nikko Remigio,WR,MIA,1,0.0
@@ -9917,7 +10020,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0035644,Noah Fant,TE,PHI,1,4.6
 00-0035644,Noah Fant,TE,PIT,4,8.75
 00-0035644,Noah Fant,TE,SF,5,7.92
-00-0035644,Noah Fant,TE,TB,1,6.4
+00-0035644,Noah Fant,TE,TB,2,4.55
 00-0035644,Noah Fant,TE,TEN,1,0.0
 00-0035644,Noah Fant,TE,WAS,1,2.6
 00-0036637,Noah Gray,TE,ARI,2,3.55
@@ -9939,7 +10042,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0036637,Noah Gray,TE,LV,9,4.47
 00-0036637,Noah Gray,TE,MIA,2,6.65
 00-0036637,Noah Gray,TE,MIN,1,4.1
-00-0036637,Noah Gray,TE,NE,1,5.7
+00-0036637,Noah Gray,TE,NE,2,4.35
 00-0036637,Noah Gray,TE,NO,1,4.9
 00-0036637,Noah Gray,TE,NYG,1,4.7
 00-0036637,Noah Gray,TE,NYJ,2,6.25
@@ -10030,6 +10133,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0040198,Ollie Gordon II,RB,SF,1,0.7
 00-0040198,Ollie Gordon II,RB,TB,1,0.0
 00-0040198,Ollie Gordon II,RB,WAS,1,10.5
+00-0041511,Omar Cooper Jr.,WR,ARI,1,2.4
 00-0041511,Omar Cooper Jr.,WR,DEN,1,4.9
 00-0041511,Omar Cooper Jr.,WR,KC,1,13.8
 00-0041511,Omar Cooper Jr.,WR,MIA,1,22.5
@@ -10049,6 +10153,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0040666,Omarion Hampton,RB,NYJ,1,10.3
 00-0040666,Omarion Hampton,RB,PHI,1,14.7
 00-0040666,Omarion Hampton,RB,SEA,1,13.3
+00-0040666,Omarion Hampton,RB,SF,1,8.6
 00-0040666,Omarion Hampton,RB,TB,1,4.9
 00-0040666,Omarion Hampton,RB,WAS,1,13.0
 00-0040189,Oronde Gadsden II,TE,ARI,1,5.2
@@ -10069,6 +10174,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0040189,Oronde Gadsden II,TE,PHI,1,1.7
 00-0040189,Oronde Gadsden II,TE,PIT,1,4.3
 00-0040189,Oronde Gadsden II,TE,SEA,1,8.8
+00-0040189,Oronde Gadsden II,TE,SF,1,1.7
 00-0040189,Oronde Gadsden II,TE,TB,1,0.0
 00-0040189,Oronde Gadsden II,TE,TEN,1,11.8
 00-0040189,Oronde Gadsden II,TE,WAS,1,2.4
@@ -10081,6 +10187,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0041041,Oscar Delp,TE,MIN,1,0.0
 00-0041041,Oscar Delp,TE,NYG,1,3.0
 00-0041041,Oscar Delp,TE,PIT,1,1.2
+00-0041041,Oscar Delp,TE,TB,1,2.0
 00-0038458,Owen Wright,RB,BUF,1,0.0
 00-0038458,Owen Wright,RB,LA,1,0.6
 00-0038606,Parker Washington,WR,ARI,1,18.1
@@ -10094,7 +10201,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0038606,Parker Washington,WR,DEN,2,21.65
 00-0038606,Parker Washington,WR,DET,1,2.0
 00-0038606,Parker Washington,WR,GB,1,7.6
-00-0038606,Parker Washington,WR,HOU,5,12.0
+00-0038606,Parker Washington,WR,HOU,6,11.38
 00-0038606,Parker Washington,WR,IND,3,10.7
 00-0038606,Parker Washington,WR,KC,1,9.6
 00-0038606,Parker Washington,WR,LA,1,10.2
@@ -10142,7 +10249,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0040134,Pat Bryant,WR,KC,2,10.7
 00-0040134,Pat Bryant,WR,LA,1,14.4
 00-0040134,Pat Bryant,WR,LAC,1,7.1
-00-0040134,Pat Bryant,WR,LV,3,6.23
+00-0040134,Pat Bryant,WR,LV,4,10.02
 00-0040134,Pat Bryant,WR,MIA,1,31.5
 00-0040134,Pat Bryant,WR,NYG,1,1.6
 00-0040134,Pat Bryant,WR,NYJ,2,11.05
@@ -10152,7 +10259,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0040134,Pat Bryant,WR,WAS,1,7.2
 00-0036894,Pat Freiermuth,TE,ARI,1,5.9
 00-0036894,Pat Freiermuth,TE,ATL,3,10.97
-00-0036894,Pat Freiermuth,TE,BAL,7,6.0
+00-0036894,Pat Freiermuth,TE,BAL,8,6.42
 00-0036894,Pat Freiermuth,TE,BUF,1,3.2
 00-0036894,Pat Freiermuth,TE,CHI,1,10.9
 00-0036894,Pat Freiermuth,TE,CIN,9,15.37
@@ -10198,7 +10305,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0033873,Patrick Mahomes,QB,LV,8,20.13
 00-0033873,Patrick Mahomes,QB,MIA,2,15.87
 00-0033873,Patrick Mahomes,QB,MIN,1,19.24
-00-0033873,Patrick Mahomes,QB,NE,1,15.7
+00-0033873,Patrick Mahomes,QB,NE,2,11.08
 00-0033873,Patrick Mahomes,QB,NO,1,13.44
 00-0033873,Patrick Mahomes,QB,NYG,1,13.16
 00-0033873,Patrick Mahomes,QB,NYJ,2,14.85
@@ -10249,7 +10356,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0039050,Payne Durham,TE,LV,1,0.0
 00-0039050,Payne Durham,TE,MIN,1,0.0
 00-0039050,Payne Durham,TE,NE,1,0.0
-00-0039050,Payne Durham,TE,NO,2,4.8
+00-0039050,Payne Durham,TE,NO,3,3.7
 00-0039050,Payne Durham,TE,NYG,1,3.6
 00-0039050,Payne Durham,TE,PHI,2,0.0
 00-0039050,Payne Durham,TE,SEA,1,0.0
@@ -10274,13 +10381,27 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0033439,Pharaoh Brown,TE,PHI,1,0.0
 00-0033439,Pharaoh Brown,TE,PIT,1,1.4
 00-0033439,Pharaoh Brown,TE,SF,2,0.0
-00-0033439,Pharaoh Brown,TE,TEN,1,1.7
+00-0033439,Pharaoh Brown,TE,TEN,2,0.85
 00-0033439,Pharaoh Brown,TE,WAS,1,0.0
 00-0040021,Phil Mafah,RB,NYG,1,10.9
 00-0040021,Phil Mafah,RB,SF,1,2.1
 00-0022942,Philip Rivers,QB,JAX,1,7.78
 00-0022942,Philip Rivers,QB,SEA,1,6.8
 00-0022942,Philip Rivers,QB,SF,1,17.08
+00-0032208,Phillip Dorsett,WR,CHI,1,2.5
+00-0032208,Phillip Dorsett,WR,CLE,1,3.8
+00-0032208,Phillip Dorsett,WR,DAL,1,3.8
+00-0032208,Phillip Dorsett,WR,IND,1,0.0
+00-0032208,Phillip Dorsett,WR,JAX,2,2.2
+00-0032208,Phillip Dorsett,WR,KC,1,0.0
+00-0032208,Phillip Dorsett,WR,LAC,2,0.0
+00-0032208,Phillip Dorsett,WR,LV,2,6.25
+00-0032208,Phillip Dorsett,WR,MIA,1,1.5
+00-0032208,Phillip Dorsett,WR,NYG,1,4.2
+00-0032208,Phillip Dorsett,WR,NYJ,1,0.0
+00-0032208,Phillip Dorsett,WR,PHI,1,9.9
+00-0032208,Phillip Dorsett,WR,TEN,2,4.55
+00-0032208,Phillip Dorsett,WR,WAS,1,0.0
 00-0038098,Pierre Strong,RB,ARI,2,9.1
 00-0038098,Pierre Strong,RB,BAL,3,2.07
 00-0038098,Pierre Strong,RB,CAR,1,0.2
@@ -10363,6 +10484,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0038544,Quentin Johnston,WR,PHI,1,2.8
 00-0038544,Quentin Johnston,WR,PIT,2,10.8
 00-0038544,Quentin Johnston,WR,SEA,1,5.0
+00-0038544,Quentin Johnston,WR,SF,1,12.2
 00-0038544,Quentin Johnston,WR,TB,2,9.7
 00-0038544,Quentin Johnston,WR,TEN,3,9.13
 00-0038544,Quentin Johnston,WR,WAS,1,6.9
@@ -10388,6 +10510,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0036271,Quez Watkins,WR,WAS,2,5.0
 00-0040234,Quinn Ewers,QB,CIN,1,6.9
 00-0040234,Quinn Ewers,QB,CLE,1,2.12
+00-0040234,Quinn Ewers,QB,HOU,1,1.9
 00-0040234,Quinn Ewers,QB,IND,1,0.32
 00-0040234,Quinn Ewers,QB,NE,1,8.38
 00-0040234,Quinn Ewers,QB,TB,1,15.78
@@ -10417,6 +10540,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0036590,Quintin Morris,TE,CLE,1,0.0
 00-0036590,Quintin Morris,TE,DEN,2,1.6
 00-0036590,Quintin Morris,TE,DET,2,0.65
+00-0036590,Quintin Morris,TE,HOU,1,0.0
 00-0036590,Quintin Morris,TE,IND,3,0.0
 00-0036590,Quintin Morris,TE,KC,3,0.0
 00-0036590,Quintin Morris,TE,LAC,1,2.1
@@ -10438,7 +10562,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0040730,RJ Harvey,RB,KC,3,11.57
 00-0040730,RJ Harvey,RB,LA,1,10.7
 00-0040730,RJ Harvey,RB,LAC,3,3.2
-00-0040730,RJ Harvey,RB,LV,2,12.9
+00-0040730,RJ Harvey,RB,LV,3,12.5
 00-0040730,RJ Harvey,RB,MIA,1,17.6
 00-0040730,RJ Harvey,RB,NYG,1,7.2
 00-0040730,RJ Harvey,RB,NYJ,2,10.8
@@ -10448,7 +10572,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0040730,RJ Harvey,RB,TEN,1,7.9
 00-0040730,RJ Harvey,RB,WAS,1,21.2
 00-0037256,Rachaad White,RB,ARI,3,7.93
-00-0037256,Rachaad White,RB,ATL,8,9.7
+00-0037256,Rachaad White,RB,ATL,9,9.22
 00-0037256,Rachaad White,RB,BAL,2,18.2
 00-0037256,Rachaad White,RB,BUF,2,13.05
 00-0037256,Rachaad White,RB,CAR,8,9.27
@@ -10511,6 +10635,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0040466,Raheim Sanders,RB,CIN,3,3.97
 00-0040466,Raheim Sanders,RB,JAX,1,5.6
 00-0040466,Raheim Sanders,RB,LV,1,0.0
+00-0040466,Raheim Sanders,RB,NYG,1,12.2
 00-0040466,Raheim Sanders,RB,NYJ,1,2.3
 00-0040466,Raheim Sanders,RB,PIT,2,3.85
 00-0040466,Raheim Sanders,RB,TB,1,2.1
@@ -10532,7 +10657,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0039067,Rashee Rice,WR,LV,3,19.87
 00-0039067,Rashee Rice,WR,MIA,2,12.75
 00-0039067,Rashee Rice,WR,MIN,1,13.3
-00-0039067,Rashee Rice,WR,NE,1,24.1
+00-0039067,Rashee Rice,WR,NE,2,13.4
 00-0039067,Rashee Rice,WR,NYJ,2,8.05
 00-0039067,Rashee Rice,WR,PHI,1,8.2
 00-0039067,Rashee Rice,WR,WAS,1,25.5
@@ -10577,7 +10702,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0037545,Rashid Shaheed,WR,MIN,2,5.0
 00-0037545,Rashid Shaheed,WR,NE,3,4.33
 00-0037545,Rashid Shaheed,WR,NYG,3,10.57
-00-0037545,Rashid Shaheed,WR,PHI,2,6.95
+00-0037545,Rashid Shaheed,WR,PHI,3,5.23
 00-0037545,Rashid Shaheed,WR,PIT,1,2.2
 00-0037545,Rashid Shaheed,WR,SEA,1,8.2
 00-0037545,Rashid Shaheed,WR,SF,5,5.72
@@ -10608,7 +10733,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0036550,Rashod Bateman,WR,NO,1,21.8
 00-0036550,Rashod Bateman,WR,NYG,1,23.0
 00-0036550,Rashod Bateman,WR,NYJ,1,13.9
-00-0036550,Rashod Bateman,WR,PIT,4,4.88
+00-0036550,Rashod Bateman,WR,PIT,5,3.9
 00-0036550,Rashod Bateman,WR,SEA,1,5.8
 00-0036550,Rashod Bateman,WR,SF,1,2.4
 00-0036550,Rashod Bateman,WR,TB,2,11.05
@@ -10618,6 +10743,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0039875,Ray Davis,RB,ATL,1,9.9
 00-0039875,Ray Davis,RB,BAL,3,1.73
 00-0039875,Ray Davis,RB,CAR,1,1.6
+00-0039875,Ray Davis,RB,CHI,1,-0.3
 00-0039875,Ray Davis,RB,CIN,1,0.0
 00-0039875,Ray Davis,RB,CLE,1,5.4
 00-0039875,Ray Davis,RB,DET,2,5.45
@@ -10670,7 +10796,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0036187,Reggie Gilliam,RB,DET,2,0.8
 00-0036187,Reggie Gilliam,RB,HOU,1,1.2
 00-0036187,Reggie Gilliam,RB,JAX,1,0.0
-00-0036187,Reggie Gilliam,RB,KC,2,2.4
+00-0036187,Reggie Gilliam,RB,KC,3,1.6
 00-0036187,Reggie Gilliam,RB,LAC,1,0.0
 00-0036187,Reggie Gilliam,RB,LV,1,1.3
 00-0036187,Reggie Gilliam,RB,MIA,1,4.2
@@ -10686,6 +10812,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0036187,Reggie Gilliam,RB,WAS,1,0.0
 00-0041070,Reggie Virgil,WR,DAL,1,0.0
 00-0041070,Reggie Virgil,WR,DET,1,4.9
+00-0041070,Reggie Virgil,WR,NYJ,1,18.9
 00-0041070,Reggie Virgil,WR,PHI,1,25.4
 00-0041070,Reggie Virgil,WR,SEA,1,3.5
 00-0036875,Rhamondre Stevenson,RB,ARI,2,6.25
@@ -10700,6 +10827,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0036875,Rhamondre Stevenson,RB,GB,2,13.85
 00-0036875,Rhamondre Stevenson,RB,IND,3,13.87
 00-0036875,Rhamondre Stevenson,RB,JAX,2,5.65
+00-0036875,Rhamondre Stevenson,RB,KC,1,16.4
 00-0036875,Rhamondre Stevenson,RB,LA,1,12.9
 00-0036875,Rhamondre Stevenson,RB,LAC,3,15.0
 00-0036875,Rhamondre Stevenson,RB,LV,4,16.25
@@ -10732,7 +10860,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0039916,Ricky Pearsall,WR,TEN,1,15.6
 00-0036139,Rico Dowdle,RB,ARI,2,8.25
 00-0036139,Rico Dowdle,RB,ATL,4,12.9
-00-0036139,Rico Dowdle,RB,BAL,1,8.6
+00-0036139,Rico Dowdle,RB,BAL,2,7.7
 00-0036139,Rico Dowdle,RB,BUF,2,4.3
 00-0036139,Rico Dowdle,RB,CAR,2,9.45
 00-0036139,Rico Dowdle,RB,CIN,3,6.83
@@ -10799,7 +10927,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0041178,Robert Henry Jr.,RB,NYG,1,0.4
 00-0033757,Robert Tonyan,TE,ARI,1,2.4
 00-0033757,Robert Tonyan,TE,ATL,1,7.0
-00-0033757,Robert Tonyan,TE,BAL,1,0.0
+00-0033757,Robert Tonyan,TE,BAL,2,0.7
 00-0033757,Robert Tonyan,TE,BUF,1,8.5
 00-0033757,Robert Tonyan,TE,CHI,2,2.55
 00-0033757,Robert Tonyan,TE,CIN,2,0.6
@@ -10822,6 +10950,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0033757,Robert Tonyan,TE,TEN,1,3.9
 00-0033757,Robert Tonyan,TE,WAS,2,4.6
 00-0039739,Roman Wilson,WR,ATL,1,5.6
+00-0039739,Roman Wilson,WR,BAL,1,0.0
 00-0039739,Roman Wilson,WR,BUF,1,0.0
 00-0039739,Roman Wilson,WR,CHI,1,0.0
 00-0039739,Roman Wilson,WR,CIN,3,7.13
@@ -10838,6 +10967,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0039919,Rome Odunze,WR,ARI,1,15.4
 00-0039919,Rome Odunze,WR,ATL,1,6.9
 00-0039919,Rome Odunze,WR,BAL,1,18.4
+00-0039919,Rome Odunze,WR,BUF,1,15.2
 00-0039919,Rome Odunze,WR,CAR,2,8.1
 00-0039919,Rome Odunze,WR,CIN,1,0.0
 00-0039919,Rome Odunze,WR,DAL,1,15.2
@@ -10875,7 +11005,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0037816,Romeo Doubs,WR,HOU,1,17.4
 00-0037816,Romeo Doubs,WR,IND,1,9.2
 00-0037816,Romeo Doubs,WR,JAX,2,9.05
-00-0037816,Romeo Doubs,WR,KC,1,11.2
+00-0037816,Romeo Doubs,WR,KC,2,8.45
 00-0037816,Romeo Doubs,WR,LA,2,8.55
 00-0037816,Romeo Doubs,WR,LAC,1,16.3
 00-0037816,Romeo Doubs,WR,LV,2,2.0
@@ -10911,6 +11041,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0037557,Ronnie Rivers,RB,CAR,2,1.2
 00-0037557,Ronnie Rivers,RB,CHI,1,2.6
 00-0037557,Ronnie Rivers,RB,CIN,1,0.0
+00-0037557,Ronnie Rivers,RB,DAL,1,0.0
 00-0037557,Ronnie Rivers,RB,DET,2,0.8
 00-0037557,Ronnie Rivers,RB,GB,1,0.0
 00-0037557,Ronnie Rivers,RB,IND,1,7.7
@@ -10923,6 +11054,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0037557,Ronnie Rivers,RB,WAS,1,0.0
 00-0039021,Roschon Johnson,RB,ARI,2,6.2
 00-0039021,Roschon Johnson,RB,ATL,2,14.7
+00-0039021,Roschon Johnson,RB,BUF,1,0.0
 00-0039021,Roschon Johnson,RB,CAR,3,7.23
 00-0039021,Roschon Johnson,RB,CLE,1,10.0
 00-0039021,Roschon Johnson,RB,DAL,1,0.0
@@ -10993,6 +11125,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0039410,Ryan Flournoy,WR,HOU,2,5.8
 00-0039410,Ryan Flournoy,WR,IND,1,7.3
 00-0039410,Ryan Flournoy,WR,KC,1,6.4
+00-0039410,Ryan Flournoy,WR,LA,1,8.2
 00-0039410,Ryan Flournoy,WR,LAC,1,9.8
 00-0039410,Ryan Flournoy,WR,LV,1,7.2
 00-0039410,Ryan Flournoy,WR,MIN,1,8.0
@@ -11055,7 +11188,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0034869,Sam Darnold,QB,NO,2,8.82
 00-0034869,Sam Darnold,QB,NYG,3,14.63
 00-0034869,Sam Darnold,QB,NYJ,1,4.26
-00-0034869,Sam Darnold,QB,PHI,1,-0.1
+00-0034869,Sam Darnold,QB,PHI,2,8.32
 00-0034869,Sam Darnold,QB,PIT,3,9.6
 00-0034869,Sam Darnold,QB,SEA,2,17.37
 00-0034869,Sam Darnold,QB,SF,5,11.5
@@ -11095,7 +11228,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0039065,Sam LaPorta,TE,LAC,1,8.0
 00-0039065,Sam LaPorta,TE,LV,1,19.7
 00-0039065,Sam LaPorta,TE,MIA,1,7.2
-00-0039065,Sam LaPorta,TE,MIN,6,10.62
+00-0039065,Sam LaPorta,TE,MIN,7,10.0
 00-0039065,Sam LaPorta,TE,NE,1,2.6
 00-0039065,Sam LaPorta,TE,NO,2,19.4
 00-0039065,Sam LaPorta,TE,NYJ,1,7.4
@@ -11105,6 +11238,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0039065,Sam LaPorta,TE,TEN,2,11.3
 00-0039065,Sam LaPorta,TE,WAS,1,10.3
 00-0041558,Sam Roush,TE,ATL,1,0.0
+00-0041558,Sam Roush,TE,BUF,1,5.2
 00-0041558,Sam Roush,TE,DET,1,8.1
 00-0041558,Sam Roush,TE,GB,1,0.0
 00-0041558,Sam Roush,TE,JAX,1,0.0
@@ -11118,7 +11252,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0033526,Samaje Perine,RB,ATL,3,4.7
 00-0033526,Samaje Perine,RB,BAL,6,5.52
 00-0033526,Samaje Perine,RB,BUF,3,4.97
-00-0033526,Samaje Perine,RB,CAR,2,5.4
+00-0033526,Samaje Perine,RB,CAR,3,4.8
 00-0033526,Samaje Perine,RB,CHI,2,3.0
 00-0033526,Samaje Perine,RB,CIN,1,1.3
 00-0033526,Samaje Perine,RB,CLE,7,6.94
@@ -11177,7 +11311,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0034844,Saquon Barkley,RB,NYJ,1,15.8
 00-0034844,Saquon Barkley,RB,PHI,3,16.63
 00-0034844,Saquon Barkley,RB,PIT,2,11.45
-00-0034844,Saquon Barkley,RB,SEA,1,15.2
+00-0034844,Saquon Barkley,RB,SEA,2,11.4
 00-0034844,Saquon Barkley,RB,TB,2,15.5
 00-0034844,Saquon Barkley,RB,TEN,2,18.2
 00-0034844,Saquon Barkley,RB,WAS,9,21.59
@@ -11190,6 +11324,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0040009,Savion Williams,WR,DAL,2,6.7
 00-0040009,Savion Williams,WR,DET,2,4.6
 00-0040009,Savion Williams,WR,LA,1,3.1
+00-0040009,Savion Williams,WR,MIA,1,11.2
 00-0040009,Savion Williams,WR,MIN,2,2.35
 00-0040009,Savion Williams,WR,NE,1,12.8
 00-0040009,Savion Williams,WR,NO,1,3.1
@@ -11258,7 +11393,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0038951,Sean Tucker,RB,MIA,1,0.8
 00-0038951,Sean Tucker,RB,MIN,1,4.4
 00-0038951,Sean Tucker,RB,NE,1,6.1
-00-0038951,Sean Tucker,RB,NO,4,13.72
+00-0038951,Sean Tucker,RB,NO,5,15.24
 00-0038951,Sean Tucker,RB,NYG,1,8.0
 00-0038951,Sean Tucker,RB,NYJ,1,0.0
 00-0038951,Sean Tucker,RB,PHI,3,0.93
@@ -11273,7 +11408,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0041125,Seth McGowan,RB,MIA,1,13.7
 00-0041125,Seth McGowan,RB,MIN,1,5.8
 00-0041125,Seth McGowan,RB,PIT,1,2.9
-00-0041125,Seth McGowan,RB,TEN,1,2.7
+00-0041125,Seth McGowan,RB,TEN,2,7.1
 00-0041125,Seth McGowan,RB,WAS,1,4.8
 00-0041579,Seydou Traore,TE,CIN,1,0.0
 00-0041579,Seydou Traore,TE,DET,1,0.0
@@ -11297,6 +11432,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0040668,Shedeur Sanders,QB,CIN,2,13.45
 00-0040668,Shedeur Sanders,QB,LV,2,5.13
 00-0040668,Shedeur Sanders,QB,NO,1,22.68
+00-0040668,Shedeur Sanders,QB,NYG,1,4.52
 00-0040668,Shedeur Sanders,QB,PIT,2,4.76
 00-0040668,Shedeur Sanders,QB,SF,1,10.56
 00-0040668,Shedeur Sanders,QB,TEN,1,33.46
@@ -11320,6 +11456,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0036646,Simi Fehoko,WR,LV,1,0.0
 00-0036646,Simi Fehoko,WR,NO,1,0.0
 00-0036646,Simi Fehoko,WR,NYG,2,1.1
+00-0036646,Simi Fehoko,WR,NYJ,1,4.2
 00-0036646,Simi Fehoko,WR,PHI,1,1.6
 00-0036646,Simi Fehoko,WR,PIT,1,2.7
 00-0036646,Simi Fehoko,WR,SEA,3,0.0
@@ -11366,7 +11503,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0038090,Skyy Moore,WR,LA,4,2.88
 00-0038090,Skyy Moore,WR,LAC,4,3.7
 00-0038090,Skyy Moore,WR,LV,2,4.95
-00-0038090,Skyy Moore,WR,MIA,1,5.3
+00-0038090,Skyy Moore,WR,MIA,2,2.65
 00-0038090,Skyy Moore,WR,MIN,3,1.03
 00-0038090,Skyy Moore,WR,NO,3,0.9
 00-0038090,Skyy Moore,WR,NYG,1,3.1
@@ -11389,10 +11526,10 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0039376,Spencer Rattler,QB,NYG,1,16.1
 00-0039376,Spencer Rattler,QB,SEA,1,11.72
 00-0039376,Spencer Rattler,QB,SF,1,21.68
-00-0039376,Spencer Rattler,QB,TB,3,9.92
+00-0039376,Spencer Rattler,QB,TB,4,10.9
 00-0039376,Spencer Rattler,QB,WAS,1,9.4
 00-0031588,Stefon Diggs,WR,ARI,1,13.6
-00-0031588,Stefon Diggs,WR,ATL,1,12.8
+00-0031588,Stefon Diggs,WR,ATL,2,12.6
 00-0031588,Stefon Diggs,WR,BAL,2,16.5
 00-0031588,Stefon Diggs,WR,BUF,3,14.8
 00-0031588,Stefon Diggs,WR,CAR,1,16.1
@@ -11500,7 +11637,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0035229,T.J. Hockenson,TE,CLE,1,9.8
 00-0035229,T.J. Hockenson,TE,DAL,3,9.27
 00-0035229,T.J. Hockenson,TE,DEN,1,9.5
-00-0035229,T.J. Hockenson,TE,DET,5,10.26
+00-0035229,T.J. Hockenson,TE,DET,6,11.08
 00-0035229,T.J. Hockenson,TE,GB,5,13.0
 00-0035229,T.J. Hockenson,TE,IND,3,9.17
 00-0035229,T.J. Hockenson,TE,JAX,1,15.2
@@ -11523,6 +11660,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0040208,Tahj Brooks,RB,ARI,1,2.9
 00-0040208,Tahj Brooks,RB,ATL,1,0.0
 00-0040208,Tahj Brooks,RB,BAL,2,0.3
+00-0040208,Tahj Brooks,RB,CAR,1,0.3
 00-0040208,Tahj Brooks,RB,CHI,1,0.1
 00-0040208,Tahj Brooks,RB,CLE,2,0.9
 00-0040208,Tahj Brooks,RB,DEN,1,0.0
@@ -11544,7 +11682,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0040154,Tai Felton,WR,CHI,2,0.0
 00-0040154,Tai Felton,WR,CIN,1,1.9
 00-0040154,Tai Felton,WR,CLE,1,0.0
-00-0040154,Tai Felton,WR,DET,1,0.0
+00-0040154,Tai Felton,WR,DET,2,0.8
 00-0040154,Tai Felton,WR,GB,3,2.1
 00-0040154,Tai Felton,WR,IND,1,0.0
 00-0040154,Tai Felton,WR,MIA,1,2.4
@@ -11580,6 +11718,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0038555,Tank Bigsby,RB,NYJ,1,4.2
 00-0038555,Tank Bigsby,RB,PHI,1,2.2
 00-0038555,Tank Bigsby,RB,PIT,1,-1.1
+00-0038555,Tank Bigsby,RB,SEA,1,1.3
 00-0038555,Tank Bigsby,RB,SF,1,0.5
 00-0038555,Tank Bigsby,RB,TB,1,0.0
 00-0038555,Tank Bigsby,RB,TEN,5,6.4
@@ -11596,7 +11735,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0038977,Tank Dell,WR,DET,1,8.3
 00-0038977,Tank Dell,WR,GB,1,0.0
 00-0038977,Tank Dell,WR,IND,4,12.08
-00-0038977,Tank Dell,WR,JAX,3,15.33
+00-0038977,Tank Dell,WR,JAX,4,14.45
 00-0038977,Tank Dell,WR,KC,1,21.8
 00-0038977,Tank Dell,WR,LAC,1,20.5
 00-0038977,Tank Dell,WR,MIA,1,6.1
@@ -11655,6 +11794,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0038400,Tanner McKee,QB,IND,1,1.88
 00-0038400,Tanner McKee,QB,LV,1,2.22
 00-0038400,Tanner McKee,QB,NYG,2,9.33
+00-0038400,Tanner McKee,QB,SEA,1,0.76
 00-0038400,Tanner McKee,QB,WAS,3,6.24
 00-0037524,Tay Martin,WR,ARI,1,0.0
 00-0037524,Tay Martin,WR,ATL,2,1.2
@@ -11665,7 +11805,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0037524,Tay Martin,WR,LAC,1,1.9
 00-0037524,Tay Martin,WR,LV,1,0.0
 00-0037524,Tay Martin,WR,MIA,1,2.1
-00-0037524,Tay Martin,WR,MIN,1,0.0
+00-0037524,Tay Martin,WR,MIN,2,0.0
 00-0037524,Tay Martin,WR,NE,1,0.0
 00-0037524,Tay Martin,WR,NO,1,0.0
 00-0037524,Tay Martin,WR,TEN,1,2.0
@@ -11720,6 +11860,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0041048,Ted Hurst III,WR,GB,1,4.5
 00-0041048,Ted Hurst III,WR,LAC,1,5.7
 00-0041048,Ted Hurst III,WR,MIN,1,11.0
+00-0041048,Ted Hurst III,WR,NO,1,3.9
 00-0041048,Ted Hurst III,WR,PIT,1,7.0
 00-0031237,Teddy Bridgewater,QB,BUF,2,-0.05
 00-0031237,Teddy Bridgewater,QB,CAR,1,-0.2
@@ -11733,7 +11874,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0036410,Tee Higgins,WR,ATL,2,17.25
 00-0036410,Tee Higgins,WR,BAL,4,21.68
 00-0036410,Tee Higgins,WR,BUF,2,23.1
-00-0036410,Tee Higgins,WR,CAR,2,12.5
+00-0036410,Tee Higgins,WR,CAR,3,15.53
 00-0036410,Tee Higgins,WR,CHI,1,33.1
 00-0036410,Tee Higgins,WR,CLE,6,12.82
 00-0036410,Tee Higgins,WR,DAL,2,11.7
@@ -11813,6 +11954,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0040124,Tetairoa McMillan,WR,BAL,1,19.1
 00-0040124,Tetairoa McMillan,WR,BUF,1,16.9
 00-0040124,Tetairoa McMillan,WR,CHI,1,10.5
+00-0040124,Tetairoa McMillan,WR,CIN,1,34.1
 00-0040124,Tetairoa McMillan,WR,CLE,1,3.7
 00-0040124,Tetairoa McMillan,WR,DAL,1,17.9
 00-0040124,Tetairoa McMillan,WR,DEN,1,15.6
@@ -11845,7 +11987,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0040237,Tez Johnson,WR,MIA,1,3.9
 00-0040237,Tez Johnson,WR,MIN,1,1.8
 00-0040237,Tez Johnson,WR,NE,1,20.2
-00-0040237,Tez Johnson,WR,NO,1,9.3
+00-0040237,Tez Johnson,WR,NO,2,6.8
 00-0040237,Tez Johnson,WR,NYJ,1,0.0
 00-0040237,Tez Johnson,WR,PHI,1,2.3
 00-0040237,Tez Johnson,WR,PIT,1,2.7
@@ -11956,6 +12098,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0038476,Tommy DeVito,QB,DET,1,7.14
 00-0038476,Tommy DeVito,QB,GB,2,9.13
 00-0038476,Tommy DeVito,QB,JAX,1,1.4
+00-0038476,Tommy DeVito,QB,KC,1,16.4
 00-0038476,Tommy DeVito,QB,LAC,1,14.72
 00-0038476,Tommy DeVito,QB,LV,1,8.7
 00-0038476,Tommy DeVito,QB,MIN,1,2.82
@@ -11970,7 +12113,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0037005,Tommy Tremble,TE,BAL,2,1.4
 00-0037005,Tommy Tremble,TE,BUF,1,1.4
 00-0037005,Tommy Tremble,TE,CHI,3,3.27
-00-0037005,Tommy Tremble,TE,CIN,1,9.1
+00-0037005,Tommy Tremble,TE,CIN,2,13.05
 00-0037005,Tommy Tremble,TE,CLE,2,4.1
 00-0037005,Tommy Tremble,TE,DAL,3,6.27
 00-0037005,Tommy Tremble,TE,DEN,3,5.63
@@ -12006,7 +12149,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0035261,Tony Pollard,RB,DET,4,14.57
 00-0035261,Tony Pollard,RB,GB,2,13.85
 00-0035261,Tony Pollard,RB,HOU,6,11.95
-00-0035261,Tony Pollard,RB,IND,6,13.03
+00-0035261,Tony Pollard,RB,IND,7,13.71
 00-0035261,Tony Pollard,RB,JAX,6,13.65
 00-0035261,Tony Pollard,RB,KC,1,10.2
 00-0035261,Tony Pollard,RB,LA,3,10.1
@@ -12032,6 +12175,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0040648,Tory Horton,WR,LAC,1,7.6
 00-0040648,Tory Horton,WR,NO,1,18.2
 00-0040648,Tory Horton,WR,NYG,1,0.0
+00-0040648,Tory Horton,WR,PHI,1,1.9
 00-0040648,Tory Horton,WR,PIT,1,11.2
 00-0040648,Tory Horton,WR,SF,1,0.0
 00-0040648,Tory Horton,WR,TB,1,12.9
@@ -12063,7 +12207,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0036973,Travis Etienne,RB,PIT,1,25.9
 00-0036973,Travis Etienne,RB,SEA,1,9.5
 00-0036973,Travis Etienne,RB,SF,2,12.95
-00-0036973,Travis Etienne,RB,TB,1,6.1
+00-0036973,Travis Etienne,RB,TB,2,10.25
 00-0036973,Travis Etienne,RB,TEN,8,7.58
 00-0036973,Travis Etienne,RB,WAS,1,8.5
 00-0035594,Travis Homer,RB,ARI,2,3.1
@@ -12106,7 +12250,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0030506,Travis Kelce,TE,LV,9,13.63
 00-0030506,Travis Kelce,TE,MIA,2,9.15
 00-0030506,Travis Kelce,TE,MIN,1,22.7
-00-0030506,Travis Kelce,TE,NE,1,7.8
+00-0030506,Travis Kelce,TE,NE,2,9.5
 00-0030506,Travis Kelce,TE,NO,1,16.0
 00-0030506,Travis Kelce,TE,NYG,1,6.6
 00-0030506,Travis Kelce,TE,NYJ,2,14.65
@@ -12167,7 +12311,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0038563,Tre Tucker,WR,CIN,1,2.5
 00-0038563,Tre Tucker,WR,CLE,3,8.2
 00-0038563,Tre Tucker,WR,DAL,1,14.7
-00-0038563,Tre Tucker,WR,DEN,6,8.45
+00-0038563,Tre Tucker,WR,DEN,7,8.6
 00-0038563,Tre Tucker,WR,GB,1,1.6
 00-0038563,Tre Tucker,WR,HOU,1,9.4
 00-0038563,Tre Tucker,WR,IND,2,8.35
@@ -12234,6 +12378,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0040644,Trevor Etienne,RB,ATL,2,0.1
 00-0040644,Trevor Etienne,RB,BAL,1,4.6
 00-0040644,Trevor Etienne,RB,BUF,1,1.6
+00-0040644,Trevor Etienne,RB,CIN,1,0.1
 00-0040644,Trevor Etienne,RB,DAL,1,1.7
 00-0040644,Trevor Etienne,RB,DEN,1,0.7
 00-0040644,Trevor Etienne,RB,GB,2,0.05
@@ -12321,7 +12466,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0037744,Trey McBride,TE,NE,2,11.75
 00-0037744,Trey McBride,TE,NO,2,6.05
 00-0037744,Trey McBride,TE,NYG,2,7.65
-00-0037744,Trey McBride,TE,NYJ,1,11.1
+00-0037744,Trey McBride,TE,NYJ,2,12.1
 00-0037744,Trey McBride,TE,PHI,2,12.1
 00-0037744,Trey McBride,TE,PIT,1,22.9
 00-0037744,Trey McBride,TE,SEA,9,14.22
@@ -12350,7 +12495,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0036984,Trey Sermon,RB,PIT,2,4.8
 00-0036984,Trey Sermon,RB,TEN,3,1.8
 00-0037742,Treylon Burks,WR,ARI,1,2.8
-00-0037742,Treylon Burks,WR,ATL,1,0.0
+00-0037742,Treylon Burks,WR,ATL,2,6.7
 00-0037742,Treylon Burks,WR,BUF,1,8.7
 00-0037742,Treylon Burks,WR,CHI,1,1.3
 00-0037742,Treylon Burks,WR,CIN,2,8.0
@@ -12390,7 +12535,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0039868,Troy Franklin,WR,KC,6,4.17
 00-0039868,Troy Franklin,WR,LA,1,3.1
 00-0039868,Troy Franklin,WR,LAC,5,4.5
-00-0039868,Troy Franklin,WR,LV,5,5.44
+00-0039868,Troy Franklin,WR,LV,6,6.97
 00-0039868,Troy Franklin,WR,MIA,1,2.4
 00-0039868,Troy Franklin,WR,NO,1,10.0
 00-0039868,Troy Franklin,WR,NYG,1,12.9
@@ -12479,7 +12624,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0036849,Tutu Atwell,WR,CHI,1,12.2
 00-0036849,Tutu Atwell,WR,CIN,1,17.2
 00-0036849,Tutu Atwell,WR,CLE,1,1.9
-00-0036849,Tutu Atwell,WR,DAL,2,6.65
+00-0036849,Tutu Atwell,WR,DAL,3,4.43
 00-0036849,Tutu Atwell,WR,DEN,1,3.4
 00-0036849,Tutu Atwell,WR,DET,1,1.9
 00-0036849,Tutu Atwell,WR,GB,3,6.47
@@ -12526,7 +12671,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0035537,Ty Johnson,RB,BAL,3,4.67
 00-0035537,Ty Johnson,RB,BUF,1,1.7
 00-0035537,Ty Johnson,RB,CAR,1,0.6
-00-0035537,Ty Johnson,RB,CHI,1,14.8
+00-0035537,Ty Johnson,RB,CHI,2,9.6
 00-0035537,Ty Johnson,RB,CIN,2,2.95
 00-0035537,Ty Johnson,RB,CLE,2,4.5
 00-0035537,Ty Johnson,RB,DAL,1,6.8
@@ -12595,7 +12740,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0036630,Tylan Wallace,WR,MIA,3,0.63
 00-0036630,Tylan Wallace,WR,MIN,1,0.0
 00-0036630,Tylan Wallace,WR,NO,1,1.6
-00-0036630,Tylan Wallace,WR,NYG,2,1.6
+00-0036630,Tylan Wallace,WR,NYG,3,1.07
 00-0036630,Tylan Wallace,WR,NYJ,2,0.0
 00-0036630,Tylan Wallace,WR,PHI,1,3.4
 00-0036630,Tylan Wallace,WR,PIT,3,1.73
@@ -12625,7 +12770,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0037263,Tyler Allgeier,RB,NE,1,0.6
 00-0037263,Tyler Allgeier,RB,NO,7,8.59
 00-0037263,Tyler Allgeier,RB,NYG,2,8.5
-00-0037263,Tyler Allgeier,RB,NYJ,2,8.05
+00-0037263,Tyler Allgeier,RB,NYJ,3,7.5
 00-0037263,Tyler Allgeier,RB,PHI,2,14.65
 00-0037263,Tyler Allgeier,RB,PIT,2,3.65
 00-0037263,Tyler Allgeier,RB,SEA,5,5.74
@@ -12642,7 +12787,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0037085,Tyler Badie,RB,KC,2,0.5
 00-0037085,Tyler Badie,RB,LA,1,2.4
 00-0037085,Tyler Badie,RB,LAC,4,3.77
-00-0037085,Tyler Badie,RB,LV,2,1.55
+00-0037085,Tyler Badie,RB,LV,3,1.03
 00-0037085,Tyler Badie,RB,MIA,1,2.4
 00-0037085,Tyler Badie,RB,NYG,1,3.9
 00-0037085,Tyler Badie,RB,NYJ,2,-0.2
@@ -12672,7 +12817,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0034270,Tyler Conklin,TE,LAC,1,12.6
 00-0034270,Tyler Conklin,TE,LV,1,14.0
 00-0034270,Tyler Conklin,TE,MIA,7,4.61
-00-0034270,Tyler Conklin,TE,MIN,3,5.37
+00-0034270,Tyler Conklin,TE,MIN,4,4.65
 00-0034270,Tyler Conklin,TE,NE,6,11.02
 00-0034270,Tyler Conklin,TE,NYG,2,0.65
 00-0034270,Tyler Conklin,TE,PHI,1,5.4
@@ -12713,7 +12858,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0033110,Tyler Higbee,TE,CAR,1,1.7
 00-0033110,Tyler Higbee,TE,CIN,1,12.1
 00-0033110,Tyler Higbee,TE,CLE,1,5.5
-00-0033110,Tyler Higbee,TE,DAL,2,10.55
+00-0033110,Tyler Higbee,TE,DAL,3,7.5
 00-0033110,Tyler Higbee,TE,DEN,2,25.3
 00-0033110,Tyler Higbee,TE,GB,3,5.03
 00-0033110,Tyler Higbee,TE,HOU,1,0.0
@@ -12831,7 +12976,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0040128,Tyler Warren,TE,PIT,2,14.5
 00-0040128,Tyler Warren,TE,SEA,1,4.9
 00-0040128,Tyler Warren,TE,SF,1,6.0
-00-0040128,Tyler Warren,TE,TEN,2,8.05
+00-0040128,Tyler Warren,TE,TEN,3,9.53
 00-0040128,Tyler Warren,TE,WAS,1,9.1
 00-0038104,Tyquan Thornton,WR,ARI,1,6.8
 00-0038104,Tyquan Thornton,WR,BAL,1,8.1
@@ -12884,6 +13029,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0033040,Tyreek Hill,WR,TEN,2,9.15
 00-0033040,Tyreek Hill,WR,WAS,1,32.3
 00-0038679,Tyrell Shavers,WR,ATL,1,5.7
+00-0038679,Tyrell Shavers,WR,CHI,1,0.0
 00-0038679,Tyrell Shavers,WR,CIN,1,2.6
 00-0038679,Tyrell Shavers,WR,CLE,1,3.1
 00-0038679,Tyrell Shavers,WR,GB,1,8.0
@@ -12901,7 +13047,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0028118,Tyrod Taylor,QB,CHI,2,0.62
 00-0028118,Tyrod Taylor,QB,DAL,1,0.24
 00-0028118,Tyrod Taylor,QB,LA,1,18.76
-00-0028118,Tyrod Taylor,QB,MIA,2,1.54
+00-0028118,Tyrod Taylor,QB,MIA,3,1.17
 00-0028118,Tyrod Taylor,QB,MIN,1,0.12
 00-0028118,Tyrod Taylor,QB,NO,1,0.52
 00-0028118,Tyrod Taylor,QB,NYJ,1,3.62
@@ -12915,7 +13061,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0039384,Tyrone Tracy Jr.,RB,CAR,1,15.4
 00-0039384,Tyrone Tracy Jr.,RB,CHI,1,8.1
 00-0039384,Tyrone Tracy Jr.,RB,CIN,1,22.7
-00-0039384,Tyrone Tracy Jr.,RB,CLE,1,6.0
+00-0039384,Tyrone Tracy Jr.,RB,CLE,2,9.55
 00-0039384,Tyrone Tracy Jr.,RB,DAL,5,10.8
 00-0039384,Tyrone Tracy Jr.,RB,DEN,1,10.6
 00-0039384,Tyrone Tracy Jr.,RB,DET,1,16.0
@@ -12948,7 +13094,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0038416,Tyson Bagent,QB,SF,1,0.24
 00-0040476,Ulysses Bentley IV,RB,MIA,1,0.0
 00-0036415,Van Jefferson,WR,ARI,2,5.85
-00-0036415,Van Jefferson,WR,ATL,1,1.1
+00-0036415,Van Jefferson,WR,ATL,2,0.55
 00-0036415,Van Jefferson,WR,BAL,2,2.35
 00-0036415,Van Jefferson,WR,CAR,1,0.0
 00-0036415,Van Jefferson,WR,CHI,1,4.9
@@ -12990,7 +13136,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0037745,Velus Jones Jr.,RB,NO,1,0.0
 00-0037745,Velus Jones Jr.,RB,NYG,3,-0.03
 00-0037745,Velus Jones Jr.,RB,NYJ,1,0.6
-00-0037745,Velus Jones Jr.,RB,PHI,1,-0.7
+00-0037745,Velus Jones Jr.,RB,PHI,2,-0.35
 00-0037745,Velus Jones Jr.,RB,SEA,1,0.0
 00-0037745,Velus Jones Jr.,RB,SF,1,0.0
 00-0037745,Velus Jones Jr.,RB,TB,2,-0.15
@@ -13097,6 +13243,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0039746,Will Shipley,RB,NO,1,0.0
 00-0039746,Will Shipley,RB,NYG,4,3.1
 00-0039746,Will Shipley,RB,PIT,1,0.9
+00-0039746,Will Shipley,RB,SEA,1,1.7
 00-0039746,Will Shipley,RB,TB,2,0.0
 00-0039746,Will Shipley,RB,TEN,1,4.9
 00-0039746,Will Shipley,RB,WAS,4,1.7
@@ -13108,7 +13255,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0040583,Woody Marks,RB,DAL,1,8.2
 00-0040583,Woody Marks,RB,DEN,1,2.7
 00-0040583,Woody Marks,RB,IND,3,7.87
-00-0040583,Woody Marks,RB,JAX,3,10.27
+00-0040583,Woody Marks,RB,JAX,4,8.85
 00-0040583,Woody Marks,RB,KC,1,15.6
 00-0040583,Woody Marks,RB,LA,1,0.3
 00-0040583,Woody Marks,RB,LAC,2,8.45
@@ -13122,7 +13269,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0038496,Xavier Gipson,WR,ARI,1,0.0
 00-0038496,Xavier Gipson,WR,ATL,1,12.8
 00-0038496,Xavier Gipson,WR,BUF,4,1.93
-00-0038496,Xavier Gipson,WR,CLE,1,8.1
+00-0038496,Xavier Gipson,WR,CLE,2,4.05
 00-0038496,Xavier Gipson,WR,DAL,2,0.65
 00-0038496,Xavier Gipson,WR,DEN,2,0.8
 00-0038496,Xavier Gipson,WR,DET,1,0.0
@@ -13155,7 +13302,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0038618,Xavier Hutchinson,WR,DET,1,2.6
 00-0038618,Xavier Hutchinson,WR,GB,1,2.1
 00-0038618,Xavier Hutchinson,WR,IND,8,4.61
-00-0038618,Xavier Hutchinson,WR,JAX,3,4.0
+00-0038618,Xavier Hutchinson,WR,JAX,4,4.6
 00-0038618,Xavier Hutchinson,WR,KC,2,0.9
 00-0038618,Xavier Hutchinson,WR,LA,1,5.5
 00-0038618,Xavier Hutchinson,WR,LAC,2,8.4
@@ -13196,6 +13343,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0040522,Xavier Restrepo,WR,CIN,1,0.0
 00-0040522,Xavier Restrepo,WR,DAL,1,1.5
 00-0040522,Xavier Restrepo,WR,DET,1,5.9
+00-0040522,Xavier Restrepo,WR,IND,1,14.6
 00-0040522,Xavier Restrepo,WR,JAX,3,3.43
 00-0040522,Xavier Restrepo,WR,SEA,1,4.6
 00-0040522,Xavier Restrepo,WR,WAS,1,11.9
@@ -13205,6 +13353,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0038359,Xavier Smith,WR,BUF,1,0.0
 00-0038359,Xavier Smith,WR,CAR,1,11.2
 00-0038359,Xavier Smith,WR,CHI,1,0.0
+00-0038359,Xavier Smith,WR,DAL,1,7.8
 00-0038359,Xavier Smith,WR,DEN,1,0.0
 00-0038359,Xavier Smith,WR,DET,1,0.0
 00-0038359,Xavier Smith,WR,GB,2,2.55
@@ -13246,6 +13395,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0039894,Xavier Worthy,WR,LAC,5,9.14
 00-0039894,Xavier Worthy,WR,LV,4,10.73
 00-0039894,Xavier Worthy,WR,MIA,1,4.0
+00-0039894,Xavier Worthy,WR,NE,1,2.2
 00-0039894,Xavier Worthy,WR,NO,1,11.8
 00-0039894,Xavier Worthy,WR,NYJ,1,10.8
 00-0039894,Xavier Worthy,WR,PIT,1,22.9
@@ -13276,7 +13426,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0039165,Zach Charbonnet,RB,NE,1,17.9
 00-0039165,Zach Charbonnet,RB,NYG,3,9.3
 00-0039165,Zach Charbonnet,RB,NYJ,1,12.1
-00-0039165,Zach Charbonnet,RB,PHI,1,1.6
+00-0039165,Zach Charbonnet,RB,PHI,2,4.65
 00-0039165,Zach Charbonnet,RB,PIT,2,5.05
 00-0039165,Zach Charbonnet,RB,SF,7,8.86
 00-0039165,Zach Charbonnet,RB,TB,1,11.8
@@ -13305,7 +13455,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0030061,Zach Ertz,TE,NYG,4,8.72
 00-0030061,Zach Ertz,TE,PHI,3,10.57
 00-0030061,Zach Ertz,TE,PIT,1,7.1
-00-0030061,Zach Ertz,TE,SEA,4,10.62
+00-0030061,Zach Ertz,TE,SEA,5,9.14
 00-0030061,Zach Ertz,TE,SF,1,11.3
 00-0030061,Zach Ertz,TE,TB,1,5.8
 00-0030061,Zach Ertz,TE,TEN,1,12.5
@@ -13338,12 +13488,14 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0041044,Zachariah Branch,WR,PIT,1,0.0
 00-0041044,Zachariah Branch,WR,SF,1,2.7
 00-0041044,Zachariah Branch,WR,TB,1,0.0
+00-0041044,Zachariah Branch,WR,WAS,1,17.1
 00-0037340,Zaire Mitchell-Paden,TE,ATL,1,0.0
 00-0037340,Zaire Mitchell-Paden,TE,CAR,1,2.4
 00-0037340,Zaire Mitchell-Paden,TE,CIN,1,0.0
 00-0037340,Zaire Mitchell-Paden,TE,CLE,1,0.0
 00-0037340,Zaire Mitchell-Paden,TE,HOU,2,0.65
 00-0037340,Zaire Mitchell-Paden,TE,LV,1,0.0
+00-0037340,Zaire Mitchell-Paden,TE,NYG,1,0.0
 00-0038040,Zamir White,RB,ARI,1,0.2
 00-0038040,Zamir White,RB,BAL,1,6.8
 00-0038040,Zamir White,RB,BUF,1,0.2
@@ -13364,6 +13516,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0038040,Zamir White,RB,NYG,2,0.0
 00-0038040,Zamir White,RB,NYJ,1,0.5
 00-0038040,Zamir White,RB,SEA,1,2.8
+00-0038040,Zamir White,RB,TB,1,0.0
 00-0038040,Zamir White,RB,WAS,1,3.3
 00-0038440,Zavier Scott,RB,ATL,1,0.0
 00-0038440,Zavier Scott,RB,CIN,1,6.0
@@ -13378,6 +13531,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0038440,Zavier Scott,RB,SEA,2,1.55
 00-0038440,Zavier Scott,RB,WAS,1,3.0
 00-0041051,Zavion Thomas,WR,ATL,1,5.5
+00-0041051,Zavion Thomas,WR,BUF,1,1.6
 00-0041051,Zavion Thomas,WR,DET,1,0.0
 00-0041051,Zavion Thomas,WR,GB,1,3.2
 00-0041051,Zavion Thomas,WR,JAX,1,11.9
@@ -13412,7 +13566,7 @@ gsis_id,name,position,opponent,games,avg_ppr
 00-0039064,Zay Flowers,WR,NYG,1,11.3
 00-0039064,Zay Flowers,WR,NYJ,1,11.9
 00-0039064,Zay Flowers,WR,PHI,1,10.1
-00-0039064,Zay Flowers,WR,PIT,5,17.98
+00-0039064,Zay Flowers,WR,PIT,6,16.72
 00-0039064,Zay Flowers,WR,SEA,1,2.1
 00-0039064,Zay Flowers,WR,SF,1,22.2
 00-0039064,Zay Flowers,WR,TB,2,11.4
