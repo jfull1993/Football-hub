@@ -52,7 +52,7 @@ a.btn{display:inline-block;padding:8px 14px;border-radius:8px;background:var(--a
 
   <div class="card" id="betsCard">
     <h2>Best leans right now</h2>
-    <div class="muted" id="betsNote">Player props where our models agree and see a better chance than the sportsbook does. Not advice: a lean is a lean, not a lock.</div>
+    <div class="muted" id="betsNote">Player props where our models agree and see a better chance than the sportsbook does, ranked by how far the weakest model is above the book. Gaps over 15 points are left out as likely model errors. Not advice: a lean is a lean, not a lock.</div>
     <div id="bests" class="grid"></div>
     <div><a class="btn" href="parlay.html">Build a parlay</a> <a class="btn" href="bets.html" style="background:var(--card);color:var(--accent);border:1px solid var(--line)">See every prop</a></div>
   </div>
@@ -308,6 +308,7 @@ function calAdj(CAL, model, stat, p) {
 }
 function isOutStatus(s) { return /\b(out|ir|doubtful|inactive|suspended|sus|pup|nfi|reserve)\b/i.test(s || ""); }
 
+let LEAN_SKIPPED = 0;
 /* One lean per player: models must agree (each at least 55% on the same side), average at least 62%, and beat the book by 4+ points. */
 function computeLeans(P) {
   const CAL = {};
@@ -319,6 +320,7 @@ function computeLeans(P) {
   P.inj.forEach(r => { INJM[normName(r.player)] = r; });
   P.book.forEach(r => { const k = normName(r.player) + "|" + r.stat; (BOOK[k] = BOOK[k] || []).push(r); });
   const out = [];
+  let skipped = 0;
   P.props.forEach(r => {
     if (typeof hubOK === "function" && !hubOK(r.game_id)) return;
     const inj = INJM[normName(r.name)];
@@ -355,11 +357,15 @@ function computeLeans(P) {
       const p = ps.reduce((a, c) => a + c, 0) / ps.length;
       const bk = side === "over" ? pBook : 1 - pBook;
       if (Math.min.apply(null, ps) < 0.55 || p < 0.62 || p - bk < 0.04) return;
-      out.push({ r, side, L, p, bk, edge: p - bk, isTD });
+      /* A model chance far from the sportsbook's is more often the model missing something than a real edge. */
+      if (Math.abs(p - bk) > 0.15) { if (side === "over" || isTD) skipped++; return; }
+      out.push({ r, side, L, p, bk, edge: p - bk, cons: Math.min.apply(null, ps) - bk, isTD });
     });
   });
   const seen = new Set(), best = [];
-  out.sort((a, b) => b.edge - a.edge).forEach(x => { if (!seen.has(x.r.gsis_id)) { seen.add(x.r.gsis_id); best.push(x); } });
+  LEAN_SKIPPED = skipped;
+  /* Rank by how far the weakest model is above the book, so a pick only ranks high when every model beats it. */
+  out.sort((a, b) => b.cons - a.cons).forEach(x => { if (!seen.has(x.r.gsis_id)) { seen.add(x.r.gsis_id); best.push(x); } });
   return best;
 }
 function renderLeans(list) {
@@ -368,12 +374,13 @@ function renderLeans(list) {
     el.innerHTML = '<div class="muted">Nothing qualifies right now. That is normal early in the week, before sportsbook lines are posted, or when the models and the books agree.</div>';
     return;
   }
+  const skipNote = LEAN_SKIPPED ? '<div class="muted" style="grid-column:1/-1">' + LEAN_SKIPPED + " more props were left out because the models and the sportsbook were more than 15 points apart.</div>" : "";
   el.innerHTML = list.slice(0, 6).map(x => {
     const r = x.r, what = x.isTD ? "to score a touchdown" : (x.side === "over" ? "Over " : "Under ") + x.L + " " + (r.label || r.stat).toLowerCase();
     return '<div class="bet"><div class="top"><span class="what">' + esc(r.name) + '</span><span class="chip ok">+' + Math.round(x.edge * 100) + ' pts vs book</span></div>' +
       "<div>" + esc(what) + '</div><div class="muted">' + esc(r.team) + " " + (r.home === "Y" ? "vs " : "@ ") + esc(r.opp) + " · " + esc(fmtDay(r.gameday)) +
       "</div><div>Our models: <b>" + pc(x.p) + "</b> · Sportsbook: " + pc(x.bk) + "</div></div>";
-  }).join("");
+  }).join("") + skipNote;
 }
 function weatherAlerts(games, ctx) {
   const out = [];
