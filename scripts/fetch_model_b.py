@@ -10,6 +10,7 @@ import csv
 import math
 import os
 import sys
+import time
 from collections import defaultdict
 
 import numpy as np
@@ -23,6 +24,7 @@ import ctx_features as cx
 import script_features as sfx
 import ref_features as rfx
 import role_features as rlx
+import f_features as ffx
 from fetch_splits import YEARS_BACK, current_season, load_games, load_stats, norm_team, to_float
 from fetch_coordinators import load_stints
 from fetch_props import (MIN_RECENT, PASS_TYPE, POS_STATS, POSITIONS, TD_PRIOR, build_logs, half_line,
@@ -55,7 +57,10 @@ D_COLS = list(range(NBASE)) + list(range(D_START, D_START + rfx.NREF))
 # Model E = base columns + the role-change columns only; tracking only
 E_START = D_START + rfx.NREF
 E_COLS = list(range(NBASE)) + list(range(E_START, E_START + rlx.NROLE))
-MODELS = ["Baseline", "Model A", "Model B", "Model B+", "Model C", "Model D", "Model E"]   # B+ = B + ctx_features.py; C = B + script_features.py; D = B + ref_features.py; E = B + role_features.py
+# Model F = Model B+ columns + the role-change columns + the new f_features.py columns; tracking only
+F_START = E_START + rlx.NROLE
+F_COLS = list(range(NPLUS)) + list(range(E_START, E_START + rlx.NROLE)) + list(range(F_START, F_START + ffx.NF))
+MODELS = ["Baseline", "Model A", "Model B", "Model B+", "Model C", "Model D", "Model E", "Model F"]   # B+ = B + ctx_features.py; C = B + script_features.py; D = B + ref_features.py; E = B + role_features.py; F = B+ + role_features.py + f_features.py
 MARGIN = 0.002           # Model B+ must beat Model B's Brier score by this much to be used for a stat
 BLOCK_WEEKS = 6          # retrain every this many weeks during the backtest
 MIN_TRAIN = 1500         # rows needed before a stat gets a model
@@ -222,7 +227,8 @@ def make_row(c, pid, i, stat, pos, g_ctx, opp, key, team, missing, gkey=None):
     x = ([f[n] for n in FEATURES] + cx.features(c, pid, pos, stat, team, opp, key, i, gkey or key)
          + sfx.features(c, f, pos, team, opp, key, fav)
          + rfx.features(c, f, pos, team, opp, key, gkey or key)
-         + rlx.features(c, pid, i, pos, team, key))
+         + rlx.features(c, pid, i, pos, team, key)
+         + ffx.features(c, pid, pos, team, opp, key, gkey or key))
     return {"x": x, "f": f, "last10": vals[-10:], "key": key, "pid": pid, "stat": stat,
             "vs": vs, "flags12": [1.0 if g["tds"] > 0 else 0.0 for g in prior[-12:]], "pos": pos}
 
@@ -402,7 +408,9 @@ def run_backtest(c, rows):
             musd = mbd.mean([r["x"] for r in test]) if mbd is not None else [None] * len(test)
             mbe = ModelB(stat, train, cols=E_COLS) if "Model E" in MODELS else None
             muse = mbe.mean([r["x"] for r in test]) if mbe is not None else [None] * len(test)
-            for r, mub, mup, muc, mud, mue in zip(test, mus, musp, musc, musd, muse):
+            mbf = ModelB(stat, train, cols=F_COLS) if "Model F" in MODELS else None
+            musf = mbf.mean([r["x"] for r in test]) if mbf is not None else [None] * len(test)
+            for r, mub, mup, muc, mud, mue, muf in zip(test, mus, musp, musc, musd, muse, musf):
                 y = r["y"]
                 if stat == "anytime_td":
                     acc[(stat, "Baseline")].append((None, y, baseline_td(r), y))
@@ -416,6 +424,8 @@ def run_backtest(c, rows):
                         acc[(stat, "Model D")].append((None, y, float(mud), y))
                     if mue is not None:
                         acc[(stat, "Model E")].append((None, y, float(mue), y))
+                    if muf is not None:
+                        acc[(stat, "Model F")].append((None, y, float(muf), y))
                     continue
                 nl = naive_line(r["f"])
                 hit = 1.0 if y > nl else 0.0
@@ -431,6 +441,8 @@ def run_backtest(c, rows):
                     acc[(stat, "Model D")].append((float(mud), y, mbd.p_over(float(mud), nl), hit))
                 if mue is not None:
                     acc[(stat, "Model E")].append((float(mue), y, mbe.p_over(float(mue), nl), hit))
+                if muf is not None:
+                    acc[(stat, "Model F")].append((float(muf), y, mbf.p_over(float(muf), nl), hit))
     span = f"{test_keys[0][0]} wk {test_keys[0][1]} to {test_keys[-1][0]} wk {test_keys[-1][1]}"
     return acc, span
 
@@ -511,6 +523,8 @@ def predict_upcoming(c, rows, variants):
                 models[stat] = ModelB(stat, rows[stat], cols=D_COLS)
             elif v == "E":
                 models[stat] = ModelB(stat, rows[stat], cols=E_COLS)
+            elif v == "F":
+                models[stat] = ModelB(stat, rows[stat], cols=F_COLS)
             else:
                 models[stat] = ModelB(stat, rows[stat], NPLUS if v == "B+" else NBASE)
     last_key = max((k for gl in c.keys.values() for k in gl), default=(0, 0))
@@ -587,14 +601,19 @@ def main():
     c = build_context(logs, info, games)
     global MODELS
     if not c.ctx_ok:
-        MODELS = [m for m in MODELS if m not in ("Model B+", "Model C", "Model D", "Model E")]
-        print("No context files found (run scripts/fetch_context.py first); skipping Model B+, Models C, D and E.")
+        MODELS = [m for m in MODELS if m not in ("Model B+", "Model C", "Model D", "Model E", "Model F")]
+        print("No context files found (run scripts/fetch_context.py first); skipping Model B+, Models C, D, E and F.")
     else:
         print("Context files loaded; Model B+ will be tested against Model B.")
+    if "Model F" in MODELS and not os.path.exists(ffx.T_FILE):
+        MODELS = [m for m in MODELS if m != "Model F"]
+        print("No data/ctx_extra_team.csv (run scripts/fetch_extra.py first); skipping Model F.")
     rows = dataset(c)
     print("Rows per stat:", {s: len(rows[s]) for s in STATS})
     print("Running the backtest (this takes a few minutes)...")
+    t0 = time.time()
     acc, span = run_backtest(c, rows)
+    print(f"Backtest took {round((time.time() - t0) / 60, 1)} minutes.")
     summary, cal = summarize(acc, span)
     variants = pick_variants(acc) if "Model B+" in MODELS else {}
     if variants:
