@@ -1,55 +1,55 @@
 stat,label,model,n,mae,bias,brier,picks,pick_hit_rate,tested
 pass_yds,Passing yards,Baseline,787,68.019,6.474,0.2538,148,0.6149,2024 wk 1 to 2026 wk 15
 pass_yds,Passing yards,Model A,787,70.059,12.835,0.2611,353,0.5581,2024 wk 1 to 2026 wk 15
-pass_yds,Passing yards,Model B,787,64.123,4.353,0.2312,346,0.6908,2024 wk 1 to 2026 wk 15
-pass_yds,Passing yards,Model B+,787,61.745,4.327,0.2238,432,0.6968,2024 wk 1 to 2026 wk 15
-pass_yds,Passing yards,Model C,787,64.12,4.795,0.2323,352,0.6875,2024 wk 1 to 2026 wk 15
-pass_yds,Passing yards,Model D,787,64.278,3.535,0.2316,335,0.7015,2024 wk 1 to 2026 wk 15
+pass_yds,Passing yards,Model B,787,64.115,4.352,0.2314,353,0.6912,2024 wk 1 to 2026 wk 15
+pass_yds,Passing yards,Model B+,787,61.745,4.327,0.2237,432,0.6968,2024 wk 1 to 2026 wk 15
+pass_yds,Passing yards,Model C,787,64.099,4.756,0.232,350,0.6914,2024 wk 1 to 2026 wk 15
+pass_yds,Passing yards,Model D,787,64.262,3.559,0.2313,336,0.6994,2024 wk 1 to 2026 wk 15
 completions,Completions,Baseline,787,5.611,0.76,0.256,194,0.5722,2024 wk 1 to 2026 wk 15
 completions,Completions,Model A,787,5.776,1.206,0.2619,383,0.5953,2024 wk 1 to 2026 wk 15
-completions,Completions,Model B,787,5.27,0.416,0.2313,367,0.6812,2024 wk 1 to 2026 wk 15
-completions,Completions,Model B+,787,5.06,0.575,0.224,442,0.69,2024 wk 1 to 2026 wk 15
-completions,Completions,Model C,787,5.28,0.471,0.2322,385,0.6727,2024 wk 1 to 2026 wk 15
-completions,Completions,Model D,787,5.299,0.447,0.2314,373,0.6756,2024 wk 1 to 2026 wk 15
+completions,Completions,Model B,787,5.27,0.416,0.2313,367,0.6839,2024 wk 1 to 2026 wk 15
+completions,Completions,Model B+,787,5.06,0.575,0.2238,444,0.6892,2024 wk 1 to 2026 wk 15
+completions,Completions,Model C,787,5.28,0.471,0.2321,381,0.6745,2024 wk 1 to 2026 wk 15
+completions,Completions,Model D,787,5.299,0.447,0.2315,374,0.6765,2024 wk 1 to 2026 wk 15
 pass_tds,Passing TDs,Baseline,787,0.995,0.056,0.2457,315,0.6159,2024 wk 1 to 2026 wk 15
 pass_tds,Passing TDs,Model A,787,1.005,0.138,0.2529,354,0.5989,2024 wk 1 to 2026 wk 15
-pass_tds,Passing TDs,Model B,787,0.946,0.053,0.2266,401,0.7057,2024 wk 1 to 2026 wk 15
+pass_tds,Passing TDs,Model B,787,0.946,0.053,0.2266,400,0.705,2024 wk 1 to 2026 wk 15
 pass_tds,Passing TDs,Model B+,787,0.933,0.015,0.2223,413,0.7191,2024 wk 1 to 2026 wk 15
 pass_tds,Passing TDs,Model C,787,0.947,0.055,0.227,404,0.698,2024 wk 1 to 2026 wk 15
-pass_tds,Passing TDs,Model D,787,0.945,0.04,0.2254,413,0.7046,2024 wk 1 to 2026 wk 15
+pass_tds,Passing TDs,Model D,787,0.945,0.04,0.2255,414,0.7077,2024 wk 1 to 2026 wk 15
 rush_yds,Rushing yards,Baseline,3427,23.621,2.027,0.2506,853,0.5991,2024 wk 1 to 2026 wk 15
 rush_yds,Rushing yards,Model A,3427,23.929,2.985,0.2512,1313,0.604,2024 wk 1 to 2026 wk 15
-rush_yds,Rushing yards,Model B,3427,22.88,-0.484,0.2392,1752,0.6393,2024 wk 1 to 2026 wk 15
-rush_yds,Rushing yards,Model B+,3427,22.748,-0.425,0.2366,1808,0.6521,2024 wk 1 to 2026 wk 15
-rush_yds,Rushing yards,Model C,3427,22.91,-0.124,0.2387,1749,0.6364,2024 wk 1 to 2026 wk 15
-rush_yds,Rushing yards,Model D,3427,22.908,-0.449,0.2394,1716,0.6416,2024 wk 1 to 2026 wk 15
+rush_yds,Rushing yards,Model B,3427,22.879,-0.488,0.239,1751,0.6413,2024 wk 1 to 2026 wk 15
+rush_yds,Rushing yards,Model B+,3427,22.748,-0.416,0.2364,1812,0.654,2024 wk 1 to 2026 wk 15
+rush_yds,Rushing yards,Model C,3427,22.91,-0.124,0.2387,1752,0.6364,2024 wk 1 to 2026 wk 15
+rush_yds,Rushing yards,Model D,3427,22.908,-0.449,0.2395,1719,0.637,2024 wk 1 to 2026 wk 15
 carries,Carries,Baseline,2149,4.331,0.294,0.2575,472,0.5318,2024 wk 1 to 2026 wk 15
 carries,Carries,Model A,2149,4.492,0.496,0.2672,911,0.539,2024 wk 1 to 2026 wk 15
-carries,Carries,Model B,2149,4.173,-0.195,0.2419,1041,0.6206,2024 wk 1 to 2026 wk 15
-carries,Carries,Model B+,2149,4.093,-0.147,0.2338,1108,0.6679,2024 wk 1 to 2026 wk 15
-carries,Carries,Model C,2149,4.16,-0.101,0.2396,1008,0.631,2024 wk 1 to 2026 wk 15
-carries,Carries,Model D,2149,4.176,-0.143,0.2422,1017,0.6224,2024 wk 1 to 2026 wk 15
+carries,Carries,Model B,2149,4.172,-0.194,0.2416,1040,0.6221,2024 wk 1 to 2026 wk 15
+carries,Carries,Model B+,2149,4.093,-0.147,0.2339,1109,0.6709,2024 wk 1 to 2026 wk 15
+carries,Carries,Model C,2149,4.16,-0.1,0.2396,1013,0.6308,2024 wk 1 to 2026 wk 15
+carries,Carries,Model D,2149,4.176,-0.141,0.2423,1021,0.62,2024 wk 1 to 2026 wk 15
 receptions,Receptions,Baseline,7157,1.677,0.165,0.2501,2231,0.6145,2024 wk 1 to 2026 wk 15
 receptions,Receptions,Model A,7157,1.697,0.225,0.2516,2669,0.6058,2024 wk 1 to 2026 wk 15
-receptions,Receptions,Model B,7157,1.639,0.035,0.2379,3159,0.6546,2024 wk 1 to 2026 wk 15
-receptions,Receptions,Model B+,7157,1.622,0.035,0.2343,3489,0.6664,2024 wk 1 to 2026 wk 15
-receptions,Receptions,Model C,7157,1.638,0.04,0.2373,3115,0.6501,2024 wk 1 to 2026 wk 15
-receptions,Receptions,Model D,7157,1.639,0.036,0.2378,3088,0.6506,2024 wk 1 to 2026 wk 15
+receptions,Receptions,Model B,7157,1.639,0.035,0.238,3176,0.6574,2024 wk 1 to 2026 wk 15
+receptions,Receptions,Model B+,7157,1.622,0.035,0.2343,3474,0.6655,2024 wk 1 to 2026 wk 15
+receptions,Receptions,Model C,7157,1.638,0.04,0.2373,3094,0.6506,2024 wk 1 to 2026 wk 15
+receptions,Receptions,Model D,7157,1.639,0.036,0.2378,3096,0.6489,2024 wk 1 to 2026 wk 15
 rec_yds,Receiving yards,Baseline,7121,23.0,1.827,0.2496,1723,0.5914,2024 wk 1 to 2026 wk 15
 rec_yds,Receiving yards,Model A,7121,23.231,2.652,0.2506,2139,0.59,2024 wk 1 to 2026 wk 15
-rec_yds,Receiving yards,Model B,7121,22.371,0.605,0.2366,3495,0.6544,2024 wk 1 to 2026 wk 15
-rec_yds,Receiving yards,Model B+,7121,22.156,0.46,0.2346,3677,0.6614,2024 wk 1 to 2026 wk 15
-rec_yds,Receiving yards,Model C,7121,22.362,0.678,0.2366,3454,0.6595,2024 wk 1 to 2026 wk 15
-rec_yds,Receiving yards,Model D,7121,22.344,0.474,0.2366,3540,0.6486,2024 wk 1 to 2026 wk 15
+rec_yds,Receiving yards,Model B,7121,22.372,0.606,0.2366,3501,0.6558,2024 wk 1 to 2026 wk 15
+rec_yds,Receiving yards,Model B+,7121,22.156,0.46,0.2346,3684,0.6604,2024 wk 1 to 2026 wk 15
+rec_yds,Receiving yards,Model C,7121,22.363,0.679,0.2367,3468,0.658,2024 wk 1 to 2026 wk 15
+rec_yds,Receiving yards,Model D,7121,22.344,0.474,0.2366,3532,0.6498,2024 wk 1 to 2026 wk 15
 anytime_td,Anytime TD,Baseline,9625,,,0.182,8323,0.7739,2024 wk 1 to 2026 wk 15
 anytime_td,Anytime TD,Model A,9625,,,0.1816,8225,0.7764,2024 wk 1 to 2026 wk 15
 anytime_td,Anytime TD,Model B,9625,,,0.1756,8614,0.7744,2024 wk 1 to 2026 wk 15
 anytime_td,Anytime TD,Model B+,9625,,,0.1752,8568,0.7747,2024 wk 1 to 2026 wk 15
-anytime_td,Anytime TD,Model C,9625,,,0.1753,8593,0.7749,2024 wk 1 to 2026 wk 15
+anytime_td,Anytime TD,Model C,9625,,,0.1753,8598,0.7747,2024 wk 1 to 2026 wk 15
 anytime_td,Anytime TD,Model D,9625,,,0.1757,8611,0.7738,2024 wk 1 to 2026 wk 15
 ALL,All stats,Baseline,31840,,,0.2301,14259,0.7005,2024 wk 1 to 2026 wk 15
 ALL,All stats,Model A,31840,,,0.2318,16347,0.6843,2024 wk 1 to 2026 wk 15
-ALL,All stats,Model B,31840,,,0.2186,19175,0.7074,2024 wk 1 to 2026 wk 15
-ALL,All stats,Model B+,31840,,,0.2159,19937,0.7131,2024 wk 1 to 2026 wk 15
-ALL,All stats,Model C,31840,,,0.2182,19060,0.708,2024 wk 1 to 2026 wk 15
-ALL,All stats,Model D,31840,,,0.2186,19093,0.706,2024 wk 1 to 2026 wk 15
+ALL,All stats,Model B,31840,,,0.2186,19202,0.7084,2024 wk 1 to 2026 wk 15
+ALL,All stats,Model B+,31840,,,0.2159,19936,0.7131,2024 wk 1 to 2026 wk 15
+ALL,All stats,Model C,31840,,,0.2182,19060,0.7078,2024 wk 1 to 2026 wk 15
+ALL,All stats,Model D,31840,,,0.2186,19103,0.7054,2024 wk 1 to 2026 wk 15
