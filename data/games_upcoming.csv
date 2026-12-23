@@ -1,18 +1,18 @@
 game_id,season,week,gameday,gametime,away_team,home_team,stadium,location,roof,surface,spread_line,total_line,away_moneyline,home_moneyline,temp_f,wind_mph,precip_pct,weather_note
-2026_16_HOU_PHI,2026,16,2026-12-24,20:15,HOU,PHI,Lincoln Financial Field,Home,outdoors,grass,-7,36.5,-367,293,56.3,13.9,88,
-2026_16_GB_CHI,2026,16,2026-12-25,13:00,GB,CHI,Soldier Field,Home,outdoors,grass,3.5,48.5,147,-175,31.7,14.1,0,
-2026_16_BUF_DEN,2026,16,2026-12-25,16:30,BUF,DEN,Empower Field at Mile High,Home,outdoors,grass,-3,52.5,-175,148,46.9,0.3,0,
-2026_16_LA_SEA,2026,16,2026-12-25,20:15,LA,SEA,Lumen Field,Home,outdoors,fieldturf,3.5,40.5,160,-191,43.2,12.2,19,
-2026_16_CIN_IND,2026,16,2026-12-26,16:30,CIN,IND,Lucas Oil Stadium,Home,,fieldturf,-7,53.5,-325,263,44.7,10.4,3,
-2026_16_WAS_MIN,2026,16,2026-12-26,20:00,WAS,MIN,U.S. Bank Stadium,Home,dome,sportturf,7,42.5,255,-314,19.3,3.9,0,indoors
-2026_16_TB_ATL,2026,16,2026-12-27,13:00,TB,ATL,Mercedes-Benz Stadium,Home,,fieldturf,-3,42.5,-151,128,44.8,5.1,51,
-2026_16_CLE_BAL,2026,16,2026-12-27,13:00,CLE,BAL,M&T Bank Stadium,Home,outdoors,grass,3,40.5,128,-151,46.1,8.3,1,
-2026_16_LAC_MIA,2026,16,2026-12-27,13:00,LAC,MIA,Hard Rock Stadium,Home,outdoors,grass,-4.5,41.5,-199,167,81.1,4.8,56,
-2026_16_ARI_NO,2026,16,2026-12-27,13:00,ARI,NO,Caesars Superdome,Home,dome,sportturf,6,44.5,224,-273,55.3,16.1,13,indoors
-2026_16_NE_NYJ,2026,16,2026-12-27,13:00,NE,NYJ,MetLife Stadium,Home,outdoors,fieldturf,1.5,40.5,107,-127,45.6,5.4,1,
-2026_16_CAR_PIT,2026,16,2026-12-27,13:00,CAR,PIT,Acrisure Stadium,Home,outdoors,grass,-3,42.5,-149,126,44.3,8.1,12,
-2026_16_TEN_LV,2026,16,2026-12-27,16:05,TEN,LV,Allegiant Stadium,Home,dome,grass,3,51.5,127,-150,53.2,2.3,0,indoors
-2026_16_SF_KC,2026,16,2026-12-27,16:25,SF,KC,GEHA Field at Arrowhead Stadium,Home,outdoors,grass,-3,46.5,-181,151,47.1,9.4,0,
+2026_16_HOU_PHI,2026,16,2026-12-24,20:15,HOU,PHI,Lincoln Financial Field,Home,outdoors,grass,-7,35.5,-359,287,56.6,10.5,100,
+2026_16_GB_CHI,2026,16,2026-12-25,13:00,GB,CHI,Soldier Field,Home,outdoors,grass,3.5,48.5,148,-176,30.3,15.2,0,
+2026_16_BUF_DEN,2026,16,2026-12-25,16:30,BUF,DEN,Empower Field at Mile High,Home,outdoors,grass,-3,52.5,-173,146,46.9,0.3,0,
+2026_16_LA_SEA,2026,16,2026-12-25,20:15,LA,SEA,Lumen Field,Home,outdoors,fieldturf,3.5,40.5,163,-194,43.2,12.2,14,
+2026_16_CIN_IND,2026,16,2026-12-26,16:30,CIN,IND,Lucas Oil Stadium,Home,,fieldturf,-7,53.5,-331,267,44.7,10.4,1,
+2026_16_WAS_MIN,2026,16,2026-12-26,20:00,WAS,MIN,U.S. Bank Stadium,Home,dome,sportturf,7,42.5,255,-315,19.3,3.9,0,indoors
+2026_16_TB_ATL,2026,16,2026-12-27,13:00,TB,ATL,Mercedes-Benz Stadium,Home,,fieldturf,-3,42.5,-150,126,44.8,5.1,41,
+2026_16_CLE_BAL,2026,16,2026-12-27,13:00,CLE,BAL,M&T Bank Stadium,Home,outdoors,grass,3,41.5,130,-154,46.1,8.3,1,
+2026_16_LAC_MIA,2026,16,2026-12-27,13:00,LAC,MIA,Hard Rock Stadium,Home,outdoors,grass,-4.5,41.5,-211,176,81.1,4.8,43,
+2026_16_ARI_NO,2026,16,2026-12-27,13:00,ARI,NO,Caesars Superdome,Home,dome,sportturf,6,44.5,225,-274,55.3,16.1,18,indoors
+2026_16_NE_NYJ,2026,16,2026-12-27,13:00,NE,NYJ,MetLife Stadium,Home,outdoors,fieldturf,2.5,40.5,116,-137,45.6,5.4,0,
+2026_16_CAR_PIT,2026,16,2026-12-27,13:00,CAR,PIT,Acrisure Stadium,Home,outdoors,grass,-3,42.5,-156,132,44.3,8.1,14,
+2026_16_TEN_LV,2026,16,2026-12-27,16:05,TEN,LV,Allegiant Stadium,Home,dome,grass,3,51.5,130,-154,53.2,2.3,0,indoors
+2026_16_SF_KC,2026,16,2026-12-27,16:25,SF,KC,GEHA Field at Arrowhead Stadium,Home,outdoors,grass,-3,46.5,-182,152,47.1,9.4,0,
 2026_16_JAX_DAL,2026,16,2026-12-27,20:20,JAX,DAL,AT&T Stadium,Home,,matrixturf,-3.5,54.5,-205,171,54.3,5.8,0,
-2026_16_NYG_DET,2026,16,2026-12-28,20:15,NYG,DET,Ford Field,Home,dome,fieldturf,6,50.5,212,-257,36.4,2.8,3,indoors
-2026_17_BAL_CIN,2026,17,2026-12-31,20:15,BAL,CIN,Paycor Stadium,Home,outdoors,fieldturf,7,50.5,266,-329,31.4,2.9,5,
+2026_16_NYG_DET,2026,16,2026-12-28,20:15,NYG,DET,Ford Field,Home,dome,fieldturf,5.5,50.5,214,-260,36.4,2.8,0,indoors
+2026_17_BAL_CIN,2026,17,2026-12-31,20:15,BAL,CIN,Paycor Stadium,Home,outdoors,fieldturf,7,50.5,266,-330,31.4,2.9,8,
