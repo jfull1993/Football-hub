@@ -1,0 +1,29 @@
+name: Model F one group at a time (manual)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install packages
+        run: pip install numpy scikit-learn
+      - name: Test each group of Model F inputs on its own
+        run: python scripts/fetch_ablation.py
+      - name: Save results
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add data/ablation_summary.csv
+          git diff --cached --quiet || git commit -m "Model F one-group-at-a-time results"
+          git pull --rebase
+          git push
