@@ -34,6 +34,9 @@ jobs:
       - name: Build Model D column (tracking only)
         continue-on-error: true
         run: python scripts/fetch_model_d.py
+      - name: Build Model E column (tracking only)
+        continue-on-error: true
+        run: python scripts/fetch_model_e.py
       - name: Save a snapshot for later scoring
         run: python scripts/save_history.py
       - name: Score saved picks against real results
