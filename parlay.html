@@ -71,7 +71,7 @@ input.tl2{width:72px;min-height:38px}
       <label class="muted"><input type="checkbox" id="oBook" checked> only legs with a sportsbook line</label>
       <label class="muted"><input type="checkbox" id="oAgree" checked> every model must agree (each at least 55% on the same side)</label>
       <label class="muted"><input type="checkbox" id="oBp" checked> count Model B+ only on stats where it tested better than B</label>
-      <label class="muted"><input type="checkbox" id="oCd" checked> also count Models C and D, only on stats where they tested better than B</label>
+      <label class="muted"><input type="checkbox" id="oCd" checked> also count Models C, D and E, only on stats where they tested better than B</label>
       <label class="muted"><input type="checkbox" id="oCal" checked> correct chances using the backtest (models have been overconfident before)</label>
       <label class="muted"><input type="checkbox" id="oCap" checked> skip legs where the models and the sportsbook are more than 15 points apart (usually the models missing something)</label>
     </div>
@@ -134,12 +134,12 @@ input.tl2{width:72px;min-height:38px}
 <script>
 const FILES = {
   games: "data/games_upcoming.csv", props: "data/props.csv", book: "data/book_props.csv",
-  pb: "data/props_b.csv", bp: "data/props_bplus.csv", pc: "data/props_c.csv", pd: "data/props_d.csv", inj: "data/injuries_latest.csv", cal: "data/backtest_calibration.csv",
+  pb: "data/props_b.csv", bp: "data/props_bplus.csv", pc: "data/props_c.csv", pd: "data/props_d.csv", pe: "data/props_e.csv", inj: "data/injuries_latest.csv", cal: "data/backtest_calibration.csv",
   inact: "data/inactives_latest.csv", ctx: "data/game_context.csv",
   pts: "data/pts_upcoming.csv", ptsb: "data/pts_backtest.csv"
 };
 let PTS = {}, PBACK = [], TSRC = "model";
-let GAMES = [], PROPS = [], BOOK = {}, PB = {}, BP = {}, PC = {}, PD = {}, INJ = {}, ROWS = [], CAL = {}, BETS = [];
+let GAMES = [], PROPS = [], BOOK = {}, PB = {}, BP = {}, PC = {}, PD = {}, PE = {}, INJ = {}, ROWS = [], CAL = {}, BETS = [];
 
 function parseCSV(text) {
   const rows = [];
@@ -274,8 +274,8 @@ function buildLegs() {
       else if (atBook) v = num(pp.bp_p_at_book);
       if (v !== null) m.push({ name: "B+", p: adj("Model B+", v) });
     }
-    /* Models C and D count only on stats where the backtest says they beat Model B, the same rule as B+. */
-    [["C", PC[r.id], "c"], ["D", PD[r.id], "d"]].forEach(([nm, pq, k]) => {
+    /* Models C, D and E count only on stats where the backtest says they beat Model B, the same rule as B+. */
+    [["C", PC[r.id], "c"], ["D", PD[r.id], "d"], ["E", PE[r.id], "e"]].forEach(([nm, pq, k]) => {
       if (!useCd || !pq || pq[k + "_better"] !== "Y") return;
       const v = r.isTD ? num(pq[k + "_p_over"]) : (atBook ? num(pq[k + "_p_at_book"]) : null);
       if (v !== null) m.push({ name: nm, p: adj("Model " + nm, v) });
@@ -881,6 +881,7 @@ async function init() {
   R.bp.forEach(r => { BP[r.gsis_id + "|" + r.stat] = r; });
   R.pc.forEach(r => { PC[r.gsis_id + "|" + r.stat] = r; });
   R.pd.forEach(r => { PD[r.gsis_id + "|" + r.stat] = r; });
+  R.pe.forEach(r => { PE[r.gsis_id + "|" + r.stat] = r; });
   R.inj.forEach(r => { INJ[normName(r.player)] = r; });
   const INACT = inactiveMap(R.inact, R.ctx);
   WGAMES = R.games; WCTX = R.ctx;
