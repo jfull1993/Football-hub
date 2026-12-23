@@ -1,0 +1,91 @@
+stat,version,n,brier,vs_bplus
+pass_yds,Model B+ (starting point),787,0.2238,0.0
+pass_yds,B+ plus role (Model E inputs),787,0.2145,-0.0092
+pass_yds,B+ plus team tendencies,787,0.2237,-0.0001
+pass_yds,B+ plus player quality,787,0.2242,0.0005
+pass_yds,B+ plus red zone share,787,0.2234,-0.0004
+pass_yds,B+ plus defense by position,787,0.2239,0.0002
+pass_yds,B+ plus offensive line,787,0.2234,-0.0003
+pass_yds,B+ plus efficiency and style,787,0.2236,-0.0002
+pass_yds,B+ plus schedule,787,0.2237,-0.0001
+pass_yds,Model F (everything),787,0.2109,-0.0128
+completions,Model B+ (starting point),787,0.2239,0.0
+completions,B+ plus role (Model E inputs),787,0.2171,-0.0068
+completions,B+ plus team tendencies,787,0.2254,0.0014
+completions,B+ plus player quality,787,0.2248,0.0009
+completions,B+ plus red zone share,787,0.2233,-0.0006
+completions,B+ plus defense by position,787,0.224,0.0
+completions,B+ plus offensive line,787,0.2238,-0.0001
+completions,B+ plus efficiency and style,787,0.2263,0.0023
+completions,B+ plus schedule,787,0.2246,0.0007
+completions,Model F (everything),787,0.219,-0.005
+pass_tds,Model B+ (starting point),787,0.2223,0.0
+pass_tds,B+ plus role (Model E inputs),787,0.2162,-0.0061
+pass_tds,B+ plus team tendencies,787,0.2208,-0.0015
+pass_tds,B+ plus player quality,787,0.2219,-0.0004
+pass_tds,B+ plus red zone share,787,0.2218,-0.0005
+pass_tds,B+ plus defense by position,787,0.222,-0.0003
+pass_tds,B+ plus offensive line,787,0.2219,-0.0004
+pass_tds,B+ plus efficiency and style,787,0.2194,-0.0029
+pass_tds,B+ plus schedule,787,0.2218,-0.0005
+pass_tds,Model F (everything),787,0.2139,-0.0084
+rush_yds,Model B+ (starting point),3427,0.2366,0.0
+rush_yds,B+ plus role (Model E inputs),3427,0.2373,0.0007
+rush_yds,B+ plus team tendencies,3427,0.2366,-0.0
+rush_yds,B+ plus player quality,3427,0.2364,-0.0002
+rush_yds,B+ plus red zone share,3427,0.2365,-0.0002
+rush_yds,B+ plus defense by position,3427,0.2364,-0.0002
+rush_yds,B+ plus offensive line,3427,0.2363,-0.0003
+rush_yds,B+ plus efficiency and style,3427,0.2361,-0.0005
+rush_yds,B+ plus schedule,3427,0.2363,-0.0003
+rush_yds,Model F (everything),3427,0.2362,-0.0004
+carries,Model B+ (starting point),2149,0.2338,0.0
+carries,B+ plus role (Model E inputs),2149,0.2342,0.0003
+carries,B+ plus team tendencies,2149,0.2354,0.0016
+carries,B+ plus player quality,2149,0.2348,0.0009
+carries,B+ plus red zone share,2149,0.235,0.0012
+carries,B+ plus defense by position,2149,0.2346,0.0008
+carries,B+ plus offensive line,2149,0.2339,0.0001
+carries,B+ plus efficiency and style,2149,0.2341,0.0002
+carries,B+ plus schedule,2149,0.2339,0.0
+carries,Model F (everything),2149,0.2339,0.0
+receptions,Model B+ (starting point),7157,0.2342,0.0
+receptions,B+ plus role (Model E inputs),7157,0.2336,-0.0007
+receptions,B+ plus team tendencies,7157,0.2346,0.0004
+receptions,B+ plus player quality,7157,0.2337,-0.0006
+receptions,B+ plus red zone share,7157,0.2343,0.0001
+receptions,B+ plus defense by position,7157,0.2341,-0.0001
+receptions,B+ plus offensive line,7157,0.2343,0.0001
+receptions,B+ plus efficiency and style,7157,0.2339,-0.0003
+receptions,B+ plus schedule,7157,0.235,0.0008
+receptions,Model F (everything),7157,0.2329,-0.0013
+rec_yds,Model B+ (starting point),7121,0.2345,0.0
+rec_yds,B+ plus role (Model E inputs),7121,0.2336,-0.0009
+rec_yds,B+ plus team tendencies,7121,0.2348,0.0002
+rec_yds,B+ plus player quality,7121,0.2344,-0.0001
+rec_yds,B+ plus red zone share,7121,0.2341,-0.0004
+rec_yds,B+ plus defense by position,7121,0.2342,-0.0004
+rec_yds,B+ plus offensive line,7121,0.2344,-0.0001
+rec_yds,B+ plus efficiency and style,7121,0.2347,0.0002
+rec_yds,B+ plus schedule,7121,0.2344,-0.0001
+rec_yds,Model F (everything),7121,0.234,-0.0005
+anytime_td,Model B+ (starting point),9625,0.1752,0.0
+anytime_td,B+ plus role (Model E inputs),9625,0.1751,-0.0002
+anytime_td,B+ plus team tendencies,9625,0.1752,-0.0
+anytime_td,B+ plus player quality,9625,0.1751,-0.0001
+anytime_td,B+ plus red zone share,9625,0.1751,-0.0002
+anytime_td,B+ plus defense by position,9625,0.1754,0.0001
+anytime_td,B+ plus offensive line,9625,0.1752,-0.0
+anytime_td,B+ plus efficiency and style,9625,0.1753,0.0001
+anytime_td,B+ plus schedule,9625,0.1752,-0.0
+anytime_td,Model F (everything),9625,0.1753,0.0
+ALL,Model B+ (starting point),31840,0.2159,0.0
+ALL,B+ plus role (Model E inputs),31840,0.215,-0.0009
+ALL,B+ plus team tendencies,31840,0.2161,0.0002
+ALL,B+ plus player quality,31840,0.2158,-0.0001
+ALL,B+ plus red zone share,31840,0.2158,-0.0001
+ALL,B+ plus defense by position,31840,0.2159,-0.0
+ALL,B+ plus offensive line,31840,0.2158,-0.0001
+ALL,B+ plus efficiency and style,31840,0.2158,-0.0001
+ALL,B+ plus schedule,31840,0.216,0.0001
+ALL,Model F (everything),31840,0.2148,-0.0011
