@@ -116,7 +116,7 @@ const FILES = {
   chg: "data/injury_changes.csv",
   ctx: "data/game_context.csv",
   inact: "data/inactives_latest.csv",
-  props: "data/props.csv", pb: "data/props_b.csv", bp: "data/props_bplus.csv", pc: "data/props_c.csv", pd: "data/props_d.csv", book: "data/book_props.csv", cal: "data/backtest_calibration.csv", bias: "data/bias_report.csv"
+  props: "data/props.csv", pb: "data/props_b.csv", bp: "data/props_bplus.csv", pc: "data/props_c.csv", pd: "data/props_d.csv", pe: "data/props_e.csv", book: "data/book_props.csv", cal: "data/backtest_calibration.csv", bias: "data/bias_report.csv"
 };
 
 function parseCSV(text) {
@@ -291,6 +291,7 @@ function renderInactives(rows, games) {
       '<span class="chip ' + (p.injury ? "out" : "") + '">' + esc(p.player) + " (" + esc(p.position) + (p.injury ? ", " + esc(p.injury) : ", healthy scratch") + ")</span>").join("") + "</div></div>").join("") +
     "</div>").join("");
 }
+
 /* ---------- Best leans and the at-a-glance summary ---------- */
 const normName = s => (s || "").toLowerCase().replace(/[^a-z ]/g, " ").replace(/\b(jr|sr|ii|iii|iv|v)\b/g, "").replace(/\s+/g, " ").trim();
 const impl = v => { const n = num(v); if (n === null || n === 0) return null; return n < 0 ? -n / (-n + 100) : 100 / (n + 100); };
@@ -313,11 +314,12 @@ function computeLeans(P) {
   const CAL = {};
   P.cal.forEach(r => { if (+r.n >= 20 && num(r.avg_predicted) !== null && num(r.actual_rate) !== null) (CAL[r.stat + "|" + r.model] = CAL[r.stat + "|" + r.model] || []).push({ x: +r.avg_predicted, y: +r.actual_rate }); });
   Object.keys(CAL).forEach(k => CAL[k].sort((a, b) => a.x - b.x));
-  const PB = {}, BP = {}, PC = {}, PD = {}, INJM = {}, BOOK = {};
+  const PB = {}, BP = {}, PC = {}, PD = {}, PE = {}, INJM = {}, BOOK = {};
   P.pb.forEach(r => { PB[r.gsis_id + "|" + r.stat] = r; });
   P.bp.forEach(r => { BP[r.gsis_id + "|" + r.stat] = r; });
   (P.pc || []).forEach(r => { PC[r.gsis_id + "|" + r.stat] = r; });
   (P.pd || []).forEach(r => { PD[r.gsis_id + "|" + r.stat] = r; });
+  (P.pe || []).forEach(r => { PE[r.gsis_id + "|" + r.stat] = r; });
   P.inj.forEach(r => { INJM[normName(r.player)] = r; });
   P.book.forEach(r => { const k = normName(r.player) + "|" + r.stat; (BOOK[k] = BOOK[k] || []).push(r); });
   const out = [];
@@ -352,11 +354,13 @@ function computeLeans(P) {
     if (b) { const v = isTD ? num(b.b_p_over) : num(b.b_p_at_book); if (v !== null) m.push(calAdj(CAL, "Model B", r.stat, v)); }
     const bp = BP[id];
     if (bp && bp.bp_better === "Y") { const v = isTD ? num(bp.bp_p_over) : num(bp.bp_p_at_book); if (v !== null) m.push(calAdj(CAL, "Model B+", r.stat, v)); }
-    /* Models C and D count only on stats where the backtest says they beat Model B, the same rule as B+. */
+    /* Models C, D and E count only on stats where the backtest says they beat Model B, the same rule as B+. */
     const pcr = PC[id];
     if (pcr && pcr.c_better === "Y") { const v = isTD ? num(pcr.c_p_over) : num(pcr.c_p_at_book); if (v !== null) m.push(calAdj(CAL, "Model C", r.stat, v)); }
     const pdr = PD[id];
     if (pdr && pdr.d_better === "Y") { const v = isTD ? num(pdr.d_p_over) : num(pdr.d_p_at_book); if (v !== null) m.push(calAdj(CAL, "Model D", r.stat, v)); }
+    const per = PE[id];
+    if (per && per.e_better === "Y") { const v = isTD ? num(per.e_p_over) : num(per.e_p_at_book); if (v !== null) m.push(calAdj(CAL, "Model E", r.stat, v)); }
     if (m.length < 2) return;
     (isTD ? ["over"] : ["over", "under"]).forEach(side => {
       const ps = m.map(v => side === "over" ? v : 1 - v);
@@ -458,9 +462,9 @@ function showError(id, e) {
 }
 
 async function init() {
-  const [games, hist, inj, chg, ctx, inact, props, pb, bp, pc, pd, book, cal, bias] = await Promise.allSettled([
+  const [games, hist, inj, chg, ctx, inact, props, pb, bp, pc, pd, pe, book, cal, bias] = await Promise.allSettled([
     load(FILES.games), load(FILES.hist), load(FILES.inj), load(FILES.chg), load(FILES.ctx), load(FILES.inact),
-    load(FILES.props), load(FILES.pb), load(FILES.bp), load(FILES.pc), load(FILES.pd), load(FILES.book), load(FILES.cal), load(FILES.bias)
+    load(FILES.props), load(FILES.pb), load(FILES.bp), load(FILES.pc), load(FILES.pd), load(FILES.pe), load(FILES.book), load(FILES.cal), load(FILES.bias)
   ]);
   const rowsOf = r => (r.status === "fulfilled" ? r.value.rows : []);
   const ctxRows = ctx.status === "fulfilled" ? ctx.value.rows : [];
@@ -479,7 +483,7 @@ async function init() {
   function doLeans() {
     try {
       if (props.status === "fulfilled") {
-        leans = computeLeans({ props: rowsOf(props), pb: rowsOf(pb), bp: rowsOf(bp), pc: rowsOf(pc), pd: rowsOf(pd), book: rowsOf(book), cal: rowsOf(cal), inj: rowsOf(inj) });
+        leans = computeLeans({ props: rowsOf(props), pb: rowsOf(pb), bp: rowsOf(bp), pc: rowsOf(pc), pd: rowsOf(pd), pe: rowsOf(pe), book: rowsOf(book), cal: rowsOf(cal), inj: rowsOf(inj) });
         leansLoaded = true;
       }
       renderLeans(leans);
@@ -496,4 +500,4 @@ async function init() {
 init();
 </script>
 </body>
-</html>  
+</html>
