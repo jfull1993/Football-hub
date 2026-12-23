@@ -4,7 +4,7 @@ position, offensive-line availability, kickoff slot).
 
 Writes data/props_f.csv. Tracking only: it is saved and scored next to the other models and kept out of the leans and the
 parlay builder until the scores say it has earned a place.
-f_better = Y when the backtest says Model F scored better than Model B for that stat."""
+f_better = Y when the backtest says Model F scored better than both Model B and Model B+ for that stat (by 0.002)."""
 import csv
 import os
 import sys
@@ -28,8 +28,10 @@ def better_stats():
             except (KeyError, ValueError):
                 pass
     for stat in fb.STATS:
-        b, p = brier.get((stat, "Model B")), brier.get((stat, "Model F"))
-        if b is not None and p is not None and p < b - MARGIN:
+        b, bp, p = brier.get((stat, "Model B")), brier.get((stat, "Model B+")), brier.get((stat, "Model F"))
+        # Model F is the strongest candidate, so it must beat both Model B and Model B+ to be used on the pages
+        rivals = [x for x in (b, bp) if x is not None]
+        if rivals and p is not None and p < min(rivals) - MARGIN:
             out[stat] = True
     return out
 
