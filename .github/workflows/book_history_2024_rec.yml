@@ -1,0 +1,38 @@
+name: Pull 2024 receiving lines (manual)
+
+on:
+  workflow_dispatch:
+    inputs:
+      max_spend:
+        description: "Most credits this run may spend (3200 covers the whole season)"
+        default: "3200"
+      reserve:
+        description: "Never let the account drop below this many credits"
+        default: "2000"
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Pull 2024 past receiving lines
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+          MAX_SPEND: ${{ github.event.inputs.max_spend }}
+          RESERVE: ${{ github.event.inputs.reserve }}
+        run: python scripts/fetch_book_history_2024_rec.py
+      - name: Save results
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add data/book_history.csv data/book_history_done_2024_rec.csv
+          git diff --cached --quiet || git commit -m "Past 2024 receiving lines"
+          git pull --rebase
+          git push
