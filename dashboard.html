@@ -48,6 +48,7 @@ tr.base td{font-weight:700;background:var(--gr-bg)}
     <div class="controls">
       <label class="muted">Season <select id="season"></select></label>
       <label class="muted">Games <select id="gtype"><option value="REG" selected>Regular season</option><option value="POST">Playoffs</option><option value="">All</option></select></label>
+      <label class="muted">Referee <select id="ref"></select></label>
     </div>
     <div class="seg" role="group" aria-label="Section"><button type="button" data-tab="games" aria-pressed="true">Games</button><button type="button" data-tab="teams" aria-pressed="false">Teams</button><button type="button" data-tab="players" aria-pressed="false">Players</button><button type="button" data-tab="league" aria-pressed="false">Conditions</button></div>
     <div class="muted" id="note"></div>
@@ -86,7 +87,6 @@ tr.base td{font-weight:700;background:var(--gr-bg)}
         <label class="muted">Stadium <select id="lRoof"><option value="">Any</option><option value="in">Indoors</option><option value="out">Outdoors</option></select></label>
         <label class="muted">Wind <select id="lWind"><option value="">Any</option><option value="10">10+ mph</option><option value="15">15+ mph</option><option value="20">20+ mph</option></select></label>
         <label class="muted">Temperature <select id="lTemp"><option value="">Any</option><option value="32">32&deg;F or colder</option><option value="40">40&deg;F or colder</option><option value="80">80&deg;F or hotter</option></select></label>
-        <label class="muted">Referee <select id="lRef"></select></label>
       </div>
       <div id="lOut"></div>
     </div>
@@ -167,10 +167,16 @@ function typeOK(g) {
   const t = $("gtype").value;
   return !(t === "REG" && g.game_type !== "REG") && !(t === "POST" && g.game_type === "REG");
 }
-function inScope(g) {
+function refOK(g) {
+  const r = $("ref").value;
+  return !r || g.referee === r;
+}
+function baseScope(g) {
   const s = $("season").value;
   return !(s && g.season !== +s) && typeOK(g);
 }
+function inScope(g) { return baseScope(g) && refOK(g); }
+function noSeason(g) { return typeOK(g) && refOK(g); }
 function teamView(g, t) {
   const home = g.home === t;
   return { g, home, pf: home ? g.hs : g.as, pa: home ? g.as : g.hs, exp: g.sp === null ? null : (home ? g.sp : -g.sp), mar: g.margin === null ? null : (home ? g.margin : -g.margin), opp: home ? g.away : g.home };
@@ -249,10 +255,14 @@ function renderTeams() {
   const all = G.filter(g => g.played && (g.home === t || g.away === t)).map(g => teamView(g, t));
   const scope = all.filter(v => inScope(v.g));
   const split = TEAM_SPLITS.map((s, i) => sumRow(s[0], summarize(scope.filter(s[1])), i === 0));
-  const seasons = Array.from(new Set(all.filter(v => typeOK(v.g)).map(v => v.g.season))).sort((a, b) => b - a);
-  const bySeason = seasons.map(y => sumRow(String(y), summarize(all.filter(v => v.g.season === y && typeOK(v.g))), false));
+  const seasons = Array.from(new Set(all.filter(v => noSeason(v.g)).map(v => v.g.season))).sort((a, b) => b - a);
+  const bySeason = seasons.map(y => sumRow(String(y), summarize(all.filter(v => v.g.season === y && noSeason(v.g))), false));
+  const refG = {};
+  all.filter(v => baseScope(v.g)).forEach(v => { if (v.g.referee) (refG[v.g.referee] = refG[v.g.referee] || []).push(v); });
+  const byRef = Object.keys(refG).filter(r => refG[r].length >= 2).sort((a, b) => refG[b].length - refG[a].length).map(r => sumRow(r, summarize(refG[r]), false));
   $("tOut").innerHTML = "<h3>" + esc(t) + " in " + ($("season").value || "all seasons") + "</h3>" + tbl(SUM_HEAD.map((h, i) => i === 0 ? "Split" : h), split, [1, 2, 3, 4, 5, 6, 7]) +
     '<h3 style="margin-top:8px">Season over season</h3>' + tbl(SUM_HEAD.map((h, i) => i === 0 ? "Season" : h), bySeason, [1, 2, 3, 4, 5, 6, 7]) +
+    '<h3 style="margin-top:8px">By referee (' + ($("season").value || "all seasons") + ", referees with 2 or more of this team's games)</h3>" + (byRef.length ? tbl(SUM_HEAD.map((h, i) => i === 0 ? "Referee" : h), byRef, [1, 2, 3, 4, 5, 6, 7]) : '<div class="muted">Not enough games with the same referee yet.</div>') +
     '<div class="muted">"Vs spread" counts a win when the team beat the betting spread. "Avg vs spread" is how many points per game the team beat (+) or missed (-) the market expectation by. Over-Under compares total points with the game total.</div>';
 }
 
@@ -305,8 +315,11 @@ function renderPlayer(pid) {
   const last = all[all.length - 1], cols = POS_COLS[last.pos] || POS_COLS.WR;
   const scope = all.filter(p => p.g && inScope(p.g));
   const seasons = Array.from(new Set(all.map(p => p.season))).sort((a, b) => b - a);
-  const seasonRows = seasons.map(y => { const r = all.filter(p => p.season === y && p.g && typeOK(p.g)); return "<tr>" + td(y) + td(esc(r.length ? r[r.length - 1].team : ""), 0) + td(r.length, 1) + avgCells(r, cols) + "</tr>"; });
+  const seasonRows = seasons.map(y => { const r = all.filter(p => p.season === y && p.g && noSeason(p.g)); return "<tr>" + td(y) + td(esc(r.length ? r[r.length - 1].team : ""), 0) + td(r.length, 1) + avgCells(r, cols) + "</tr>"; });
   const splitRows = PLAYER_SPLITS.map((s, i) => { const r = scope.filter(s[1]); return "<tr" + (i === 0 ? ' class="base"' : "") + ">" + td(esc(s[0])) + td(r.length, 1) + avgCells(r, cols) + "</tr>"; });
+  const refP = {};
+  all.filter(p => p.g && baseScope(p.g)).forEach(p => { if (p.g.referee) (refP[p.g.referee] = refP[p.g.referee] || []).push(p); });
+  const refRows = Object.keys(refP).filter(r => refP[r].length >= 2).sort((a, b) => refP[b].length - refP[a].length).map(r => "<tr>" + td(esc(r)) + td(refP[r].length, 1) + avgCells(refP[r], cols) + "</tr>");
   const log = scope.slice().sort((a, b) => (b.g.gameday).localeCompare(a.g.gameday)).slice(0, 25).map(p => {
     const g = p.g, mine = p.home === "Y" ? g.hs : g.as, theirs = p.home === "Y" ? g.as : g.hs;
     return "<tr>" + td(esc(fmtDay(g.gameday))) + td((p.home === "Y" ? "vs " : "@ ") + esc(p.opp)) + td(g.played ? (mine > theirs ? "W " : mine < theirs ? "L " : "T ") + mine + "-" + theirs : "") + td(esc(condText(g))) + td(esc(g.referee || "")) + td(esc(lineText(p))) + "</tr>";
@@ -314,15 +327,16 @@ function renderPlayer(pid) {
   $("pOut").innerHTML = "<h3>" + esc(last.name) + ' <span class="muted">' + esc(last.pos) + " \u00B7 " + esc(last.team) + "</span></h3>" +
     '<h3 style="margin-top:8px">Season over season (per game)</h3>' + tbl(["Season", "Team", "Games"].concat(cols.map(c => c[0])), seasonRows, [2, 3, 4, 5, 6, 7, 8]) +
     '<h3 style="margin-top:8px">Splits (per game, ' + ($("season").value || "all seasons") + ")</h3>" + tbl(["Split", "Games"].concat(cols.map(c => c[0])), splitRows, [1, 2, 3, 4, 5, 6, 7]) +
+    '<h3 style="margin-top:8px">By referee (per game, ' + ($("season").value || "all seasons") + ", referees with 2 or more games)</h3>" + (refRows.length ? tbl(["Referee", "Games"].concat(cols.map(c => c[0])), refRows, [1, 2, 3, 4, 5, 6, 7]) : '<div class="muted">Not enough games with the same referee yet.</div>') +
     '<h3 style="margin-top:8px">Game log</h3>' + tbl(["Date", "Opponent", "Result", "Conditions", "Referee", "Line"], log);
 }
 
 /* ---------- Conditions (league-wide) ---------- */
 function renderLeague() {
-  const f = { surf: $("lSurf").value, roof: $("lRoof").value, wind: num($("lWind").value), temp: num($("lTemp").value), ref: $("lRef").value };
+  const f = { surf: $("lSurf").value, roof: $("lRoof").value, wind: num($("lWind").value), temp: num($("lTemp").value) };
   const games = G.filter(g => g.played && inScope(g) && (!f.surf || (!!g.surface && (f.surf === "grass") === g.grass)) && (!f.roof || (f.roof === "in") === g.indoor) &&
     (f.wind === null || (!g.indoor && g.wind !== null && g.wind >= f.wind)) &&
-    (f.temp === null || (!g.indoor && g.temp !== null && (f.temp >= 80 ? g.temp >= 80 : g.temp <= f.temp))) && (!f.ref || g.referee === f.ref));
+    (f.temp === null || (!g.indoor && g.temp !== null && (f.temp >= 80 ? g.temp >= 80 : g.temp <= f.temp))));
   const views = games.map(g => teamView(g, g.home));
   const seasonsAll = Array.from(new Set(games.map(g => g.season))).sort((a, b) => b - a);
   const avgT = games.length ? games.reduce((a, g) => a + g.total, 0) / games.length : null;
@@ -330,7 +344,7 @@ function renderLeague() {
   const sumRows = [sumRow("Home teams in these games", s, true)];
   const bySeason = seasonsAll.map(y => sumRow(String(y), summarize(views.filter(v => v.g.season === y)), false));
   const refs = {};
-  G.filter(g => g.played && inScope(g)).forEach(g => { if (g.referee) (refs[g.referee] = refs[g.referee] || []).push(teamView(g, g.home)); });
+  G.filter(g => g.played && baseScope(g)).forEach(g => { if (g.referee) (refs[g.referee] = refs[g.referee] || []).push(teamView(g, g.home)); });
   const refRows = Object.keys(refs).filter(r => refs[r].length >= 8).sort((a, b) => refs[b].length - refs[a].length).slice(0, 40).map(r => {
     const x = summarize(refs[r]);
     return "<tr>" + td(esc(r)) + td(x.n, 1) + td(x.n ? r1((x.pf + x.pa) / x.n) : "-", 1) + td(pc(x.w, x.l), 1) + td(pc(x.aw, x.al), 1) + td(pc(x.o, x.u), 1) + td(x.tn ? sg(x.ts / x.tn) : "-", 1) + "</tr>";
@@ -371,9 +385,9 @@ async function init() {
   $("gWeek").innerHTML = wk;
   const rc = {};
   G.forEach(g => { if (g.referee) rc[g.referee] = (rc[g.referee] || 0) + 1; });
-  $("lRef").innerHTML = '<option value="">Any</option>' + Object.keys(rc).sort().map(r => "<option>" + esc(r) + "</option>").join("");
+  $("ref").innerHTML = '<option value="">Any</option>' + Object.keys(rc).sort().map(r => "<option>" + esc(r) + "</option>").join("");
   const reset = () => { GLIMIT = 60; draw(); };
-  ["season", "gtype", "gTeam", "gWeek", "tTeam", "lSurf", "lRoof", "lWind", "lTemp", "lRef"].forEach(id => $(id).addEventListener("change", reset));
+  ["season", "gtype", "gTeam", "gWeek", "tTeam", "lSurf", "lRoof", "lWind", "lTemp", "ref"].forEach(id => $(id).addEventListener("change", reset));
   $("pq").addEventListener("input", playerHits);
   document.body.addEventListener("click", ev => {
     const t = ev.target instanceof HTMLElement ? ev.target : null;
