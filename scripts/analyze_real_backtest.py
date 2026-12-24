@@ -42,7 +42,7 @@ def load():
             line, actual, bp = num(r["line"]), num(r["actual"]), num(r["book_p_over"])
             if line is None or actual is None or bp is None:
                 continue
-            x = {"stat": r["stat"], "bp": bp, "over": 1.0 if actual > line else 0.0,
+            x = {"stat": r["stat"], "season": r.get("season", ""), "bp": bp, "over": 1.0 if actual > line else 0.0,
                  "op": price(r["over_price"]), "up": price(r["under_price"]), "p": {}}
             for code, _ in MODELS:
                 v = num(r.get(code + "_p_over"))
@@ -61,7 +61,7 @@ def pick(x, side):
 class Tally:
     def __init__(self):
         self.n = self.w = self.pn = 0
-        self.pr = 0.0
+        self.pr = self.sq = 0.0
 
     def add(self, x, side):
         win, pr = pick(x, side)
@@ -70,12 +70,23 @@ class Tally:
         if pr is not None:
             self.pn += 1
             self.pr += pr
+            self.sq += pr * pr
 
     def hit(self):
         return round(self.w / self.n, 4) if self.n else ""
 
     def roi(self):
         return round(self.pr / self.pn, 4) if self.pn else ""
+
+    def se(self):
+        """Rough size of the luck in the profit number: about 2 of these either way is still within chance."""
+        if self.pn < 2:
+            return ""
+        m = self.pr / self.pn
+        return round(((self.sq / self.pn - m * m) / self.pn) ** 0.5, 4)
+
+    def txt(self):
+        return f"picks={self.n:5d} hit={self.hit()} roi={self.roi()} (+/-{self.se()} luck)"
 
 
 def brier(rows, code, w):
@@ -138,8 +149,8 @@ def main():
                     t.add(x, "under")
             if t.n:
                 out.append({"section": "conf60", "stat": g, "model": name, "setting": "60%+", "n": t.n, "picks": t.n,
-                            "hit_rate": t.hit(), "roi": t.roi()})
-                print(f"  {g:10s} {name:9s} picks={t.n:5d} hit={t.hit()} roi={t.roi()}")
+                            "hit_rate": t.hit(), "roi": t.roi(), "roi_luck": t.se()})
+                print(f"  {g:10s} {name:9s} {t.txt()}")
 
     print("\n3) PROFIT BY SIZE OF THE GAP BETWEEN MODEL AND BOOK (bet the side the model prefers; all stats together)")
     print("   a gap of 0.04 means the model's chance of the Over is 4 points away from the book's")
@@ -156,8 +167,8 @@ def main():
                     t.add(x, "over" if gap > 0 else "under")
             if t.n:
                 out.append({"section": "gap", "stat": "ALL", "model": name, "setting": f"{lo:.2f}-{hi:.2f}", "n": t.n,
-                            "picks": t.n, "hit_rate": t.hit(), "roi": t.roi()})
-                print(f"      gap {lo:.2f} to {hi:.2f}: picks={t.n:5d} hit={t.hit()} roi={t.roi()}")
+                            "picks": t.n, "hit_rate": t.hit(), "roi": t.roi(), "roi_luck": t.se()})
+                print(f"      gap {lo:.2f} to {hi:.2f}: {t.txt()}")
 
     print("\n4) AGREEMENT: B+, E and F all lean the same side of the book by at least the gap shown (all stats; by gap of the smallest of the three)")
     for lo in (0.0, 0.02, 0.04, 0.06, 0.08):
@@ -173,10 +184,51 @@ def main():
                 t.add(x, "under")
         if t.n:
             out.append({"section": "agree", "stat": "ALL", "model": "B+/E/F", "setting": f">{lo:.2f}", "n": t.n,
-                        "picks": t.n, "hit_rate": t.hit(), "roi": t.roi()})
-            print(f"  all three beyond {lo:.2f}: picks={t.n:5d} hit={t.hit()} roi={t.roi()}")
+                        "picks": t.n, "hit_rate": t.hit(), "roi": t.roi(), "roi_luck": t.se()})
+            print(f"  all three beyond {lo:.2f}: {t.txt()}")
 
-    cols = ["section", "stat", "model", "setting", "n", "brier", "picks", "hit_rate", "roi"]
+    print("\n5) BY SEASON (60%+ picks from the model alone; do both years agree?)")
+    seasons = sorted(set(x["season"] for x in rows if x["season"]))
+    for g in ("ALL", "rush_yds", "rec_yds", "receptions", "pass_yds"):
+        for season in seasons:
+            rs = [x for x in groups.get(g, []) if x["season"] == season]
+            if not rs:
+                continue
+            for code, name in MODELS:
+                t = Tally()
+                for x in rs:
+                    p = x["p"].get(code)
+                    if p is None:
+                        continue
+                    if p >= 0.6:
+                        t.add(x, "over")
+                    elif p <= 0.4:
+                        t.add(x, "under")
+                if t.n:
+                    out.append({"section": "season", "stat": g, "model": name, "setting": season, "n": len(rs), "picks": t.n,
+                                "hit_rate": t.hit(), "roi": t.roi(), "roi_luck": t.se()})
+                    print(f"  {g:10s} {season} {name:9s} {t.txt()}")
+    print("\n   AGREEMENT RULE BY SEASON (B+, E and F all on the same side, 6+ points from the book)")
+    for g in ("ALL", "rush_yds"):
+        for season in seasons:
+            t = Tally()
+            for x in groups.get(g, []):
+                if x["season"] != season:
+                    continue
+                ps = [x["p"].get(c) for c in ("bp", "e", "f")]
+                if any(p is None for p in ps):
+                    continue
+                gaps = [p - x["bp"] for p in ps]
+                if all(v > 0.06 for v in gaps):
+                    t.add(x, "over")
+                elif all(v < -0.06 for v in gaps):
+                    t.add(x, "under")
+            if t.n:
+                out.append({"section": "agree_season", "stat": g, "model": "B+/E/F", "setting": season, "picks": t.n,
+                            "hit_rate": t.hit(), "roi": t.roi(), "roi_luck": t.se()})
+                print(f"  {g:10s} {season} {t.txt()}")
+
+    cols = ["section", "stat", "model", "setting", "n", "brier", "picks", "hit_rate", "roi", "roi_luck"]
     with open(OUT, "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=cols)
         w.writeheader()
