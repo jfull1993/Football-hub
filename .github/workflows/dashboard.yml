@@ -2,7 +2,7 @@ name: Build dashboard data
 
 on:
   schedule:
-    - cron: "0 10 * * 2"
+    - cron: "0 10 * * 0,2,3,4,5,6"
   workflow_dispatch:
 
 permissions:
