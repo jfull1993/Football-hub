@@ -1,0 +1,29 @@
+name: Backup quarterback check (manual)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install packages
+        run: pip install numpy scikit-learn
+      - name: Check running backs with backup quarterbacks
+        run: python scripts/analyze_backup_qb.py
+      - name: Save results
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add data/backup_qb_analysis.csv data/backup_qb_games.csv
+          git diff --cached --quiet || git commit -m "Backup quarterback check"
+          git pull --rebase
+          git push
