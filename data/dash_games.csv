@@ -2717,21 +2717,21 @@ game_id,season,week,game_type,gameday,gametime,away,home,away_score,home_score,s
 2026_15_DEN_LV,2026,15,REG,2026-12-20,16:25,DEN,LV,31,30,-6.5,44.5,-281,230,dome,,,,,Allegiant Stadium,7,7,1,0,Bo Nix,Fernando Mendoza,Sean Payton,Klint Kubiak
 2026_15_DET_MIN,2026,15,REG,2026-12-20,20:20,DET,MIN,27,24,3.5,47.5,163,-195,dome,,,,,U.S. Bank Stadium,7,10,1,0,Jared Goff,Kirk Cousins,Dan Campbell,Kevin O'Connell
 2026_15_NE_KC,2026,15,REG,2026-12-21,20:15,NE,KC,23,20,10.5,36.5,468,-640,outdoors,,,,,GEHA Field at Arrowhead Stadium,11,8,0,0,Tommy DeVito,Patrick Mahomes,Mike Vrabel,Andy Reid
-2026_16_HOU_PHI,2026,16,REG,2026-12-24,20:15,HOU,PHI,,,-7,35.5,-335,270,outdoors,grass,,,,Lincoln Financial Field,4,5,0,,C.J. Stroud,Joe Milton III,DeMeco Ryans,Nick Sirianni
-2026_16_GB_CHI,2026,16,REG,2026-12-25,13:00,GB,CHI,,,3.5,48.5,145,-173,outdoors,grass,,,,Soldier Field,5,6,1,,Jordan Love,Caleb Williams,Matt LaFleur,Ben Johnson
-2026_16_BUF_DEN,2026,16,REG,2026-12-25,16:30,BUF,DEN,,,-3,52.5,-180,151,outdoors,grass,,,,Empower Field at Mile High,6,5,0,,Josh Allen,Bo Nix,Joe Brady,Sean Payton
-2026_16_LA_SEA,2026,16,REG,2026-12-25,20:15,LA,SEA,,,3.5,40.5,175,-210,outdoors,fieldturf,,,,Lumen Field,5,6,1,,Matthew Stafford,Sam Darnold,Sean McVay,Mike Macdonald
-2026_16_CIN_IND,2026,16,REG,2026-12-26,16:30,CIN,IND,,,-7.5,53.5,-372,296,,fieldturf,,,,Lucas Oil Stadium,7,7,0,,Joe Burrow,Anthony Richardson,Zac Taylor,Shane Steichen
-2026_16_WAS_MIN,2026,16,REG,2026-12-26,20:00,WAS,MIN,,,7,42.5,265,-328,dome,sportturf,,,,U.S. Bank Stadium,7,7,0,,Jayden Daniels,Kirk Cousins,Dan Quinn,Kevin O'Connell
+2026_16_HOU_PHI,2026,16,REG,2026-12-24,20:15,HOU,PHI,,,-6.5,35.5,-305,248,outdoors,grass,,,,Lincoln Financial Field,4,5,0,,C.J. Stroud,Joe Milton III,DeMeco Ryans,Nick Sirianni
+2026_16_GB_CHI,2026,16,REG,2026-12-25,13:00,GB,CHI,,,3.5,48.5,145,-172,outdoors,grass,,,,Soldier Field,5,6,1,,Jordan Love,Caleb Williams,Matt LaFleur,Ben Johnson
+2026_16_BUF_DEN,2026,16,REG,2026-12-25,16:30,BUF,DEN,,,-3,52.5,-177,148,outdoors,grass,,,,Empower Field at Mile High,6,5,0,,Josh Allen,Bo Nix,Joe Brady,Sean Payton
+2026_16_LA_SEA,2026,16,REG,2026-12-25,20:15,LA,SEA,,,3.5,38.5,174,-208,outdoors,fieldturf,,,,Lumen Field,5,6,1,,Matthew Stafford,Sam Darnold,Sean McVay,Mike Macdonald
+2026_16_CIN_IND,2026,16,REG,2026-12-26,16:30,CIN,IND,,,-7.5,53.5,-379,302,,fieldturf,,,,Lucas Oil Stadium,7,7,0,,Joe Burrow,Anthony Richardson,Zac Taylor,Shane Steichen
+2026_16_WAS_MIN,2026,16,REG,2026-12-26,20:00,WAS,MIN,,,7,42.5,264,-327,dome,sportturf,,,,U.S. Bank Stadium,7,7,0,,Jayden Daniels,Kirk Cousins,Dan Quinn,Kevin O'Connell
 2026_16_TB_ATL,2026,16,REG,2026-12-27,13:00,TB,ATL,,,-3,42.5,-153,129,,fieldturf,,,,Mercedes-Benz Stadium,7,7,1,,Baker Mayfield,Daniel Jones,Todd Bowles,Kevin Stefanski
-2026_16_CLE_BAL,2026,16,REG,2026-12-27,13:00,CLE,BAL,,,3,41.5,132,-156,outdoors,grass,,,,M&T Bank Stadium,7,7,1,,Shedeur Sanders,Jacoby Brissett,Todd Monken,Jesse Minter
-2026_16_LAC_MIA,2026,16,REG,2026-12-27,13:00,LAC,MIA,,,-4.5,41.5,-211,176,outdoors,grass,,,,Hard Rock Stadium,10,7,0,,Justin Herbert,Kyle McCord,Jim Harbaugh,Jeff Hafley
+2026_16_CLE_BAL,2026,16,REG,2026-12-27,13:00,CLE,BAL,,,3,41.5,126,-149,outdoors,grass,,,,M&T Bank Stadium,7,7,1,,Shedeur Sanders,Jacoby Brissett,Todd Monken,Jesse Minter
+2026_16_LAC_MIA,2026,16,REG,2026-12-27,13:00,LAC,MIA,,,-4.5,42.5,-210,175,outdoors,grass,,,,Hard Rock Stadium,10,7,0,,Justin Herbert,Kyle McCord,Jim Harbaugh,Jeff Hafley
 2026_16_ARI_NO,2026,16,REG,2026-12-27,13:00,ARI,NO,,,6.5,44.5,227,-277,dome,sportturf,,,,Caesars Superdome,7,7,0,,Kedon Slovis,Spencer Rattler,Mike LaFleur,Kellen Moore
-2026_16_NE_NYJ,2026,16,REG,2026-12-27,13:00,NE,NYJ,,,3,41.5,124,-147,outdoors,fieldturf,,,,MetLife Stadium,6,7,1,,Tommy DeVito,Geno Smith,Mike Vrabel,Aaron Glenn
-2026_16_CAR_PIT,2026,16,REG,2026-12-27,13:00,CAR,PIT,,,-3,42.5,-156,132,outdoors,grass,,,,Acrisure Stadium,7,7,0,,Bryce Young,Will Howard,Dave Canales,Mike McCarthy
-2026_16_TEN_LV,2026,16,REG,2026-12-27,16:05,TEN,LV,,,3,51.5,132,-157,dome,grass,,,,Allegiant Stadium,7,7,0,,Cam Ward,Fernando Mendoza,Robert Saleh,Klint Kubiak
-2026_16_SF_KC,2026,16,REG,2026-12-27,16:25,SF,KC,,,-3,47.5,-177,149,outdoors,grass,,,,GEHA Field at Arrowhead Stadium,10,6,0,,Brock Purdy,Patrick Mahomes,Kyle Shanahan,Andy Reid
-2026_16_JAX_DAL,2026,16,REG,2026-12-27,20:20,JAX,DAL,,,-3.5,54.5,-198,166,,matrixturf,,,,AT&T Stadium,7,7,0,,Trevor Lawrence,Dak Prescott,Liam Coen,Brian Schottenheimer
+2026_16_NE_NYJ,2026,16,REG,2026-12-27,13:00,NE,NYJ,,,3,41.5,125,-148,outdoors,fieldturf,,,,MetLife Stadium,6,7,1,,Tommy DeVito,Geno Smith,Mike Vrabel,Aaron Glenn
+2026_16_CAR_PIT,2026,16,REG,2026-12-27,13:00,CAR,PIT,,,-3,42.5,-151,128,outdoors,grass,,,,Acrisure Stadium,7,7,0,,Bryce Young,Will Howard,Dave Canales,Mike McCarthy
+2026_16_TEN_LV,2026,16,REG,2026-12-27,16:05,TEN,LV,,,3,51.5,129,-153,dome,grass,,,,Allegiant Stadium,7,7,0,,Cam Ward,Fernando Mendoza,Robert Saleh,Klint Kubiak
+2026_16_SF_KC,2026,16,REG,2026-12-27,16:25,SF,KC,,,-3,47.5,-182,152,outdoors,grass,,,,GEHA Field at Arrowhead Stadium,10,6,0,,Brock Purdy,Patrick Mahomes,Kyle Shanahan,Andy Reid
+2026_16_JAX_DAL,2026,16,REG,2026-12-27,20:20,JAX,DAL,,,-3.5,54.5,-204,171,,matrixturf,,,,AT&T Stadium,7,7,0,,Trevor Lawrence,Dak Prescott,Liam Coen,Brian Schottenheimer
 2026_16_NYG_DET,2026,16,REG,2026-12-28,20:15,NYG,DET,,,6,50.5,227,-277,dome,fieldturf,,,,Ford Field,8,8,0,,J.J. McCarthy,Jared Goff,John Harbaugh,Dan Campbell
 2026_17_BAL_CIN,2026,17,REG,2026-12-31,20:15,BAL,CIN,,,7,50.5,264,-326,outdoors,fieldturf,,,,Paycor Stadium,4,4,1,,Jacoby Brissett,Joe Burrow,Jesse Minter,Zac Taylor
 2026_17_NO_ATL,2026,17,REG,2027-01-03,13:00,NO,ATL,,,1.5,45.5,101,-119,,fieldturf,,,,Mercedes-Benz Stadium,7,7,1,,Spencer Rattler,Daniel Jones,Kellen Moore,Kevin Stefanski
