@@ -50,7 +50,7 @@ tr.base td{font-weight:700;background:var(--gr-bg)}
       <label class="muted">Games <select id="gtype"><option value="REG" selected>Regular season</option><option value="POST">Playoffs</option><option value="">All</option></select></label>
       <label class="muted">Referee <select id="ref"></select></label>
     </div>
-    <div class="seg" role="group" aria-label="Section"><button type="button" data-tab="games" aria-pressed="true">Games</button><button type="button" data-tab="teams" aria-pressed="false">Teams</button><button type="button" data-tab="players" aria-pressed="false">Players</button><button type="button" data-tab="league" aria-pressed="false">Conditions</button></div>
+    <div class="seg" role="group" aria-label="Section"><button type="button" data-tab="games" aria-pressed="true">Games</button><button type="button" data-tab="teams" aria-pressed="false">Teams</button><button type="button" data-tab="players" aria-pressed="false">Players</button><button type="button" data-tab="league" aria-pressed="false">Conditions</button><button type="button" data-tab="refs" aria-pressed="false">Referees</button></div>
     <div class="muted" id="note"></div>
   </div>
 
@@ -77,6 +77,17 @@ tr.base td{font-weight:700;background:var(--gr-bg)}
       <div class="controls" id="pHits"></div>
       <div class="muted" id="pNote"></div>
       <div id="pOut"></div>
+    </div>
+  </div>
+
+  <div class="view" id="v-refs" hidden>
+    <div class="card">
+      <div class="controls">
+        <label class="muted">Sort by <select id="rSort"></select></label>
+        <label class="muted">At least <select id="rMin"><option value="1">1 game</option><option value="5" selected>5 games</option><option value="10">10 games</option><option value="20">20 games</option></select></label>
+      </div>
+      <div class="muted" id="rInfo"></div>
+      <div id="rOut"></div>
     </div>
   </div>
 
@@ -225,8 +236,9 @@ function gameDetail(id) {
     ["Division game", g.div_game === "1" ? "Yes" : "No"], ["Overtime", g.overtime === "1" ? "Yes" : "No"]];
   let res = "";
   if (g.played) res = "<div><strong>" + esc(g.away) + " " + g.as + " at " + esc(g.home) + " " + g.hs + "</strong> \u00B7 margin vs spread " + sg(g.mDiff) + " \u00B7 total " + g.total + (g.tl !== null ? " vs " + g.tl : "") + "</div>";
-  el.innerHTML = '<div class="card"><h3>' + esc(g.away) + " @ " + esc(g.home) + " \u00B7 " + g.season + " week " + g.week + "</h3>" + res + '<div class="kv">' + kv.map(x => "<div><span class=\"muted\">" + esc(x[0]) + ":</span> " + esc(x[1]) + "</div>").join("") + '</div><div id="gPlayers" class="muted">Loading player lines...</div></div>';
+  el.innerHTML = '<div class="card"><h3>' + esc(g.away) + " @ " + esc(g.home) + " \u00B7 " + g.season + " week " + g.week + "</h3>" + res + '<div class="kv">' + kv.map(x => "<div><span class=\"muted\">" + esc(x[0]) + ":</span> " + esc(x[1]) + "</div>").join("") + '</div><div id="gPens" class="muted"></div><div id="gPlayers" class="muted">Loading player lines...</div></div>';
   el.scrollIntoView && el.scrollIntoView({ behavior: "smooth", block: "nearest" });
+  gamePens(id);
   loadPlayers().then(() => {
     const rows = P.filter(p => p.game_id === id).sort((a, b) => b.ppr - a.ppr).slice(0, 14);
     const box = $("gPlayers");
@@ -331,6 +343,97 @@ function renderPlayer(pid) {
     '<h3 style="margin-top:8px">Game log</h3>' + tbl(["Date", "Opponent", "Result", "Conditions", "Referee", "Line"], log);
 }
 
+/* ---------- Penalties and referees ---------- */
+const PEN_COLS = [["Flags", "flags"], ["Yards", "yds"], ["Off. holding", "off_hold"], ["Def. holding", "def_hold"], ["Def. pass int.", "dpi"], ["Off. pass int.", "opi"], ["False start", "false_start"],
+  ["Illegal contact", "illegal_contact"], ["Roughing passer", "rough_passer"], ["Unnec. roughness", "unnec_rough"], ["Face mask", "face_mask"]];
+const PEN_SHORT = { off_hold: "off. holding", def_hold: "def. holding", dpi: "def. pass interference", opi: "off. pass interference", false_start: "false start", illegal_contact: "illegal contact",
+  rough_passer: "roughing the passer", unnec_rough: "unnecessary roughness", face_mask: "face mask", delay: "delay of game", neutral_zone: "neutral zone / encroachment", other: "other" };
+let PEN = {}, PENLOADED = false, PENLOADING = null, PENFAIL = false;
+function loadPens() {
+  if (PENLOADED) return Promise.resolve();
+  if (PENLOADING) return PENLOADING;
+  PENLOADING = loadCSV("data/dash_penalties.csv").then(rows => {
+    rows.forEach(r => {
+      Object.keys(r).forEach(k => { if (k !== "game_id" && k !== "team") r[k] = num(r[k]) || 0; });
+      (PEN[r.game_id] = PEN[r.game_id] || []).push(r);
+    });
+    PENLOADED = true;
+  }).catch(() => { PENFAIL = true; PENLOADED = true; });
+  return PENLOADING;
+}
+function penGame(g) {
+  const rows = PEN[g.game_id];
+  if (!rows || rows.length < 2) return null;
+  const o = { tot: {}, home: 0, away: 0 };
+  PEN_COLS.forEach(c => { o.tot[c[1]] = rows.reduce((a, r) => a + r[c[1]], 0); });
+  rows.forEach(r => { if (r.team === g.home) o.home += r.flags; else if (r.team === g.away) o.away += r.flags; });
+  return o;
+}
+function penAgg(games) {
+  const a = { n: 0, home: 0, away: 0 };
+  PEN_COLS.forEach(c => { a[c[1]] = 0; });
+  games.forEach(g => {
+    const p = penGame(g);
+    if (!p) return;
+    a.n++; a.home += p.home; a.away += p.away;
+    PEN_COLS.forEach(c => { a[c[1]] += p.tot[c[1]]; });
+  });
+  return a;
+}
+function penRow(label, a, lg, base, ref) {
+  const cell = (v, l) => {
+    if (!a.n) return td("-", 1);
+    const x = v / a.n;
+    const d = lg && lg.n ? x - l / lg.n : null;
+    return "<td class=\"n\">" + r1(x) + (d === null ? "" : ' <span class="muted">(' + sg(d) + ")</span>") + "</td>";
+  };
+  return "<tr" + (base ? ' class="base"' : ref ? ' class="pick" data-ref="' + esc(ref) + '"' : "") + ">" + td(esc(label)) + td(a.n, 1) + PEN_COLS.map(c => cell(a[c[1]], lg ? lg[c[1]] : 0)).join("") + cell(a.home, lg ? lg.home : 0) + cell(a.away, lg ? lg.away : 0) + "</tr>";
+}
+const PEN_HEAD = ["Games"].concat(PEN_COLS.map(c => c[0]), ["Home team flags", "Away team flags"]);
+function renderRefs() {
+  loadPens().then(() => {
+    if (PENFAIL || !Object.keys(PEN).length) {
+      $("rInfo").textContent = "The referee penalty data has not been built yet. In GitHub, open Actions > Build referee penalty data > Run workflow, wait for the green check, then refresh this page.";
+      $("rOut").innerHTML = "";
+      return;
+    }
+    const sortSel = $("rSort");
+    if (!sortSel.options || !sortSel.options.length) {
+      sortSel.innerHTML = '<option value="n">Games worked</option>' + PEN_COLS.map(c => '<option value="' + c[1] + '">' + esc(c[0]) + " per game</option>").join("");
+    }
+    const key = sortSel.value || "n", min = +$("rMin").value || 1;
+    const games = G.filter(g => g.played && baseScope(g) && PEN[g.game_id]);
+    const lg = penAgg(games);
+    const by = {};
+    games.forEach(g => { if (g.referee) (by[g.referee] = by[g.referee] || []).push(g); });
+    const list = Object.keys(by).map(r => ({ r, a: penAgg(by[r]) })).filter(x => x.a.n >= min);
+    list.sort((x, y) => key === "n" ? y.a.n - x.a.n : (y.a[key] / y.a.n) - (x.a[key] / x.a.n));
+    $("rInfo").textContent = lg.n + " games with penalty data in " + ($("season").value || "all seasons") + ". Every number is per game, both teams combined (home and away columns are one team). The number in brackets is the difference from the league average. Tap a referee to filter the whole page to that referee.";
+    const rows = [penRow("League average", lg, null, true)].concat(list.map(x => penRow(x.r, x.a, lg, false, x.r)));
+    let html = tbl(["Referee"].concat(PEN_HEAD), rows, PEN_HEAD.map((h, i) => i + 1));
+    const sel = $("ref").value;
+    if (sel) {
+      const allG = G.filter(g => g.played && typeOK(g) && PEN[g.game_id]);
+      const seasons = Array.from(new Set(allG.filter(g => g.referee === sel).map(g => g.season))).sort((a, b) => b - a);
+      const srows = seasons.map(y => penRow(String(y), penAgg(allG.filter(g => g.referee === sel && g.season === y)), penAgg(allG.filter(g => g.season === y)), false));
+      html += "<h3 style=\"margin-top:8px\">" + esc(sel) + ", season over season</h3>" + tbl(["Season"].concat(PEN_HEAD), srows, PEN_HEAD.map((h, i) => i + 1));
+    }
+    html += '<div class="muted">The data records one penalty per play, and includes flags that were declined or offset, so these are tendencies, not official totals. Crews work about 17 games a season, so look at several seasons before trusting a gap.</div>';
+    $("rOut").innerHTML = html;
+  });
+}
+function gamePens(id) {
+  loadPens().then(() => {
+    const box = $("gPens"), g = GBY[id], rows = PEN[id];
+    if (!box || !g || !rows) return;
+    const txt = rows.slice().sort((a, b) => (a.team === g.away ? -1 : 1) - (b.team === g.away ? -1 : 1)).map(r => {
+      const parts = Object.keys(PEN_SHORT).filter(k => r[k]).map(k => r[k] + " " + PEN_SHORT[k]);
+      return r.team + ": " + r.flags + " flags, " + r.yds + " yds" + (parts.length ? " (" + parts.join(", ") + ")" : "");
+    });
+    box.textContent = "Penalties \u00B7 " + txt.join(" \u00B7 ");
+  });
+}
+
 /* ---------- Conditions (league-wide) ---------- */
 function renderLeague() {
   const f = { surf: $("lSurf").value, roof: $("lRoof").value, wind: num($("lWind").value), temp: num($("lTemp").value) };
@@ -353,14 +456,14 @@ function renderLeague() {
     tbl(SUM_HEAD.map((h, i) => i === 0 ? "" : h), sumRows, [1, 2, 3, 4, 5, 6, 7]) +
     '<h3 style="margin-top:8px">Season over season</h3>' + tbl(SUM_HEAD.map((h, i) => i === 0 ? "Season" : h), bySeason, [1, 2, 3, 4, 5, 6, 7]) +
     '<h3 style="margin-top:8px">Referees (all games in the chosen season and game type)</h3>' + tbl(["Referee", "Games", "Avg points", "Home wins", "Home covers", "Overs", "Avg vs total"], refRows, [1, 2, 3, 4, 5, 6]) +
-    '<div class="muted">Small samples swing a lot, so treat anything under about 100 games as a hint, not a rule. Referee numbers show scoring and results with that crew, not penalties.</div>';
+    '<div class="muted">Small samples swing a lot, so treat anything under about 100 games as a hint, not a rule. Referee numbers here show scoring and results with that crew. Penalties are on the Referees tab.</div>';
 }
 
 /* ---------- page ---------- */
 function setTab(t) {
-  TAB = ["games", "teams", "players", "league"].indexOf(t) >= 0 ? t : "games";
+  TAB = ["games", "teams", "players", "league", "refs"].indexOf(t) >= 0 ? t : "games";
   lsSet("hubDashTab", TAB);
-  ["games", "teams", "players", "league"].forEach(x => { $("v-" + x).hidden = x !== TAB; });
+  ["games", "teams", "players", "league", "refs"].forEach(x => { $("v-" + x).hidden = x !== TAB; });
   document.querySelectorAll("[data-tab]").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.tab === TAB)));
   draw();
 }
@@ -368,6 +471,7 @@ function draw() {
   if (TAB === "games") renderGames();
   else if (TAB === "teams") renderTeams();
   else if (TAB === "league") renderLeague();
+  else if (TAB === "refs") renderRefs();
   else loadPlayers().then(() => { playerHits(); if (PSEL) renderPlayer(PSEL); else $("pOut").innerHTML = '<div class="muted">Search a player above to see season-by-season numbers, splits by weather, surface, home or away, and a game log.</div>'; });
 }
 async function init() {
@@ -387,13 +491,14 @@ async function init() {
   G.forEach(g => { if (g.referee) rc[g.referee] = (rc[g.referee] || 0) + 1; });
   $("ref").innerHTML = '<option value="">Any</option>' + Object.keys(rc).sort().map(r => "<option>" + esc(r) + "</option>").join("");
   const reset = () => { GLIMIT = 60; draw(); };
-  ["season", "gtype", "gTeam", "gWeek", "tTeam", "lSurf", "lRoof", "lWind", "lTemp", "ref"].forEach(id => $(id).addEventListener("change", reset));
+  ["season", "gtype", "gTeam", "gWeek", "tTeam", "lSurf", "lRoof", "lWind", "lTemp", "ref", "rSort", "rMin"].forEach(id => $(id).addEventListener("change", reset));
   $("pq").addEventListener("input", playerHits);
   document.body.addEventListener("click", ev => {
     const t = ev.target instanceof HTMLElement ? ev.target : null;
     if (!t) return;
-    const tab = t.closest("[data-tab]"), row = t.closest("[data-gid]"), hit = t.closest("[data-pid]");
+    const tab = t.closest("[data-tab]"), rf = t.closest("[data-ref]"), row = t.closest("[data-gid]"), hit = t.closest("[data-pid]");
     if (tab) setTab(tab.dataset.tab);
+    else if (rf) { $("ref").value = rf.dataset.ref; draw(); }
     else if (hit) renderPlayer(hit.dataset.pid);
     else if (row) gameDetail(row.dataset.gid);
     else if (t.id === "gMore") { GLIMIT += 60; renderGames(); }
