@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard - Football Data Hub</title>
+<script src="hub.js" defer></script>
+<style>
+:root{--bg:#f4f6f2;--card:#fff;--ink:#14201a;--muted:#55605a;--line:#d9ded8;--accent:#1f6f4a;--out-bg:#fbe3e0;--out:#8a1f11;--q-bg:#fff0cc;--q:#6b4a00;--ok-bg:#ddf0e4;--ok:#14502f;--gr-bg:#e8ece7;--gr:#34403a}
+@media (prefers-color-scheme:dark){:root{--bg:#101612;--card:#18211b;--ink:#e8efe9;--muted:#a3b0a7;--line:#2c3a31;--accent:#6fcf9b;--out-bg:#4a1d18;--out:#ffb4a8;--q-bg:#4a3a10;--q:#ffd98a;--ok-bg:#173a27;--ok:#9be3b9;--gr-bg:#243029;--gr:#c4d0c8}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.4}
+.wrap{max-width:1100px;margin:0 auto;padding:20px 16px 80px;display:flex;flex-direction:column;gap:16px}
+h1{margin:0;font-size:28px}h2{margin:0;font-size:18px}h3{margin:0;font-size:16px}
+.muted{color:var(--muted);font-size:13px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:10px}
+.chip{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;background:var(--gr-bg);color:var(--gr);margin:2px 4px 2px 0}
+.chip.q{background:var(--q-bg);color:var(--q)}.chip.ok{background:var(--ok-bg);color:var(--ok)}
+.controls{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+input,select,button{font:inherit;padding:8px 10px;min-height:40px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+button{background:var(--accent);color:var(--bg);border-color:var(--accent);font-weight:600;cursor:pointer;padding:6px 12px;min-height:34px}
+button.alt{background:var(--card);color:var(--accent)}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th{text-align:left;font-size:12px;color:var(--muted);padding:6px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
+td{padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+td.n,th.n{text-align:right;white-space:nowrap}
+tr.pick{cursor:pointer}
+tr.pick:hover td{background:var(--gr-bg)}
+tr.base td{font-weight:700;background:var(--gr-bg)}
+.view{display:flex;flex-direction:column;gap:16px}
+.view[hidden]{display:none}
+.seg{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;width:max-content;max-width:100%;flex-wrap:wrap}
+.seg button{border:0;border-radius:0;background:var(--card);color:var(--accent);min-height:42px;padding:8px 18px;font-size:15px}
+.seg button[aria-pressed=true]{background:var(--accent);color:var(--bg)}
+.pos{color:var(--ok);font-weight:600}.neg{color:var(--out);font-weight:600}
+.kv{display:flex;flex-wrap:wrap;gap:6px 18px}
+.kv div{font-size:13.5px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div>
+    <h1>Dashboard</h1>
+    <div class="muted">Games, teams and players with the conditions around them: weather, surface, home or away, referee and rest. Everything is compared with what the betting market expected. Built from free nflverse data.</div>
+  </div>
+  <div class="card">
+    <div class="controls">
+      <label class="muted">Season <select id="season"></select></label>
+      <label class="muted">Games <select id="gtype"><option value="REG" selected>Regular season</option><option value="POST">Playoffs</option><option value="">All</option></select></label>
+    </div>
+    <div class="seg" role="group" aria-label="Section"><button type="button" data-tab="games" aria-pressed="true">Games</button><button type="button" data-tab="teams" aria-pressed="false">Teams</button><button type="button" data-tab="players" aria-pressed="false">Players</button><button type="button" data-tab="league" aria-pressed="false">Conditions</button></div>
+    <div class="muted" id="note"></div>
+  </div>
+
+  <div class="view" id="v-games">
+    <div class="card">
+      <div class="controls"><label class="muted">Team <select id="gTeam"></select></label><label class="muted">Week <select id="gWeek"></select></label></div>
+      <div class="muted" id="gInfo"></div>
+      <div class="tw" id="gTable"></div>
+      <button type="button" class="alt" id="gMore" hidden>Show more games</button>
+    </div>
+    <div id="gDetail"></div>
+  </div>
+
+  <div class="view" id="v-teams" hidden>
+    <div class="card">
+      <div class="controls"><label class="muted">Team <select id="tTeam"></select></label></div>
+      <div id="tOut"></div>
+    </div>
+  </div>
+
+  <div class="view" id="v-players" hidden>
+    <div class="card">
+      <div class="controls"><input id="pq" type="search" placeholder="Search a player, for example Mahomes" autocomplete="off" style="min-width:260px"></div>
+      <div class="controls" id="pHits"></div>
+      <div class="muted" id="pNote"></div>
+      <div id="pOut"></div>
+    </div>
+  </div>
+
+  <div class="view" id="v-league" hidden>
+    <div class="card">
+      <div class="controls">
+        <label class="muted">Surface <select id="lSurf"><option value="">Any</option><option value="grass">Grass</option><option value="turf">Turf</option></select></label>
+        <label class="muted">Stadium <select id="lRoof"><option value="">Any</option><option value="in">Indoors</option><option value="out">Outdoors</option></select></label>
+        <label class="muted">Wind <select id="lWind"><option value="">Any</option><option value="10">10+ mph</option><option value="15">15+ mph</option><option value="20">20+ mph</option></select></label>
+        <label class="muted">Temperature <select id="lTemp"><option value="">Any</option><option value="32">32&deg;F or colder</option><option value="40">40&deg;F or colder</option><option value="80">80&deg;F or hotter</option></select></label>
+        <label class="muted">Referee <select id="lRef"></select></label>
+      </div>
+      <div id="lOut"></div>
+    </div>
+  </div>
+</div>
+
+<script>
+const $ = id => document.getElementById(id);
+const esc = s => String(s === null || s === undefined ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const num = v => (v === "" || v === undefined || v === null ? null : (isNaN(Number(v)) ? null : Number(v)));
+const r1 = v => v === null ? "-" : String(Math.round(v * 10) / 10);
+const sg = v => v === null ? "-" : (v > 0 ? "+" : "") + r1(v);
+const cls = v => v === null || v === 0 ? "" : v > 0 ? "pos" : "neg";
+const pc = (a, b) => (a + b) ? Math.round(100 * a / (a + b)) + "%" : "-";
+function lsSet(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+function lsGet(k) { try { return localStorage.getItem(k) || ""; } catch (e) { return ""; } }
+function parseCSV(text) {
+  const rows = [];
+  let row = [], f = "", q = false;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (q) {
+      if (c === '"') { if (text[i + 1] === '"') { f += '"'; i++; } else { q = false; } } else { f += c; }
+    } else if (c === '"') { q = true; }
+    else if (c === ",") { row.push(f); f = ""; }
+    else if (c === "\n") { row.push(f); rows.push(row); row = []; f = ""; }
+    else if (c !== "\r") { f += c; }
+  }
+  if (f !== "" || row.length) { row.push(f); rows.push(row); }
+  const head = rows.shift() || [];
+  return rows.filter(r => r.length > 1 || r[0]).map(r => Object.fromEntries(head.map((h, i) => [h, r[i] === undefined ? "" : r[i]])));
+}
+async function loadCSV(path) {
+  const res = await fetch(path + "?t=" + Date.now(), { cache: "no-store" });
+  if (!res.ok) throw new Error(path + " not found (" + res.status + ")");
+  return parseCSV(await res.text());
+}
+function fmtDay(d) { const dt = new Date(d + "T12:00:00"); return isNaN(dt) ? d : dt.toLocaleDateString(undefined, { month: "short", day: "numeric", year: "numeric" }); }
+function tbl(head, rows, nums) {
+  nums = nums || [];
+  return '<div class="tw"><table><thead><tr>' + head.map((h, i) => "<th" + (nums.indexOf(i) >= 0 ? ' class="n"' : "") + ">" + esc(h) + "</th>").join("") + "</tr></thead><tbody>" + rows.join("") + "</tbody></table></div>";
+}
+const td = (v, n, c) => "<td" + (n || c ? ' class="' + (n ? "n " : "") + (c || "") + '"' : "") + ">" + v + "</td>";
+
+/* ---------- data ---------- */
+let G = [], GBY = {}, P = [], PLOADED = false, PLOADING = null, TAB = "games", GLIMIT = 60, PSEL = "";
+function prep(g) {
+  const o = Object.assign({}, g);
+  o.season = +g.season; o.week = +g.week;
+  o.as = num(g.away_score); o.hs = num(g.home_score);
+  o.played = o.as !== null && o.hs !== null;
+  o.sp = num(g.spread_line); o.tl = num(g.total_line);
+  o.temp = num(g.temp); o.wind = num(g.wind);
+  const roof = (g.roof || "").toLowerCase();
+  o.indoor = roof === "dome" || roof === "closed";
+  o.grass = (g.surface || "").toLowerCase().indexOf("grass") >= 0;
+  o.margin = o.played ? o.hs - o.as : null;
+  o.total = o.played ? o.hs + o.as : null;
+  o.mDiff = o.played && o.sp !== null ? o.margin - o.sp : null;
+  o.tDiff = o.played && o.tl !== null ? o.total - o.tl : null;
+  o.windy = !o.indoor && o.wind !== null && o.wind >= 15;
+  o.cold = !o.indoor && o.temp !== null && o.temp <= 40;
+  return o;
+}
+function condText(g) {
+  const bits = [g.indoor ? "Indoors" : "Outdoors"];
+  if (g.surface) bits.push(g.grass ? "grass" : "turf");
+  if (!g.indoor && g.temp !== null) bits.push(Math.round(g.temp) + "\u00B0F");
+  if (!g.indoor && g.wind !== null) bits.push("wind " + Math.round(g.wind));
+  return bits.join(" \u00B7 ");
+}
+function expText(g) {
+  if (g.sp === null) return "n/a";
+  const sp = g.sp === 0 ? "Pick'em" : (g.sp > 0 ? g.home + " -" + g.sp : g.away + " -" + (-g.sp));
+  return sp + (g.tl !== null ? ", total " + g.tl : "");
+}
+function typeOK(g) {
+  const t = $("gtype").value;
+  return !(t === "REG" && g.game_type !== "REG") && !(t === "POST" && g.game_type === "REG");
+}
+function inScope(g) {
+  const s = $("season").value;
+  return !(s && g.season !== +s) && typeOK(g);
+}
+function teamView(g, t) {
+  const home = g.home === t;
+  return { g, home, pf: home ? g.hs : g.as, pa: home ? g.as : g.hs, exp: g.sp === null ? null : (home ? g.sp : -g.sp), mar: g.margin === null ? null : (home ? g.margin : -g.margin), opp: home ? g.away : g.home };
+}
+function summarize(vs) {
+  const r = { n: 0, w: 0, l: 0, t: 0, aw: 0, al: 0, ap: 0, o: 0, u: 0, op: 0, pf: 0, pa: 0, ds: 0, dn: 0, ts: 0, tn: 0 };
+  vs.forEach(v => {
+    if (v.mar === null) return;
+    r.n++; r.pf += v.pf; r.pa += v.pa;
+    if (v.mar > 0) r.w++; else if (v.mar < 0) r.l++; else r.t++;
+    if (v.exp !== null) { const d = v.mar - v.exp; r.ds += d; r.dn++; if (d > 0) r.aw++; else if (d < 0) r.al++; else r.ap++; }
+    if (v.g.tDiff !== null) { r.ts += v.g.tDiff; r.tn++; if (v.g.tDiff > 0) r.o++; else if (v.g.tDiff < 0) r.u++; else r.op++; }
+  });
+  return r;
+}
+const rec = (a, b, c) => a + "-" + b + (c ? "-" + c : "");
+function sumRow(label, s, base) {
+  return "<tr" + (base ? ' class="base"' : "") + ">" + td(esc(label)) + td(s.n, 1) + td(rec(s.w, s.l, s.t), 1) + td(s.n ? r1(s.pf / s.n) + " - " + r1(s.pa / s.n) : "-", 1) +
+    td(rec(s.aw, s.al, s.ap) + " (" + pc(s.aw, s.al) + ")", 1) + td(s.dn ? sg(s.ds / s.dn) : "-", 1, s.dn ? cls(s.ds / s.dn) : "") +
+    td(rec(s.o, s.u, s.op) + " (" + pc(s.o, s.u) + ")", 1) + td(s.tn ? sg(s.ts / s.tn) : "-", 1) + "</tr>";
+}
+const SUM_HEAD = ["", "Games", "Record", "Avg score", "Vs spread", "Avg vs spread", "Over-Under", "Avg vs total"];
+
+/* ---------- Games ---------- */
+function renderGames() {
+  const t = $("gTeam").value, w = $("gWeek").value;
+  const list = G.filter(g => inScope(g) && (!t || g.home === t || g.away === t) && (!w || String(g.week) === w));
+  list.sort((a, b) => (b.gameday + b.gametime).localeCompare(a.gameday + a.gametime));
+  const shown = list.slice(0, GLIMIT);
+  $("gInfo").textContent = list.length + " games. Tap a game for the details. A positive number under \"Vs expected\" means the home team did better than the spread, or the game scored more than the total.";
+  const rows = shown.map(g => {
+    const score = g.played ? esc(g.away) + " " + g.as + " at " + esc(g.home) + " " + g.hs : "Not played yet";
+    const vs = g.played ? (g.mDiff === null ? "-" : '<span class="' + cls(g.mDiff) + '">Home ' + sg(g.mDiff) + "</span> \u00B7 total " + sg(g.tDiff)) : "";
+    return '<tr class="pick" data-gid="' + esc(g.game_id) + '">' + td(esc(fmtDay(g.gameday))) + td(esc(g.away) + " @ " + esc(g.home) + '<div class="muted">Wk ' + g.week + (g.game_type !== "REG" ? " \u00B7 " + esc(g.game_type) : "") + "</div>") +
+      td(score) + td(esc(expText(g))) + td(vs) + td(esc(condText(g))) + td(esc(g.referee || "")) + "</tr>";
+  });
+  $("gTable").innerHTML = tbl(["Date", "Game", "Score", "Expected", "Vs expected", "Conditions", "Referee"], rows);
+  $("gMore").hidden = list.length <= shown.length;
+}
+function gameDetail(id) {
+  const g = GBY[id];
+  if (!g) return;
+  const el = $("gDetail");
+  const kv = [["Date", fmtDay(g.gameday) + (g.gametime ? ", " + g.gametime : "")], ["Expected", expText(g)], ["Referee", g.referee || "n/a"], ["Stadium", g.stadium || "n/a"], ["Conditions", condText(g)],
+    ["Rest days", g.away + " " + (g.away_rest || "?") + ", " + g.home + " " + (g.home_rest || "?")], ["Starting QBs", (g.away_qb || "?") + " (" + g.away + "), " + (g.home_qb || "?") + " (" + g.home + ")"], ["Coaches", (g.away_coach || "?") + ", " + (g.home_coach || "?")],
+    ["Division game", g.div_game === "1" ? "Yes" : "No"], ["Overtime", g.overtime === "1" ? "Yes" : "No"]];
+  let res = "";
+  if (g.played) res = "<div><strong>" + esc(g.away) + " " + g.as + " at " + esc(g.home) + " " + g.hs + "</strong> \u00B7 margin vs spread " + sg(g.mDiff) + " \u00B7 total " + g.total + (g.tl !== null ? " vs " + g.tl : "") + "</div>";
+  el.innerHTML = '<div class="card"><h3>' + esc(g.away) + " @ " + esc(g.home) + " \u00B7 " + g.season + " week " + g.week + "</h3>" + res + '<div class="kv">' + kv.map(x => "<div><span class=\"muted\">" + esc(x[0]) + ":</span> " + esc(x[1]) + "</div>").join("") + '</div><div id="gPlayers" class="muted">Loading player lines...</div></div>';
+  el.scrollIntoView && el.scrollIntoView({ behavior: "smooth", block: "nearest" });
+  loadPlayers().then(() => {
+    const rows = P.filter(p => p.game_id === id).sort((a, b) => b.ppr - a.ppr).slice(0, 14);
+    const box = $("gPlayers");
+    if (!box) return;
+    box.className = "";
+    box.innerHTML = rows.length ? tbl(["Player", "Team", "Line"], rows.map(p => "<tr>" + td(esc(p.name) + ' <span class="muted">' + esc(p.pos) + "</span>") + td(esc(p.team)) + td(esc(lineText(p))) + "</tr>")) : '<div class="muted">No player lines for this game.</div>';
+  });
+}
+function lineText(p) {
+  const b = [];
+  if (p.pass_att > 0) b.push(p.completions + "/" + p.pass_att + ", " + p.pass_yds + " pass yds, " + p.pass_tds + " TD" + (p.ints ? ", " + p.ints + " INT" : ""));
+  if (p.carries > 0) b.push(p.carries + " car, " + p.rush_yds + " yds" + (p.rush_tds ? ", " + p.rush_tds + " TD" : ""));
+  if (p.targets > 0) b.push(p.receptions + " rec on " + p.targets + " tgt, " + p.rec_yds + " yds" + (p.rec_tds ? ", " + p.rec_tds + " TD" : ""));
+  return b.join(" | ");
+}
+
+/* ---------- Teams ---------- */
+const TEAM_SPLITS = [
+  ["All games", v => true], ["Home", v => v.home], ["Away", v => !v.home], ["Favorite", v => v.exp !== null && v.exp > 0], ["Underdog", v => v.exp !== null && v.exp < 0],
+  ["Division games", v => v.g.div_game === "1"], ["Grass", v => !!v.g.surface && v.g.grass], ["Turf", v => !!v.g.surface && !v.g.grass], ["Indoors", v => v.g.indoor],
+  ["Outdoors", v => !v.g.indoor], ["Wind 15+ mph", v => v.g.windy], ["Cold, 40\u00B0F or less", v => v.g.cold]
+];
+function renderTeams() {
+  const t = $("tTeam").value;
+  if (!t) { $("tOut").innerHTML = '<div class="muted">Pick a team.</div>'; return; }
+  const all = G.filter(g => g.played && (g.home === t || g.away === t)).map(g => teamView(g, t));
+  const scope = all.filter(v => inScope(v.g));
+  const split = TEAM_SPLITS.map((s, i) => sumRow(s[0], summarize(scope.filter(s[1])), i === 0));
+  const seasons = Array.from(new Set(all.filter(v => typeOK(v.g)).map(v => v.g.season))).sort((a, b) => b - a);
+  const bySeason = seasons.map(y => sumRow(String(y), summarize(all.filter(v => v.g.season === y && typeOK(v.g))), false));
+  $("tOut").innerHTML = "<h3>" + esc(t) + " in " + ($("season").value || "all seasons") + "</h3>" + tbl(SUM_HEAD.map((h, i) => i === 0 ? "Split" : h), split, [1, 2, 3, 4, 5, 6, 7]) +
+    '<h3 style="margin-top:8px">Season over season</h3>' + tbl(SUM_HEAD.map((h, i) => i === 0 ? "Season" : h), bySeason, [1, 2, 3, 4, 5, 6, 7]) +
+    '<div class="muted">"Vs spread" counts a win when the team beat the betting spread. "Avg vs spread" is how many points per game the team beat (+) or missed (-) the market expectation by. Over-Under compares total points with the game total.</div>';
+}
+
+/* ---------- Players ---------- */
+function loadPlayers() {
+  if (PLOADED) return Promise.resolve();
+  if (PLOADING) return PLOADING;
+  const maxS = Math.max.apply(null, G.map(g => g.season));
+  const years = [];
+  for (let y = maxS - 4; y <= maxS; y++) years.push(y);
+  PLOADING = Promise.allSettled(years.map(y => loadCSV("data/dash_players_" + y + ".csv"))).then(res => {
+    res.forEach(r => {
+      if (r.status !== "fulfilled") return;
+      r.value.forEach(p => {
+        ["season", "week", "pass_att", "completions", "pass_yds", "pass_tds", "ints", "carries", "rush_yds", "rush_tds", "targets", "receptions", "rec_yds", "rec_tds", "ppr"].forEach(k => { p[k] = num(p[k]) || 0; });
+        p.g = GBY[p.game_id] || null;
+        P.push(p);
+      });
+    });
+    PLOADED = true;
+    if (!P.length) $("pNote").textContent = "No player files found yet. Run Actions > Build dashboard data > Run workflow in GitHub, then refresh.";
+  });
+  return PLOADING;
+}
+const POS_COLS = {
+  QB: [["Att", "pass_att"], ["Comp", "completions"], ["Pass yds", "pass_yds"], ["Pass TD", "pass_tds"], ["INT", "ints"], ["Rush yds", "rush_yds"]],
+  RB: [["Carries", "carries"], ["Rush yds", "rush_yds"], ["Rush TD", "rush_tds"], ["Targets", "targets"], ["Rec", "receptions"], ["Rec yds", "rec_yds"]],
+  WR: [["Targets", "targets"], ["Rec", "receptions"], ["Rec yds", "rec_yds"], ["Rec TD", "rec_tds"], ["Carries", "carries"], ["PPR pts", "ppr"]]
+};
+POS_COLS.TE = POS_COLS.WR;
+function avgCells(rows, cols) { return cols.map(c => td(rows.length ? r1(rows.reduce((a, p) => a + p[c[1]], 0) / rows.length) : "-", 1)).join(""); }
+const PLAYER_SPLITS = [
+  ["All games", p => true], ["Home", p => p.home === "Y"], ["Away", p => p.home !== "Y"], ["Favorite", p => p.g && p.g.sp !== null && (p.home === "Y" ? p.g.sp > 0 : p.g.sp < 0)], ["Underdog", p => p.g && p.g.sp !== null && (p.home === "Y" ? p.g.sp < 0 : p.g.sp > 0)],
+  ["Grass", p => p.g && !!p.g.surface && p.g.grass], ["Turf", p => p.g && !!p.g.surface && !p.g.grass], ["Indoors", p => p.g && p.g.indoor], ["Outdoors", p => p.g && !p.g.indoor],
+  ["Wind 15+ mph", p => p.g && p.g.windy], ["Cold, 40\u00B0F or less", p => p.g && p.g.cold]
+];
+function playerHits() {
+  const q = $("pq").value.trim().toLowerCase();
+  const box = $("pHits");
+  if (q.length < 2) { box.innerHTML = ""; return; }
+  const seen = {};
+  P.slice().reverse().forEach(p => { if (p.name.toLowerCase().indexOf(q) >= 0 && !seen[p.pid]) seen[p.pid] = p; });
+  const hits = Object.values(seen).slice(0, 12);
+  box.innerHTML = hits.length ? hits.map(p => '<button type="button" class="alt" data-pid="' + esc(p.pid) + '">' + esc(p.name) + " \u00B7 " + esc(p.pos) + " \u00B7 " + esc(p.team) + "</button>").join("") : '<span class="muted">No player found.</span>';
+}
+function renderPlayer(pid) {
+  PSEL = pid;
+  const all = P.filter(p => p.pid === pid);
+  if (!all.length) { $("pOut").innerHTML = ""; return; }
+  const last = all[all.length - 1], cols = POS_COLS[last.pos] || POS_COLS.WR;
+  const scope = all.filter(p => p.g && inScope(p.g));
+  const seasons = Array.from(new Set(all.map(p => p.season))).sort((a, b) => b - a);
+  const seasonRows = seasons.map(y => { const r = all.filter(p => p.season === y && p.g && typeOK(p.g)); return "<tr>" + td(y) + td(esc(r.length ? r[r.length - 1].team : ""), 0) + td(r.length, 1) + avgCells(r, cols) + "</tr>"; });
+  const splitRows = PLAYER_SPLITS.map((s, i) => { const r = scope.filter(s[1]); return "<tr" + (i === 0 ? ' class="base"' : "") + ">" + td(esc(s[0])) + td(r.length, 1) + avgCells(r, cols) + "</tr>"; });
+  const log = scope.slice().sort((a, b) => (b.g.gameday).localeCompare(a.g.gameday)).slice(0, 25).map(p => {
+    const g = p.g, mine = p.home === "Y" ? g.hs : g.as, theirs = p.home === "Y" ? g.as : g.hs;
+    return "<tr>" + td(esc(fmtDay(g.gameday))) + td((p.home === "Y" ? "vs " : "@ ") + esc(p.opp)) + td(g.played ? (mine > theirs ? "W " : mine < theirs ? "L " : "T ") + mine + "-" + theirs : "") + td(esc(condText(g))) + td(esc(g.referee || "")) + td(esc(lineText(p))) + "</tr>";
+  });
+  $("pOut").innerHTML = "<h3>" + esc(last.name) + ' <span class="muted">' + esc(last.pos) + " \u00B7 " + esc(last.team) + "</span></h3>" +
+    '<h3 style="margin-top:8px">Season over season (per game)</h3>' + tbl(["Season", "Team", "Games"].concat(cols.map(c => c[0])), seasonRows, [2, 3, 4, 5, 6, 7, 8]) +
+    '<h3 style="margin-top:8px">Splits (per game, ' + ($("season").value || "all seasons") + ")</h3>" + tbl(["Split", "Games"].concat(cols.map(c => c[0])), splitRows, [1, 2, 3, 4, 5, 6, 7]) +
+    '<h3 style="margin-top:8px">Game log</h3>' + tbl(["Date", "Opponent", "Result", "Conditions", "Referee", "Line"], log);
+}
+
+/* ---------- Conditions (league-wide) ---------- */
+function renderLeague() {
+  const f = { surf: $("lSurf").value, roof: $("lRoof").value, wind: num($("lWind").value), temp: num($("lTemp").value), ref: $("lRef").value };
+  const games = G.filter(g => g.played && inScope(g) && (!f.surf || (!!g.surface && (f.surf === "grass") === g.grass)) && (!f.roof || (f.roof === "in") === g.indoor) &&
+    (f.wind === null || (!g.indoor && g.wind !== null && g.wind >= f.wind)) &&
+    (f.temp === null || (!g.indoor && g.temp !== null && (f.temp >= 80 ? g.temp >= 80 : g.temp <= f.temp))) && (!f.ref || g.referee === f.ref));
+  const views = games.map(g => teamView(g, g.home));
+  const seasonsAll = Array.from(new Set(games.map(g => g.season))).sort((a, b) => b - a);
+  const avgT = games.length ? games.reduce((a, g) => a + g.total, 0) / games.length : null;
+  const s = summarize(views);
+  const sumRows = [sumRow("Home teams in these games", s, true)];
+  const bySeason = seasonsAll.map(y => sumRow(String(y), summarize(views.filter(v => v.g.season === y)), false));
+  const refs = {};
+  G.filter(g => g.played && inScope(g)).forEach(g => { if (g.referee) (refs[g.referee] = refs[g.referee] || []).push(teamView(g, g.home)); });
+  const refRows = Object.keys(refs).filter(r => refs[r].length >= 8).sort((a, b) => refs[b].length - refs[a].length).slice(0, 40).map(r => {
+    const x = summarize(refs[r]);
+    return "<tr>" + td(esc(r)) + td(x.n, 1) + td(x.n ? r1((x.pf + x.pa) / x.n) : "-", 1) + td(pc(x.w, x.l), 1) + td(pc(x.aw, x.al), 1) + td(pc(x.o, x.u), 1) + td(x.tn ? sg(x.ts / x.tn) : "-", 1) + "</tr>";
+  });
+  $("lOut").innerHTML = "<div><strong>" + games.length + " games</strong> match" + (avgT !== null ? " \u00B7 average total points " + r1(avgT) : "") + ". Records below are for the home team.</div>" +
+    tbl(SUM_HEAD.map((h, i) => i === 0 ? "" : h), sumRows, [1, 2, 3, 4, 5, 6, 7]) +
+    '<h3 style="margin-top:8px">Season over season</h3>' + tbl(SUM_HEAD.map((h, i) => i === 0 ? "Season" : h), bySeason, [1, 2, 3, 4, 5, 6, 7]) +
+    '<h3 style="margin-top:8px">Referees (all games in the chosen season and game type)</h3>' + tbl(["Referee", "Games", "Avg points", "Home wins", "Home covers", "Overs", "Avg vs total"], refRows, [1, 2, 3, 4, 5, 6]) +
+    '<div class="muted">Small samples swing a lot, so treat anything under about 100 games as a hint, not a rule. Referee numbers show scoring and results with that crew, not penalties.</div>';
+}
+
+/* ---------- page ---------- */
+function setTab(t) {
+  TAB = ["games", "teams", "players", "league"].indexOf(t) >= 0 ? t : "games";
+  lsSet("hubDashTab", TAB);
+  ["games", "teams", "players", "league"].forEach(x => { $("v-" + x).hidden = x !== TAB; });
+  document.querySelectorAll("[data-tab]").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.tab === TAB)));
+  draw();
+}
+function draw() {
+  if (TAB === "games") renderGames();
+  else if (TAB === "teams") renderTeams();
+  else if (TAB === "league") renderLeague();
+  else loadPlayers().then(() => { playerHits(); if (PSEL) renderPlayer(PSEL); else $("pOut").innerHTML = '<div class="muted">Search a player above to see season-by-season numbers, splits by weather, surface, home or away, and a game log.</div>'; });
+}
+async function init() {
+  try { G = (await loadCSV("data/dash_games.csv")).map(prep); } catch (e) { G = []; }
+  if (!G.length) { $("note").textContent = "The dashboard data has not been built yet. In GitHub, open Actions > Build dashboard data > Run workflow, wait for the green check, then refresh this page."; return; }
+  G.forEach(g => { GBY[g.game_id] = g; });
+  const seasons = Array.from(new Set(G.map(g => g.season))).sort((a, b) => b - a);
+  const latest = (G.filter(g => g.played).map(g => g.season).sort((a, b) => b - a))[0] || seasons[0];
+  $("season").innerHTML = '<option value="">All seasons</option>' + seasons.map(y => '<option value="' + y + '"' + (y === latest ? " selected" : "") + ">" + y + "</option>").join("");
+  const teams = Array.from(new Set(G.map(g => g.home).concat(G.map(g => g.away)))).sort();
+  $("gTeam").innerHTML = '<option value="">All teams</option>' + teams.map(t => "<option>" + esc(t) + "</option>").join("");
+  $("tTeam").innerHTML = '<option value="">Pick a team</option>' + teams.map(t => "<option>" + esc(t) + "</option>").join("");
+  let wk = '<option value="">All weeks</option>';
+  for (let i = 1; i <= 22; i++) wk += "<option>" + i + "</option>";
+  $("gWeek").innerHTML = wk;
+  const rc = {};
+  G.forEach(g => { if (g.referee) rc[g.referee] = (rc[g.referee] || 0) + 1; });
+  $("lRef").innerHTML = '<option value="">Any</option>' + Object.keys(rc).sort().map(r => "<option>" + esc(r) + "</option>").join("");
+  const reset = () => { GLIMIT = 60; draw(); };
+  ["season", "gtype", "gTeam", "gWeek", "tTeam", "lSurf", "lRoof", "lWind", "lTemp", "lRef"].forEach(id => $(id).addEventListener("change", reset));
+  $("pq").addEventListener("input", playerHits);
+  document.body.addEventListener("click", ev => {
+    const t = ev.target instanceof HTMLElement ? ev.target : null;
+    if (!t) return;
+    const tab = t.closest("[data-tab]"), row = t.closest("[data-gid]"), hit = t.closest("[data-pid]");
+    if (tab) setTab(tab.dataset.tab);
+    else if (hit) renderPlayer(hit.dataset.pid);
+    else if (row) gameDetail(row.dataset.gid);
+    else if (t.id === "gMore") { GLIMIT += 60; renderGames(); }
+  });
+  setTab(lsGet("hubDashTab"));
+}
+init();
+</script>
+</body>
+</html>
