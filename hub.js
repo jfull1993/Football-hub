@@ -288,3 +288,100 @@
     });
   });
 })();
+
+/* Bets page only: adds the referee (when the schedule data lists one) and that referee's penalty history to the top of
+   each game's "Teams, coaches and defenses" box. Nothing changes if the data files are missing. */
+(function () {
+  if (!/bets\.html$/.test(location.pathname)) return;
+  function parse(text) {
+    var rows = [], row = [], f = "", q = false, i, c;
+    for (i = 0; i < text.length; i++) {
+      c = text[i];
+      if (q) {
+        if (c === '"') { if (text[i + 1] === '"') { f += '"'; i++; } else { q = false; } } else { f += c; }
+      } else if (c === '"') { q = true; }
+      else if (c === ",") { row.push(f); f = ""; }
+      else if (c === "\n") { row.push(f); rows.push(row); row = []; f = ""; }
+      else if (c !== "\r") { f += c; }
+    }
+    if (f !== "" || row.length) { row.push(f); rows.push(row); }
+    var head = rows.shift() || [];
+    return rows.filter(function (r) { return r.length > 1 || r[0]; }).map(function (r) {
+      var o = {};
+      head.forEach(function (h, k) { o[h] = r[k] === undefined ? "" : r[k]; });
+      return o;
+    });
+  }
+  function load(f) {
+    return fetch("data/" + f + "?t=" + Date.now(), { cache: "no-store" }).then(function (r) {
+      if (!r.ok) throw new Error("x");
+      return r.text();
+    }).then(parse);
+  }
+  function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
+  function n(v) { var x = Number(v); return v === "" || v === undefined || isNaN(x) ? 0 : x; }
+  function r1(x) { return String(Math.round(x * 10) / 10); }
+  function sg(x) { x = Math.round(x * 10) / 10; return (x >= 0 ? "+" : "") + x; }
+
+  var KEYS = ["flags", "def_hold", "off_hold", "dpi"];
+  var UP = {}, BYKEY = {}, BYTEAMS = {}, STAT = {}, LG = { n: 0 }, READY = false;
+  KEYS.forEach(function (k) { LG[k] = 0; });
+
+  function build(up, games, pens) {
+    up.forEach(function (g) { UP[g.game_id] = g; });
+    var byId = {};
+    pens.forEach(function (r) { (byId[r.game_id] = byId[r.game_id] || []).push(r); });
+    games.forEach(function (g) {
+      var played = g.home_score !== "" && g.away_score !== "";
+      BYKEY[g.gameday + "|" + g.away + "|" + g.home] = g.referee || "";
+      if (!played) BYTEAMS[g.away + "|" + g.home] = g.referee || "";
+      var rows = byId[g.game_id];
+      if (!rows || rows.length < 2) return;
+      var tot = {};
+      KEYS.forEach(function (k) { tot[k] = rows.reduce(function (a, r) { return a + n(r[k]); }, 0); });
+      LG.n++;
+      KEYS.forEach(function (k) { LG[k] += tot[k]; });
+      if (!g.referee) return;
+      var s = STAT[g.referee] = STAT[g.referee] || { n: 0, flags: 0, def_hold: 0, off_hold: 0, dpi: 0 };
+      s.n++;
+      KEYS.forEach(function (k) { s[k] += tot[k]; });
+    });
+    READY = games.length > 0;
+  }
+  function lineFor(id) {
+    var g = UP[id];
+    if (!g || !READY) return "";
+    var key = g.gameday + "|" + g.away_team + "|" + g.home_team;
+    var ref = key in BYKEY ? BYKEY[key] : (g.away_team + "|" + g.home_team) in BYTEAMS ? BYTEAMS[g.away_team + "|" + g.home_team] : null;
+    if (ref === null) return "";
+    if (!ref) return "<strong>Referee:</strong> not posted yet in the free schedule data";
+    var s = STAT[ref];
+    if (!s || s.n < 3 || !LG.n) return "<strong>Referee:</strong> " + esc(ref) + " (not enough penalty history yet)";
+    function part(label, k) { var v = s[k] / s.n; return label + " " + r1(v) + " (" + sg(v - LG[k] / LG.n) + ")"; }
+    return "<strong>Referee:</strong> " + esc(ref) + " &middot; last 5 seasons, " + s.n + " games, per game (difference from league average): " +
+      [part("flags", "flags"), part("defensive holding", "def_hold"), part("offensive holding", "off_hold"), part("defensive pass interference", "dpi")].join(" &middot; ");
+  }
+  function paint() {
+    if (!READY) return;
+    var boxes = document.querySelectorAll('details[data-k^="t|"]');
+    for (var i = 0; i < boxes.length; i++) {
+      var d = boxes[i], inner = d.querySelector(".in");
+      if (!inner || inner.querySelector(".hubrefline")) continue;
+      var html = lineFor(d.getAttribute("data-k").slice(2));
+      if (!html) continue;
+      var div = document.createElement("div");
+      div.className = "hubrefline";
+      div.style.marginBottom = "10px";
+      div.innerHTML = html;
+      inner.insertBefore(div, inner.firstChild);
+    }
+  }
+  function start() {
+    Promise.all([load("games_upcoming.csv"), load("dash_games.csv"), load("dash_penalties.csv").catch(function () { return []; })]).then(function (r) {
+      build(r[0], r[1], r[2]);
+      paint();
+    }).catch(function () {});
+    if (window.MutationObserver) new MutationObserver(paint).observe(document.body, { childList: true, subtree: true });
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start); else start();
+})();
