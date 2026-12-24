@@ -1,0 +1,309 @@
+event_id,commence_time,away,home
+612c2c3f6ca9e10d4b7ead21a2b0ff38,2024-09-06T00:20:00Z,Baltimore Ravens,Kansas City Chiefs
+eca3b71919531e7ae0b4f3f501157e6c,2024-09-07T00:20:00Z,Green Bay Packers,Philadelphia Eagles
+7a5e353202d40a844491fa5753bc3097,2024-09-08T17:00:00Z,Arizona Cardinals,Buffalo Bills
+92665529cce6b8089e793d1e7d5e4b66,2024-09-08T17:00:00Z,Pittsburgh Steelers,Atlanta Falcons
+022add645ca37d612dbb69e8ef02f6b9,2024-09-08T17:00:00Z,Carolina Panthers,New Orleans Saints
+b5b9d07cdd5c7bd14e943ccd7973e6a2,2024-09-08T17:00:00Z,Tennessee Titans,Chicago Bears
+5f14ebd3a8f10d141a7f0c2dcf510368,2024-09-08T17:00:00Z,New England Patriots,Cincinnati Bengals
+60fdc65ee27ab7dbe07dc06ef35afadc,2024-09-08T17:00:00Z,Houston Texans,Indianapolis Colts
+8c0e75b0a4ea07212e741acf25ad96b6,2024-09-08T17:00:00Z,Jacksonville Jaguars,Miami Dolphins
+c483f5c8e0ee5f1f5abdd75870eeeffc,2024-09-08T17:00:00Z,Minnesota Vikings,New York Giants
+afb7e137dbb2a3de38d2d3cb68897e3b,2024-09-08T20:05:00Z,Denver Broncos,Seattle Seahawks
+a2f9dcdf49ccacf33036a0b795413a6e,2024-09-08T20:05:00Z,Las Vegas Raiders,Los Angeles Chargers
+a1682ca5d9e0c4b14d19ed69d6299806,2024-09-08T20:25:00Z,Dallas Cowboys,Cleveland Browns
+ba439e5505ce1ee745d2e48f2d2f31e6,2024-09-08T20:25:00Z,Washington Commanders,Tampa Bay Buccaneers
+fa20351fa9ca26c47f93abc8a9b2c941,2024-09-09T00:20:00Z,Los Angeles Rams,Detroit Lions
+d94f808523ced7460f7c88c758c481f5,2024-09-10T00:20:00Z,New York Jets,San Francisco 49ers
+ddd9b67cf1d68282e1e8652000c0d015,2024-09-13T00:20:00Z,Buffalo Bills,Miami Dolphins
+5a2bfc721fb2300d4578743aee7ad891,2024-09-15T17:00:00Z,Las Vegas Raiders,Baltimore Ravens
+b4769cda12183128858f49f475aabfce,2024-09-15T17:00:00Z,Los Angeles Chargers,Carolina Panthers
+111ac41e21c6f16a2d3d1511f07e2004,2024-09-15T17:00:00Z,Cleveland Browns,Jacksonville Jaguars
+5b05775b536cda3f2efab93935af4f54,2024-09-15T17:00:00Z,New Orleans Saints,Dallas Cowboys
+787ae4144b2b45d7ef8a9c7b1ab6abd8,2024-09-15T17:00:00Z,Tampa Bay Buccaneers,Detroit Lions
+c4e5642a8746f3e8fbb09d59a611ffe4,2024-09-15T17:00:00Z,Indianapolis Colts,Green Bay Packers
+9d5dace601f10c135f5c03facf23fd22,2024-09-15T17:00:00Z,San Francisco 49ers,Minnesota Vikings
+42d27889b51ada96c20671b30129ce4e,2024-09-15T17:00:00Z,Seattle Seahawks,New England Patriots
+495d9f2c316b05ef092099ef9401a180,2024-09-15T17:00:00Z,New York Giants,Washington Commanders
+17d4d840f9f4094d76c6e9b53b18ac05,2024-09-15T17:00:00Z,New York Jets,Tennessee Titans
+db997fc1b5fe71f4960012f81c21a017,2024-09-15T20:05:00Z,Los Angeles Rams,Arizona Cardinals
+faaeaab20409da65e7314cc1857ccfba,2024-09-15T20:25:00Z,Cincinnati Bengals,Kansas City Chiefs
+3a300e2fb659ca896b5e60252f13150c,2024-09-15T20:25:00Z,Pittsburgh Steelers,Denver Broncos
+7533f0f2d5cfe270fa0ccdc32a98c7fd,2024-09-16T00:20:00Z,Chicago Bears,Houston Texans
+2cefb0f9bcf18ed3f64396174ece14ad,2024-09-17T00:15:00Z,Atlanta Falcons,Philadelphia Eagles
+ff0f310a02a527f105b5b37dbd61c502,2024-09-20T00:15:00Z,New England Patriots,New York Jets
+e46e4c9f5d6884910657cd6581da3978,2024-09-22T17:00:00Z,Chicago Bears,Indianapolis Colts
+200c20527d1d6f44257155548cdac1e8,2024-09-22T17:00:00Z,New York Giants,Cleveland Browns
+8b6897f314b84276526a4ba371d67e20,2024-09-22T17:00:00Z,Denver Broncos,Tampa Bay Buccaneers
+81cee90c26bf0ec45c3bc946b8143e19,2024-09-22T17:00:00Z,Green Bay Packers,Tennessee Titans
+fc293a1ac914f24cb110ed2b8250292d,2024-09-22T17:00:00Z,Houston Texans,Minnesota Vikings
+2ee776f967540a404694111f27822004,2024-09-22T17:00:00Z,Los Angeles Chargers,Pittsburgh Steelers
+326301fd41fe90d64929b44a2e227b23,2024-09-22T17:00:00Z,Philadelphia Eagles,New Orleans Saints
+49397bc00cf6d5e50f0a943538f1b00d,2024-09-22T20:05:00Z,Carolina Panthers,Las Vegas Raiders
+acc41dc7aeae8f8db0604c743213916c,2024-09-22T20:05:00Z,Miami Dolphins,Seattle Seahawks
+e61fbdc294fce579705fa0ed6de85ce2,2024-09-22T20:25:00Z,Detroit Lions,Arizona Cardinals
+cd904fbb09c5130b857595217364bb07,2024-09-22T20:25:00Z,Baltimore Ravens,Dallas Cowboys
+f89d2da2d1b692de14ddf77e186cc5c7,2024-09-22T20:25:00Z,San Francisco 49ers,Los Angeles Rams
+bd907bcbaaefa56a30c4fa2c57281a51,2024-09-23T00:20:00Z,Kansas City Chiefs,Atlanta Falcons
+96be3ba73fc562e49a0120b5923c3213,2024-09-23T23:30:00Z,Jacksonville Jaguars,Buffalo Bills
+8e047915fdc9b7dc77d2276e740f55d2,2024-09-24T00:15:00Z,Washington Commanders,Cincinnati Bengals
+b08196b0745d9e2e0bebfe8627fc5a1f,2024-09-27T00:15:00Z,Dallas Cowboys,New York Giants
+3858ab1dfdb4db4987218c709a51d1bf,2024-09-29T17:00:00Z,New Orleans Saints,Atlanta Falcons
+82483a4f1a2ae000d00778810d85d13c,2024-09-29T17:00:00Z,Cincinnati Bengals,Carolina Panthers
+e603ee3c4035a8558b9bcb6aded87ff4,2024-09-29T17:00:00Z,Los Angeles Rams,Chicago Bears
+701d98795b391636de6d0860c6782f2d,2024-09-29T17:00:00Z,Denver Broncos,New York Jets
+1f9f768db4ab5e36fad5080f8a338725,2024-09-29T17:00:00Z,Minnesota Vikings,Green Bay Packers
+3855431777952837560f29bff9d6b4e3,2024-09-29T17:00:00Z,Jacksonville Jaguars,Houston Texans
+a0a3ae18f5a26bdaa0e2f32aa8af7ce0,2024-09-29T17:00:00Z,Pittsburgh Steelers,Indianapolis Colts
+6b08b0416089dbb0459c208f5c0c6d41,2024-09-29T17:00:00Z,Philadelphia Eagles,Tampa Bay Buccaneers
+b0461ea737b89685d0aee3050bca0cc5,2024-09-29T20:05:00Z,Washington Commanders,Arizona Cardinals
+2536f23add2224ed79c070c55af28bbf,2024-09-29T20:05:00Z,New England Patriots,San Francisco 49ers
+3f180e883b429700dd32ff2133ac37ef,2024-09-29T20:25:00Z,Cleveland Browns,Las Vegas Raiders
+b839e959b4e28cdd96341dbcf99d4a42,2024-09-29T20:25:00Z,Kansas City Chiefs,Los Angeles Chargers
+ce925c8cb892e1806399345e7885828d,2024-09-30T00:15:00Z,Buffalo Bills,Baltimore Ravens
+a207d1faa78a276de49cdebb7ef4fc0e,2024-09-30T23:31:05Z,Tennessee Titans,Miami Dolphins
+2b7f812133cedc184625d7bc8362564a,2024-10-01T00:15:00Z,Seattle Seahawks,Detroit Lions
+b516611a4ade7c4d55fcde561ed71328,2024-10-04T00:15:00Z,Tampa Bay Buccaneers,Atlanta Falcons
+b782886bcc4874123d3bb50e5d1e88c3,2024-10-06T13:30:00Z,New York Jets,Minnesota Vikings
+73da5785865b6ab0852df1aa0c47994e,2024-10-06T17:00:00Z,Baltimore Ravens,Cincinnati Bengals
+2eb8e0798cb1b1f9d0f0d414253b4e37,2024-10-06T17:00:00Z,Buffalo Bills,Houston Texans
+b727380f1b93218185ba53da28e0f6a7,2024-10-06T17:00:00Z,Carolina Panthers,Chicago Bears
+43f21c8e455914cc71d00ca0001ae85b,2024-10-06T17:00:00Z,Cleveland Browns,Washington Commanders
+dba45197b1cd2dbafe7f83ebffd2be90,2024-10-06T17:00:00Z,Indianapolis Colts,Jacksonville Jaguars
+5cb3b58ed90ecfac2acac9115e08c017,2024-10-06T17:00:00Z,Miami Dolphins,New England Patriots
+a0877d6a0f0a97e5790884008b9974c9,2024-10-06T20:05:00Z,Arizona Cardinals,San Francisco 49ers
+9a9219cd7180fe6481e6bd9e460a7622,2024-10-06T20:05:00Z,Las Vegas Raiders,Denver Broncos
+f555a965152f8896b1cf418205724508,2024-10-06T20:25:00Z,Green Bay Packers,Los Angeles Rams
+777e65cf50b4517465cea9ac9d686227,2024-10-06T20:25:00Z,New York Giants,Seattle Seahawks
+504a7b09264059083346ab086141da30,2024-10-07T00:22:00Z,Dallas Cowboys,Pittsburgh Steelers
+5e0d59f75b7f9056461e2970aca2a6cb,2024-10-08T00:15:00Z,New Orleans Saints,Kansas City Chiefs
+0dac14546d6008893a8b3b6c417472a6,2024-10-11T00:15:00Z,San Francisco 49ers,Seattle Seahawks
+c1bcc8bbec33008ae587584b1b3de2d0,2024-10-13T13:30:00Z,Jacksonville Jaguars,Chicago Bears
+fb08594af963cff8fae2f93b2e0f4269,2024-10-13T17:00:00Z,Arizona Cardinals,Green Bay Packers
+c3b700ee54cf3cb44de965e6cfcb19f9,2024-10-13T17:00:00Z,Washington Commanders,Baltimore Ravens
+8bd202ca7bacf3396a1b774f12de0fab,2024-10-13T17:00:00Z,Cleveland Browns,Philadelphia Eagles
+febb2d674e85a32c8636ff900fffb5d2,2024-10-13T17:00:00Z,Houston Texans,New England Patriots
+bdc58f80a5a9b4515ee631fddc63a2c8,2024-10-13T17:00:00Z,Indianapolis Colts,Tennessee Titans
+ba1097486d1edb57bfe2bc22f5c4573e,2024-10-13T17:00:00Z,Tampa Bay Buccaneers,New Orleans Saints
+76fbc0191f917329bad82f76a9a22a2e,2024-10-13T20:05:00Z,Los Angeles Chargers,Denver Broncos
+81df9672b5e68bc84e98641d5de2505b,2024-10-13T20:05:00Z,Pittsburgh Steelers,Las Vegas Raiders
+67c389265b00a40407a23054e45d8e45,2024-10-13T20:25:00Z,Atlanta Falcons,Carolina Panthers
+d4d2902446e120ea6f1afafdc0b3d55d,2024-10-13T20:25:00Z,Detroit Lions,Dallas Cowboys
+245c50e05349966d749c7e3f05699647,2024-10-14T00:20:00Z,Cincinnati Bengals,New York Giants
+79b5655b7342104f50bc735a5d838b71,2024-10-15T00:15:00Z,Buffalo Bills,New York Jets
+cc1d6e0125f5444f70609ce9e0829fa9,2024-10-18T00:15:00Z,Denver Broncos,New Orleans Saints
+964d089b9bbbf792a705da3b3f355312,2024-10-20T13:30:00Z,New England Patriots,Jacksonville Jaguars
+514ad4e46861e2aa51571079d75856b5,2024-10-20T17:00:00Z,Seattle Seahawks,Atlanta Falcons
+4084732a953c2a15d46aca93da86fe87,2024-10-20T17:00:00Z,Tennessee Titans,Buffalo Bills
+63e9b5302666e36b47431100bcb22973,2024-10-20T17:00:00Z,Cincinnati Bengals,Cleveland Browns
+497242e77fc7f2e1fa4cc70a2bd37b20,2024-10-20T17:00:00Z,Detroit Lions,Minnesota Vikings
+15077c31238fbc767b91e73f8068f2a2,2024-10-20T17:00:00Z,Houston Texans,Green Bay Packers
+3d634649562df7c3b2b22d626162a9c9,2024-10-20T17:00:00Z,Miami Dolphins,Indianapolis Colts
+a60ecb3c882d09f08b6e194e858aec42,2024-10-20T17:00:00Z,Philadelphia Eagles,New York Giants
+205e5260b14ecb55558ddb85f419edaf,2024-10-20T20:05:00Z,Carolina Panthers,Washington Commanders
+2bc06cb4fb03e96b39448675c1943487,2024-10-20T20:05:00Z,Las Vegas Raiders,Los Angeles Rams
+a0b429ad5863438f4550ced4f368d2e2,2024-10-20T20:25:00Z,Kansas City Chiefs,San Francisco 49ers
+6103604599da91e8a44ce683292242ec,2024-10-21T00:20:00Z,New York Jets,Pittsburgh Steelers
+269f082de1c875831ceb05c8e0fa6e9e,2024-10-22T00:15:00Z,Baltimore Ravens,Tampa Bay Buccaneers
+c38d6ebf21ca6194da4757c090eac3a2,2024-10-22T01:00:00Z,Los Angeles Chargers,Arizona Cardinals
+1f22f5d9de70779ac521b9c1de59162f,2024-10-25T00:15:00Z,Minnesota Vikings,Los Angeles Rams
+2883af924ad72a75da65e3257b9284e7,2024-10-27T17:00:00Z,Arizona Cardinals,Miami Dolphins
+9693ad2122e496b05f7efd56f0ef03d0,2024-10-27T17:00:00Z,Atlanta Falcons,Tampa Bay Buccaneers
+4a54b04a572fde8db5f1e1478c1ef673,2024-10-27T17:00:00Z,Baltimore Ravens,Cleveland Browns
+5fd9657af1356ec2a567b07d75a8e6a3,2024-10-27T17:00:00Z,Tennessee Titans,Detroit Lions
+4708973e15052d8b7c29a53f0c4561dc,2024-10-27T17:00:00Z,Green Bay Packers,Jacksonville Jaguars
+e07e64de78a6095754d2a048255dadac,2024-10-27T17:00:00Z,Indianapolis Colts,Houston Texans
+7679451910267ad5cd8620cf63870aaa,2024-10-27T17:00:00Z,New York Jets,New England Patriots
+9b5367d7e95dd05cb7517d99484bf95b,2024-10-27T17:00:00Z,Philadelphia Eagles,Cincinnati Bengals
+9a263061dd1c784a20f393971744d176,2024-10-27T20:05:00Z,Buffalo Bills,Seattle Seahawks
+70c540bd6e70676319e44a7dd02cbd38,2024-10-27T20:05:00Z,New Orleans Saints,Los Angeles Chargers
+fb5217800ed73d9cae485efbba37ba96,2024-10-27T20:25:00Z,Chicago Bears,Washington Commanders
+bba53e1026b6121c0255771479517a2f,2024-10-27T20:25:00Z,Carolina Panthers,Denver Broncos
+ccc621108fb48382b825128007dc8120,2024-10-27T20:25:00Z,Kansas City Chiefs,Las Vegas Raiders
+ef27be93158f43d94f94035d2af7096f,2024-10-28T00:20:00Z,Dallas Cowboys,San Francisco 49ers
+86278ec4bbdcadd945d79df6c695c2ec,2024-10-29T00:15:00Z,New York Giants,Pittsburgh Steelers
+edde9aeb8a9114f38b30b45c7cffbfa8,2024-11-01T00:15:00Z,Houston Texans,New York Jets
+db18946165af62532b19d4c509d7ba56,2024-11-03T18:00:00Z,Dallas Cowboys,Atlanta Falcons
+11154d508a0b557087b0fa84cccf8a66,2024-11-03T18:00:00Z,Denver Broncos,Baltimore Ravens
+7c2d09c53f3c271b20f53db0b21f1498,2024-11-03T18:00:00Z,Miami Dolphins,Buffalo Bills
+3de2d54334c462aa393418b75994fee1,2024-11-03T18:00:00Z,New Orleans Saints,Carolina Panthers
+3d24ae93125568c136d57ff911a4d2e4,2024-11-03T18:00:00Z,Las Vegas Raiders,Cincinnati Bengals
+fc022a0b74f3182e2da491dfe4276301,2024-11-03T18:00:00Z,Los Angeles Chargers,Cleveland Browns
+31f1bb5fbbc8c3d9b8719357fa40941e,2024-11-03T18:00:00Z,New England Patriots,Tennessee Titans
+5791e31f6f4b95476889c4854b508faf,2024-11-03T18:00:00Z,Washington Commanders,New York Giants
+597e7fb5542c56bda7f1a73402cd47e0,2024-11-03T21:05:00Z,Chicago Bears,Arizona Cardinals
+ef026bf62bfb6cda42ee983680eda2d4,2024-11-03T21:05:00Z,Jacksonville Jaguars,Philadelphia Eagles
+84d2187ad0c2a42b32879d3bcbaee8dd,2024-11-03T21:25:00Z,Detroit Lions,Green Bay Packers
+8baadfa082af81fe72b1cfd941d96edf,2024-11-03T21:25:00Z,Los Angeles Rams,Seattle Seahawks
+3d8f0d24b1f3852b8c1abc29fa0f3cd3,2024-11-04T00:20:00Z,Indianapolis Colts,Minnesota Vikings
+d555bf749139691c613e4aec350592c1,2024-11-04T01:20:00Z,Indianapolis Colts,Minnesota Vikings
+8f751d18969af50ec341e0b282e5b4d6,2024-11-05T01:15:00Z,Tampa Bay Buccaneers,Kansas City Chiefs
+89f860b80a0c5b61375d4aa49d9ec853,2024-11-08T01:15:00Z,Cincinnati Bengals,Baltimore Ravens
+9016850451d9e4190ec1bd178dac4849,2024-11-10T14:30:00Z,New York Giants,Carolina Panthers
+a6383a73f7e6937fcdc376b50d4dc510,2024-11-10T18:00:00Z,Atlanta Falcons,New Orleans Saints
+80899c1a82df27832eff9206d9c2ab1b,2024-11-10T18:00:00Z,Buffalo Bills,Indianapolis Colts
+c885c70be6b073f94096eb0db2a27c3c,2024-11-10T18:00:00Z,New England Patriots,Chicago Bears
+d4901034c9f4ee931bc6971a4b089209,2024-11-10T18:00:00Z,Denver Broncos,Kansas City Chiefs
+a59741270a5f21dfb288838acf98537b,2024-11-10T18:00:00Z,Minnesota Vikings,Jacksonville Jaguars
+928f8f873c2bf276d0b2a63a8f8941b4,2024-11-10T18:00:00Z,Pittsburgh Steelers,Washington Commanders
+853cc3b59ffe65a55a55d799789bc726,2024-11-10T18:00:00Z,San Francisco 49ers,Tampa Bay Buccaneers
+6214d50d3a5b442078f670ff8e08945e,2024-11-10T21:05:00Z,Tennessee Titans,Los Angeles Chargers
+1c2195dfc898e85136f4d40b4ac512fb,2024-11-10T21:25:00Z,New York Jets,Arizona Cardinals
+776c336fae7523f356cb0cd4a32ba356,2024-11-10T21:25:00Z,Philadelphia Eagles,Dallas Cowboys
+e27b5c11ba461a77a8e7773b2ea30238,2024-11-11T01:20:00Z,Detroit Lions,Houston Texans
+d6eab9011bd146fdbb2639f6e8c07056,2024-11-12T01:15:00Z,Miami Dolphins,Los Angeles Rams
+ac99fa94b66a64304ae19873d0a7907a,2024-11-15T01:15:00Z,Washington Commanders,Philadelphia Eagles
+1e5feffbcc2b9c122727b45963203298,2024-11-17T18:00:00Z,Baltimore Ravens,Pittsburgh Steelers
+7c742858a76089990395c3179731744b,2024-11-17T18:00:00Z,Green Bay Packers,Chicago Bears
+ca63340028583e516e8053ee36318425,2024-11-17T18:00:00Z,Cleveland Browns,New Orleans Saints
+d0f73537e153be7455c87ae97864ef7d,2024-11-17T18:00:00Z,Jacksonville Jaguars,Detroit Lions
+7614724acc0987e643d0a60e73167b2e,2024-11-17T18:00:00Z,Las Vegas Raiders,Miami Dolphins
+73f1d28c0bfe32a1ff292b688bb85df3,2024-11-17T18:00:00Z,Los Angeles Rams,New England Patriots
+6aa05bdde84274ea82472f0bc79baaad,2024-11-17T18:00:00Z,Minnesota Vikings,Tennessee Titans
+e552bfd99b12a0acd319b922f7a9fa7c,2024-11-17T18:00:00Z,Indianapolis Colts,New York Jets
+4baedb2bf9b85f9b9ec40e88bacc1792,2024-11-17T21:05:41Z,Atlanta Falcons,Denver Broncos
+cc4a0f06f87d64f4a02816ca7da514fa,2024-11-17T21:07:00Z,Seattle Seahawks,San Francisco 49ers
+2ac4732d168fd3fd0958719e2b11aad1,2024-11-17T21:26:39Z,Kansas City Chiefs,Buffalo Bills
+a2b3fd60eede2230285512b8c3b4eed3,2024-11-18T01:15:00Z,Cincinnati Bengals,Los Angeles Chargers
+81c2170ca58c6a837e5c0f1528e8513c,2024-11-19T01:15:00Z,Houston Texans,Dallas Cowboys
+3544bdfabe61cc6d4389984a5ca83955,2024-11-22T01:15:00Z,Pittsburgh Steelers,Cleveland Browns
+2c895731f7e3bd3effe4e87779fbdcc2,2024-11-24T18:00:00Z,Kansas City Chiefs,Carolina Panthers
+bc6d508d57f822879df4dbc3c4465226,2024-11-24T18:00:00Z,Minnesota Vikings,Chicago Bears
+3c833a498591fa8934c84aa7f3215b7f,2024-11-24T18:00:00Z,Dallas Cowboys,Washington Commanders
+2f2541411e68f807dc47d527f5dd4cba,2024-11-24T18:00:00Z,Detroit Lions,Indianapolis Colts
+56f4bfb8e21ec6003f31a080be045fc3,2024-11-24T18:00:00Z,Tennessee Titans,Houston Texans
+366a8618003ac848eac5144aebbeace4,2024-11-24T18:00:00Z,New England Patriots,Miami Dolphins
+28c6ab7cb99a26666b9c7d649bbd46f3,2024-11-24T18:00:00Z,Tampa Bay Buccaneers,New York Giants
+19d5cf9ece71b4671440a3b9e03942c4,2024-11-24T21:05:00Z,Denver Broncos,Las Vegas Raiders
+d9a2e1ead2367a3b0f46d247ed5b2906,2024-11-24T21:25:00Z,Arizona Cardinals,Seattle Seahawks
+b26e961510947a770532c902ceb27e75,2024-11-24T21:25:00Z,San Francisco 49ers,Green Bay Packers
+40c0ee76eb698fbd5d42139045c27c3e,2024-11-25T01:20:00Z,Philadelphia Eagles,Los Angeles Rams
+887b10368f0b3f33a8c47e955736da89,2024-11-26T01:15:00Z,Baltimore Ravens,Los Angeles Chargers
+818a0f592da4fc2dea2a8caa3170bd6f,2024-11-28T17:30:00Z,Chicago Bears,Detroit Lions
+1c53fc0f9537ba80e2c121bb58979a24,2024-11-28T21:30:00Z,New York Giants,Dallas Cowboys
+e6b414e1b7a012e57d1a0746769f28a2,2024-11-29T01:20:00Z,Miami Dolphins,Green Bay Packers
+d703217fef577dba3f2d0c38881dd7d3,2024-11-29T20:00:00Z,Las Vegas Raiders,Kansas City Chiefs
+2be5371e838993958fd7eb2eda6fc412,2024-12-01T18:00:00Z,Arizona Cardinals,Minnesota Vikings
+45b543405582d30cef04650884f45c6d,2024-12-01T18:00:00Z,Los Angeles Chargers,Atlanta Falcons
+041764a17c3ecb1fccd45fc75b7a2b49,2024-12-01T18:00:00Z,Pittsburgh Steelers,Cincinnati Bengals
+0693d63a0af985e361e21fa59fdd8bed,2024-12-01T18:00:00Z,Houston Texans,Jacksonville Jaguars
+8b7a76ee61f07cddbb60fc1e079bfeed,2024-12-01T18:00:00Z,Indianapolis Colts,New England Patriots
+63057e9eb2da9cc89ac93911769b9a3e,2024-12-01T18:00:00Z,Seattle Seahawks,New York Jets
+cea1abe8ef88e4105f4cd505b45cd781,2024-12-01T18:00:00Z,Tennessee Titans,Washington Commanders
+59ffd762ad2b5d96196f4f58037ab670,2024-12-01T21:05:00Z,Tampa Bay Buccaneers,Carolina Panthers
+9dcbd3e2d022d7ed1ef1e0e7f8b08f2b,2024-12-01T21:05:00Z,Los Angeles Rams,New Orleans Saints
+afa7eb720baa94269de839965e41b8b3,2024-12-01T21:25:00Z,Philadelphia Eagles,Baltimore Ravens
+31557235498f42eeba725001c12c97ff,2024-12-02T01:20:00Z,San Francisco 49ers,Buffalo Bills
+e73de417d2fd01292ed12cea2a906903,2024-12-03T01:15:00Z,Cleveland Browns,Denver Broncos
+e0b1a11b515324fa603bb16ff278dcbf,2024-12-06T01:15:00Z,Green Bay Packers,Detroit Lions
+c14dd2e8bf469a6736f73be3c28706e8,2024-12-08T18:00:00Z,Atlanta Falcons,Minnesota Vikings
+757ca79be58cadb6fece7718e6e260a2,2024-12-08T18:00:00Z,Carolina Panthers,Philadelphia Eagles
+7ae6be20a581839e77dd6b3f4eab564b,2024-12-08T18:00:00Z,Cleveland Browns,Pittsburgh Steelers
+7d1198f17462901352e686d8d9515232,2024-12-08T18:00:00Z,Jacksonville Jaguars,Tennessee Titans
+48859a2a659fe2dd71db168127a01b13,2024-12-08T18:00:00Z,Las Vegas Raiders,Tampa Bay Buccaneers
+b8419de1f0e84d8b18da62151ab69596,2024-12-08T18:00:00Z,New York Jets,Miami Dolphins
+20f2d85ab93463d3c7dbe2573da7f892,2024-12-08T18:00:00Z,New Orleans Saints,New York Giants
+8c7efb50e0c8c9be94e7b969c58da045,2024-12-08T21:05:00Z,Seattle Seahawks,Arizona Cardinals
+5188cb03fd7577d7448874486c26dccb,2024-12-08T21:25:28Z,Buffalo Bills,Los Angeles Rams
+57e91ca052d9484f67f83308f3fb7f65,2024-12-08T21:25:38Z,Chicago Bears,San Francisco 49ers
+c70e1ecbef22c98419d4707199d050af,2024-12-09T01:20:00Z,Los Angeles Chargers,Kansas City Chiefs
+2fd335893dbb8ab9c0e1aea6c98a969c,2024-12-10T01:15:00Z,Cincinnati Bengals,Dallas Cowboys
+b89ffb3a984d693fd6e69cdc3f2d585a,2024-12-13T01:15:00Z,Los Angeles Rams,San Francisco 49ers
+5b0eca40563ea0d05181677441c3c0bc,2024-12-15T18:00:00Z,Baltimore Ravens,New York Giants
+5e028b3e2019613c56d3431d4e04e46d,2024-12-15T18:00:00Z,Dallas Cowboys,Carolina Panthers
+f6d5d91ea4480042265698647a6120f6,2024-12-15T18:00:00Z,Cincinnati Bengals,Tennessee Titans
+9db2aef33225a4bda04bbc7c33e50e63,2024-12-15T18:00:00Z,Kansas City Chiefs,Cleveland Browns
+79eb6a96467e443fcd884f1aab38fb40,2024-12-15T18:00:00Z,Miami Dolphins,Houston Texans
+7b58ba499776572737bf4335349ee5ca,2024-12-15T18:00:00Z,New York Jets,Jacksonville Jaguars
+3b7db9e7d8af9f357fa301fb43f2e6af,2024-12-15T18:00:00Z,Washington Commanders,New Orleans Saints
+c562ac548944fe897e62f4a142de4d54,2024-12-15T21:25:00Z,New England Patriots,Arizona Cardinals
+f3d85c6f4152c6f9c28df5332d7d01ae,2024-12-15T21:25:00Z,Buffalo Bills,Detroit Lions
+f3f5d87420f5bc34d3affc8f44a1c934,2024-12-15T21:25:00Z,Indianapolis Colts,Denver Broncos
+531a7692ed7474109ad7d6e331751234,2024-12-15T21:25:00Z,Tampa Bay Buccaneers,Los Angeles Chargers
+9cec3324e93aa4ece67f4ed4447bc212,2024-12-15T21:25:00Z,Pittsburgh Steelers,Philadelphia Eagles
+d6e49bbdc498fb1113b86f472f93d8af,2024-12-16T01:20:00Z,Green Bay Packers,Seattle Seahawks
+307cc09543c511d894a76fef99e429bb,2024-12-17T01:00:00Z,Chicago Bears,Minnesota Vikings
+b72078945287a94944a0ffefcd09c42c,2024-12-17T01:30:00Z,Atlanta Falcons,Las Vegas Raiders
+bfc194ec2b2697cd57f0c7d139e3c05f,2024-12-20T01:15:00Z,Cleveland Browns,Cincinnati Bengals
+a9bf9c4e9be5107617933461faf7f382,2024-12-20T01:16:00Z,Denver Broncos,Los Angeles Chargers
+5000078dc935bf60015a51c01eaee016,2024-12-21T18:01:00Z,Houston Texans,Kansas City Chiefs
+77184e40f6e14084fd2c378c157640b8,2024-12-21T21:31:00Z,Pittsburgh Steelers,Baltimore Ravens
+d9ace22fff68cd1916da62a70491e424,2024-12-22T18:00:00Z,Los Angeles Rams,New York Jets
+134659e6aca5f32ceb1392398557953b,2024-12-22T18:00:00Z,Cleveland Browns,Cincinnati Bengals
+36091a3b07686b0c7c912d4d4a244474,2024-12-22T18:01:00Z,Arizona Cardinals,Carolina Panthers
+9c6ae1f00e07b696e2dd19a0efb7be8f,2024-12-22T18:01:00Z,New York Giants,Atlanta Falcons
+534fd9bc355dbfa4d35156e6d59e3913,2024-12-22T18:01:00Z,Detroit Lions,Chicago Bears
+f03bb31e9ff7b81ad1e18e36b7cdddb7,2024-12-22T18:01:00Z,Tennessee Titans,Indianapolis Colts
+7f9202e3018e484a3f30bc99422776fa,2024-12-22T18:01:00Z,Philadelphia Eagles,Washington Commanders
+2564203db1e6a1661681990219083e55,2024-12-22T21:05:00Z,Denver Broncos,Los Angeles Chargers
+87ed34522672eabe6cb5b85c34c4e8ce,2024-12-22T21:06:00Z,Minnesota Vikings,Seattle Seahawks
+987be0b1af962f068e2928a9067998c9,2024-12-22T21:25:00Z,New England Patriots,Buffalo Bills
+b0e2f4e7023b4f29ca1e1e64f93726f2,2024-12-22T21:25:00Z,San Francisco 49ers,Miami Dolphins
+d93e285150cc30bb71e930879219d26e,2024-12-22T21:26:00Z,Jacksonville Jaguars,Las Vegas Raiders
+beea49da0ca78cc5636fa84188603fa0,2024-12-23T01:21:00Z,Tampa Bay Buccaneers,Dallas Cowboys
+14c12ef82be07b0dc984dd20d477bb8f,2024-12-24T01:15:00Z,New Orleans Saints,Green Bay Packers
+ce94e5673c8b7a0834f1948f1c5f52c7,2024-12-25T18:00:00Z,Kansas City Chiefs,Pittsburgh Steelers
+adf41cffa9d818a982d19273df911106,2024-12-25T21:30:00Z,Baltimore Ravens,Houston Texans
+1cc92f3601760bad475efd70d52ca482,2024-12-27T01:16:00Z,Seattle Seahawks,Chicago Bears
+1bccaf2a9388f9d02f8f0c23cbc6b121,2024-12-28T18:01:00Z,Los Angeles Chargers,New England Patriots
+aa15f18a1c3124af14045b32185ff166,2024-12-28T21:31:00Z,Denver Broncos,Cincinnati Bengals
+8297b863d5f355bd3127adf93cf196a7,2024-12-29T01:16:00Z,Arizona Cardinals,Los Angeles Rams
+cb4060acc9d027ca0069619ef9983415,2024-12-29T18:00:00Z,Carolina Panthers,Tampa Bay Buccaneers
+398f58cef1cbb3c99805b52375104238,2024-12-29T18:00:00Z,Las Vegas Raiders,New Orleans Saints
+d91d050a1528e77a870d681bbe42f514,2024-12-29T18:00:00Z,Dallas Cowboys,Philadelphia Eagles
+eb5a71180b3558fdc20a896e98c00385,2024-12-29T18:01:00Z,New York Jets,Buffalo Bills
+0ce683697325d7715a78889240d82cc7,2024-12-29T18:01:00Z,Indianapolis Colts,New York Giants
+68e8e424d470fb6d60f1b2f0a3f3d1e3,2024-12-29T18:01:00Z,Tennessee Titans,Jacksonville Jaguars
+7c63b1e23a0c65ee07312131e1b7be7e,2024-12-29T21:05:46Z,Miami Dolphins,Cleveland Browns
+c6aa971def88c7d2127d05ace3a8e643,2024-12-29T21:25:48Z,Green Bay Packers,Minnesota Vikings
+5f99b5d40cf65d48be81c3812cd1e95e,2024-12-30T01:21:00Z,Atlanta Falcons,Washington Commanders
+987f7eb725e6a3937511b6c60dee5f18,2024-12-31T01:16:00Z,Detroit Lions,San Francisco 49ers
+15a56f0e44d8fdb660a6a0aed2449e4b,2025-01-04T21:33:44Z,Cleveland Browns,Baltimore Ravens
+68aa07e4336438b1f2f5a4dfb82fe9cc,2025-01-05T01:00:00Z,Cincinnati Bengals,Pittsburgh Steelers
+4da44c8ba4e595d3fe313cbeb1fe797b,2025-01-05T18:00:00Z,Carolina Panthers,Atlanta Falcons
+a578e4a27a55666b1043c20dbb3d74cd,2025-01-05T18:00:00Z,Buffalo Bills,New England Patriots
+d2e5d211cba187e5865c9783f3db5288,2025-01-05T18:00:00Z,Chicago Bears,Green Bay Packers
+e1ba96b7e56eba655eafcf8249b1d3df,2025-01-05T18:00:00Z,Washington Commanders,Dallas Cowboys
+b1d966863dd3f4c8fc78180f63a20a2f,2025-01-05T18:00:00Z,Houston Texans,Tennessee Titans
+ec3a43f544c27aba390eea6b4f1bb55a,2025-01-05T18:00:00Z,Jacksonville Jaguars,Indianapolis Colts
+983cd3ee325119e16969d4797a6d94f2,2025-01-05T18:00:00Z,New Orleans Saints,Tampa Bay Buccaneers
+60b1da9a88c680190bfbf3ac935bff82,2025-01-05T18:00:00Z,New York Giants,Philadelphia Eagles
+704a4d59f3dd729fbf089bbe0b6ae27d,2025-01-05T21:25:00Z,Miami Dolphins,New York Jets
+ebda13c375e6e6bb69822f91bce86756,2025-01-05T21:25:00Z,San Francisco 49ers,Arizona Cardinals
+d0a37e977bf675c070587b2e13a37e17,2025-01-05T21:25:00Z,Kansas City Chiefs,Denver Broncos
+6b14461632df941a9ea60ff83ddca897,2025-01-05T21:25:00Z,Los Angeles Chargers,Las Vegas Raiders
+2cf5abcfe39f3ac0d82ffb5a90b49e93,2025-01-05T21:25:00Z,Seattle Seahawks,Los Angeles Rams
+09d8388d4ccba7ddafec2e400b5c013f,2025-01-06T01:23:00Z,Minnesota Vikings,Detroit Lions
+03dd880f071a65053e37000d3d826e14,2025-01-11T21:31:00Z,Los Angeles Chargers,Houston Texans
+08e2147df0b21744fdef99cbcdf3edb7,2025-01-12T01:01:00Z,Pittsburgh Steelers,Baltimore Ravens
+964db4396eeca2fa33e82d66f5e6acad,2025-01-12T18:00:00Z,Los Angeles Chargers,Baltimore Ravens
+37782dbe2a28d8865336398aa5593de6,2025-01-12T18:00:00Z,Pittsburgh Steelers,Houston Texans
+eac47be392d58d012f8c38266021aab3,2025-01-12T18:00:00Z,Minnesota Vikings,Los Angeles Rams
+4290cfcaa959dc5b452481cfff521b45,2025-01-12T18:01:00Z,Denver Broncos,Buffalo Bills
+940b68c66c90d2dd10169ae8d6eeba77,2025-01-12T20:00:00Z,Detroit Lions,Los Angeles Rams
+edbc8c5b53a7705b9caa5e1908109e19,2025-01-12T21:31:00Z,Green Bay Packers,Philadelphia Eagles
+afde2a86c73e9809e147d457d4d40f62,2025-01-13T01:01:00Z,Washington Commanders,Tampa Bay Buccaneers
+a190a79160476a82ba6004f69be5729d,2025-01-14T01:00:00Z,Minnesota Vikings,Los Angeles Rams
+8e69ba9c62b475e7c9dda2260f7e5a87,2025-01-18T21:30:00Z,Houston Texans,Kansas City Chiefs
+f86739438df6c6481fdec0d16c189023,2025-01-19T01:00:00Z,Washington Commanders,Detroit Lions
+f2fa576ed2944e3359678d81cafdad36,2025-01-19T05:00:00Z,Los Angeles Chargers,Kansas City Chiefs
+64bd9fac5bfa8a7fc49ce53c7c784562,2025-01-19T18:00:00Z,Green Bay Packers,Detroit Lions
+ad4656a89ef49a8cccf660f2141182e0,2025-01-19T18:00:00Z,Los Angeles Rams,Detroit Lions
+4d19aa62cfee9c5118758fe4dd827a4e,2025-01-19T18:00:00Z,Minnesota Vikings,Detroit Lions
+f61a619d9349872d708e481cb4c8571a,2025-01-19T18:00:00Z,Minnesota Vikings,Philadelphia Eagles
+0b1a23856259f01b20535b791fc23761,2025-01-19T18:00:00Z,Minnesota Vikings,Tampa Bay Buccaneers
+727c062028788fd05ca76b3376e11dfc,2025-01-19T18:00:00Z,Tampa Bay Buccaneers,Philadelphia Eagles
+0c95381e5634e6c64aa5ca079e669dea,2025-01-19T20:00:00Z,Los Angeles Rams,Philadelphia Eagles
+e2845c7119bd64fe725e9f9495032d72,2025-01-19T23:41:05Z,Baltimore Ravens,Buffalo Bills
+a71edc36539a782d96fd5c5332ebeabb,2025-01-26T20:00:00Z,Los Angeles Rams,Detroit Lions
+f4ed30484e7eb10d8276a44dd7046f87,2025-01-26T20:00:00Z,Philadelphia Eagles,Detroit Lions
+efbac15f56fe50a7f1ed3eb0b68e4338,2025-01-26T20:00:00Z,Washington Commanders,Los Angeles Rams
+1828ad92c570cf68cb77f7754e9c6a5a,2025-01-26T20:00:00Z,Washington Commanders,Philadelphia Eagles
+22818189fc5a3166e04ce2be6e94cfa2,2025-01-26T23:30:00Z,Houston Texans,Baltimore Ravens
+165f895da9df97bac81a9592d3c9181d,2025-01-26T23:30:00Z,Baltimore Ravens,Kansas City Chiefs
+6bd7375e75e2df1cf3c1db1a3600f3ff,2025-01-26T23:30:00Z,Houston Texans,Buffalo Bills
+d43eaaa8d1f21ca6d9822bca070a3d30,2025-01-26T23:30:00Z,Buffalo Bills,Kansas City Chiefs
+d90bef2fcd891c33dc2932f0fb7c1786,2025-02-09T23:30:00Z,Buffalo Bills,Philadelphia Eagles
+885a39a6a793bebb4b8b6533d69a505b,2025-02-09T23:30:00Z,Buffalo Bills,Washington Commanders
+bd4955e110d816bbdff723b41d29d698,2025-02-09T23:30:00Z,Kansas City Chiefs,Washington Commanders
+3fd7cba821568399920fcea4dadad30d,2025-02-09T23:42:00Z,Kansas City Chiefs,Philadelphia Eagles
