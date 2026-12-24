@@ -1,7 +1,7 @@
 /* Shared by every page: the top menu, phone-friendly layout and the "Details" switch.
    Pages only need <script src="hub.js" defer></script> in their <head>. */
 (function () {
-  var PAGES = [["index.html", "Home"], ["lineup.html", "My lineup"], ["bets.html", "Bets"], ["parlay.html", "Parlays"], ["player.html", "Props"]];
+  var PAGES = [["index.html", "Home"], ["lineup.html", "My lineup"], ["bets.html", "Bets"], ["parlay.html", "Parlays"], ["player.html", "Props"], ["dashboard.html", "Dashboard"]];
   var CSS = [
     ".hubnav{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:4px;overflow-x:auto;padding:8px 12px;background:var(--card);border-bottom:1px solid var(--line);-webkit-overflow-scrolling:touch}",
     ".hubnav a{flex:0 0 auto;padding:8px 14px;border-radius:999px;text-decoration:none;font-weight:600;font-size:14px;color:var(--muted);white-space:nowrap}",
@@ -157,7 +157,7 @@
           }
         }, function () {}).then(function () {
           if (--pending === 0) {
-            stamp.textContent = parts.filter(Boolean).join(" · ");
+            stamp.textContent = parts.filter(Boolean).join(" \u00b7 ");
             if (old) stamp.classList.add("old");
             if (!stamp.textContent) stamp.remove();
           }
