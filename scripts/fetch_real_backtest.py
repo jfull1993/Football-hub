@@ -31,18 +31,25 @@ MIN_BOOKS = 2          # skip lines posted by fewer books than this (rested-star
 EDGE_LO, EDGE_HI = 0.04, 0.15
 
 
-def implied(price):
+def price_of(price):
+    """An American price as a number, or None when it is blank or not a real price (real ones are 100 or more apart from 0)."""
     try:
         p = float(price)
     except (TypeError, ValueError):
+        return None
+    return p if abs(p) >= 100 else None
+
+
+def implied(price):
+    p = price_of(price)
+    if p is None:
         return None
     return -p / (-p + 100) if p < 0 else 100 / (p + 100)
 
 
 def profit(price, win):
-    try:
-        p = float(price)
-    except (TypeError, ValueError):
+    p = price_of(price)
+    if p is None:
         return None
     if not win:
         return -1.0
