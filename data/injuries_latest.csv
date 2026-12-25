@@ -124,6 +124,7 @@ Carolina Panthers,Feleipe Franks,TE,Injured Reserve,Wrist,Not Specified,2027-01-
 Carolina Panthers,Derrick Brown,DT,Active,,,,2026-12-18T22:17Z,Brown (calf) does not carry an injury designation into Sunday's game against Cincinnati.
 Carolina Panthers,Xavier Legette,WR,Injured Reserve,Knee,Not Specified,2027-01-16,2026-12-17T17:28Z,"Legette (knee) isn't eligible to play in Carolina's remaining four games of the regular season after the Panthers used their eighth and final designation to return from injured reserve on cornerback Jaycee Horn (quadriceps) on Wednesday, Darin Gantt of the team's official site reports."
 Carolina Panthers,Ja'Tavion Sanders,TE,Active,,,,2026-12-13T17:32Z,"Sanders is active for Sunday's game against the Saints, Alex Zietlow of The Charlotte Observer reports."
+Chicago Bears,Logan Jones,C,Active,,,,2026-12-25T18:04Z,"Jones will be Chicago's starting center Friday versus the Packers, Peggy Kusinski of ESPN Chicago reports."
 Chicago Bears,Salvon Ahmed,RB,Out,Coach's Decision,,2027-01-03,2026-12-25T16:46Z,Ahmed (coach's decision) is inactive for Friday's Week 16 tilt against Green Bay.
 Chicago Bears,Case Keenum,QB,Out,Coach's Decision,,2027-01-03,2026-12-25T16:40Z,Keenum (coach's decision) is inactive but will serve as the Bears' emergency third quarterback against the Packers on Friday.
 Chicago Bears,Jordan van den Berg,DT,Out,Coach's Decision,,,2026-12-25T16:35Z,inactive
@@ -148,7 +149,6 @@ Chicago Bears,Cairo Santos,PK,Active,,,,2026-12-20T16:22Z,Santos missed his sole
 Chicago Bears,Kyle Monangai,RB,Active,,,,2026-12-20T05:49Z,Monangai rushed nine times for 42 yards and a touchdown and brought in his only target for 17 yards in the Bears' 34-28 loss to the Bills on Saturday.
 Chicago Bears,Rome Odunze,WR,Active,,,,2026-12-20T05:44Z,Odunze brought in five of six targets for 102 yards in the Bears' 34-28 loss to the Bills on Saturday.
 Chicago Bears,Luther Burden III,WR,Active,,,,2026-12-20T05:41Z,Burden brought in six of six of eight targets for 92 yards and a touchdown in the Bears' 34-28 loss to the Bills on Saturday.
-Chicago Bears,D'Andre Swift,RB,Active,,,,2026-12-20T05:31Z,Swift rushed nine times for 25 yards and a touchdown and brought in all four targets for 40 yards in the Bears' 34-28 loss to the Bills on Saturday.
 Cincinnati Bengals,Colbie Young,WR,Questionable,Ribs,Not Specified,2026-12-26,2026-12-24T20:31Z,Young (ribs) is listed as questionable for Saturday's game against the Colts.
 Cincinnati Bengals,Boye Mafe,DE,Active,,,,2026-12-24T20:28Z,Mafe (heel) does not have an injury designation for Saturday's game against Indianapolis.
 Cincinnati Bengals,Joe Burrow,QB,Active,,,,2026-12-24T20:22Z,Burrow (ribs) doesn't carry an injury designation for Saturday's game against the Colts.
@@ -299,6 +299,8 @@ Green Bay Packers,Karl Brooks,DT,Injured Reserve,Knee,Not Specified,2027-01-16,2
 Green Bay Packers,Micah Parsons,DE,Active,,,,2026-12-19T01:32Z,Parsons (knee) does not have an injury designation for Sunday's game against the Dolphins.
 Green Bay Packers,Tucker Kraft,TE,Injured Reserve,Knee - MCL,Surgery,2027-02-15,2026-12-17T16:58Z,"Head coach Matt LaFleur said Thursday that Kraft (knee) is expected to return to the field at some point during the Packers' offseason program and should be fully cleared ahead of training camp, Matt Schneidman of The Athletic reports."
 Green Bay Packers,Josh Whyle,TE,Injured Reserve,Concussion,Concussion,2027-02-15,2026-12-14T21:52Z,"Packers head coach Matt LaFleur said Monday that he's not planning on Whyle (concussion) returning from injured reserve this season, Rob Demovsky of ESPN.com reports."
+Houston Texans,Reed Blankenship,S,Active,,,,2026-12-25T18:19Z,Blankenship finished Thursday's 17-13 win over the Eagles with seven tackles (four solo) and one pass defense.
+Houston Texans,Will Anderson Jr.,DE,Active,,,,2026-12-25T18:15Z,"Anderson registered three tackles (two solo), including 1.0 sacks, during Houston's 17-13 win over Philadelphia on Thursday."
 Houston Texans,Jake Hansen,LB,Active,,,,2026-12-25T17:29Z,Hansen posted nine tackles (five solo) Thursday in a 17-13 win over Philadelphia.
 Houston Texans,Ka'imi Fairbairn,PK,Active,,,,2026-12-25T16:08Z,Fairbairn went 1-for-3 on field-goal attempts and made both of his extra-point tries during the Texans' 17-13 win over the Eagles on Thursday.
 Houston Texans,Kayshon Boutte,WR,Active,,,,2026-12-25T15:53Z,Boutte did not log a target or a touch Thursday against the Eagles in a 17-13 win.
@@ -320,8 +322,6 @@ Houston Texans,Henry To'oTo'o,LB,Out,Hand,Not Specified,2027-01-04,2026-12-24T00
 Houston Texans,Marlin Klein,TE,Out,Concussion,Concussion,2027-01-04,2026-12-24T00:11Z,Klein (concussion) is officially listed as out for Thursday's game at Philadelphia.
 Houston Texans,Derek Stingley Jr.,CB,Active,,,,2026-12-23T00:12Z,
 Houston Texans,Jadeveon Clowney,DE,Active,,,,2026-12-23T00:12Z,
-Houston Texans,Will Anderson Jr.,DE,Active,,,,2026-12-23T00:11Z,
-Houston Texans,Reed Blankenship,S,Active,,,,2026-12-23T00:11Z,
 Houston Texans,Dylan Horton,DE,Injured Reserve,Achilles,Surgery,2027-02-15,2026-12-22T20:26Z,"Horton (Achilles) signed a one-year $1.62 million extension with the Texans last Friday, Dec. 18, Aaron Wilson of KPRC 2 Houston reports."
 Houston Texans,Dominique Robinson,DE,Injured Reserve,Knee,Not Specified,2027-02-15,2026-12-22T00:59Z,Robinson (knee) was placed on injured reserve by the Texans on Monday.
 Indianapolis Colts,Anthony Gould,WR,Active,,,,2026-12-24T20:52Z,Gould (knee) does not have an injury designation for Saturday's game against the Bengals.
@@ -524,12 +524,13 @@ Minnesota Vikings,Isaiah Rodgers,CB,Active,,,,2026-12-17T01:30Z,Rodgers (thigh) 
 Minnesota Vikings,Devin Culp,TE,Active,,,,2026-12-17T00:21Z,The Vikings signed Culp off their practice squad Wednesday.
 Minnesota Vikings,Kyler Murray,QB,Active,,,,2026-12-16T01:29Z,Murray was active as Minnesota's backup quarterback but didn't play any snaps during the Vikings' 10-9 win over the Patriots on Thursday night.
 Minnesota Vikings,Gavin Bartholomew,TE,Injured Reserve,Knee - MCL,Sprain,2027-01-16,2026-12-15T22:51Z,"The Vikings placed Bartholomew (knee) on injured reserve Tuesday, Rob Kleifield of the Vikings' official site reports."
+New England Patriots,Drake Maye,QB,Out,Lower Leg,Fracture,2027-01-10,2026-12-25T17:22Z,"Maye (fibula) could return to practice ahead of the Patriots' Week 17 game against the Broncos, Tom Pelissero of Netflix reports."
+New England Patriots,Tommy DeVito,QB,Questionable,Chest,Not Specified,2026-12-27,2026-12-25T17:20Z,"DeVito (chest/ribs) is expected to start Sunday's game against the Jets, Tom Pelissero of Netflix reports."
 New England Patriots,Rhamondre Stevenson,RB,Questionable,Knee,Not Specified,2026-12-27,2026-12-24T21:23Z,Stevenson (knee) was listed as a limited practice participant Thursday.
 New England Patriots,DeMario Douglas,WR,Active,,,,2026-12-24T21:21Z,Douglas (ankle/hip) was a full participant in Thursday's practice.
 New England Patriots,TreVeyon Henderson,RB,Injured Reserve,Illness,Not Specified,2026-12-27,2026-12-24T18:55Z,"Henderson (illness, IR) isn't present at practice Thursday, Evan Lazar of the Patriots' official site reports."
 New England Patriots,Jack Westover,TE,Active,,,,2026-12-24T15:41Z,The Patriots signed Westover to their 53-man roster Wednesday.
 New England Patriots,Corey Kiner,RB,Active,,,,2026-12-24T00:06Z,Kiner didn't appear on Wednesday's injury report.
-New England Patriots,Tommy DeVito,QB,Questionable,Chest,Not Specified,2026-12-27,2026-12-23T21:49Z,DeVito (chest/ribs) was listed as a limited participant in Wednesday's practice.
 New England Patriots,Morgan Moses,OT,Questionable,Knee,Not Specified,2026-12-27,2026-12-23T21:22Z,questionable
 New England Patriots,Reggie Gilliam,FB,Doubtful,Wrist,Not Specified,2026-12-27,2026-12-23T20:28Z,"Patriots head coach Mike Vrabel said that Gilliam (wrist) is expected to play Sunday versus the Jets after not practicing Wednesday, Mike Reiss of ESPN.com reports."
 New England Patriots,Cameron Latu,TE,Active,,,,2026-12-23T16:19Z,Latu didn't record any statistics in Monday's 23-20 win over the Chiefs while logging two snaps on offense and 21 on special teams.
@@ -538,7 +539,6 @@ New England Patriots,Kyle Williams,WR,Active,,,,2026-12-23T03:06Z,Williams caugh
 New England Patriots,Lan Larison,RB,Active,,,,2026-12-23T03:05Z,Larison recorded a two-yard carry and returned one kick for 35 yards during the Patriots' 23-20 win over the Chiefs on Monday.
 New England Patriots,Andy Borregales,PK,Active,,,,2026-12-23T01:05Z,Borregales made all three field-goal attempts and both PATs in Monday night's 23-20 win over Kansas City.
 New England Patriots,Romeo Doubs,WR,Active,,,,2026-12-23T00:10Z,Doubs caught all three of his targets for 27 yards in Monday night's 23-20 win over the Chiefs.
-New England Patriots,Drake Maye,QB,Out,Lower Leg,Fracture,2027-01-10,2026-12-22T19:42Z,"Maye (fibula) is progressing well and has a chance to play again this season, with a Week 18 return likely representing a ""best-case scenario"" for the quarterback, Ian Rapoport of NFL Network reports."
 New England Patriots,Channing Canada,CB,Active,,,,2026-12-22T12:22Z,
 New England Patriots,Karon Prunty,CB,Active,,,,2026-12-22T12:22Z,
 New England Patriots,Dametrious Crownover,OT,Active,,,,2026-12-22T12:22Z,
@@ -624,6 +624,10 @@ New York Jets,Max Mitchell,OT,Active,,,,2026-12-20T19:47Z,"Mitchell (concussion)
 New York Jets,Tyler Baron,DE,Out,Knee,Not Specified,2026-12-27,2026-12-19T02:26Z,Baron (knee) has been ruled out for Sunday's game against the Cardinals.
 New York Jets,Malik McClain,WR,Active,,,,2026-12-16T14:55Z,McClain played all 29 of his snaps on special teams in Sunday's 24-22 loss to the Broncos.
 New York Jets,Isaiah Williams,WR,Active,,,,2026-12-16T02:44Z,Williams wasn't targeted in Sunday's 24-22 loss to the Broncos.
+Philadelphia Eagles,Smael Mondon Jr.,LB,Active,,,,2026-12-25T17:42Z,Mondon posted 10 tackles (four solo) against the Houston in Thursday's loss.
+Philadelphia Eagles,Cooper DeJean,CB,Active,,,,2026-12-25T17:34Z,DeJean posted 10 tackles (four solo) and one pass defense during Philadelphia's 17-13 loss to Houston on Thursday.
+Philadelphia Eagles,Andrew Mukuba,S,Active,,,,2026-12-25T17:32Z,Mukuba posted 10 tackles (five solo) during the Eagles' 17-13 loss to the Texans on Thursday.
+Philadelphia Eagles,Elijah Moore,WR,Active,,,,2026-12-25T17:27Z,Moore turned one carry into minus-2 yards during Thursday's 17-13 loss to Houston.
 Philadelphia Eagles,Jake Elliott,PK,Active,,,,2026-12-25T16:11Z,Elliott made both of his field-goal attempts and his lone extra-point try during the Eagles' 17-13 loss to the Texans on Thursday.
 Philadelphia Eagles,Zach Ertz,TE,Active,,,,2026-12-25T16:11Z,Ertz did not tally any targets or touches in Thursday's Week 16 loss to the Texans.
 Philadelphia Eagles,Eli Stowers,TE,Active,,,,2026-12-25T15:23Z,Stowers did not catch his only target Thursday in a Week 16 loss to Houston.
@@ -645,10 +649,6 @@ Philadelphia Eagles,Darius Cooper,WR,Out,Knee,Not Specified,2027-01-03,2026-12-2
 Philadelphia Eagles,Ajani Cornelius,OT,Out,Coach's Decision,Not Specified,2027-01-03,2026-12-24T23:48Z,inactive
 Philadelphia Eagles,Erik Ezukanma,WR,Active,,,,2026-12-24T21:13Z,The Eagles elevated Ezukanma from the practice squad to the active roster ahead of Thursday's game against the Texans.
 Philadelphia Eagles,Carson Steele,RB,Active,,,,2026-12-24T21:10Z,The Eagles elevated Steele from the practice squad to the active roster ahead of Thursday's game against the Texans.
-Philadelphia Eagles,Nolan Smith Jr.,LB,Active,,,,2026-12-23T22:58Z,"Smith (elbow) was a limited participant in practice Wednesday, though he does not carry an injury designation for Thursday's game against Houston."
-Philadelphia Eagles,Jihaad Campbell,LB,Active,,,,2026-12-23T22:48Z,Campbell (hip) practiced in full Wednesday and does not carry an injury designation for Thursday's game against Houston.
-Philadelphia Eagles,Byron Young,DT,Injured Reserve,Pectoral,Not Specified,2027-02-15,2026-12-23T22:39Z,The Eagles placed Young (pectoral) on injured reserve Wednesday.
-Philadelphia Eagles,Joe Milton III,QB,Injured Reserve,Ankle,Sprain,2027-02-15,2026-12-23T21:47Z,The Eagles placed Milton (ankle) on injured reserve Wednesday.
 Pittsburgh Steelers,Jack Sawyer,LB,Active,,,,2026-12-24T20:59Z,"Sawyer (knee) was a full participant in Thursday's practice, Mike DeFabo of The Athletic reports."
 Pittsburgh Steelers,Pat Freiermuth,TE,Questionable,Knee,Not Specified,2026-12-27,2026-12-24T20:47Z,"Freiermuth (knee/hamstring) did not participate in Thursday's practice, Brooke Pryor of ESPN.com reports."
 Pittsburgh Steelers,Chris Boswell,PK,Active,,,,2026-12-24T20:42Z,"Boswell (back) was a full participant in Thursday's practice, Mike DeFabo of The Athletic reports."
