@@ -311,10 +311,10 @@ function renderTeams() {
   const bySeason = seasons.map(y => sumRow(String(y), summarize(all.filter(v => v.g.season === y && noSeason(v.g))), false));
   const refG = {};
   all.filter(v => baseScope(v.g)).forEach(v => { if (v.g.referee) (refG[v.g.referee] = refG[v.g.referee] || []).push(v); });
-  const byRef = Object.keys(refG).filter(r => refG[r].length >= 2).sort((a, b) => refG[b].length - refG[a].length).map(r => sumRow(r, summarize(refG[r]), false));
+  const byRef = Object.keys(refG).filter(r => refG[r].length >= 1).sort((a, b) => refG[b].length - refG[a].length).map(r => sumRow(r, summarize(refG[r]), false));
   $("tOut").innerHTML = "<h3>" + esc(t) + " in " + ($("season").value || "all seasons") + "</h3>" + tbl(SUM_HEAD.map((h, i) => i === 0 ? "Split" : h), split, [1, 2, 3, 4, 5, 6, 7]) +
     '<h3 style="margin-top:8px">Season over season</h3>' + tbl(SUM_HEAD.map((h, i) => i === 0 ? "Season" : h), bySeason, [1, 2, 3, 4, 5, 6, 7]) +
-    '<h3 style="margin-top:8px">By referee (' + ($("season").value || "all seasons") + ", referees with 2 or more of this team's games)</h3>" + (byRef.length ? tbl(SUM_HEAD.map((h, i) => i === 0 ? "Referee" : h), byRef, [1, 2, 3, 4, 5, 6, 7]) : '<div class="muted">Not enough games with the same referee yet.</div>') +
+    '<h3 style="margin-top:8px">By referee (' + ($("season").value || "all seasons") + ", every referee who has worked this team's games)</h3>" + (byRef.length ? tbl(SUM_HEAD.map((h, i) => i === 0 ? "Referee" : h), byRef, [1, 2, 3, 4, 5, 6, 7]) : '<div class="muted">Not enough games with the same referee yet.</div>') +
     '<div class="muted">"Vs spread" counts a win when the team beat the betting spread. "Avg vs spread" is how many points per game the team beat (+) or missed (-) the market expectation by. Over-Under compares total points with the game total.</div>';
 }
 
