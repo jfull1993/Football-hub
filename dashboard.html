@@ -36,6 +36,45 @@ tr.base td{font-weight:700;background:var(--gr-bg)}
 .pos{color:var(--ok);font-weight:600}.neg{color:var(--out);font-weight:600}
 .kv{display:flex;flex-wrap:wrap;gap:6px 18px}
 .kv div{font-size:13.5px}
+.tabs{max-width:100%}
+td:first-child,th:first-child{background:var(--card)}
+tr.pick:hover td:first-child{background:var(--gr-bg)}
+tr.base td:first-child{background:var(--gr-bg)}
+@media (max-width:1024px){
+.seg{display:flex;flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.seg button{flex:1 0 auto;white-space:nowrap;min-height:46px}
+.tw table:not(.stack) td:first-child,.tw table:not(.stack) th:first-child{position:sticky;left:0;z-index:1;box-shadow:1px 0 0 var(--line)}
+}
+@media (max-width:640px){
+.wrap{padding:12px 10px 70px;gap:12px}
+h1{font-size:22px}h3{font-size:15px}
+.card{padding:12px;border-radius:10px}
+.controls{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.controls label{display:flex;flex-direction:column;gap:3px;min-width:0}
+.controls select,.controls input{width:100%;min-height:44px;font-size:16px}
+#pq{grid-column:1/-1;min-width:0!important}
+#pHits{display:flex;flex-direction:column;gap:6px}
+#pHits button{width:100%;text-align:left;min-height:44px}
+.seg{display:flex;flex-wrap:nowrap;overflow-x:auto;width:100%;border-radius:12px;-webkit-overflow-scrolling:touch}
+.seg button{flex:1 0 auto;padding:8px 14px;font-size:14px;min-height:46px;white-space:nowrap}
+table{font-size:12.5px}
+th{padding:5px 6px;font-size:11px}
+td{padding:6px 6px}
+.tw{margin:0 -4px;padding:0 4px}
+.tw table:not(.stack) td:first-child,.tw table:not(.stack) th:first-child{position:sticky;left:0;z-index:1;box-shadow:1px 0 0 var(--line);max-width:110px}
+.tw table:not(.stack) td:first-child{white-space:normal}
+table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+table.stack thead{display:none}
+table.stack tr{border:1px solid var(--line);border-radius:10px;margin-bottom:10px;padding:6px 10px;background:var(--card)}
+table.stack td{border:0;padding:3px 0;display:flex;gap:10px;justify-content:space-between;text-align:right}
+table.stack td:empty{display:none}
+table.stack td::before{content:attr(data-label);color:var(--muted);font-size:11px;text-align:left;flex:0 0 78px;padding-top:1px}
+table.stack td:first-child{font-weight:600}
+table.stack td .muted{display:inline}
+table.stack tr.pick:active{background:var(--gr-bg)}
+.kv{flex-direction:column;gap:4px}
+button.alt{width:100%;min-height:46px}
+}
 </style>
 </head>
 <body>
@@ -73,7 +112,7 @@ tr.base td{font-weight:700;background:var(--gr-bg)}
 
   <div class="view" id="v-players" hidden>
     <div class="card">
-      <div class="controls"><input id="pq" type="search" placeholder="Search a player, for example Mahomes" autocomplete="off" style="min-width:260px"></div>
+      <div class="controls"><input id="pq" type="search" placeholder="Search a player, for example Mahomes" autocomplete="off"></div>
       <div class="controls" id="pHits"></div>
       <div class="muted" id="pNote"></div>
       <div id="pOut"></div>
@@ -136,9 +175,10 @@ async function loadCSV(path) {
   return parseCSV(await res.text());
 }
 function fmtDay(d) { const dt = new Date(d + "T12:00:00"); return isNaN(dt) ? d : dt.toLocaleDateString(undefined, { month: "short", day: "numeric", year: "numeric" }); }
-function tbl(head, rows, nums) {
+function tbl(head, rows, nums, stack) {
   nums = nums || [];
-  return '<div class="tw"><table><thead><tr>' + head.map((h, i) => "<th" + (nums.indexOf(i) >= 0 ? ' class="n"' : "") + ">" + esc(h) + "</th>").join("") + "</tr></thead><tbody>" + rows.join("") + "</tbody></table></div>";
+  if (stack) rows = rows.map(r => { let i = 0; return r.replace(/<td(?=[ >])/g, m => '<td data-label="' + esc(head[i++] || "") + '"'); });
+  return '<div class="tw"><table' + (stack ? ' class="stack"' : "") + '><thead><tr>' + head.map((h, i) => "<th" + (nums.indexOf(i) >= 0 ? ' class="n"' : "") + ">" + esc(h) + "</th>").join("") + "</tr></thead><tbody>" + rows.join("") + "</tbody></table></div>";
 }
 const td = (v, n, c) => "<td" + (n || c ? ' class="' + (n ? "n " : "") + (c || "") + '"' : "") + ">" + v + "</td>";
 
@@ -224,7 +264,7 @@ function renderGames() {
     return '<tr class="pick" data-gid="' + esc(g.game_id) + '">' + td(esc(fmtDay(g.gameday))) + td(esc(g.away) + " @ " + esc(g.home) + '<div class="muted">Wk ' + g.week + (g.game_type !== "REG" ? " \u00B7 " + esc(g.game_type) : "") + "</div>") +
       td(score) + td(esc(expText(g))) + td(vs) + td(esc(condText(g))) + td(esc(g.referee || "")) + "</tr>";
   });
-  $("gTable").innerHTML = tbl(["Date", "Game", "Score", "Expected", "Vs expected", "Conditions", "Referee"], rows);
+  $("gTable").innerHTML = tbl(["Date", "Game", "Score", "Expected", "Vs expected", "Conditions", "Referee"], rows, [], true);
   $("gMore").hidden = list.length <= shown.length;
 }
 function gameDetail(id) {
@@ -340,7 +380,7 @@ function renderPlayer(pid) {
     '<h3 style="margin-top:8px">Season over season (per game)</h3>' + tbl(["Season", "Team", "Games"].concat(cols.map(c => c[0])), seasonRows, [2, 3, 4, 5, 6, 7, 8]) +
     '<h3 style="margin-top:8px">Splits (per game, ' + ($("season").value || "all seasons") + ")</h3>" + tbl(["Split", "Games"].concat(cols.map(c => c[0])), splitRows, [1, 2, 3, 4, 5, 6, 7]) +
     '<h3 style="margin-top:8px">By referee (per game, ' + ($("season").value || "all seasons") + ", referees with 2 or more games)</h3>" + (refRows.length ? tbl(["Referee", "Games"].concat(cols.map(c => c[0])), refRows, [1, 2, 3, 4, 5, 6, 7]) : '<div class="muted">Not enough games with the same referee yet.</div>') +
-    '<h3 style="margin-top:8px">Game log</h3>' + tbl(["Date", "Opponent", "Result", "Conditions", "Referee", "Line"], log);
+    '<h3 style="margin-top:8px">Game log</h3>' + tbl(["Date", "Opponent", "Result", "Conditions", "Referee", "Line"], log, [], true);
 }
 
 /* ---------- Penalties and referees ---------- */
