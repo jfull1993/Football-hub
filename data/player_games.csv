@@ -3342,23 +3342,6 @@ gsis_id,season,week,gameday,team,opp,home,opp_hc,dc,roof,surface,temp,wind,team_
 00-0035719,2026,12,2026-11-29,SF,SEA,Y,Mike Macdonald,Aden Durde,outdoors,,,,20,17,0.0,0.0,0.0,0.0,5.0,22.0,8.0,6.0,87.0,0.0
 00-0035719,2026,14,2026-12-13,SF,LA,Y,Sean McVay,Chris Shula,outdoors,,,,27,12,0.0,0.0,0.0,0.0,1.0,2.0,8.0,6.0,80.0,0.0
 00-0035719,2026,15,2026-12-17,SF,LAC,N,Jim Harbaugh,Chris O'Leary,dome,,,,31,21,0.0,0.0,0.0,0.0,1.0,4.0,5.0,4.0,51.0,0.0
-00-0036020,2022,8,2022-10-30,MIA,DET,N,Dan Campbell,,dome,fieldturf,,,31,27,0.0,0.0,0.0,0.0,1.0,2.0,0.0,0.0,0.0,0.0
-00-0036020,2022,10,2022-11-13,MIA,CLE,Y,Kevin Stefanski,,outdoors,grass,85,7,39,17,0.0,0.0,0.0,0.0,3.0,11.0,0.0,0.0,0.0,0.0
-00-0036020,2022,14,2022-12-11,MIA,LAC,N,Brandon Staley,Brandon Staley,dome,matrixturf,,,17,23,0.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0
-00-0036020,2022,15,2022-12-17,MIA,BUF,N,Sean McDermott,,outdoors,a_turf,29,4,29,32,0.0,0.0,0.0,0.0,6.0,43.0,0.0,0.0,0.0,1.0
-00-0036020,2022,17,2023-01-01,MIA,NE,N,Bill Belichick,,outdoors,fieldturf,53,2,21,23,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,8.0,0.0
-00-0036020,2022,18,2023-01-08,MIA,NYJ,Y,Robert Saleh,Jeff Ulbrich,outdoors,grass,75,9,11,6,0.0,0.0,0.0,0.0,1.0,7.0,0.0,0.0,0.0,0.0
-00-0036020,2023,1,2023-09-10,MIA,LAC,N,Brandon Staley,Brandon Staley,dome,,,,36,34,0.0,0.0,0.0,0.0,3.0,11.0,3.0,0.0,0.0,0.0
-00-0036020,2023,2,2023-09-17,MIA,NE,N,Bill Belichick,,outdoors,,,,24,17,0.0,0.0,0.0,0.0,3.0,13.0,3.0,3.0,28.0,0.0
-00-0036020,2023,6,2023-10-15,MIA,CAR,Y,Frank Reich,Ejiro Evero,outdoors,grass,87,12,42,21,0.0,0.0,0.0,0.0,6.0,23.0,5.0,3.0,11.0,1.0
-00-0036020,2023,7,2023-10-22,MIA,PHI,N,Nick Sirianni,,outdoors,grass,55,17,17,31,0.0,0.0,0.0,0.0,2.0,3.0,2.0,1.0,0.0,0.0
-00-0036020,2023,8,2023-10-29,MIA,NE,Y,Bill Belichick,,outdoors,grass,83,17,31,17,0.0,0.0,0.0,0.0,2.0,1.0,4.0,4.0,16.0,0.0
-00-0036020,2023,9,2023-11-05,MIA,KC,N,Andy Reid,Steve Spagnuolo,outdoors,grass,,,14,21,0.0,0.0,0.0,0.0,3.0,4.0,3.0,2.0,8.0,0.0
-00-0036020,2023,11,2023-11-19,MIA,LV,Y,Antonio Pierce,Patrick Graham,outdoors,grass,82,7,20,13,0.0,0.0,0.0,0.0,3.0,6.0,3.0,3.0,25.0,1.0
-00-0036020,2026,9,2026-11-08,CHI,TB,Y,Todd Bowles,Todd Bowles,outdoors,,,,27,24,0.0,0.0,0.0,0.0,5.0,25.0,0.0,0.0,0.0,0.0
-00-0036020,2026,11,2026-11-22,CHI,NO,Y,Kellen Moore,Brandon Staley,outdoors,,,,21,13,0.0,0.0,0.0,0.0,6.0,33.0,0.0,0.0,0.0,0.0
-00-0036020,2026,12,2026-11-26,CHI,DET,N,Dan Campbell,Kelvin Sheppard,dome,,,,39,35,0.0,0.0,0.0,0.0,3.0,50.0,2.0,2.0,17.0,0.0
-00-0036020,2026,14,2026-12-13,CHI,MIA,N,Jeff Hafley,Sean Duggan,outdoors,,,,29,23,0.0,0.0,0.0,0.0,4.0,15.0,1.0,1.0,5.0,0.0
 00-0036040,2022,1,2022-09-11,NO,ATL,N,Arthur Smith,,closed,fieldturf,,,27,26,0.0,0.0,0.0,0.0,0.0,0.0,5.0,2.0,43.0,0.0
 00-0036040,2022,2,2022-09-18,NO,TB,Y,Todd Bowles,Todd Bowles,dome,sportturf,,,10,20,0.0,0.0,0.0,0.0,0.0,0.0,7.0,4.0,40.0,0.0
 00-0036040,2022,3,2022-09-25,NO,CAR,N,Matt Rhule,,outdoors,grass,,,14,22,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0
@@ -10152,27 +10135,6 @@ gsis_id,season,week,gameday,team,opp,home,opp_hc,dc,roof,surface,temp,wind,team_
 00-0040134,2026,13,2026-12-06,DEN,MIA,Y,Jeff Hafley,Sean Duggan,outdoors,,,,41,10,0.0,0.0,0.0,0.0,0.0,0.0,8.0,8.0,115.0,2.0
 00-0040134,2026,14,2026-12-13,DEN,NYJ,N,Aaron Glenn,Brian Duker,outdoors,,,,24,22,0.0,0.0,0.0,0.0,0.0,0.0,6.0,4.0,79.0,1.0
 00-0040134,2026,15,2026-12-20,DEN,LV,N,Klint Kubiak,Rob Leonard,dome,,,,31,30,0.0,0.0,0.0,0.0,0.0,0.0,9.0,7.0,84.0,1.0
-00-0040142,2025,1,2025-09-07,PIT,NYJ,N,Aaron Glenn,,outdoors,fieldturf,67,3,34,32,0.0,0.0,0.0,0.0,1.0,-2.0,0.0,0.0,0.0,0.0
-00-0040142,2025,2,2025-09-14,PIT,SEA,Y,Mike Macdonald,Aden Durde,outdoors,grass,79,5,17,31,0.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0
-00-0040142,2025,4,2025-09-28,PIT,MIN,Y,Kevin O'Connell,Brian Flores,outdoors,grass,61,5,24,21,0.0,0.0,0.0,0.0,6.0,22.0,1.0,0.0,0.0,0.0
-00-0040142,2025,6,2025-10-12,PIT,CLE,Y,Kevin Stefanski,,outdoors,grass,64,8,23,9,0.0,0.0,0.0,0.0,6.0,15.0,0.0,0.0,0.0,0.0
-00-0040142,2025,9,2025-11-02,PIT,IND,Y,Shane Steichen,Lou Anarumo,outdoors,grass,56,2,27,20,0.0,0.0,0.0,0.0,1.0,4.0,1.0,1.0,9.0,0.0
-00-0040142,2025,10,2025-11-09,PIT,LAC,N,Jim Harbaugh,,dome,matrixturf,,,10,25,0.0,0.0,0.0,0.0,2.0,3.0,0.0,0.0,0.0,0.0
-00-0040142,2025,11,2025-11-16,PIT,CIN,Y,Zac Taylor,Al Golden,outdoors,grass,46,17,34,12,0.0,0.0,0.0,0.0,5.0,15.0,0.0,0.0,0.0,0.0
-00-0040142,2025,13,2025-11-30,PIT,BUF,Y,Sean McDermott,,outdoors,grass,34,16,7,26,0.0,0.0,0.0,0.0,2.0,3.0,0.0,0.0,0.0,0.0
-00-0040142,2025,14,2025-12-07,PIT,BAL,N,John Harbaugh,,outdoors,grass,44,6,27,22,0.0,0.0,0.0,0.0,2.0,4.0,0.0,0.0,0.0,0.0
-00-0040142,2025,15,2025-12-15,PIT,MIA,Y,Mike McDaniel,Anthony Weaver,outdoors,grass,17,7,28,15,0.0,0.0,0.0,0.0,2.0,4.0,0.0,0.0,0.0,0.0
-00-0040142,2026,1,2026-09-13,GB,MIN,N,Kevin O'Connell,Brian Flores,dome,sportturf,,,22,39,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-00-0040142,2026,2,2026-09-20,GB,NYJ,N,Aaron Glenn,Brian Duker,outdoors,fieldturf,69,7,20,17,0.0,0.0,0.0,0.0,8.0,32.0,0.0,0.0,0.0,0.0
-00-0040142,2026,3,2026-09-24,GB,ATL,Y,Kevin Stefanski,Jeff Ulbrich,outdoors,grass,61,5,14,35,0.0,0.0,0.0,0.0,4.0,6.0,3.0,1.0,10.0,0.0
-00-0040142,2026,4,2026-10-04,GB,TB,N,Todd Bowles,Todd Bowles,outdoors,grass,86,3,17,14,0.0,0.0,0.0,0.0,8.0,42.0,0.0,0.0,0.0,0.0
-00-0040142,2026,5,2026-10-11,GB,CHI,Y,Ben Johnson,Dennis Allen,outdoors,,,,31,7,0.0,0.0,0.0,0.0,7.0,26.0,0.0,0.0,0.0,0.0
-00-0040142,2026,6,2026-10-18,GB,DAL,Y,Brian Schottenheimer,Christian Parker,outdoors,,,,23,13,0.0,0.0,0.0,0.0,1.0,-2.0,0.0,0.0,0.0,0.0
-00-0040142,2026,9,2026-11-08,GB,NE,N,Mike Vrabel,Zak Kuhr,outdoors,,,,45,27,0.0,0.0,0.0,0.0,14.0,68.0,0.0,0.0,0.0,1.0
-00-0040142,2026,10,2026-11-15,GB,MIN,Y,Kevin O'Connell,Brian Flores,outdoors,,,,10,30,0.0,0.0,0.0,0.0,10.0,42.0,0.0,0.0,0.0,0.0
-00-0040142,2026,12,2026-11-25,GB,LA,N,Sean McVay,Chris Shula,dome,,,,13,26,0.0,0.0,0.0,0.0,8.0,13.0,2.0,1.0,19.0,0.0
-00-0040142,2026,13,2026-12-06,GB,NO,N,Kellen Moore,Brandon Staley,dome,,,,33,20,0.0,0.0,0.0,0.0,5.0,12.0,0.0,0.0,0.0,0.0
-00-0040142,2026,15,2026-12-20,GB,MIA,Y,Jeff Hafley,Sean Duggan,outdoors,,,,28,7,0.0,0.0,0.0,0.0,2.0,3.0,2.0,0.0,0.0,0.0
 00-0040162,2025,1,2025-09-07,CLE,CIN,Y,Zac Taylor,Al Golden,outdoors,grass,63,10,16,17,0.0,0.0,0.0,0.0,12.0,29.0,8.0,8.0,64.0,0.0
 00-0040162,2025,2,2025-09-14,CLE,BAL,N,John Harbaugh,,outdoors,grass,82,3,17,41,0.0,0.0,0.0,0.0,4.0,6.0,3.0,3.0,13.0,1.0
 00-0040162,2025,3,2025-09-21,CLE,GB,Y,Matt LaFleur,,outdoors,grass,79,10,13,10,0.0,0.0,0.0,0.0,1.0,2.0,0.0,0.0,0.0,0.0
