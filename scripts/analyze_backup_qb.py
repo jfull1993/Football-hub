@@ -283,12 +283,13 @@ def lead_back_out(logs, info, tg, pc):
             if rb1_usual < RB1_MIN_CARRIES or rb1 in now["pids"]:
                 continue
             others = [(pc[(k[0], k[1], t, p)]["carries"], p) for p in now["pids"] if info[p]["pos"] == "RB"]
-            if not others:
+            # the replacement is picked by his role BEFORE the game (most carries over the team's previous games among the
+            # backs who played), never by how many carries he got that day, which would flatter him
+            ready = [(mean([x["carries"] for x in usual[p]]), p) for c, p in others if p != rb1 and len(usual.get(p, [])) >= 2]
+            if not ready:
                 continue
-            repl = max(others)[1]
-            ug = usual.get(repl, [])
-            if len(ug) < 2:
-                continue
+            repl = max(ready)[1]
+            ug = usual[repl]
             g = pc[(k[0], k[1], t, repl)]
             prior_team_car = mean([tg[(pk[0], pk[1], t)]["car"] for pk in prev])
             res.append({"key": (k[0], k[1], t), "rb1": rb1, "repl": repl, "rb1_usual": rb1_usual,
@@ -301,7 +302,8 @@ def lead_back_out(logs, info, tg, pc):
 
 def part3b(outs, out):
     print("\n  3b) Games where the team's lead back did not play (lead back = most carries over the team's previous 8 games)")
-    print("      The replacement is the back with the most carries that day. 'Usual' = his own average before the game.")
+    print("      The replacement is the back who played with the most carries over the team's previous 8 games (picked before the game).")
+    print("      'Usual' = his own average before the game.")
     for season in ["ALL"] + sorted({str(r["key"][0]) for r in outs}):
         rs = [r for r in outs if season == "ALL" or str(r["key"][0]) == season]
         if len(rs) < 3:
