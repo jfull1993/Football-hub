@@ -1,6 +1,8 @@
 team,player,position,status,injury,detail,return_date,report_date,comment
+Arizona Cardinals,Karson Sharar,LB,Out,Concussion,Concussion,2027-01-03,2026-12-25T19:24Z,"Sharar (concussion) has been ruled out for Sunday's game against the Saints, Dani Sureck of the Cardinals' official site reports."
+Arizona Cardinals,Kedon Slovis,QB,Out,Abdomen,Not Specified,2027-01-03,2026-12-25T19:22Z,"Slovis (abdomen) has been ruled out for Sunday's game against the Saints, Dani Sureck of the Cardinals' official site reports."
+Arizona Cardinals,Jeremiyah Love,RB,Questionable,Ankle,Sprain,2026-12-27,2026-12-25T19:11Z,"Head coach Mike LaFleur said Friday that Love (ankle) is expected to play Sunday, but the rookie running back will be on a ""pitch count,"" Dani Sureck of the Cardinals' official site reports."
 Arizona Cardinals,Isaac Seumalo,G,Active,,,,2026-12-24T23:07Z,"Seumalo (shoulder) was a full participant in Thursday's practice, Darren Urban of the Cardinals' official site reports."
-Arizona Cardinals,Jeremiyah Love,RB,Questionable,Ankle,Sprain,2026-12-27,2026-12-24T20:30Z,"The Cardinals activated Love (ankle) from injured reserve Thursday, Darren Urban of the team's official site reports."
 Arizona Cardinals,Jayden Williams,OT,Injured Reserve,Knee,Surgery,2027-02-15,2026-12-24T01:00Z,"The Cardinals placed Williams (knee) on injured reserve Wednesday, Darren Urban of the team's official site reports."
 Arizona Cardinals,L.J. Collier,DE,Injured Reserve,Knee,Not Specified,2027-02-15,2026-12-24T01:00Z,"Collier (knee) was placed on injured reserve by the Cardinals on Wednesday, Darren Urban of the team's official site reports."
 Arizona Cardinals,Hjalte Froholdt,C,Injured Reserve,Knee,Not Specified,2027-02-15,2026-12-24T00:58Z,"The Cardinals placed Froholdt (knee) on injured reserve Wednesday, Darren Urban of the Cardinals' official site reports."
@@ -14,7 +16,6 @@ Arizona Cardinals,Elijah Higgins,TE,Active,,,,2026-12-22T03:59Z,Higgins caught h
 Arizona Cardinals,Simi Fehoko,WR,Active,,,,2026-12-22T03:50Z,Fehoko caught two of five targets for 22 yards during Sunday's 35-14 loss versus the Jets.
 Arizona Cardinals,Bam Knight,RB,Active,,,,2026-12-22T03:39Z,Knight took six carries for 18 yards and caught his only target for six yards during Sunday's 35-14 loss versus the Jets.
 Arizona Cardinals,Chad Ryland,PK,Active,,,,2026-12-22T03:20Z,Ryland missed his sole field-goal attempt while making two PATs in the Cardinals' 35-14 loss to the Jets on Sunday.
-Arizona Cardinals,Kedon Slovis,QB,Questionable,Abdomen,Not Specified,2026-12-27,2026-12-21T22:15Z,"Head coach Mike LaFleur said that Slovis (abdomen) is viewed as day-to-day and won't start Sunday's game against the Saints, Darren Urban of the Cardinals' official site reports."
 Arizona Cardinals,Carson Beck,QB,Active,,,,2026-12-21T21:42Z,"Head coach Mike LaFleur confirmed Monday that Beck will start the Cardinals' Week 16 game against the Saints, Darren Urban of the team's official site reports."
 Arizona Cardinals,Jared Harrison-Hunte,DE,Active,,,,2026-12-21T17:02Z,
 Arizona Cardinals,Hayden Conner,G,Active,,,,2026-12-21T17:02Z,
@@ -23,7 +24,6 @@ Arizona Cardinals,Riley Wilson,LB,Active,,,,2026-12-21T17:02Z,
 Arizona Cardinals,Reggie Virgil,WR,Active,,,,2026-12-21T03:41Z,Virgil secured five of nine targets for 79 yards and one touchdown during Sunday's 35-14 defeat to the Jets.
 Arizona Cardinals,Harrison Wallace III,WR,Active,,,,2026-12-21T03:35Z,Wallace tallied five catches (on 10 targets) for 84 yards and one touchdown during Sunday's 35-14 loss to the Jets.
 Arizona Cardinals,Tyler Allgeier,RB,Active,,,,2026-12-21T01:33Z,Allgeier rushed 14 times for 48 yards and hauled in his sole target for six yards during Sunday's 35-14 defeat to the Jets.
-Arizona Cardinals,Trey McBride,TE,Active,,,,2026-12-21T00:43Z,McBride reeled in six of 11 targets for 71 yards during Sunday's 35-14 loss to the Jets.
 Atlanta Falcons,Kendal Daniels,LB,Questionable,Achilles,Not Specified,2026-12-27,2026-12-24T18:32Z,"Daniels (Achilles) was a limited practice participant Thursday, Tori McElhaney of the Falcons' official site reports."
 Atlanta Falcons,Bijan Robinson,RB,Questionable,Knee,Not Specified,2026-12-27,2026-12-24T18:22Z,"Robinson (knee) was a non-participant in Thursday's practice, per Daniel Flick of The Atlanta Journal-Constitution, but he is ""improving"" and could still play Sunday against Tampa Bay, Josh Kendall of The Athletic reports."
 Atlanta Falcons,Drake London,WR,Questionable,Concussion,Concussion,2026-12-27,2026-12-24T18:15Z,"London (concussion) practiced in a limited capacity Thursday, Daniel Flick of The Atlanta Journal-Constitution reports."
@@ -174,8 +174,9 @@ Cincinnati Bengals,Tee Higgins,WR,Active,,,,2026-12-20T23:56Z,Higgins brought in
 Cincinnati Bengals,Ja'Marr Chase,WR,Active,,,,2026-12-20T23:51Z,Chase brought in nine of 16 targets for 121 yards and a touchdown in the Bengals' 45-20 loss to the Panthers on Sunday.
 Cincinnati Bengals,Oren Burks,LB,Injured Reserve,Groin,Not Specified,2026-12-26,2026-12-20T01:48Z,Burks (groin) was not activated from injured reserve and has been ruled out for Sunday's game against the Panthers.
 Cincinnati Bengals,B.J. Hill,DT,Active,,,,2026-12-18T19:40Z,
+Cleveland Browns,Quinshon Judkins,RB,Active,,,,2026-12-25T19:33Z,
+Cleveland Browns,KC Concepcion,WR,Active,,,,2026-12-25T19:33Z,
 Cleveland Browns,Mason Graham,DT,Active,,,,2026-12-24T23:09Z,
-Cleveland Browns,Quinshon Judkins,RB,Questionable,Concussion,Concussion,2026-12-27,2026-12-24T21:07Z,Judkins (concussion) practiced fully Thursday.
 Cleveland Browns,Malachi Corley,WR,Questionable,Quadriceps,Not Specified,2026-12-27,2026-12-24T16:22Z,Corley (quadriceps) was listed as a limited participant in Wednesday's practice.
 Cleveland Browns,Jared Verse,DE,Questionable,Knee,Not Specified,2026-12-27,2026-12-23T23:04Z,questionable
 Cleveland Browns,Sam Williams,LB,Questionable,Knee,Not Specified,2026-12-27,2026-12-23T23:04Z,questionable
@@ -183,7 +184,6 @@ Cleveland Browns,Myles Harden,CB,Questionable,Hamstring,Not Specified,2026-12-27
 Cleveland Browns,Emmanuel McNeil-Warren,S,Questionable,Hip,Not Specified,2026-12-27,2026-12-23T23:02Z,questionable
 Cleveland Browns,Elgton Jenkins,C,Questionable,Knee,Not Specified,2026-12-27,2026-12-23T23:02Z,questionable
 Cleveland Browns,Maliek Collins,DT,Questionable,Neck,Not Specified,2026-12-27,2026-12-23T23:01Z,questionable
-Cleveland Browns,KC Concepcion,WR,Questionable,Knee,Not Specified,2026-12-27,2026-12-23T21:53Z,The Browns listed Concepcion (knee) as a limited participant in Wednesday's practice.
 Cleveland Browns,Tylan Wallace,WR,Active,,,,2026-12-23T02:06Z,Wallace returned two punts for 11 yards during Cleveland's loss to the Giants on Sunday
 Cleveland Browns,Mike Hall Jr.,DT,Questionable,Concussion,Concussion,2026-12-27,2026-12-22T12:23Z,questionable
 Cleveland Browns,Andre Szmyt,PK,Active,,,,2026-12-22T03:43Z,Szmyt made both of his field-goal attempts and his sole PAT in the Browns' 21-13 loss to the Giants.
