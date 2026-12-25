@@ -1,6 +1,6 @@
 model,n,brier,logloss,accuracy,brier_vs_market,std_error,verdict,beats_market,tested
-Market,3119,0.21151,0.61286,0.6634,+0.00000,0.00000,baseline,N,"2015-2026 seasons, 3119 games with betting lines"
-Elo,3119,0.22112,0.63463,0.6432,+0.00960,0.00171,worse,N,"2015-2026 seasons, 3119 games with betting lines"
-Model W,3119,0.22083,0.63400,0.6435,+0.00932,0.00161,worse,N,"2015-2026 seasons, 3119 games with betting lines"
-Model X,3119,0.21919,0.63011,0.6496,+0.00768,0.00145,worse,N,"2015-2026 seasons, 3119 games with betting lines"
-Model X+,3119,0.21311,0.61657,0.6637,+0.00159,0.00060,worse,N,"2015-2026 seasons, 3119 games with betting lines"
+Market,3120,0.21147,0.61277,0.6635,+0.00000,0.00000,baseline,N,"2015-2026 seasons, 3120 games with betting lines"
+Elo,3120,0.22109,0.63458,0.6433,+0.00962,0.00171,worse,N,"2015-2026 seasons, 3120 games with betting lines"
+Model W,3120,0.22081,0.63395,0.6436,+0.00934,0.00161,worse,N,"2015-2026 seasons, 3120 games with betting lines"
+Model X,3120,0.21916,0.63004,0.6497,+0.00769,0.00145,worse,N,"2015-2026 seasons, 3120 games with betting lines"
+Model X+,3120,0.21306,0.61647,0.6638,+0.00159,0.00059,worse,N,"2015-2026 seasons, 3120 games with betting lines"
