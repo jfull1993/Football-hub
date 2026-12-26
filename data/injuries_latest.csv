@@ -99,6 +99,8 @@ Buffalo Bills,Joshua Palmer,WR,Injured Reserve,Hamstring,Not Specified,2027-01-0
 Buffalo Bills,Dee Alford,CB,Injured Reserve,Forearm,Surgery,2027-02-15,2026-12-15T19:25Z,The Bills placed Alford (forearm) on injured reserve Tuesday.
 Buffalo Bills,Tyrell Shavers,WR,Active,,,,2026-12-15T05:59Z,Shavers brought in a 10-yard catch for a touchdown on his lone target during Sunday's 40-37 victory against Green Bay.
 Buffalo Bills,Connor McGovern,C,Active,,,,2026-12-14T03:32Z,"McGovern (ribs) returned to Sunday's game against the Packers, Sal Capaccio of WGR Sports Radio 550 Buffalo reports."
+Carolina Panthers,Jaycee Horn,CB,Injured Reserve,Quadriceps,Strain,2027-01-03,2026-12-26T22:47Z,"Horn (quadriceps) has been ruled out for Sunday's matchup versus Pittsburgh, Darin Gantt of the team's official site reports."
+Carolina Panthers,David Moore,WR,Active,,,,2026-12-26T22:32Z,"The Panthers elevated Moore from their practice squad to their active roster Saturday, Darin Gantt of the team's official site reports."
 Carolina Panthers,Ikem Ekwonu,OT,Questionable,Knee,Surgery,2026-12-27,2026-12-26T18:51Z,questionable
 Carolina Panthers,Darren Waller,TE,Doubtful,Knee,Soreness,2026-12-27,2026-12-25T23:12Z,Waller (knee) is listed as doubtful for Sunday's game at Pittsburgh.
 Carolina Panthers,Patrick Jones II,LB,Out,Ankle,Not Specified,2027-01-03,2026-12-25T23:04Z,Jones (ankle) has been ruled out for Sunday's game against the Steelers.
@@ -109,7 +111,6 @@ Carolina Panthers,Brycen Tremayne,WR,Active,,,,2026-12-23T02:41Z,Tremayne caught
 Carolina Panthers,Trevor Etienne,RB,Active,,,,2026-12-23T02:32Z,Etienne rushed one time for one yard in Sunday's 45-20 win over the Bengals.
 Carolina Panthers,Mitchell Evans,TE,Active,,,,2026-12-22T03:31Z,Evans caught all of his three targets for 19 yards during Sunday's 45-20 win versus the Bengals.
 Carolina Panthers,Ryan Fitzgerald,PK,Active,,,,2026-12-22T02:57Z,Fitzgerald made his only field-goal attempt and went 6-for-6 on extra-point tries during Sunday's 45-20 win over the Bengals.
-Carolina Panthers,Jaycee Horn,CB,Injured Reserve,Quadriceps,Strain,2027-01-03,2026-12-21T20:48Z,"Head coach Dave Canales said Monday that Horn (quadriceps) looks ready to return in Week 16, Mike Kaye of ESPN.com reports."
 Carolina Panthers,TeRah Edwards,DT,Active,,,,2026-12-21T17:05Z,
 Carolina Panthers,Sam Hecht,C,Active,,,,2026-12-21T17:05Z,
 Carolina Panthers,Kenny Pickett,QB,Active,,,,2026-12-21T15:37Z,"Pickett took the field for the Panthers' final eight offensive snaps of Sunday's 45-20 win over the Bengals, completing his lone pass attempt for 17 yards while losing two yards on two kneeldowns."
@@ -123,7 +124,6 @@ Carolina Panthers,Haynes King,QB,Active,,,,2026-12-20T17:07Z,"King (coach's deci
 Carolina Panthers,Feleipe Franks,TE,Injured Reserve,Wrist,Not Specified,2027-01-16,2026-12-20T00:55Z,"The Panthers placed Franks (wrist) on injured reserve Saturday, Darin Gantt of the team's official site reports."
 Carolina Panthers,Derrick Brown,DT,Active,,,,2026-12-18T22:17Z,Brown (calf) does not carry an injury designation into Sunday's game against Cincinnati.
 Carolina Panthers,Xavier Legette,WR,Injured Reserve,Knee,Not Specified,2027-01-16,2026-12-17T17:28Z,"Legette (knee) isn't eligible to play in Carolina's remaining four games of the regular season after the Panthers used their eighth and final designation to return from injured reserve on cornerback Jaycee Horn (quadriceps) on Wednesday, Darin Gantt of the team's official site reports."
-Carolina Panthers,Ja'Tavion Sanders,TE,Active,,,,2026-12-13T17:32Z,"Sanders is active for Sunday's game against the Saints, Alex Zietlow of The Charlotte Observer reports."
 Chicago Bears,Roschon Johnson,RB,Active,,,,2026-12-26T16:18Z,Johnson logged one tackle on special teams during Chicago's 21-19 win over Green Bay on Friday.
 Chicago Bears,Kalif Raymond,WR,Active,,,,2026-12-26T16:14Z,Raymond brought in two of three passes for seven yards and returned two punts for eight yards during the Bears' 21-19 win over the Packers on Friday.
 Chicago Bears,Sam Roush,TE,Active,,,,2026-12-26T16:06Z,Roush caught two of three targets for 15 yards during the Bears' 21-19 win over the Packers on Friday.
@@ -174,6 +174,7 @@ Cincinnati Bengals,Jalen Davis,CB,Active,,,,2026-12-21T17:10Z,
 Cincinnati Bengals,Mike Gesicki,TE,Active,,,,2026-12-21T04:30Z,Gesicki didn't catch his only target during Sunday's 45-20 loss to the Panthers.
 Cincinnati Bengals,Tee Higgins,WR,Active,,,,2026-12-20T23:56Z,Higgins brought in six of eight targets for 96 yards and a touchdown in the Bengals' 45-20 loss to the Panthers on Sunday.
 Cincinnati Bengals,Ja'Marr Chase,WR,Active,,,,2026-12-20T23:51Z,Chase brought in nine of 16 targets for 121 yards and a touchdown in the Bengals' 45-20 loss to the Panthers on Sunday.
+Cleveland Browns,Quincy Williams,LB,Active,,,,2026-12-26T22:22Z,"Williams (concussion) has passed through the NFL's five-step concussion protocol and no longer has a designation for Sunday's battle versus Baltimore, Mary Kay Cabot of cleveland.com reports."
 Cleveland Browns,Dylan Sampson,RB,Active,,,,2026-12-25T20:27Z,"Quinshon Judkins (concussion) does not have an injury designation for Sunday's game against the Ravens, per Mary Kay Cabot of The Cleveland Plain Dealer, and Judkins' return means reduced roles on offense for both Sampson and Raheim Sanders."
 Cleveland Browns,Raheim Sanders,RB,Active,,,,2026-12-25T20:23Z,"Per Mary Kay Cabot of The Cleveland Plain Dealer, Quinshon Judkins (concussion) has been cleared to play against the Ravens on Sunday, and his absence will result in a reduced role for Sanders."
 Cleveland Browns,Malachi Corley,WR,Active,,,,2026-12-25T20:09Z,"Corley (quadriceps) does not carry an injury designation into Sunday's game against the Ravens, Mary Kay Cabot of The Cleveland Plain Dealer reports."
@@ -185,7 +186,6 @@ Cleveland Browns,Emmanuel McNeil-Warren,S,Active,,,,2026-12-25T19:55Z,
 Cleveland Browns,Maliek Collins,DT,Active,,,,2026-12-25T19:54Z,
 Cleveland Browns,Mike Hall Jr.,DT,Out,Concussion,Concussion,2027-01-03,2026-12-25T19:49Z,"Hall (concussion) has been ruled out for Sunday's game against the Ravens, Chris Easterling of the Akron Beacon Journal reports."
 Cleveland Browns,Tyson Campbell,CB,Out,Knee,Not Specified,2027-01-03,2026-12-25T19:47Z,"Campbell (knee) has been ruled out for Sunday's game against the Ravens, Chris Easterling of the Akron Beacon Journal reports."
-Cleveland Browns,Quincy Williams,LB,Active,,,,2026-12-25T19:44Z,"Williams (concussion) is listed as questionable for Sunday's game against Baltimore, Chris Easterling of the Akron Beacon Journal reports."
 Cleveland Browns,Quinshon Judkins,RB,Active,,,,2026-12-25T19:38Z,"Judkins (concussion) doesn't have a designation for Sunday's game at Baltimore, Chris Easterling of the Akron Beacon Journal reports."
 Cleveland Browns,KC Concepcion,WR,Active,,,,2026-12-25T19:36Z,"Concepcion (knee) doesn't have an injury designation for Sunday's game against the Ravens, Chris Easterling of the Akron Beacon Journal reports."
 Cleveland Browns,Mason Graham,DT,Active,,,,2026-12-24T23:09Z,
@@ -199,10 +199,10 @@ Cleveland Browns,Toriano Pride Jr.,CB,Active,,,,2026-12-21T17:11Z,
 Cleveland Browns,Isaiah Bond,WR,Active,,,,2026-12-21T17:11Z,
 Cleveland Browns,Denzel Boston,WR,Active,,,,2026-12-21T05:38Z,Boston caught one of five targets for 16 yards during Sunday's 21-13 loss to the Giants.
 Cleveland Browns,Shedeur Sanders,QB,Active,,,,2026-12-21T01:31Z,"Sanders completed 15 of 25 passes for 208 yards with no touchdowns and two interceptions and rushed eight times for 22 yards in the Browns' 21-13 loss to the Giants on Sunday. He also committed two fumbles, losing one and recovering the other."
+Dallas Cowboys,Tyler Goodson,RB,Questionable,Knee - ACL + MCL,Sprain,2026-12-27,2026-12-26T22:54Z,"The Cowboys activated Goodson (knee) from injured reserve Saturday, and he remains questionable for Sunday's tilt against Jacksonville, Joe Hoyt of The Dallas Morning News reports."
 Dallas Cowboys,Camden Brown,WR,Injured Reserve,Collarbone,Not Specified,2027-02-15,2026-12-26T19:13Z,ir
 Dallas Cowboys,Shavon Revel Jr.,CB,Active,,,,2026-12-26T05:25Z,"Revel (finger/ribs) does not have an injury designation for Sunday's matchup against Jacksonville, Patrik Walker of the Cowboys' official site reports."
 Dallas Cowboys,Cobie Durant,CB,Active,,,,2026-12-26T02:28Z,"Durant has cleared concussion protocol and does not carry an injury designation for Sunday's game against Jacksonville, Patrik Walker of the Cowboys' official site reports."
-Dallas Cowboys,Tyler Goodson,RB,Questionable,Knee - ACL + MCL,Sprain,2026-12-27,2026-12-26T00:32Z,"Goodson (knee) is listed as questionable for Sunday's game against the Jaguars, Patrik Walker of the Cowboys' official site reports."
 Dallas Cowboys,Otito Ogbonnia,DT,Questionable,Ankle,Not Specified,2026-12-27,2026-12-23T23:19Z,questionable
 Dallas Cowboys,Brevyn Spann-Ford,TE,Active,,,,2026-12-23T20:23Z,"Spann-Ford is expected to remain the Cowboys' No. 1 tight end for the final three games of the season after Jake Ferguson (knee) was placed on injured reserve Wednesday, Todd Archer of ESPN.com reports."
 Dallas Cowboys,DaRon Bland,CB,Injured Reserve,Ankle,Sprain,2027-02-15,2026-12-23T19:23Z,"Bland (ankle) will remain out for the Cowboys' final three games of the season after Dallas used its eighth and final designation for return from injured reserve on running back Tyler Goodson (knee) on Wednesday, Nick Harris of the Fort Worth Star-Telegram reports."
@@ -324,6 +324,7 @@ Houston Texans,Jadeveon Clowney,DE,Active,,,,2026-12-23T00:12Z,
 Houston Texans,Dylan Horton,DE,Injured Reserve,Achilles,Surgery,2027-02-15,2026-12-22T20:26Z,"Horton (Achilles) signed a one-year $1.62 million extension with the Texans last Friday, Dec. 18, Aaron Wilson of KPRC 2 Houston reports."
 Houston Texans,Dominique Robinson,DE,Injured Reserve,Knee,Not Specified,2027-02-15,2026-12-22T00:59Z,Robinson (knee) was placed on injured reserve by the Texans on Monday.
 Houston Texans,Trent Brown,OT,Active,,,,2026-12-20T17:42Z,Brown (finger) is active for Sunday's game against the Jaguars.
+Indianapolis Colts,Tanor Bortolini,C,Questionable,Ankle,,2026-12-26,2026-12-26T22:43Z,Bortolini is questionable to return to Saturday's matchup against Cincinnati due to an ankle injury.
 Indianapolis Colts,Shane Buechele,QB,Out,Coach's Decision,,2027-01-03,2026-12-26T20:20Z,Buechele (coach's decision) is inactive but will be the Colts' emergency third quarterback Saturday against the Bengals.
 Indianapolis Colts,Justin Walley,CB,Out,Concussion,Concussion,2027-01-03,2026-12-26T20:04Z,inactive
 Indianapolis Colts,C.J. Ravenell,DE,Out,Coach's Decision,,,2026-12-26T20:04Z,inactive
@@ -348,7 +349,6 @@ Indianapolis Colts,Seth McGowan,RB,Active,,,,2026-12-21T00:12Z,McGowan carried t
 Indianapolis Colts,Tyler Warren,TE,Active,,,,2026-12-21T00:07Z,Warren caught eight of 10 targets for 65 yards in Sunday's 20-14 loss to the Titans.
 Indianapolis Colts,Anthony Richardson Sr.,QB,Active,,,,2026-12-21T00:04Z,Richardson completed 18 of 32 passes for 145 yards with no touchdowns or interceptions in Sunday's 20-14 loss to the Titans. He added 46 rushing yards and a TD on eight carries.
 Indianapolis Colts,Jonathan Taylor,RB,Active,,,,2026-12-21T00:00Z,Taylor carried the ball 11 times for 16 yards and caught all five of his targets for 30 yards in Sunday's 20-14 loss to Tennessee.
-Indianapolis Colts,Johnathan Edwards,CB,Active,,,,2026-12-20T16:43Z,
 Jacksonville Jaguars,Zach Durfee,DE,Injured Reserve,Oblique,Not Specified,2027-01-02,2026-12-26T05:21Z,Durfee (oblique) won't return from injured reserve for Sunday's Week 16 battle against the Cowboys.
 Jacksonville Jaguars,Jalen McLeod,LB,Active,,,,2026-12-26T05:18Z,McLeod (concussion) does not have an injury designation for Sunday's Week 16 tilt against Dallas.
 Jacksonville Jaguars,Quinn Ewers,QB,Active,,,,2026-12-26T01:52Z,Ewers (hip) does not carry an injury designation for Sunday's game versus the Cowboys.
@@ -599,12 +599,12 @@ New York Giants,Jevon Holland,S,Active,,,,2026-12-20T20:30Z,"Holland (shoulder) 
 New York Giants,Theo Johnson,TE,Active,,,,2026-12-20T16:52Z,"Johnson is active for Sunday's game against the Browns, Dan Salomone of the Giants' official site reports."
 New York Giants,Xavier Gipson,WR,Active,,,,2026-12-19T01:27Z,Gipson (knee) does not have an injury designation for Sunday's game against the Browns.
 New York Giants,Jermaine Eluemunor,OT,Active,,,,2026-12-18T21:54Z,
+New York Jets,Dylan Parham,G,Doubtful,Knee,Not Specified,2026-12-27,2026-12-26T22:46Z,doubtful
 New York Jets,Anez Cooper,G,Injured Reserve,Shoulder,Not Specified,2027-01-03,2026-12-26T04:29Z,Cooper (shoulder) has been ruled out for Sunday's matchup against the Patriots.
 New York Jets,Tyler Baron,DE,Out,Knee,Not Specified,2027-01-03,2026-12-26T04:25Z,Baron (knee) has been ruled out for Sunday's battle against New England.
 New York Jets,David Bailey,LB,Questionable,Hamstring,Not Specified,2026-12-27,2026-12-25T23:13Z,"Bailey (hamstring) is listed as questionable but is expected to play against the Patriots on Sunday, Rich Cimini of ESPN.com reports."
 New York Jets,Jeremy Ruckert,TE,Questionable,Elbow,Not Specified,2026-12-27,2026-12-25T23:07Z,"Ruckert (elbow) is questionable for Sunday's game against the Patriots but is expected to play, Rich Cimini of ESPN.com reports."
 New York Jets,Harrison Phillips,DT,Active,,,,2026-12-24T21:47Z,
-New York Jets,Dylan Parham,G,Questionable,Knee,Not Specified,2026-12-27,2026-12-24T16:23Z,"Parham (knee) will be limited in practice Thursday, per head coach Aaron Glenn, Zack Rosenblatt of The Athletic reports."
 New York Jets,Isaiah Davis,RB,Active,,,,2026-12-23T01:37Z,Davis played 18 snaps on special teams and recorded three solo tackles during the Jets' 35-14 win over the Cardinals on Sunday.
 New York Jets,Jason Sanders,PK,Active,,,,2026-12-22T03:05Z,Sanders made both of his field-goal attempts and all three PATs in the Jets' 35-14 win over the Cardinals on Sunday.
 New York Jets,Adonai Mitchell,WR,Active,,,,2026-12-22T02:18Z,Mitchell caught both of his passes for 49 yards during the Jets' 35-14 win over the Cardinals on Sunday.
