@@ -74,6 +74,10 @@ Baltimore Ravens,John Jenkins,DT,Active,,,,2026-12-21T17:03Z,
 Baltimore Ravens,Adam Randall,RB,Active,,,,2026-12-21T17:03Z,
 Baltimore Ravens,Rayshawn Jenkins,S,Active,,,,2026-12-21T17:03Z,
 Baltimore Ravens,Elijah Sarratt,WR,Active,,,,2026-12-21T15:55Z,Sarratt went without a target while playing 12 of the Ravens' 57 snaps on offense in Sunday's 13-13 tie with the Steelers.
+Buffalo Bills,Ray Davis,RB,Active,,,,2026-12-26T16:41Z,"Davis recorded a three-yard carry, failed to haul in his lone target and returned one kickoff for 23 yards during Buffalo's 24-20 win over Denver on Friday."
+Buffalo Bills,Keon Coleman,WR,Active,,,,2026-12-26T16:33Z,Coleman caught one of four targets for 12 yards during the Bills' 24-20 win over the Broncos on Friday.
+Buffalo Bills,Dawson Knox,TE,Active,,,,2026-12-26T16:29Z,Knox played 39 offensive snaps but did not show up in the box score otherwise during the Bills' 24-20 win over the Broncos on Friday.
+Buffalo Bills,Ty Johnson,RB,Active,,,,2026-12-26T16:25Z,Johnson logged one carry for minus-2 yards and caught four of five targets for 15 yards during the Bills' 24-20 win over the Broncos on Friday.
 Buffalo Bills,Dalton Kincaid,TE,Questionable,Leg,,2027-01-03,2026-12-26T05:33Z,questionable
 Buffalo Bills,DJ Moore,WR,Questionable,Knee,Not Specified,2027-01-03,2026-12-26T03:44Z,"Moore said after Friday's 24-20 win at Denver that the Bills will ""get more detail"" on the left knee injury that he suffered during that contest, Terrin Waack of The Buffalo News reports. ""First call was hyperextension,"" Moore added. ""Pretty severe at the time. Still hurts a little."""
 Buffalo Bills,Khalil Shakir,WR,Active,,,,2026-12-26T02:59Z,Shakir caught seven of 10 targets for 103 yards and a touchdown in Friday's 24-20 win over the Broncos.
@@ -88,12 +92,8 @@ Buffalo Bills,Zane Durant,DT,Injured Reserve,Neck,Not Specified,2027-01-03,2026-
 Buffalo Bills,Landon Jackson,DE,Out,Concussion,Concussion,2027-01-03,2026-12-24T22:51Z,Jackson (concussion) has been ruled out for Friday's game against the Broncos.
 Buffalo Bills,Greg Gaines,DT,Injured Reserve,Ankle,Not Specified,2027-01-23,2026-12-24T22:44Z,The Bills placed Gaines (ankle) on injured reserve Thursday.
 Buffalo Bills,Keleki Latu,TE,Out,Thumb,Not Specified,2027-01-03,2026-12-24T22:14Z,Latu (thumb) has been ruled out for Friday's game against the Broncos.
-Buffalo Bills,Ray Davis,RB,Active,,,,2026-12-22T02:00Z,Davis turned his lone carry into minus-3 yards and returned his lone kickoff for 29 yards during the Bills' 34-28 win over the Bears on Saturday.
 Buffalo Bills,T.J. Sanders,DT,Active,,,,2026-12-21T17:04Z,
-Buffalo Bills,Dawson Knox,TE,Active,,,,2026-12-20T16:23Z,Knox failed to haul in his lone target during the Bills' 34-28 win over the Bears on Saturday.
-Buffalo Bills,Ty Johnson,RB,Active,,,,2026-12-20T16:19Z,Johnson brought in both of his targets for 24 yards during the Bills' 34-28 win over the Bears on Saturday.
 Buffalo Bills,Tyler Bass,PK,Active,,,,2026-12-20T16:14Z,Bass made both of his field-goal attempts and converted two of his three PATs in the Bills' 34-28 win over the Bears on Saturday.
-Buffalo Bills,Keon Coleman,WR,Active,,,,2026-12-20T15:42Z,Coleman caught three of six targets for 23 yards and a touchdown during the Bills' 34-28 win over the Bears on Saturday.
 Buffalo Bills,Te'Cory Couch,CB,Active,,,,2026-12-15T20:38Z,The Bills signed Couch to the active roster Tuesday.
 Buffalo Bills,Joshua Palmer,WR,Injured Reserve,Hamstring,Not Specified,2027-01-03,2026-12-15T20:18Z,"Bills head coach Joe Brady said Tuesday that Palmer (hamstring) won't be designated for return from injured reserve in Week 15, Matt Parrino of The Syracuse Post-Standard reports."
 Buffalo Bills,Dee Alford,CB,Injured Reserve,Forearm,Surgery,2027-02-15,2026-12-15T19:25Z,The Bills placed Alford (forearm) on injured reserve Tuesday.
@@ -124,6 +124,8 @@ Carolina Panthers,Feleipe Franks,TE,Injured Reserve,Wrist,Not Specified,2027-01-
 Carolina Panthers,Derrick Brown,DT,Active,,,,2026-12-18T22:17Z,Brown (calf) does not carry an injury designation into Sunday's game against Cincinnati.
 Carolina Panthers,Xavier Legette,WR,Injured Reserve,Knee,Not Specified,2027-01-16,2026-12-17T17:28Z,"Legette (knee) isn't eligible to play in Carolina's remaining four games of the regular season after the Panthers used their eighth and final designation to return from injured reserve on cornerback Jaycee Horn (quadriceps) on Wednesday, Darin Gantt of the team's official site reports."
 Carolina Panthers,Ja'Tavion Sanders,TE,Active,,,,2026-12-13T17:32Z,"Sanders is active for Sunday's game against the Saints, Alex Zietlow of The Charlotte Observer reports."
+Chicago Bears,Roschon Johnson,RB,Active,,,,2026-12-26T16:18Z,Johnson logged one tackle on special teams during Chicago's 21-19 win over Green Bay on Friday.
+Chicago Bears,Kalif Raymond,WR,Active,,,,2026-12-26T16:14Z,Raymond brought in two of three passes for seven yards and returned two punts for eight yards during the Bears' 21-19 win over the Packers on Friday.
 Chicago Bears,Sam Roush,TE,Active,,,,2026-12-26T16:06Z,Roush caught two of three targets for 15 yards during the Bears' 21-19 win over the Packers on Friday.
 Chicago Bears,Kyle Monangai,RB,Questionable,Knee,Not Specified,2027-01-03,2026-12-25T22:55Z,"Monangai will undergo an MRI on Saturday to determine the extent of the left knee injury that he suffered during Friday's 21-19 win against the Packers, Ian Rapoport of NFL Network reports. After initial testing, Monangai's ACL is intact, but the situation is less clear for his meniscus and MCL."
 Chicago Bears,Colston Loveland,TE,Active,,,,2026-12-25T22:25Z,Loveland caught three of five targets for 22 yards in Friday's 21-19 win over the Packers.
@@ -147,8 +149,6 @@ Chicago Bears,Kyler Gordon,CB,Out,Hamstring,Strain,2027-01-03,2026-12-24T19:44Z,
 Chicago Bears,Cam Lewis,CB,Active,,,,2026-12-23T21:39Z,Lewis (ankle) was listed as a full participant in Wednesday's practice.
 Chicago Bears,Austin Booker,DE,Active,,,,2026-12-23T21:30Z,Booker (oblique) was listed as a full participant in Wednesday's practice.
 Chicago Bears,Zavion Thomas,WR,Active,,,,2026-12-23T02:20Z,Thomas finished with one catch (one target) for six yards in Saturday's 34-28 loss to Buffalo.
-Chicago Bears,Jahdae Walker,WR,Active,,,,2026-12-23T02:13Z,Walker finished with one reception (one target) for 39 yards in Saturday's 34-28 loss to the Bills.
-Chicago Bears,Hayden Large,TE,Active,,,,2026-12-23T02:03Z,Large finished with one catch (one target) for 16 yards in Saturday's 34-28 loss to Buffalo.
 Cincinnati Bengals,Kyle Dugger,S,Injured Reserve,Ankle,Not Specified,2027-01-23,2026-12-26T05:11Z,The Bengals placed Dugger (ankle) on injured reserve Friday.
 Cincinnati Bengals,Oren Burks,LB,Questionable,Groin,Not Specified,2026-12-26,2026-12-26T05:08Z,"Burks (groin) was activated from injured reserve Friday, and he's questionable to suit up against Indianapolis on Saturday."
 Cincinnati Bengals,Kendall Milton,RB,Active,,,,2026-12-25T23:37Z,The Bengals elevated Milton from the practice squad to the active roster Friday.
@@ -224,6 +224,8 @@ Dallas Cowboys,Sam Howell,QB,Active,,,,2026-12-08T17:03Z,Howell completed two of
 Dallas Cowboys,Jaishawn Barham,LB,Active,,,,2026-12-08T12:16Z,
 Dallas Cowboys,Devin Moore,CB,Active,,,,2026-12-08T12:16Z,
 Dallas Cowboys,T.J. Bass,G,Injured Reserve,Knee,Surgery,2027-02-15,2026-12-08T01:09Z,The Cowboys placed Bass (knee) on injured reserve Monday.
+Denver Broncos,Adam Trautman,TE,Active,,,,2026-12-26T16:56Z,Trautman failed to catch either of his two targets during the Broncos' 24-20 loss to the Bills on Friday.
+Denver Broncos,Marvin Mims Jr.,WR,Active,,,,2026-12-26T16:53Z,"Mims brought in both of his targets for 15 yards, returned two kickoffs for 44 yards and added an 11-yard punt return during the Broncos' 24-20 loss to the Bills on Friday."
 Denver Broncos,Evan Engram,TE,Active,,,,2026-12-26T15:24Z,Engram failed to haul in any of his four targets during Denver's 24-20 loss to Buffalo on Friday.
 Denver Broncos,Courtland Sutton,WR,Active,,,,2026-12-26T15:21Z,Sutton caught one of four targets for eight yards during the Broncos' 24-20 loss to the Bills on Friday.
 Denver Broncos,Jaylen Waddle,WR,Active,,,,2026-12-26T15:15Z,Waddle caught five of eight targets for 49 yards during the Broncos' 24-20 loss to the Bills on Friday.
@@ -244,9 +246,7 @@ Denver Broncos,Jonathon Cooper,LB,Out,Ankle,Not Specified,2027-01-03,2026-12-24T
 Denver Broncos,D.J. Jones,DT,Active,,,,2026-12-24T21:41Z,
 Denver Broncos,JL Skinner,S,Active,,,,2026-12-23T23:19Z,
 Denver Broncos,Eyioma Uwazurike,DE,Active,,,,2026-12-23T23:19Z,
-Denver Broncos,Marvin Mims Jr.,WR,Active,,,,2026-12-23T02:44Z,Mims returned three punts for 21 yards and returned three kicks for 73 yards but wasn't targeted during Denver's win over the Raiders on Sunday.
 Denver Broncos,Wil Lutz,PK,Active,,,,2026-12-22T02:13Z,Lutz made his sole field-goal attempt and all four PATs in the Broncos' 31-30 win over the Raiders on Sunday.
-Denver Broncos,Adam Trautman,TE,Active,,,,2026-12-21T16:59Z,Trautman recorded three receptions for 53 yards on three targets in Sunday's 31-30 win over the Raiders.
 Denver Broncos,Troy Franklin,WR,Active,,,,2026-12-21T03:47Z,Franklin corralled four of five targets for 46 yards and one touchdown during Sunday's 31-30 road win versus the Raiders.
 Denver Broncos,Devon Key,S,Active,,,,2026-12-17T22:16Z,
 Detroit Lions,Isiah Pacheco,RB,Questionable,Ankle,Sprain,2026-12-28,2026-12-25T23:24Z,Pacheco (ankle) was listed as limited on Friday's practice estimate.
@@ -449,6 +449,7 @@ Los Angeles Chargers,Ladd McConkey,WR,Active,,,,2026-12-18T05:14Z,McConkey secur
 Los Angeles Chargers,Omarion Hampton,RB,Active,,,,2026-12-18T04:55Z,Hampton rushed 12 times for 44 yards and brought in four of five targets for 22 yards in the Chargers' 31-21 loss to the 49ers on Thursday. He also lost a fumble.
 Los Angeles Chargers,Justin Herbert,QB,Active,,,,2026-12-18T04:50Z,Herbert completed 29 of 45 passes for 291 yards with two touchdowns and no interceptions and rushed three times for eight yards in the Chargers' 31-21 loss to the 49ers on Thursday. He also threw a two-point conversion pass.
 Los Angeles Chargers,RJ Mickens,S,Questionable,Shin,Not Specified,2026-12-27,2026-12-18T02:15Z,Mickens (fibula) is questionable to return to Thursday's contest versus the 49ers.
+Los Angeles Rams,Tyler Higbee,TE,Active,,,,2026-12-26T17:01Z,Higbee caught two of four passes for 24 yards during the Rams' 20-13 loss to the Seahawks on Friday.
 Los Angeles Rams,Colby Parkinson,TE,Active,,,,2026-12-26T15:34Z,Parkinson brought in four of five targets for 30 yards during the Rams' 20-13 loss to the Seahawks on Friday.
 Los Angeles Rams,Davante Adams,WR,Injured Reserve,Hamstring,Surgery,2027-01-03,2026-12-26T13:47Z,"When asked how close Adams was to being able to play in Friday's 20-13 loss to the Seahawks, coach Sean McVay noted that the wideout went through individual drills during practice Wednesday, but by the time he got into team periods, he ""still felt that grabbing"" in his hamstring, Sarah Barshop of ESPN.com reports."
 Los Angeles Rams,Konata Mumpfield,WR,Active,,,,2026-12-26T06:19Z,Mumpfield brought in six of 12 targets for 73 yards in the Rams' 20-13 loss to the Seahawks on Friday.
@@ -468,7 +469,6 @@ Los Angeles Rams,Byron Young,LB,Active,,,,2026-12-24T00:33Z,Young (thigh) was a 
 Los Angeles Rams,Xavier Smith,WR,Active,,,,2026-12-23T02:58Z,"Smith caught his lone target for three yards, recorded a five-yard rushing touchdown, returned two kicks for 61 yards and returned one punt for 10 yards during the Rams' 30-23 win over the Cowboys on Sunday."
 Los Angeles Rams,CJ Daniels,WR,Active,,,,2026-12-23T02:52Z,Daniels brought in his lone target for 12 yards during the Rams' 30-23 win over the Cowboys on Sunday.
 Los Angeles Rams,Max Klare,TE,Active,,,,2026-12-22T04:56Z,Klare gathered in both targets for 25 yards during Sunday's 30-23 win versus the Cowboys.
-Los Angeles Rams,Tyler Higbee,TE,Active,,,,2026-12-22T04:49Z,Higbee secured his only target for four yards during Sunday's 30-23 win against the Cowboys.
 Los Angeles Rams,Brandon McManus,PK,Active,,,,2026-12-22T04:04Z,McManus made his sole field-goal attempt but missed one of his four PATs in the Rams' 30-23 win over the Cowboys.
 Los Angeles Rams,Tutu Atwell,WR,Active,,,,2026-12-22T01:26Z,Atwell failed to catch his only target during Sunday's 30-23 win over the Cowboys.
 Los Angeles Rams,Trent McDuffie,CB,Active,,,,2026-12-18T23:57Z,"McDuffie (ankle) does not carry an injury designation into Sunday's game against the Cowboys, Sarah Barshop of ESPN.com reports."
