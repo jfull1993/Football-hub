@@ -1,433 +1,433 @@
 stat,model,bucket,n,avg_predicted,actual_rate
-pass_yds,Baseline,0-30%,8,0.2251,0.0
-pass_yds,Baseline,30-40%,48,0.3225,0.375
-pass_yds,Baseline,40-50%,175,0.4098,0.52
-pass_yds,Baseline,50-60%,465,0.5365,0.4753
-pass_yds,Baseline,60-70%,69,0.6772,0.5797
+pass_yds,Baseline,0-30%,9,0.2253,0.0
+pass_yds,Baseline,30-40%,49,0.3224,0.3673
+pass_yds,Baseline,40-50%,176,0.4098,0.517
+pass_yds,Baseline,50-60%,467,0.5364,0.4754
+pass_yds,Baseline,60-70%,70,0.6772,0.5857
 pass_yds,Baseline,70-100%,24,0.7915,0.5833
-pass_yds,Model A,0-30%,63,0.1976,0.3175
+pass_yds,Model A,0-30%,64,0.1967,0.3125
 pass_yds,Model A,30-40%,75,0.3211,0.4667
-pass_yds,Model A,40-50%,134,0.4102,0.4328
-pass_yds,Model A,50-60%,301,0.5464,0.5183
-pass_yds,Model A,60-70%,114,0.6806,0.5
-pass_yds,Model A,70-100%,102,0.7981,0.5686
-pass_yds,Model B,0-30%,52,0.246,0.2115
-pass_yds,Model B,30-40%,119,0.356,0.2353
-pass_yds,Model B,40-50%,227,0.4561,0.5066
-pass_yds,Model B,50-60%,213,0.5449,0.5587
-pass_yds,Model B,60-70%,120,0.646,0.5833
-pass_yds,Model B,70-100%,58,0.7624,0.7069
-pass_yds,Model B+,0-30%,92,0.2017,0.1739
-pass_yds,Model B+,30-40%,124,0.3543,0.3306
-pass_yds,Model B+,40-50%,167,0.4475,0.485
-pass_yds,Model B+,50-60%,186,0.5497,0.543
-pass_yds,Model B+,60-70%,136,0.6481,0.6397
-pass_yds,Model B+,70-100%,84,0.7834,0.6905
-pass_yds,Model C,0-30%,49,0.2481,0.1633
-pass_yds,Model C,30-40%,113,0.3513,0.2743
-pass_yds,Model C,40-50%,224,0.4534,0.4911
-pass_yds,Model C,50-60%,213,0.5446,0.5493
-pass_yds,Model C,60-70%,130,0.6436,0.5846
-pass_yds,Model C,70-100%,60,0.7663,0.7
-pass_yds,Model D,0-30%,54,0.2483,0.2037
-pass_yds,Model D,30-40%,116,0.3511,0.2328
-pass_yds,Model D,40-50%,223,0.4536,0.5067
-pass_yds,Model D,50-60%,230,0.5456,0.5609
-pass_yds,Model D,60-70%,104,0.6415,0.5962
-pass_yds,Model D,70-100%,62,0.7587,0.6774
-pass_yds,Model E,0-30%,101,0.1709,0.1683
-pass_yds,Model E,30-40%,124,0.3539,0.2742
-pass_yds,Model E,40-50%,154,0.4489,0.474
-pass_yds,Model E,50-60%,173,0.5501,0.5607
-pass_yds,Model E,60-70%,130,0.6496,0.6462
+pass_yds,Model A,40-50%,135,0.4102,0.4296
+pass_yds,Model A,50-60%,302,0.5463,0.5166
+pass_yds,Model A,60-70%,116,0.6806,0.5
+pass_yds,Model A,70-100%,103,0.7979,0.5728
+pass_yds,Model B,0-30%,52,0.2466,0.2115
+pass_yds,Model B,30-40%,120,0.3553,0.2417
+pass_yds,Model B,40-50%,231,0.4571,0.5065
+pass_yds,Model B,50-60%,213,0.5451,0.5493
+pass_yds,Model B,60-70%,121,0.6456,0.5868
+pass_yds,Model B,70-100%,58,0.7626,0.7069
+pass_yds,Model B+,0-30%,92,0.2031,0.1739
+pass_yds,Model B+,30-40%,119,0.3529,0.2941
+pass_yds,Model B+,40-50%,183,0.4481,0.5027
+pass_yds,Model B+,50-60%,179,0.5505,0.5363
+pass_yds,Model B+,60-70%,135,0.6474,0.6444
+pass_yds,Model B+,70-100%,87,0.7807,0.6897
+pass_yds,Model C,0-30%,46,0.2451,0.1739
+pass_yds,Model C,30-40%,116,0.3496,0.2586
+pass_yds,Model C,40-50%,228,0.4527,0.4956
+pass_yds,Model C,50-60%,214,0.5443,0.5374
+pass_yds,Model C,60-70%,131,0.6436,0.5878
+pass_yds,Model C,70-100%,60,0.7657,0.7167
+pass_yds,Model D,0-30%,54,0.2481,0.2037
+pass_yds,Model D,30-40%,118,0.3508,0.2288
+pass_yds,Model D,40-50%,224,0.4536,0.5045
+pass_yds,Model D,50-60%,230,0.5451,0.5565
+pass_yds,Model D,60-70%,107,0.6405,0.6075
+pass_yds,Model D,70-100%,62,0.7585,0.6774
+pass_yds,Model E,0-30%,103,0.1732,0.1748
+pass_yds,Model E,30-40%,126,0.3553,0.2778
+pass_yds,Model E,40-50%,153,0.4492,0.4575
+pass_yds,Model E,50-60%,173,0.5493,0.5665
+pass_yds,Model E,60-70%,133,0.6492,0.6466
 pass_yds,Model E,70-100%,107,0.7825,0.7383
-pass_yds,Model F,0-30%,105,0.1662,0.1619
-pass_yds,Model F,30-40%,116,0.3541,0.2672
-pass_yds,Model F,40-50%,162,0.4518,0.4259
-pass_yds,Model F,50-60%,168,0.5516,0.5893
-pass_yds,Model F,60-70%,133,0.6468,0.6992
-pass_yds,Model F,70-100%,105,0.7813,0.7143
+pass_yds,Model F,0-30%,108,0.1699,0.1667
+pass_yds,Model F,30-40%,113,0.355,0.2566
+pass_yds,Model F,40-50%,160,0.4493,0.4375
+pass_yds,Model F,50-60%,170,0.5484,0.5941
+pass_yds,Model F,60-70%,144,0.6476,0.6667
+pass_yds,Model F,70-100%,100,0.7861,0.72
 completions,Baseline,0-30%,14,0.2273,0.5714
-completions,Baseline,30-40%,73,0.3195,0.4247
-completions,Baseline,40-50%,180,0.4097,0.5056
-completions,Baseline,50-60%,415,0.5342,0.4675
+completions,Baseline,30-40%,74,0.3195,0.4324
+completions,Baseline,40-50%,181,0.4097,0.5028
+completions,Baseline,50-60%,419,0.5341,0.4702
 completions,Baseline,60-70%,78,0.6759,0.6026
 completions,Baseline,70-100%,29,0.7744,0.5517
-completions,Model A,0-30%,65,0.2017,0.4
+completions,Model A,0-30%,66,0.2007,0.4091
 completions,Model A,30-40%,92,0.3201,0.413
-completions,Model A,40-50%,122,0.4106,0.5492
-completions,Model A,50-60%,283,0.5472,0.4276
-completions,Model A,60-70%,120,0.681,0.575
+completions,Model A,40-50%,125,0.4106,0.552
+completions,Model A,50-60%,285,0.5475,0.4246
+completions,Model A,60-70%,120,0.681,0.5833
 completions,Model A,70-100%,107,0.7965,0.6168
-completions,Model B,0-30%,69,0.2331,0.2029
-completions,Model B,30-40%,122,0.3556,0.3525
-completions,Model B,40-50%,223,0.4519,0.4709
-completions,Model B,50-60%,198,0.5482,0.5404
-completions,Model B,60-70%,122,0.6466,0.6148
-completions,Model B,70-100%,55,0.7667,0.7818
-completions,Model B+,0-30%,100,0.1977,0.18
-completions,Model B+,30-40%,106,0.3569,0.3868
-completions,Model B+,40-50%,163,0.4482,0.4601
-completions,Model B+,50-60%,180,0.5496,0.5278
-completions,Model B+,60-70%,149,0.6429,0.6309
-completions,Model B+,70-100%,91,0.7848,0.7033
-completions,Model C,0-30%,67,0.2331,0.194
-completions,Model C,30-40%,122,0.3551,0.3607
-completions,Model C,40-50%,217,0.4543,0.47
-completions,Model C,50-60%,190,0.5472,0.5368
-completions,Model C,60-70%,128,0.6412,0.6172
-completions,Model C,70-100%,65,0.7597,0.7231
+completions,Model B,0-30%,68,0.2322,0.2059
+completions,Model B,30-40%,123,0.355,0.3496
+completions,Model B,40-50%,225,0.4514,0.4756
+completions,Model B,50-60%,204,0.5481,0.5392
+completions,Model B,60-70%,120,0.6475,0.6167
+completions,Model B,70-100%,55,0.7668,0.7818
+completions,Model B+,0-30%,97,0.1956,0.1649
+completions,Model B+,30-40%,111,0.3565,0.3964
+completions,Model B+,40-50%,163,0.447,0.4479
+completions,Model B+,50-60%,188,0.5515,0.5532
+completions,Model B+,60-70%,143,0.6424,0.6084
+completions,Model B+,70-100%,93,0.7828,0.7204
+completions,Model C,0-30%,67,0.2332,0.194
+completions,Model C,30-40%,123,0.3551,0.3659
+completions,Model C,40-50%,221,0.4543,0.4661
+completions,Model C,50-60%,188,0.5466,0.5426
+completions,Model C,60-70%,131,0.6406,0.6183
+completions,Model C,70-100%,65,0.76,0.7231
 completions,Model D,0-30%,66,0.2312,0.197
-completions,Model D,30-40%,133,0.3574,0.3609
-completions,Model D,40-50%,205,0.4538,0.4585
-completions,Model D,50-60%,209,0.5482,0.555
+completions,Model D,30-40%,135,0.3576,0.363
+completions,Model D,40-50%,207,0.4536,0.4589
+completions,Model D,50-60%,211,0.5482,0.5592
 completions,Model D,60-70%,119,0.6476,0.6218
 completions,Model D,70-100%,57,0.7667,0.7368
 completions,Model E,0-30%,111,0.1719,0.1712
-completions,Model E,30-40%,95,0.353,0.3474
-completions,Model E,40-50%,163,0.4518,0.4785
-completions,Model E,50-60%,172,0.5516,0.5349
-completions,Model E,60-70%,158,0.6454,0.5696
-completions,Model E,70-100%,90,0.7875,0.8333
-completions,Model F,0-30%,115,0.1665,0.1826
-completions,Model F,30-40%,87,0.359,0.4023
-completions,Model F,40-50%,156,0.453,0.4295
-completions,Model F,50-60%,183,0.5537,0.5082
-completions,Model F,60-70%,145,0.6474,0.6207
-completions,Model F,70-100%,103,0.7886,0.7864
+completions,Model E,30-40%,97,0.3541,0.3608
+completions,Model E,40-50%,163,0.4513,0.4663
+completions,Model E,50-60%,168,0.5499,0.5536
+completions,Model E,60-70%,166,0.6442,0.5663
+completions,Model E,70-100%,90,0.7873,0.8222
+completions,Model F,0-30%,117,0.1692,0.1795
+completions,Model F,30-40%,87,0.3602,0.3908
+completions,Model F,40-50%,149,0.4511,0.4497
+completions,Model F,50-60%,193,0.5517,0.5026
+completions,Model F,60-70%,144,0.6457,0.625
+completions,Model F,70-100%,105,0.786,0.781
 pass_tds,Baseline,0-30%,57,0.2123,0.2807
 pass_tds,Baseline,30-40%,139,0.3191,0.4101
-pass_tds,Baseline,40-50%,181,0.4102,0.3812
-pass_tds,Baseline,50-60%,293,0.5423,0.4744
+pass_tds,Baseline,40-50%,183,0.4102,0.377
+pass_tds,Baseline,50-60%,297,0.5423,0.4714
 pass_tds,Baseline,60-70%,88,0.679,0.6364
 pass_tds,Baseline,70-100%,31,0.788,0.4839
 pass_tds,Model A,0-30%,83,0.1937,0.3133
-pass_tds,Model A,30-40%,126,0.3192,0.4048
-pass_tds,Model A,40-50%,152,0.4107,0.4145
-pass_tds,Model A,50-60%,282,0.5449,0.4645
+pass_tds,Model A,30-40%,127,0.3192,0.4016
+pass_tds,Model A,40-50%,154,0.4107,0.4091
+pass_tds,Model A,50-60%,284,0.5452,0.4613
 pass_tds,Model A,60-70%,103,0.6794,0.6019
-pass_tds,Model A,70-100%,43,0.7922,0.4419
-pass_tds,Model B,0-30%,104,0.2143,0.1923
-pass_tds,Model B,30-40%,164,0.3543,0.3293
-pass_tds,Model B,40-50%,250,0.4648,0.48
-pass_tds,Model B,50-60%,137,0.5395,0.5036
-pass_tds,Model B,60-70%,89,0.6491,0.6292
-pass_tds,Model B,70-100%,45,0.7498,0.7333
-pass_tds,Model B+,0-30%,148,0.2162,0.1959
-pass_tds,Model B+,30-40%,132,0.3445,0.3258
-pass_tds,Model B+,40-50%,240,0.4496,0.475
-pass_tds,Model B+,50-60%,136,0.5477,0.5515
-pass_tds,Model B+,60-70%,85,0.6559,0.6706
-pass_tds,Model B+,70-100%,48,0.7551,0.7083
-pass_tds,Model C,0-30%,97,0.2114,0.1959
-pass_tds,Model C,30-40%,174,0.351,0.3276
-pass_tds,Model C,40-50%,224,0.4635,0.4866
-pass_tds,Model C,50-60%,160,0.5404,0.5
-pass_tds,Model C,60-70%,87,0.6481,0.6322
-pass_tds,Model C,70-100%,47,0.7439,0.6809
-pass_tds,Model D,0-30%,116,0.2218,0.1638
-pass_tds,Model D,30-40%,162,0.3578,0.3827
-pass_tds,Model D,40-50%,226,0.4641,0.4602
-pass_tds,Model D,50-60%,162,0.534,0.5185
-pass_tds,Model D,60-70%,70,0.6568,0.6571
-pass_tds,Model D,70-100%,53,0.7376,0.6981
-pass_tds,Model E,0-30%,151,0.1982,0.1921
-pass_tds,Model E,30-40%,148,0.3528,0.3378
-pass_tds,Model E,40-50%,187,0.4629,0.4439
-pass_tds,Model E,50-60%,147,0.5336,0.5578
-pass_tds,Model E,60-70%,79,0.637,0.6329
-pass_tds,Model E,70-100%,77,0.7607,0.7532
-pass_tds,Model F,0-30%,178,0.2153,0.191
-pass_tds,Model F,30-40%,127,0.3439,0.3307
-pass_tds,Model F,40-50%,192,0.4578,0.4688
-pass_tds,Model F,50-60%,167,0.5393,0.5808
-pass_tds,Model F,60-70%,70,0.6615,0.6714
-pass_tds,Model F,70-100%,55,0.7686,0.7636
-rush_yds,Baseline,0-30%,158,0.2244,0.3354
-rush_yds,Baseline,30-40%,553,0.3219,0.3797
-rush_yds,Baseline,40-50%,1056,0.4108,0.4167
-rush_yds,Baseline,50-60%,1521,0.5289,0.4149
+pass_tds,Model A,70-100%,44,0.7938,0.4545
+pass_tds,Model B,0-30%,106,0.215,0.1887
+pass_tds,Model B,30-40%,163,0.3542,0.3313
+pass_tds,Model B,40-50%,252,0.4648,0.4722
+pass_tds,Model B,50-60%,138,0.5396,0.5
+pass_tds,Model B,60-70%,92,0.649,0.6304
+pass_tds,Model B,70-100%,44,0.7503,0.75
+pass_tds,Model B+,0-30%,147,0.215,0.2041
+pass_tds,Model B+,30-40%,132,0.3409,0.3258
+pass_tds,Model B+,40-50%,239,0.4481,0.4603
+pass_tds,Model B+,50-60%,143,0.5467,0.5594
+pass_tds,Model B+,60-70%,86,0.6529,0.6512
+pass_tds,Model B+,70-100%,48,0.7541,0.7083
+pass_tds,Model C,0-30%,98,0.2111,0.1939
+pass_tds,Model C,30-40%,176,0.3508,0.3295
+pass_tds,Model C,40-50%,225,0.4631,0.4756
+pass_tds,Model C,50-60%,159,0.5408,0.4969
+pass_tds,Model C,60-70%,91,0.6472,0.6264
+pass_tds,Model C,70-100%,46,0.7445,0.7174
+pass_tds,Model D,0-30%,116,0.221,0.1638
+pass_tds,Model D,30-40%,166,0.3578,0.3795
+pass_tds,Model D,40-50%,217,0.4633,0.4516
+pass_tds,Model D,50-60%,173,0.5328,0.5202
+pass_tds,Model D,60-70%,69,0.6565,0.6667
+pass_tds,Model D,70-100%,54,0.737,0.6852
+pass_tds,Model E,0-30%,150,0.1969,0.1933
+pass_tds,Model E,30-40%,151,0.3522,0.3311
+pass_tds,Model E,40-50%,186,0.4632,0.4355
+pass_tds,Model E,50-60%,150,0.5327,0.56
+pass_tds,Model E,60-70%,81,0.6365,0.6296
+pass_tds,Model E,70-100%,77,0.7611,0.7532
+pass_tds,Model F,0-30%,175,0.2125,0.2
+pass_tds,Model F,30-40%,132,0.3407,0.2955
+pass_tds,Model F,40-50%,209,0.4597,0.4689
+pass_tds,Model F,50-60%,151,0.5411,0.6026
+pass_tds,Model F,60-70%,77,0.6601,0.6883
+pass_tds,Model F,70-100%,51,0.7747,0.7255
+rush_yds,Baseline,0-30%,160,0.2244,0.3312
+rush_yds,Baseline,30-40%,555,0.3219,0.3784
+rush_yds,Baseline,40-50%,1058,0.4108,0.4168
+rush_yds,Baseline,50-60%,1527,0.5289,0.4139
 rush_yds,Baseline,60-70%,100,0.6772,0.39
 rush_yds,Baseline,70-100%,42,0.7663,0.5714
-rush_yds,Model A,0-30%,329,0.21,0.307
+rush_yds,Model A,0-30%,332,0.2098,0.3042
 rush_yds,Model A,30-40%,634,0.3209,0.3754
-rush_yds,Model A,40-50%,818,0.4108,0.3936
-rush_yds,Model A,50-60%,1298,0.5346,0.4361
-rush_yds,Model A,60-70%,253,0.6794,0.4704
+rush_yds,Model A,40-50%,819,0.4108,0.3932
+rush_yds,Model A,50-60%,1305,0.5346,0.4352
+rush_yds,Model A,60-70%,254,0.6794,0.4685
 rush_yds,Model A,70-100%,98,0.781,0.5204
-rush_yds,Model B,0-30%,459,0.2531,0.3028
-rush_yds,Model B,30-40%,1209,0.3516,0.3739
-rush_yds,Model B,40-50%,1162,0.4446,0.4389
-rush_yds,Model B,50-60%,514,0.5401,0.4805
-rush_yds,Model B,60-70%,77,0.6349,0.5714
-rush_yds,Model B,70-100%,9,0.7547,0.5556
-rush_yds,Model B+,0-30%,596,0.2454,0.2953
-rush_yds,Model B+,30-40%,1069,0.3519,0.3667
-rush_yds,Model B+,40-50%,1040,0.4445,0.4442
-rush_yds,Model B+,50-60%,569,0.5389,0.4815
-rush_yds,Model B+,60-70%,140,0.6367,0.5714
-rush_yds,Model B+,70-100%,16,0.7469,0.8125
-rush_yds,Model C,0-30%,456,0.2541,0.2939
-rush_yds,Model C,30-40%,1187,0.352,0.385
-rush_yds,Model C,40-50%,1130,0.4458,0.4265
-rush_yds,Model C,50-60%,542,0.542,0.4815
-rush_yds,Model C,60-70%,99,0.6329,0.5455
-rush_yds,Model C,70-100%,16,0.7409,0.5625
-rush_yds,Model D,0-30%,443,0.2518,0.3047
-rush_yds,Model D,30-40%,1190,0.3516,0.3731
-rush_yds,Model D,40-50%,1215,0.4438,0.4444
-rush_yds,Model D,50-60%,491,0.5394,0.4684
-rush_yds,Model D,60-70%,78,0.629,0.5128
-rush_yds,Model D,70-100%,13,0.7382,0.6154
-rush_yds,Model E,0-30%,520,0.2454,0.3038
-rush_yds,Model E,30-40%,1204,0.3518,0.3746
-rush_yds,Model E,40-50%,1067,0.4445,0.4358
-rush_yds,Model E,50-60%,518,0.5411,0.4807
-rush_yds,Model E,60-70%,109,0.634,0.5872
-rush_yds,Model E,70-100%,12,0.7309,0.8333
-rush_yds,Model F,0-30%,571,0.2389,0.2942
-rush_yds,Model F,30-40%,1072,0.3513,0.3675
-rush_yds,Model F,40-50%,989,0.4472,0.4206
-rush_yds,Model F,50-60%,612,0.5405,0.5049
-rush_yds,Model F,60-70%,162,0.6381,0.5679
-rush_yds,Model F,70-100%,24,0.7391,0.75
-carries,Baseline,0-30%,53,0.2203,0.3208
-carries,Baseline,30-40%,268,0.322,0.4478
-carries,Baseline,40-50%,561,0.4106,0.4349
-carries,Baseline,50-60%,1118,0.5364,0.4669
+rush_yds,Model B,0-30%,458,0.2535,0.3035
+rush_yds,Model B,30-40%,1214,0.3511,0.3756
+rush_yds,Model B,40-50%,1166,0.4447,0.4331
+rush_yds,Model B,50-60%,520,0.5398,0.4846
+rush_yds,Model B,60-70%,75,0.6362,0.56
+rush_yds,Model B,70-100%,9,0.7543,0.5556
+rush_yds,Model B+,0-30%,620,0.2469,0.3048
+rush_yds,Model B+,30-40%,1029,0.3519,0.3673
+rush_yds,Model B+,40-50%,1076,0.4443,0.4442
+rush_yds,Model B+,50-60%,568,0.54,0.4718
+rush_yds,Model B+,60-70%,133,0.6381,0.5489
+rush_yds,Model B+,70-100%,16,0.7436,0.8125
+rush_yds,Model C,0-30%,458,0.2543,0.2904
+rush_yds,Model C,30-40%,1189,0.3517,0.3844
+rush_yds,Model C,40-50%,1134,0.4457,0.4242
+rush_yds,Model C,50-60%,543,0.5417,0.4843
+rush_yds,Model C,60-70%,102,0.6314,0.549
+rush_yds,Model C,70-100%,16,0.74,0.5625
+rush_yds,Model D,0-30%,436,0.2513,0.305
+rush_yds,Model D,30-40%,1204,0.3512,0.3762
+rush_yds,Model D,40-50%,1211,0.4438,0.4352
+rush_yds,Model D,50-60%,501,0.5389,0.4731
+rush_yds,Model D,60-70%,78,0.6299,0.5385
+rush_yds,Model D,70-100%,12,0.74,0.5833
+rush_yds,Model E,0-30%,516,0.2449,0.3043
+rush_yds,Model E,30-40%,1212,0.3515,0.368
+rush_yds,Model E,40-50%,1070,0.4444,0.4411
+rush_yds,Model E,50-60%,522,0.5409,0.4751
+rush_yds,Model E,60-70%,110,0.6333,0.6
+rush_yds,Model E,70-100%,12,0.7328,0.8333
+rush_yds,Model F,0-30%,592,0.2397,0.2939
+rush_yds,Model F,30-40%,1065,0.3522,0.3624
+rush_yds,Model F,40-50%,1004,0.4482,0.4323
+rush_yds,Model F,50-60%,595,0.5416,0.4924
+rush_yds,Model F,60-70%,160,0.6367,0.5875
+rush_yds,Model F,70-100%,26,0.7366,0.6923
+carries,Baseline,0-30%,54,0.2204,0.3148
+carries,Baseline,30-40%,269,0.3219,0.4498
+carries,Baseline,40-50%,563,0.4106,0.4352
+carries,Baseline,50-60%,1123,0.5362,0.4657
 carries,Baseline,60-70%,121,0.6801,0.4215
 carries,Baseline,70-100%,30,0.7619,0.5333
-carries,Model A,0-30%,211,0.1976,0.3886
-carries,Model A,30-40%,305,0.3211,0.4262
-carries,Model A,40-50%,454,0.411,0.4471
-carries,Model A,50-60%,785,0.5426,0.4675
-carries,Model A,60-70%,229,0.6799,0.4498
+carries,Model A,0-30%,210,0.1979,0.3905
+carries,Model A,30-40%,308,0.321,0.4221
+carries,Model A,40-50%,457,0.411,0.4486
+carries,Model A,50-60%,788,0.5426,0.467
+carries,Model A,60-70%,230,0.6799,0.4478
 carries,Model A,70-100%,167,0.7957,0.509
-carries,Model B,0-30%,230,0.263,0.3217
-carries,Model B,30-40%,628,0.3539,0.3917
-carries,Model B,40-50%,681,0.4472,0.4449
-carries,Model B,50-60%,422,0.5451,0.5569
-carries,Model B,60-70%,153,0.6399,0.5817
-carries,Model B,70-100%,37,0.76,0.6216
-carries,Model B+,0-30%,326,0.2451,0.3006
-carries,Model B+,30-40%,518,0.3525,0.3378
-carries,Model B+,40-50%,629,0.446,0.4674
-carries,Model B+,50-60%,407,0.546,0.5577
-carries,Model B+,60-70%,187,0.6434,0.631
-carries,Model B+,70-100%,84,0.7694,0.6905
-carries,Model C,0-30%,214,0.2586,0.3084
-carries,Model C,30-40%,568,0.3545,0.382
-carries,Model C,40-50%,689,0.447,0.4369
-carries,Model C,50-60%,453,0.5459,0.5386
-carries,Model C,60-70%,185,0.6422,0.6216
-carries,Model C,70-100%,42,0.7621,0.6429
-carries,Model D,0-30%,197,0.2637,0.3096
-carries,Model D,30-40%,625,0.3539,0.392
-carries,Model D,40-50%,694,0.4464,0.4366
-carries,Model D,50-60%,437,0.547,0.5606
-carries,Model D,60-70%,157,0.64,0.5669
-carries,Model D,70-100%,41,0.7537,0.6585
-carries,Model E,0-30%,286,0.2524,0.3112
-carries,Model E,30-40%,566,0.3534,0.3799
-carries,Model E,40-50%,646,0.4466,0.4536
-carries,Model E,50-60%,393,0.5429,0.5496
-carries,Model E,60-70%,191,0.6458,0.6073
-carries,Model E,70-100%,69,0.7493,0.5942
-carries,Model F,0-30%,316,0.2386,0.2816
-carries,Model F,30-40%,534,0.3534,0.3521
-carries,Model F,40-50%,576,0.4488,0.4618
-carries,Model F,50-60%,392,0.5458,0.5281
-carries,Model F,60-70%,222,0.6439,0.6396
-carries,Model F,70-100%,111,0.7707,0.7027
-receptions,Baseline,0-30%,485,0.216,0.3237
-receptions,Baseline,30-40%,1127,0.3208,0.3727
-receptions,Baseline,40-50%,1813,0.4103,0.417
-receptions,Baseline,50-60%,3119,0.5353,0.4466
-receptions,Baseline,60-70%,442,0.68,0.5294
+carries,Model B,0-30%,230,0.2622,0.3217
+carries,Model B,30-40%,623,0.353,0.39
+carries,Model B,40-50%,697,0.4471,0.4433
+carries,Model B,50-60%,420,0.5458,0.5619
+carries,Model B,60-70%,152,0.6398,0.5724
+carries,Model B,70-100%,38,0.7586,0.6316
+carries,Model B+,0-30%,327,0.2449,0.3058
+carries,Model B+,30-40%,534,0.353,0.3315
+carries,Model B+,40-50%,616,0.4477,0.4708
+carries,Model B+,50-60%,403,0.5442,0.5583
+carries,Model B+,60-70%,197,0.6424,0.6193
+carries,Model B+,70-100%,83,0.7686,0.7108
+carries,Model C,0-30%,216,0.2583,0.2963
+carries,Model C,30-40%,572,0.3544,0.3916
+carries,Model C,40-50%,693,0.4474,0.4315
+carries,Model C,50-60%,448,0.5461,0.5424
+carries,Model C,60-70%,189,0.6409,0.6085
+carries,Model C,70-100%,42,0.7616,0.6667
+carries,Model D,0-30%,197,0.2633,0.2944
+carries,Model D,30-40%,625,0.3536,0.3968
+carries,Model D,40-50%,697,0.446,0.4362
+carries,Model D,50-60%,441,0.5456,0.5601
+carries,Model D,60-70%,161,0.64,0.5652
+carries,Model D,70-100%,39,0.7567,0.641
+carries,Model E,0-30%,288,0.2524,0.3056
+carries,Model E,30-40%,568,0.3537,0.3838
+carries,Model E,40-50%,650,0.4465,0.4508
+carries,Model E,50-60%,394,0.5432,0.5482
+carries,Model E,60-70%,190,0.6454,0.6105
+carries,Model E,70-100%,70,0.7498,0.6
+carries,Model F,0-30%,323,0.24,0.2941
+carries,Model F,30-40%,524,0.3536,0.3473
+carries,Model F,40-50%,581,0.4471,0.4613
+carries,Model F,50-60%,393,0.5433,0.5242
+carries,Model F,60-70%,231,0.6431,0.6277
+carries,Model F,70-100%,108,0.7701,0.713
+receptions,Baseline,0-30%,489,0.2161,0.3231
+receptions,Baseline,30-40%,1130,0.3208,0.3726
+receptions,Baseline,40-50%,1818,0.4103,0.4164
+receptions,Baseline,50-60%,3133,0.5354,0.4472
+receptions,Baseline,60-70%,443,0.68,0.5305
 receptions,Baseline,70-100%,180,0.7816,0.5833
-receptions,Model A,0-30%,657,0.2113,0.3303
-receptions,Model A,30-40%,1107,0.3209,0.3686
-receptions,Model A,40-50%,1600,0.4102,0.4131
-receptions,Model A,50-60%,2892,0.5381,0.4481
-receptions,Model A,60-70%,606,0.6804,0.5182
+receptions,Model A,0-30%,660,0.2111,0.3303
+receptions,Model A,30-40%,1111,0.3209,0.369
+receptions,Model A,40-50%,1605,0.4102,0.4118
+receptions,Model A,50-60%,2905,0.5381,0.4489
+receptions,Model A,60-70%,608,0.6804,0.5181
 receptions,Model A,70-100%,304,0.787,0.5559
-receptions,Model B,0-30%,631,0.2557,0.2853
-receptions,Model B,30-40%,2005,0.3523,0.3436
-receptions,Model B,40-50%,2696,0.4494,0.4529
-receptions,Model B,50-60%,1300,0.541,0.5038
-receptions,Model B,60-70%,439,0.6396,0.5923
-receptions,Model B,70-100%,95,0.7385,0.6316
-receptions,Model B+,0-30%,819,0.2455,0.2686
-receptions,Model B+,30-40%,2017,0.3508,0.3451
-receptions,Model B+,40-50%,2233,0.4524,0.446
-receptions,Model B+,50-60%,1446,0.541,0.5228
-receptions,Model B+,60-70%,512,0.6443,0.5918
-receptions,Model B+,70-100%,139,0.7409,0.6763
-receptions,Model C,0-30%,625,0.2546,0.2576
-receptions,Model C,30-40%,1947,0.3508,0.3631
-receptions,Model C,40-50%,2724,0.4491,0.4369
-receptions,Model C,50-60%,1324,0.5394,0.5189
-receptions,Model C,60-70%,451,0.6401,0.5721
-receptions,Model C,70-100%,95,0.7446,0.6526
-receptions,Model D,0-30%,618,0.2548,0.267
-receptions,Model D,30-40%,1967,0.3513,0.3589
-receptions,Model D,40-50%,2764,0.4497,0.4443
-receptions,Model D,50-60%,1305,0.5421,0.5088
-receptions,Model D,60-70%,426,0.6418,0.5704
-receptions,Model D,70-100%,86,0.7428,0.686
-receptions,Model E,0-30%,766,0.252,0.2546
-receptions,Model E,30-40%,2004,0.3496,0.3498
-receptions,Model E,40-50%,2486,0.4517,0.4529
-receptions,Model E,50-60%,1311,0.5406,0.5233
-receptions,Model E,60-70%,476,0.6399,0.5819
-receptions,Model E,70-100%,123,0.7378,0.6504
-receptions,Model F,0-30%,839,0.2406,0.2443
-receptions,Model F,30-40%,2047,0.3514,0.3459
-receptions,Model F,40-50%,2075,0.4537,0.4477
-receptions,Model F,50-60%,1523,0.5394,0.5292
-receptions,Model F,60-70%,522,0.6478,0.592
-receptions,Model F,70-100%,160,0.7411,0.675
-rec_yds,Baseline,0-30%,289,0.224,0.346
-rec_yds,Baseline,30-40%,1216,0.3205,0.3914
-rec_yds,Baseline,40-50%,2425,0.4102,0.3979
-rec_yds,Baseline,50-60%,2978,0.5249,0.4201
+receptions,Model B,0-30%,642,0.2558,0.2773
+receptions,Model B,30-40%,2011,0.3526,0.3476
+receptions,Model B,40-50%,2699,0.449,0.4539
+receptions,Model B,50-60%,1310,0.5412,0.5023
+receptions,Model B,60-70%,436,0.6391,0.5917
+receptions,Model B,70-100%,95,0.7381,0.6211
+receptions,Model B+,0-30%,815,0.2449,0.2712
+receptions,Model B+,30-40%,2042,0.3507,0.3399
+receptions,Model B+,40-50%,2223,0.4526,0.4521
+receptions,Model B+,50-60%,1480,0.542,0.5209
+receptions,Model B+,60-70%,499,0.6464,0.5972
+receptions,Model B+,70-100%,134,0.7419,0.6567
+receptions,Model C,0-30%,617,0.2538,0.2577
+receptions,Model C,30-40%,1965,0.3505,0.3618
+receptions,Model C,40-50%,2724,0.449,0.4405
+receptions,Model C,50-60%,1351,0.5395,0.51
+receptions,Model C,60-70%,443,0.6413,0.5779
+receptions,Model C,70-100%,93,0.7452,0.6667
+receptions,Model D,0-30%,630,0.2555,0.2683
+receptions,Model D,30-40%,1954,0.3512,0.3582
+receptions,Model D,40-50%,2782,0.4493,0.4425
+receptions,Model D,50-60%,1308,0.5414,0.5168
+receptions,Model D,60-70%,434,0.642,0.5599
+receptions,Model D,70-100%,85,0.7435,0.6824
+receptions,Model E,0-30%,751,0.2512,0.2543
+receptions,Model E,30-40%,2026,0.3492,0.3495
+receptions,Model E,40-50%,2491,0.4515,0.4484
+receptions,Model E,50-60%,1324,0.5403,0.5279
+receptions,Model E,60-70%,477,0.6396,0.5849
+receptions,Model E,70-100%,124,0.7378,0.6694
+receptions,Model F,0-30%,841,0.2404,0.2461
+receptions,Model F,30-40%,2029,0.3509,0.346
+receptions,Model F,40-50%,2093,0.4526,0.4458
+receptions,Model F,50-60%,1560,0.5399,0.5295
+receptions,Model F,60-70%,510,0.6488,0.5902
+receptions,Model F,70-100%,160,0.7434,0.675
+rec_yds,Baseline,0-30%,291,0.224,0.3471
+rec_yds,Baseline,30-40%,1220,0.3205,0.3902
+rec_yds,Baseline,40-50%,2431,0.4102,0.3974
+rec_yds,Baseline,50-60%,2993,0.525,0.421
 rec_yds,Baseline,60-70%,178,0.6777,0.4213
 rec_yds,Baseline,70-100%,44,0.7792,0.4091
-rec_yds,Model A,0-30%,439,0.2211,0.3462
-rec_yds,Model A,30-40%,1272,0.321,0.3789
-rec_yds,Model A,40-50%,2094,0.41,0.394
-rec_yds,Model A,50-60%,2893,0.5305,0.4279
-rec_yds,Model A,60-70%,345,0.6804,0.429
+rec_yds,Model A,0-30%,443,0.2207,0.3454
+rec_yds,Model A,30-40%,1274,0.321,0.3783
+rec_yds,Model A,40-50%,2102,0.41,0.393
+rec_yds,Model A,50-60%,2904,0.5305,0.4287
+rec_yds,Model A,60-70%,347,0.6804,0.4323
 rec_yds,Model A,70-100%,87,0.7768,0.4598
-rec_yds,Model B,0-30%,796,0.252,0.2751
-rec_yds,Model B,30-40%,2284,0.3555,0.3546
-rec_yds,Model B,40-50%,2468,0.4437,0.4287
-rec_yds,Model B,50-60%,1167,0.541,0.4859
-rec_yds,Model B,60-70%,339,0.6365,0.5457
-rec_yds,Model B,70-100%,76,0.7422,0.6053
-rec_yds,Model B+,0-30%,1127,0.2473,0.2644
-rec_yds,Model B+,30-40%,2071,0.3531,0.367
-rec_yds,Model B+,40-50%,2234,0.4447,0.4221
-rec_yds,Model B+,50-60%,1207,0.5426,0.4996
-rec_yds,Model B+,60-70%,401,0.6412,0.5636
-rec_yds,Model B+,70-100%,90,0.7439,0.6111
-rec_yds,Model C,0-30%,790,0.2517,0.2785
-rec_yds,Model C,30-40%,2248,0.3558,0.3461
-rec_yds,Model C,40-50%,2488,0.4429,0.4353
-rec_yds,Model C,50-60%,1193,0.5422,0.4795
-rec_yds,Model C,60-70%,337,0.6377,0.5519
-rec_yds,Model C,70-100%,74,0.7401,0.6216
-rec_yds,Model D,0-30%,855,0.253,0.2854
-rec_yds,Model D,30-40%,2285,0.3553,0.3545
-rec_yds,Model D,40-50%,2401,0.4429,0.4344
-rec_yds,Model D,50-60%,1194,0.5404,0.4757
-rec_yds,Model D,60-70%,320,0.6352,0.5406
-rec_yds,Model D,70-100%,75,0.7384,0.6267
-rec_yds,Model E,0-30%,1025,0.247,0.2702
-rec_yds,Model E,30-40%,2131,0.3545,0.3665
-rec_yds,Model E,40-50%,2354,0.4463,0.4252
-rec_yds,Model E,50-60%,1166,0.5421,0.4949
-rec_yds,Model E,60-70%,374,0.6388,0.5348
-rec_yds,Model E,70-100%,80,0.7439,0.6125
-rec_yds,Model F,0-30%,1160,0.2433,0.2741
-rec_yds,Model F,30-40%,1966,0.3513,0.3535
-rec_yds,Model F,40-50%,2174,0.445,0.4218
-rec_yds,Model F,50-60%,1269,0.542,0.4988
-rec_yds,Model F,60-70%,453,0.6399,0.5585
-rec_yds,Model F,70-100%,108,0.7423,0.6389
-anytime_td,Baseline,0-30%,6240,0.1659,0.1962
-anytime_td,Baseline,30-40%,1904,0.3386,0.3088
-anytime_td,Baseline,40-50%,899,0.4462,0.3927
-anytime_td,Baseline,50-60%,412,0.5385,0.4782
+rec_yds,Model B,0-30%,799,0.252,0.2691
+rec_yds,Model B,30-40%,2302,0.3556,0.3562
+rec_yds,Model B,40-50%,2477,0.4439,0.4332
+rec_yds,Model B,50-60%,1161,0.541,0.4798
+rec_yds,Model B,60-70%,340,0.6363,0.5412
+rec_yds,Model B,70-100%,78,0.7415,0.6026
+rec_yds,Model B+,0-30%,1141,0.2485,0.2726
+rec_yds,Model B+,30-40%,2064,0.3526,0.3595
+rec_yds,Model B+,40-50%,2239,0.4447,0.4243
+rec_yds,Model B+,50-60%,1224,0.542,0.5008
+rec_yds,Model B+,60-70%,404,0.6417,0.5693
+rec_yds,Model B+,70-100%,85,0.7462,0.5882
+rec_yds,Model C,0-30%,793,0.2517,0.2825
+rec_yds,Model C,30-40%,2276,0.356,0.3458
+rec_yds,Model C,40-50%,2481,0.4432,0.4365
+rec_yds,Model C,50-60%,1197,0.5423,0.4762
+rec_yds,Model C,60-70%,335,0.638,0.5582
+rec_yds,Model C,70-100%,75,0.7397,0.6
+rec_yds,Model D,0-30%,852,0.2527,0.2829
+rec_yds,Model D,30-40%,2315,0.3554,0.3564
+rec_yds,Model D,40-50%,2408,0.443,0.4315
+rec_yds,Model D,50-60%,1186,0.5406,0.4798
+rec_yds,Model D,60-70%,322,0.6352,0.5466
+rec_yds,Model D,70-100%,74,0.7388,0.6216
+rec_yds,Model E,0-30%,1030,0.2473,0.2718
+rec_yds,Model E,30-40%,2132,0.3542,0.3668
+rec_yds,Model E,40-50%,2371,0.4458,0.4243
+rec_yds,Model E,50-60%,1174,0.5424,0.4957
+rec_yds,Model E,60-70%,369,0.639,0.5339
+rec_yds,Model E,70-100%,81,0.7439,0.6049
+rec_yds,Model F,0-30%,1160,0.2433,0.269
+rec_yds,Model F,30-40%,2020,0.3514,0.3579
+rec_yds,Model F,40-50%,2166,0.4459,0.4215
+rec_yds,Model F,50-60%,1259,0.5421,0.5036
+rec_yds,Model F,60-70%,446,0.6409,0.5516
+rec_yds,Model F,70-100%,106,0.7423,0.6415
+anytime_td,Baseline,0-30%,6257,0.1659,0.1963
+anytime_td,Baseline,30-40%,1908,0.3386,0.3092
+anytime_td,Baseline,40-50%,906,0.4462,0.3918
+anytime_td,Baseline,50-60%,417,0.5387,0.4796
 anytime_td,Baseline,60-70%,111,0.637,0.5946
-anytime_td,Baseline,70-100%,71,0.7211,0.6479
-anytime_td,Model A,0-30%,6307,0.1663,0.1925
-anytime_td,Model A,30-40%,1578,0.3475,0.3105
-anytime_td,Model A,40-50%,883,0.4453,0.3862
-anytime_td,Model A,50-60%,517,0.5446,0.4139
-anytime_td,Model A,60-70%,216,0.6442,0.5926
-anytime_td,Model A,70-100%,136,0.7637,0.6397
-anytime_td,Model B,0-30%,6901,0.1883,0.1936
-anytime_td,Model B,30-40%,1542,0.3427,0.3541
-anytime_td,Model B,40-50%,652,0.4446,0.4264
-anytime_td,Model B,50-60%,359,0.5476,0.5404
-anytime_td,Model B,60-70%,171,0.6384,0.6491
+anytime_td,Baseline,70-100%,72,0.7217,0.6389
+anytime_td,Model A,0-30%,6322,0.1663,0.1927
+anytime_td,Model A,30-40%,1585,0.3475,0.3104
+anytime_td,Model A,40-50%,892,0.4456,0.3868
+anytime_td,Model A,50-60%,519,0.5449,0.4143
+anytime_td,Model A,60-70%,215,0.644,0.5907
+anytime_td,Model A,70-100%,138,0.7638,0.6377
+anytime_td,Model B,0-30%,6920,0.1883,0.1936
+anytime_td,Model B,30-40%,1551,0.3426,0.3553
+anytime_td,Model B,40-50%,656,0.4447,0.4268
+anytime_td,Model B,50-60%,360,0.5475,0.5389
+anytime_td,Model B,60-70%,172,0.6383,0.6453
 anytime_td,Model B,70-100%,12,0.7205,0.75
-anytime_td,Model B+,0-30%,6825,0.1838,0.1916
-anytime_td,Model B+,30-40%,1582,0.3448,0.3578
-anytime_td,Model B+,40-50%,690,0.4417,0.4188
-anytime_td,Model B+,50-60%,372,0.5464,0.5323
-anytime_td,Model B+,60-70%,157,0.6399,0.6752
-anytime_td,Model B+,70-100%,11,0.7221,0.6364
-anytime_td,Model C,0-30%,6850,0.1878,0.1914
-anytime_td,Model C,30-40%,1564,0.3429,0.3587
-anytime_td,Model C,40-50%,652,0.4455,0.4156
-anytime_td,Model C,50-60%,375,0.5462,0.5387
-anytime_td,Model C,60-70%,186,0.6384,0.6452
-anytime_td,Model C,70-100%,10,0.7264,0.9
-anytime_td,Model D,0-30%,6916,0.1886,0.1936
-anytime_td,Model D,30-40%,1524,0.3426,0.3576
-anytime_td,Model D,40-50%,655,0.4441,0.4122
-anytime_td,Model D,50-60%,362,0.5464,0.5608
-anytime_td,Model D,60-70%,166,0.6355,0.6446
-anytime_td,Model D,70-100%,14,0.7158,0.7143
-anytime_td,Model E,0-30%,6909,0.1869,0.1932
-anytime_td,Model E,30-40%,1499,0.3435,0.3542
-anytime_td,Model E,40-50%,676,0.4431,0.4231
-anytime_td,Model E,50-60%,364,0.5459,0.5412
-anytime_td,Model E,60-70%,173,0.6411,0.6474
+anytime_td,Model B+,0-30%,6855,0.1841,0.1915
+anytime_td,Model B+,30-40%,1580,0.3449,0.3614
+anytime_td,Model B+,40-50%,697,0.442,0.4204
+anytime_td,Model B+,50-60%,368,0.5465,0.519
+anytime_td,Model B+,60-70%,160,0.6386,0.6875
+anytime_td,Model B+,70-100%,11,0.7203,0.6364
+anytime_td,Model C,0-30%,6870,0.1878,0.1914
+anytime_td,Model C,30-40%,1570,0.3428,0.3592
+anytime_td,Model C,40-50%,659,0.4454,0.4173
+anytime_td,Model C,50-60%,378,0.5466,0.5397
+anytime_td,Model C,60-70%,183,0.6386,0.6448
+anytime_td,Model C,70-100%,11,0.7241,0.8182
+anytime_td,Model D,0-30%,6936,0.1887,0.1936
+anytime_td,Model D,30-40%,1532,0.3426,0.359
+anytime_td,Model D,40-50%,659,0.4442,0.4127
+anytime_td,Model D,50-60%,363,0.5464,0.5592
+anytime_td,Model D,60-70%,167,0.6354,0.6407
+anytime_td,Model D,70-100%,14,0.7159,0.7143
+anytime_td,Model E,0-30%,6929,0.187,0.1932
+anytime_td,Model E,30-40%,1507,0.3435,0.3557
+anytime_td,Model E,40-50%,679,0.4431,0.4242
+anytime_td,Model E,50-60%,366,0.5457,0.5383
+anytime_td,Model E,60-70%,174,0.6411,0.6437
 anytime_td,Model E,70-100%,16,0.7195,0.8125
-anytime_td,Model F,0-30%,6829,0.1827,0.1923
-anytime_td,Model F,30-40%,1568,0.3444,0.3501
-anytime_td,Model F,40-50%,693,0.4442,0.4401
-anytime_td,Model F,50-60%,366,0.5439,0.5109
-anytime_td,Model F,60-70%,173,0.6372,0.659
-anytime_td,Model F,70-100%,8,0.7235,0.75
-ALL,Baseline,0-30%,7304,0.1737,0.2156
-ALL,Baseline,30-40%,5328,0.3272,0.3604
-ALL,Baseline,40-50%,7290,0.4147,0.4128
-ALL,Baseline,50-60%,10321,0.5318,0.4407
-ALL,Baseline,60-70%,1187,0.6749,0.5122
-ALL,Baseline,70-100%,451,0.7696,0.5632
-ALL,Model A,0-30%,8154,0.1763,0.2254
-ALL,Model A,30-40%,5189,0.3289,0.3608
-ALL,Model A,40-50%,6257,0.4153,0.4059
-ALL,Model A,50-60%,9251,0.5367,0.442
-ALL,Model A,60-70%,1986,0.6763,0.5035
-ALL,Model A,70-100%,1044,0.7862,0.5508
-ALL,Model B,0-30%,9242,0.2044,0.2156
-ALL,Model B,30-40%,8073,0.3515,0.3553
-ALL,Model B,40-50%,8359,0.4472,0.4438
-ALL,Model B,50-60%,4310,0.5423,0.5088
-ALL,Model B,60-70%,1510,0.6402,0.5894
-ALL,Model B,70-100%,387,0.75,0.6718
-ALL,Model B+,0-30%,10033,0.2024,0.2156
-ALL,Model B+,30-40%,7619,0.3505,0.3562
-ALL,Model B+,40-50%,7396,0.4471,0.44
-ALL,Model B+,50-60%,4503,0.543,0.5172
-ALL,Model B+,60-70%,1767,0.6432,0.6061
-ALL,Model B+,70-100%,563,0.7601,0.6803
-ALL,Model C,0-30%,9148,0.2037,0.2112
-ALL,Model C,30-40%,7923,0.3512,0.36
-ALL,Model C,40-50%,8348,0.447,0.437
-ALL,Model C,50-60%,4450,0.5423,0.509
-ALL,Model C,60-70%,1603,0.64,0.5883
-ALL,Model C,70-100%,409,0.7505,0.6699
-ALL,Model D,0-30%,9265,0.2047,0.2145
-ALL,Model D,30-40%,8002,0.3513,0.3608
-ALL,Model D,40-50%,8383,0.4468,0.4408
-ALL,Model D,50-60%,4390,0.5424,0.51
-ALL,Model D,60-70%,1440,0.6399,0.5792
-ALL,Model D,70-100%,401,0.7471,0.6783
-ALL,Model E,0-30%,9869,0.203,0.2147
-ALL,Model E,30-40%,7771,0.3506,0.3598
-ALL,Model E,40-50%,7733,0.4481,0.4403
-ALL,Model E,50-60%,4244,0.5423,0.5174
-ALL,Model E,60-70%,1690,0.6412,0.5876
-ALL,Model E,70-100%,574,0.7586,0.7056
-ALL,Model F,0-30%,10113,0.1996,0.2141
-ALL,Model F,30-40%,7517,0.3501,0.3515
-ALL,Model F,40-50%,7017,0.4488,0.4359
-ALL,Model F,50-60%,4680,0.5421,0.5194
-ALL,Model F,60-70%,1880,0.644,0.6064
-ALL,Model F,70-100%,674,0.7616,0.7077
+anytime_td,Model F,0-30%,6854,0.1831,0.1926
+anytime_td,Model F,30-40%,1571,0.3443,0.3501
+anytime_td,Model F,40-50%,701,0.4439,0.4351
+anytime_td,Model F,50-60%,373,0.5451,0.5282
+anytime_td,Model F,60-70%,165,0.6378,0.6485
+anytime_td,Model F,70-100%,7,0.7261,0.8571
+ALL,Baseline,0-30%,7331,0.1738,0.2157
+ALL,Baseline,30-40%,5344,0.3272,0.3602
+ALL,Baseline,40-50%,7316,0.4148,0.4121
+ALL,Baseline,50-60%,10376,0.5318,0.4409
+ALL,Baseline,60-70%,1189,0.6749,0.513
+ALL,Baseline,70-100%,452,0.7696,0.5619
+ALL,Model A,0-30%,8180,0.1762,0.2256
+ALL,Model A,30-40%,5206,0.329,0.3604
+ALL,Model A,40-50%,6289,0.4153,0.4053
+ALL,Model A,50-60%,9292,0.5368,0.4421
+ALL,Model A,60-70%,1993,0.6763,0.5038
+ALL,Model A,70-100%,1048,0.7862,0.5515
+ALL,Model B,0-30%,9275,0.2045,0.2147
+ALL,Model B,30-40%,8107,0.3515,0.3571
+ALL,Model B,40-50%,8403,0.4472,0.4445
+ALL,Model B,50-60%,4326,0.5424,0.5069
+ALL,Model B,60-70%,1508,0.6401,0.5869
+ALL,Model B,70-100%,389,0.7497,0.671
+ALL,Model B+,0-30%,10094,0.2028,0.2176
+ALL,Model B+,30-40%,7611,0.3503,0.3526
+ALL,Model B+,40-50%,7436,0.4473,0.4426
+ALL,Model B+,50-60%,4553,0.5432,0.5157
+ALL,Model B+,60-70%,1757,0.6436,0.605
+ALL,Model B+,70-100%,557,0.7601,0.6786
+ALL,Model C,0-30%,9165,0.2036,0.2111
+ALL,Model C,30-40%,7987,0.3511,0.3601
+ALL,Model C,40-50%,8365,0.4471,0.4377
+ALL,Model C,50-60%,4478,0.5423,0.5058
+ALL,Model C,60-70%,1605,0.6401,0.59
+ALL,Model C,70-100%,408,0.7504,0.6765
+ALL,Model D,0-30%,9287,0.2046,0.214
+ALL,Model D,30-40%,8049,0.3512,0.3622
+ALL,Model D,40-50%,8405,0.4466,0.4377
+ALL,Model D,50-60%,4413,0.5419,0.5139
+ALL,Model D,60-70%,1457,0.6399,0.5793
+ALL,Model D,70-100%,397,0.7476,0.6725
+ALL,Model E,0-30%,9878,0.2029,0.2147
+ALL,Model E,30-40%,7819,0.3504,0.3594
+ALL,Model E,40-50%,7763,0.4479,0.4384
+ALL,Model E,50-60%,4271,0.5421,0.5191
+ALL,Model E,60-70%,1700,0.6409,0.5888
+ALL,Model E,70-100%,577,0.7586,0.7071
+ALL,Model F,0-30%,10170,0.2,0.2146
+ALL,Model F,30-40%,7541,0.35,0.3507
+ALL,Model F,40-50%,7063,0.4487,0.4372
+ALL,Model F,50-60%,4694,0.5422,0.5209
+ALL,Model F,60-70%,1877,0.6444,0.6031
+ALL,Model F,70-100%,663,0.7627,0.7059
