@@ -1,27 +1,27 @@
 game_id,season,week,gameday,gametime,away_team,home_team,stadium,location,roof,surface,spread_line,total_line,away_moneyline,home_moneyline,temp_f,wind_mph,precip_pct,weather_note
-2026_16_TB_ATL,2026,16,2026-12-27,13:00,TB,ATL,Mercedes-Benz Stadium,Home,,fieldturf,-3,40.5,-176,148,42.8,5.2,37,
-2026_16_CLE_BAL,2026,16,2026-12-27,13:00,CLE,BAL,M&T Bank Stadium,Home,outdoors,grass,3,42.5,128,-152,43.3,3.2,8,
-2026_16_LAC_MIA,2026,16,2026-12-27,13:00,LAC,MIA,Hard Rock Stadium,Home,outdoors,grass,-4.5,42.5,-225,187,79.4,3.5,7,
-2026_16_ARI_NO,2026,16,2026-12-27,13:00,ARI,NO,Caesars Superdome,Home,dome,sportturf,7.5,44.5,293,-367,56.0,11.6,0,indoors
-2026_16_NE_NYJ,2026,16,2026-12-27,13:00,NE,NYJ,MetLife Stadium,Home,outdoors,fieldturf,2.5,41.5,109,-129,45.8,1.3,1,
-2026_16_CAR_PIT,2026,16,2026-12-27,13:00,CAR,PIT,Acrisure Stadium,Home,outdoors,grass,-3,42.5,-176,148,46.5,4.0,6,
-2026_16_TEN_LV,2026,16,2026-12-27,16:05,TEN,LV,Allegiant Stadium,Home,dome,grass,3,52.5,135,-159,59.7,3.4,0,indoors
-2026_16_SF_KC,2026,16,2026-12-27,16:25,SF,KC,GEHA Field at Arrowhead Stadium,Home,outdoors,grass,-2.5,47.5,-147,124,45.9,2.2,0,
-2026_16_JAX_DAL,2026,16,2026-12-27,20:20,JAX,DAL,AT&T Stadium,Home,,matrixturf,-3,55.5,-177,149,49.1,3.8,0,
-2026_16_NYG_DET,2026,16,2026-12-28,20:15,NYG,DET,Ford Field,Home,dome,fieldturf,6,50.5,236,-289,33.0,9.4,0,indoors
-2026_17_BAL_CIN,2026,17,2026-12-31,20:15,BAL,CIN,Paycor Stadium,Home,outdoors,fieldturf,7,50.5,271,-337,37.5,3.5,9,
-2026_17_WAS_JAX,2026,17,2027-01-02,16:30,WAS,JAX,EverBank Stadium,Home,outdoors,grass,7.5,46.5,311,-393,65.5,6.4,0,
-2026_17_KC_LAC,2026,17,2027-01-02,20:00,KC,LAC,SoFi Stadium,Home,dome,matrixturf,-7.5,45.5,-446,348,59.4,11.9,4,indoors
-2026_17_NO_ATL,2026,17,2027-01-03,13:00,NO,ATL,Mercedes-Benz Stadium,Home,,fieldturf,1.5,45.5,100,-118,57.9,11.3,4,
-2026_17_SEA_CAR,2026,17,2027-01-03,13:00,SEA,CAR,Bank of America Stadium,Home,outdoors,grass,-3.5,46.5,-193,162,43.3,7.3,1,
-2026_17_IND_CLE,2026,17,2027-01-03,13:00,IND,CLE,Huntington Bank Field,Home,outdoors,grass,6.5,40.5,234,-286,39.7,5.6,2,
-2026_17_NYG_DAL,2026,17,2027-01-03,13:00,NYG,DAL,AT&T Stadium,Home,,matrixturf,2.5,52.5,115,-135,62.8,9.8,26,
-2026_17_BUF_MIA,2026,17,2027-01-03,13:00,BUF,MIA,Hard Rock Stadium,Home,outdoors,grass,-15.5,46.5,-1580,900,73.8,15.2,2,
-2026_17_MIN_NYJ,2026,17,2027-01-03,13:00,MIN,NYJ,MetLife Stadium,Home,outdoors,fieldturf,-3,41.5,-169,143,39.4,7.2,2,
-2026_17_LA_TB,2026,17,2027-01-03,13:00,LA,TB,Raymond James Stadium,Home,outdoors,grass,-3.5,41.5,-189,159,71.2,13.2,0,
-2026_17_PIT_TEN,2026,17,2027-01-03,13:00,PIT,TEN,Nissan Stadium,Home,outdoors,grass,-2.5,41.5,-139,118,60.2,5.8,8,
-2026_17_LV_ARI,2026,17,2027-01-03,16:05,LV,ARI,State Farm Stadium,Home,,grass,-3,45.5,-165,139,57.0,1.4,0,
-2026_17_DET_CHI,2026,17,2027-01-03,16:25,DET,CHI,Soldier Field,Home,outdoors,grass,3.5,52.5,152,-181,44.1,6.8,12,
-2026_17_PHI_SF,2026,17,2027-01-03,16:25,PHI,SF,Levi's Stadium,Home,outdoors,grass,16.5,46.5,900,-1560,57.8,5.2,49,
-2026_17_DEN_NE,2026,17,2027-01-03,20:20,DEN,NE,Gillette Stadium,Home,outdoors,fieldturf,-3,39.5,-160,135,28.7,3.3,2,
-2026_17_HOU_GB,2026,17,2027-01-04,20:15,HOU,GB,Lambeau Field,Home,outdoors,grass,4.5,46.5,182,-218,33.8,7.0,30,
+2026_16_TB_ATL,2026,16,2026-12-27,13:00,TB,ATL,Mercedes-Benz Stadium,Home,closed,,-3,40.5,-176,148,39.5,1.7,47,indoors
+2026_16_CLE_BAL,2026,16,2026-12-27,13:00,CLE,BAL,M&T Bank Stadium,Home,outdoors,,3,42.5,128,-152,42.7,2.1,13,
+2026_16_LAC_MIA,2026,16,2026-12-27,13:00,LAC,MIA,Hard Rock Stadium,Home,outdoors,,-4.5,42.5,-225,187,79.0,6.5,10,
+2026_16_ARI_NO,2026,16,2026-12-27,13:00,ARI,NO,Caesars Superdome,Home,dome,,7.5,44.5,293,-367,57.3,11.3,0,indoors
+2026_16_NE_NYJ,2026,16,2026-12-27,13:00,NE,NYJ,MetLife Stadium,Home,outdoors,,2.5,41.5,109,-129,46.7,1.6,1,
+2026_16_CAR_PIT,2026,16,2026-12-27,13:00,CAR,PIT,Acrisure Stadium,Home,outdoors,,-3,42.5,-176,148,46.4,4.9,3,
+2026_16_TEN_LV,2026,16,2026-12-27,16:05,TEN,LV,Allegiant Stadium,Home,dome,grass,2.5,52.5,120,-141,58.0,2.1,0,indoors
+2026_16_SF_KC,2026,16,2026-12-27,16:25,SF,KC,GEHA Field at Arrowhead Stadium,Home,outdoors,grass,-1.5,47.5,-123,104,50.8,2.4,0,
+2026_16_JAX_DAL,2026,16,2026-12-27,20:20,JAX,DAL,AT&T Stadium,Home,,matrixturf,-3,56.5,-175,147,49.5,4.5,0,
+2026_16_NYG_DET,2026,16,2026-12-28,20:15,NYG,DET,Ford Field,Home,dome,fieldturf,6,50.5,236,-289,32.1,7.9,0,indoors
+2026_17_BAL_CIN,2026,17,2026-12-31,20:15,BAL,CIN,Paycor Stadium,Home,outdoors,fieldturf,7.5,50.5,300,-375,37.5,3.5,7,
+2026_17_WAS_JAX,2026,17,2027-01-02,16:30,WAS,JAX,EverBank Stadium,Home,outdoors,grass,7.5,46.5,320,-405,65.5,6.4,0,
+2026_17_KC_LAC,2026,17,2027-01-02,20:00,KC,LAC,SoFi Stadium,Home,dome,matrixturf,-8.5,46.5,-480,370,59.4,11.9,2,indoors
+2026_17_NO_ATL,2026,17,2027-01-03,13:00,NO,ATL,Mercedes-Benz Stadium,Home,,fieldturf,-3,44.5,-164,138,57.9,11.3,1,
+2026_17_SEA_CAR,2026,17,2027-01-03,13:00,SEA,CAR,Bank of America Stadium,Home,outdoors,grass,-3.5,45.5,-205,172,43.3,7.3,0,
+2026_17_IND_CLE,2026,17,2027-01-03,13:00,IND,CLE,Huntington Bank Field,Home,outdoors,grass,5.5,41.5,240,-295,39.7,5.6,2,
+2026_17_NYG_DAL,2026,17,2027-01-03,13:00,NYG,DAL,AT&T Stadium,Home,,matrixturf,2.5,52.5,108,-126,62.8,9.8,30,
+2026_17_BUF_MIA,2026,17,2027-01-03,13:00,BUF,MIA,Hard Rock Stadium,Home,outdoors,grass,-16.5,47.5,-2000,1100,73.8,15.2,2,
+2026_17_MIN_NYJ,2026,17,2027-01-03,13:00,MIN,NYJ,MetLife Stadium,Home,outdoors,fieldturf,-5.5,39.5,-215,180,39.4,7.2,2,
+2026_17_LA_TB,2026,17,2027-01-03,13:00,LA,TB,Raymond James Stadium,Home,outdoors,grass,-3.5,40.5,-190,160,71.2,13.2,0,
+2026_17_PIT_TEN,2026,17,2027-01-03,13:00,PIT,TEN,Nissan Stadium,Home,outdoors,grass,-1.5,39.5,-120,102,60.2,5.8,5,
+2026_17_LV_ARI,2026,17,2027-01-03,16:05,LV,ARI,State Farm Stadium,Home,,grass,,,,,57.0,1.4,0,
+2026_17_DET_CHI,2026,17,2027-01-03,16:25,DET,CHI,Soldier Field,Home,outdoors,grass,,,,,44.1,6.8,15,
+2026_17_PHI_SF,2026,17,2027-01-03,16:25,PHI,SF,Levi's Stadium,Home,outdoors,grass,,,,,57.8,5.2,48,
+2026_17_DEN_NE,2026,17,2027-01-03,20:20,DEN,NE,Gillette Stadium,Home,outdoors,fieldturf,,,,,28.7,3.3,3,
+2026_17_HOU_GB,2026,17,2027-01-04,20:15,HOU,GB,Lambeau Field,Home,outdoors,grass,,,,,33.8,7.0,32,
