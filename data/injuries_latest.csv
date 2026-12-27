@@ -49,14 +49,14 @@ Atlanta Falcons,Jam Miller,RB,Active,,,,2026-12-21T17:03Z,
 Atlanta Falcons,Jack Strand,QB,Active,,,,2026-12-21T17:03Z,
 Atlanta Falcons,Cameron Williams,OT,Active,,,,2026-12-21T17:03Z,
 Atlanta Falcons,Mike Ford Jr.,CB,Active,,,,2026-12-20T19:40Z,"Ford (back) has been ruled out for the remainder of Sunday's game against the Commanders, Will McFadden of the Falcons' official site reports."
-Baltimore Ravens,Lamar Jackson,QB,Injured Reserve,Thumb,Surgery,2027-01-10,2026-12-27T13:06Z,"Jackson (thumb) isn't expected to return to the Ravens' lineup this season, Adam Schefter of ESPN reports."
+Baltimore Ravens,Marlon Humphrey,CB,Questionable,Concussion,Not Specified,2026-12-27,2026-12-27T15:11Z,"Humphrey (concussion) remains listed questionable but is expected to play in Sunday's game against the Browns, Jamison Hensley of ESPN.com reports."
+Baltimore Ravens,Kyle Hamilton,S,Questionable,Groin,Not Specified,2026-12-27,2026-12-27T15:07Z,"Hamilton (groin) remains listed questionable but is expected to play in Sunday's game against the Browns, Jamison Hensley of ESPN.com reports."
+Baltimore Ravens,Lamar Jackson,QB,Injured Reserve,Thumb,Surgery,2027-02-15,2026-12-27T13:06Z,"The Ravens aren't expecting to reinstate Jackson (thumb) from injured reserve before the end of the season, sources around the league tell Adam Schefter of ESPN."
 Baltimore Ravens,Gage Larvadain,WR,Active,,,,2026-12-27T01:16Z,Larvadain was elevated from the practice squad to the Ravens' active roster Saturday.
 Baltimore Ravens,Mike Green,LB,Injured Reserve,Foot,Not Specified,2027-02-15,2026-12-27T01:12Z,The Ravens placed Green (foot) on injured reserve Saturday.
 Baltimore Ravens,Nate Wiggins,CB,Out,Concussion,Concussion,2026-12-31,2026-12-26T23:14Z,Wiggins (concussion) has been ruled out from suiting up Sunday versus the Browns.
 Baltimore Ravens,Jaylinn Hawkins,S,Out,Back,,2026-12-31,2026-12-26T23:07Z,Hawkins (back) has been ruled out for Sunday's clash against Cleveland.
 Baltimore Ravens,Roger Rosengarten,OT,Active,,,,2026-12-26T04:04Z,Rosengarten (concussion) doesn't have an injury designation for Sunday's Week 16 matchup against the Browns.
-Baltimore Ravens,Marlon Humphrey,CB,Questionable,Concussion,Not Specified,2026-12-27,2026-12-25T20:04Z,Humphrey (concussion) is questionable for Sunday's game against Cleveland.
-Baltimore Ravens,Kyle Hamilton,S,Questionable,Groin,Not Specified,2026-12-27,2026-12-25T20:00Z,Hamilton (groin) is listed as questionable for Sunday's game against Cleveland.
 Baltimore Ravens,Josh Cuevas,TE,Active,,,,2026-12-25T19:57Z,Cuevas (concussion) does not have an injury designation for Sunday's game against the Browns.
 Baltimore Ravens,Ethan Burke,LB,Active,,,,2026-12-24T20:58Z,
 Baltimore Ravens,Calais Campbell,DE,Active,,,,2026-12-24T20:58Z,
@@ -124,10 +124,10 @@ Carolina Panthers,Haynes King,QB,Active,,,,2026-12-20T17:07Z,"King (coach's deci
 Carolina Panthers,Feleipe Franks,TE,Injured Reserve,Wrist,Not Specified,2027-01-16,2026-12-20T00:55Z,"The Panthers placed Franks (wrist) on injured reserve Saturday, Darin Gantt of the team's official site reports."
 Carolina Panthers,Derrick Brown,DT,Active,,,,2026-12-18T22:17Z,Brown (calf) does not carry an injury designation into Sunday's game against Cincinnati.
 Carolina Panthers,Xavier Legette,WR,Injured Reserve,Knee,Not Specified,2027-01-16,2026-12-17T17:28Z,"Legette (knee) isn't eligible to play in Carolina's remaining four games of the regular season after the Panthers used their eighth and final designation to return from injured reserve on cornerback Jaycee Horn (quadriceps) on Wednesday, Darin Gantt of the team's official site reports."
+Chicago Bears,Kyle Monangai,RB,Doubtful,Knee - MCL,Sprain,2027-01-03,2026-12-27T14:33Z,"Monangai was diagnosed with an MCL sprain after undergoing an MRI and receiving additional medical opinions on his left knee following his exit from Friday's 21-19 win over the Packers, Ian Rapoport of NFL Network reports."
 Chicago Bears,Roschon Johnson,RB,Active,,,,2026-12-26T16:18Z,Johnson logged one tackle on special teams during Chicago's 21-19 win over Green Bay on Friday.
 Chicago Bears,Kalif Raymond,WR,Active,,,,2026-12-26T16:14Z,Raymond brought in two of three passes for seven yards and returned two punts for eight yards during the Bears' 21-19 win over the Packers on Friday.
 Chicago Bears,Sam Roush,TE,Active,,,,2026-12-26T16:06Z,Roush caught two of three targets for 15 yards during the Bears' 21-19 win over the Packers on Friday.
-Chicago Bears,Kyle Monangai,RB,Questionable,Knee,Not Specified,2027-01-03,2026-12-25T22:55Z,"Monangai will undergo an MRI on Saturday to determine the extent of the left knee injury that he suffered during Friday's 21-19 win against the Packers, Ian Rapoport of NFL Network reports. After initial testing, Monangai's ACL is intact, but the situation is less clear for his meniscus and MCL."
 Chicago Bears,Colston Loveland,TE,Active,,,,2026-12-25T22:25Z,Loveland caught three of five targets for 22 yards in Friday's 21-19 win over the Packers.
 Chicago Bears,Luther Burden III,WR,Active,,,,2026-12-25T22:20Z,Burden caught three of four targets for 22 yards in Friday's 21-19 win over Green Bay.
 Chicago Bears,Rome Odunze,WR,Active,,,,2026-12-25T22:17Z,Odunze caught both his targets for 16 yards and a touchdown in Friday's 21-19 win over the Packers.
@@ -327,7 +327,7 @@ Houston Texans,Trent Brown,OT,Active,,,,2026-12-20T17:42Z,Brown (finger) is acti
 Indianapolis Colts,Anthony Gould,WR,Active,,,,2026-12-27T07:03Z,Gould caught five of seven targets for 53 yards in Saturday's 41-23 loss to the Bengals.
 Indianapolis Colts,Tyler Warren,TE,Active,,,,2026-12-27T07:00Z,Warren caught seven of 10 targets for 83 yards and a touchdown in Saturday's 41-23 loss to the Bengals.
 Indianapolis Colts,Jonathan Taylor,RB,Active,,,,2026-12-27T06:55Z,Taylor carried the ball 13 times for 62 yards and a touchdown and caught one of two targets for three yards in Saturday's 41-23 loss to the Bengals.
-Indianapolis Colts,Anthony Richardson Sr.,QB,Active,,,,2026-12-27T01:51Z,"Colts head coach Shane Steichen said Saturday night that Richardson will start in Week 17 against the Browns, Kevin Bowen of 107.5 The Fan reports."
+Indianapolis Colts,Anthony Richardson Sr.,QB,Active,,,,2026-12-27T01:51Z,"Colts head coach Shane Steichen said after Saturday's 41-23 loss to the Bengals that Richardson will start Week 17 against the Browns, Kevin Bowen of 107.5 The Fan reports."
 Indianapolis Colts,Bernhard Raimann,OT,Questionable,Hip,Not Specified,2027-01-03,2026-12-27T00:26Z,Raimann (hip) is questionable to return to Saturday's game against the Bengals.
 Indianapolis Colts,Tanor Bortolini,C,Active,,,,2026-12-26T23:20Z,"Bortolini (ankle) has returned to Saturday's Week 16 battle against the Bengals, Kevin Bowen of 107.5 The Fan Indianapolis reports."
 Indianapolis Colts,Shane Buechele,QB,Out,Coach's Decision,Not Specified,2027-01-03,2026-12-26T20:20Z,Buechele (coach's decision) is inactive but will be the Colts' emergency third quarterback Saturday against the Bengals.
@@ -574,6 +574,8 @@ New Orleans Saints,Travis Etienne Jr.,RB,Active,,,,2026-12-21T01:55Z,Etienne rus
 New Orleans Saints,Chris Olave,WR,Active,,,,2026-12-21T00:06Z,Olave brought in three of six targets for 104 yards and a touchdown in the Saints' 32-20 win over the Buccaneers on Sunday.
 New Orleans Saints,Isaiah Stalbird,LB,Active,,,,2026-12-20T16:36Z,
 New Orleans Saints,Kelvin Banks Jr.,OT,Active,,,,2026-12-19T02:12Z,Banks (toe) does not carry an official injury designation ahead of Sunday's game at Tampa Bay.
+New York Giants,Dominic Zvada,PK,Active,,,,2026-12-27T14:54Z,"Zvada won't be called upon to handle kicking duties in Monday's game against the Lions, as head coach John Harbaugh noted earlier in the week that Ben Sauls will be elevated from the practice squad to serve as the Giants' kicker ""for this week,"" Dan Duggan of The Athletic reports."
+New York Giants,Ben Sauls,PK,Active,,,,2026-12-27T14:50Z,"Giants head coach John Harbaugh said that Sauls will be elevated from the practice squad to handle kicking duties in Monday's game at Detroit, Dan Duggan of The Athletic reports."
 New York Giants,Jon Runyan,G,Out,Knee,Not Specified,2027-01-03,2026-12-27T01:57Z,"Runyan (knee) has been ruled out for Monday's game against the Lions, Dan Salomone of the Giants' official site reports."
 New York Giants,Deonte Banks,CB,Out,Concussion,Concussion,2027-01-03,2026-12-27T00:34Z,"Banks (concussion) has been ruled out for Monday's game against the Lions, Dan Salomone of the Giants' official site reports."
 New York Giants,Paulson Adebo,CB,Out,Shoulder,Not Specified,2027-01-03,2026-12-27T00:31Z,"Adebo (shoulder) has been ruled out for Monday's game against the Lions, Dan Salomone of the Giants' official site reports."
@@ -585,11 +587,9 @@ New York Giants,Korie Black,CB,Active,,,,2026-12-24T01:16Z,"The Giants activated
 New York Giants,Jaxson Dart,QB,Injured Reserve,Knee - Meniscus,Surgery,2027-02-15,2026-12-23T20:41Z,"Giants head coach John Harbaugh confirmed that while Dart (knee) did some throwing Saturday and took part in rehab work during Wednesday's practice, nothing has changed regarding his long-term outlook, Jordan Raanan of ESPN.com reports."
 New York Giants,Devin Singletary,RB,Active,,,,2026-12-23T02:18Z,Singletary returned one kick for 24 yards during the Giants' 21-13 win over the Browns on Sunday.
 New York Giants,Jalin Hyatt,WR,Active,,,,2026-12-23T02:13Z,"Hyatt played 27 snaps (24 on offense, three on special teams) and failed to haul in his lone target during the Giants' 21-13 win over the Browns on Sunday."
-New York Giants,Ben Sauls,PK,Active,,,,2026-12-23T00:33Z,"Sauls reverted to the Giants' practice squad Monday, per the NFL's transaction log."
 New York Giants,Malachi Fields,WR,Active,,,,2026-12-22T02:50Z,Fields caught one of two targets for five yards during Sunday's 21-13 win versus the Browns.
 New York Giants,Von Miller,LB,Active,,,,2026-12-21T17:38Z,
 New York Giants,J.C. Davis,OT,Active,,,,2026-12-21T17:38Z,
-New York Giants,Dominic Zvada,PK,Active,,,,2026-12-21T17:38Z,
 New York Giants,Isaiah Likely,TE,Active,,,,2026-12-21T04:23Z,Likely caught two of five targets for 20 yards during Sunday's 21-13 win over Cleveland.
 New York Giants,Tyrone Tracy Jr.,RB,Active,,,,2026-12-21T02:25Z,Tracy rushed 12 times for 52 yards and a touchdown and brought in his only target for nine yards in the Giants' 21-13 win over the Browns on Sunday.
 New York Giants,J.J. McCarthy,QB,Active,,,,2026-12-21T01:35Z,McCarthy completed 11 of 18 passes for 133 yards with one touchdown and no interceptions and rushed seven times for minus-8 yards in the Giants' 21-13 win over the Browns on Sunday.
@@ -724,7 +724,7 @@ Seattle Seahawks,Ty Okada,S,Active,,,,2026-12-23T01:11Z,"Okada (knee) was estima
 Seattle Seahawks,George Holani,RB,Injured Reserve,Knee - MCL,Sprain,2027-01-03,2026-12-22T00:25Z,"Coach Mike Macdonald said Monday that the Seahawks will not designate Holani (knee) for return to practice from injured reserve ahead of their Week 16 matchup versus the Rams, Brady Henderson of ESPN.com reports."
 Seattle Seahawks,Jason Myers,PK,Active,,,,2026-12-20T17:49Z,Myers converted all four of his field-goal attempts and a PAT in the Seahawks' 25-17 win over the Eagles on Saturday.
 Seattle Seahawks,Jarran Reed,DT,Active,,,,2026-12-19T20:47Z,Reed (toe) is active for Saturday's game against Philadelphia.
-Tampa Bay Buccaneers,Bucky Irving,RB,Out,Personal,Not Specified,2027-01-03,2026-12-27T12:17Z,"Irving (personal) isn't expected to play again this season, according to Adam Schefter of ESPN."
+Tampa Bay Buccaneers,Bucky Irving,RB,Out,Personal,Not Specified,2027-02-15,2026-12-27T12:17Z,"Irving (personal) isn't expected to play again this season, according to Adam Schefter of ESPN."
 Tampa Bay Buccaneers,Alex Anzalone,LB,Questionable,Ankle,Not Specified,2026-12-27,2026-12-25T22:53Z,Anzalone (ankle) is listed as questionable for Sunday's game against Atlanta.
 Tampa Bay Buccaneers,Antoine Winfield Jr.,S,Out,Ankle,Not Specified,2027-01-03,2026-12-25T22:51Z,Winfield (ankle) has been ruled out for Sunday's game against the Falcons.
 Tampa Bay Buccaneers,Sean Tucker,RB,Active,,,,2026-12-25T21:12Z,Tucker will once again operate as the Buccaneers' top running back after Bucky Irving (personal/ankle) was ruled out for Sunday's game against the Falcons.
