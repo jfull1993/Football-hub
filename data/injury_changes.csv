@@ -3496,3 +3496,40 @@ detected_at,team,player,position,old_status,new_status,detail,comment
 2026-12-27 20:01 UTC,Cincinnati Bengals,Andrei Iosivas,WR,Active,REMOVED,,
 2026-12-27 20:01 UTC,Tampa Bay Buccaneers,Baker Mayfield,QB,Active,REMOVED,,
 2026-12-27 20:01 UTC,Tennessee Titans,K.J. Osborn,WR,Active,REMOVED,,
+2026-12-27 20:59 UTC,Arizona Cardinals,Josh Sweat,LB,NEW,Questionable,Not Specified,questionable
+2026-12-27 20:59 UTC,Baltimore Ravens,Kaimon Rucker,LB,NEW,Questionable,Concussion,Rucker is being evaluated for a concussion and is questionable to return to Sunday's game against the Browns.
+2026-12-27 20:59 UTC,Baltimore Ravens,Kyle Hamilton,S,Active,Questionable,Not Specified,"Hamilton (groin) has been ruled out for the rest of Sunday's game against the Browns, Sam Cohn of The Baltimore Sun reports."
+2026-12-27 20:59 UTC,Cleveland Browns,Denzel Boston,WR,NEW,Questionable,Not Specified,questionable
+2026-12-27 20:59 UTC,Kansas City Chiefs,Garrett Nussmeier,QB,Active,Out,Not Specified,Nussmeier (coach's decision) is inactive but will serve as the Chiefs' emergency third quarterback against the 49ers on Sunday.
+2026-12-27 20:59 UTC,Kansas City Chiefs,Harrison Butker,PK,Active,Out,Not Specified,Butker (coach's decision) is inactive for Sunday's game against the 49ers.
+2026-12-27 20:59 UTC,Kansas City Chiefs,Diego Pounds,OT,Active,Out,Not Specified,inactive
+2026-12-27 20:59 UTC,Kansas City Chiefs,Marcus Harris,DT,NEW,Out,Not Specified,inactive
+2026-12-27 20:59 UTC,Kansas City Chiefs,Fred Johnson,OT,NEW,Out,Not Specified,inactive
+2026-12-27 20:59 UTC,Kansas City Chiefs,Creed Humphrey,C,Questionable,Active,,
+2026-12-27 20:59 UTC,Los Angeles Chargers,Teair Tart,DT,NEW,Questionable,Not Specified,Tart (hamstring) is questionable to return to Sunday's game against the Dolphins.
+2026-12-27 20:59 UTC,Miami Dolphins,Jarrett Kingston,OT,NEW,Questionable,Not Specified,Kingston (knee) is questionable to return to Sunday's game against the Chargers.
+2026-12-27 20:59 UTC,Miami Dolphins,Jaylin Simpson,S,NEW,Questionable,,Simpson (knee) is questionable to return to Sunday's game against the Chargers.
+2026-12-27 20:59 UTC,New England Patriots,Cory Durden,DT,NEW,Questionable,,questionable
+2026-12-27 20:59 UTC,New England Patriots,Darius Muasau,LB,NEW,Questionable,Not Specified,"Muasau (shoulder) has been ruled out for the remainder of Sunday's game against the Jets, Doug Kyed of the Boston Herald reports."
+2026-12-27 20:59 UTC,New England Patriots,Christian Elliss,LB,NEW,Questionable,Not Specified,Elliss (head) has been ruled out for the rest of Sunday's game against the Jets.
+2026-12-27 20:59 UTC,New York Jets,Jordan Meredith,C,Questionable,Active,,"Meredith (knee) returned to Sunday's game against the Patriots, Brian Costello of the New York Post reports."
+2026-12-27 20:59 UTC,New York Jets,Garrett Wilson,WR,Questionable,Active,,"Wilson (hand) returned to Sunday's game against the Patriots, Brian Costello of the New York Post reports."
+2026-12-27 20:59 UTC,Pittsburgh Steelers,Jamel Dean,CB,NEW,Questionable,Not Specified,"Dean (quadriceps) is questionable to return to Sunday's game against the Panthers, Alan Saunders of SteelersNow.com reports."
+2026-12-27 20:59 UTC,San Francisco 49ers,Dre Greenlaw,LB,Questionable,Active,,"Greenlaw (neck) is active for Sunday's game against the Chiefs, Brooke Evans of the 49ers' official site reports."
+2026-12-27 20:59 UTC,San Francisco 49ers,Kurtis Rourke,QB,Active,Out,Not Specified,inactive
+2026-12-27 20:59 UTC,San Francisco 49ers,Khalid Kareem,DE,Active,Out,Not Specified,inactive
+2026-12-27 20:59 UTC,Tampa Bay Buccaneers,Josiah Trotter,LB,Active,Questionable,Not Specified,Trotter (knee) has been ruled out for the remainder of Sunday's game against the Falcons.
+2026-12-27 20:59 UTC,Tennessee Titans,Alontae Taylor,CB,NEW,Questionable,Concussion,questionable
+2026-12-27 20:59 UTC,Arizona Cardinals,Carson Beck,QB,Active,REMOVED,,
+2026-12-27 20:59 UTC,Baltimore Ravens,Devontez Walker,WR,Injured Reserve,REMOVED,,
+2026-12-27 20:59 UTC,Cleveland Browns,Toriano Pride Jr.,CB,Active,REMOVED,,
+2026-12-27 20:59 UTC,Kansas City Chiefs,Tyreke Smith,DE,Active,REMOVED,,
+2026-12-27 20:59 UTC,Kansas City Chiefs,Kahlil Benson,OT,Active,REMOVED,,
+2026-12-27 20:59 UTC,Los Angeles Chargers,Ladd McConkey,WR,Active,REMOVED,,
+2026-12-27 20:59 UTC,Miami Dolphins,Chris Bell,WR,Active,REMOVED,,
+2026-12-27 20:59 UTC,Miami Dolphins,Kevin Coleman Jr.,WR,Active,REMOVED,,
+2026-12-27 20:59 UTC,New England Patriots,Eli Raridon,TE,Active,REMOVED,,
+2026-12-27 20:59 UTC,New England Patriots,Behren Morton,QB,Active,REMOVED,,
+2026-12-27 20:59 UTC,New England Patriots,Caleb Lomu,OT,Injured Reserve,REMOVED,,
+2026-12-27 20:59 UTC,Pittsburgh Steelers,Zach Frazier,C,Active,REMOVED,,
+2026-12-27 20:59 UTC,Tennessee Titans,Peter Skoronski,G,Active,REMOVED,,
