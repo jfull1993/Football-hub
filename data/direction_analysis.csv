@@ -1,0 +1,175 @@
+factor,hit,label,n,roi,roi_se,section
+,0.4973,Model B over,2001,-0.0814,0.0208,1 direction
+,0.5436,Model B under,4005,0.01,0.0147,1 direction
+,0.5068,Model B+ over,2072,-0.0646,0.0204,1 direction
+,0.5474,Model B+ under,3780,0.014,0.0151,1 direction
+,0.4895,Model C over,1998,-0.0951,0.0208,1 direction
+,0.5443,Model C under,3917,0.0101,0.0149,1 direction
+,0.5046,Model D over,1974,-0.0684,0.0209,1 direction
+,0.5399,Model D under,3969,0.0026,0.0148,1 direction
+,0.4993,Model E over,2043,-0.078,0.0205,1 direction
+,0.5428,Model E under,3887,0.0055,0.0149,1 direction
+,0.5121,Model F over,2189,-0.0537,0.0199,1 direction
+,0.5492,Model F under,3636,0.0186,0.0154,1 direction
+,0.503,Model B over,1167,-0.0746,0.0271,1b strong
+,0.5515,Model B under,2361,0.0217,0.019,1b strong
+,0.5137,Model B+ over,1172,-0.0571,0.027,1b strong
+,0.5657,Model B+ under,2328,0.0436,0.0191,1b strong
+,0.5118,Model C over,1145,-0.0574,0.0274,1b strong
+,0.5498,Model C under,2297,0.0178,0.0193,1b strong
+,0.5013,Model D over,1177,-0.0788,0.027,1b strong
+,0.5474,Model D under,2382,0.0137,0.019,1b strong
+,0.5157,Model E over,1150,-0.0525,0.0273,1b strong
+,0.5494,Model E under,2359,0.0143,0.019,1b strong
+,0.5202,Model F over,1261,-0.0418,0.0261,1b strong
+,0.5574,Model F under,2275,0.0284,0.0193,1b strong
+,0.5021,Model B+ 2024 over,715,-0.0624,0.0351,2 season
+,0.5282,Model B+ 2024 under,1403,-0.0097,0.0252,2 season
+,0.5092,Model B+ 2025 over,1357,-0.0657,0.0251,2 season
+,0.5587,Model B+ 2025 under,2377,0.0279,0.0189,2 season
+,0.4808,Model E 2024 over,676,-0.1015,0.036,2 season
+,0.5142,Model E 2024 under,1443,-0.0346,0.0248,2 season
+,0.5084,Model E 2025 over,1367,-0.0664,0.025,2 season
+,0.5597,Model E 2025 under,2444,0.0292,0.0187,2 season
+,0.5019,Model F 2024 over,779,-0.0632,0.0336,2 season
+,0.5178,Model F 2024 under,1352,-0.0269,0.0257,2 season
+,0.5177,Model F 2025 over,1410,-0.0486,0.0247,2 season
+,0.5679,Model F 2025 under,2284,0.0454,0.0192,2 season
+,0.4569,Model B+ pass_yds over,116,-0.1364,0.0875,3 stat
+,0.4535,Model B+ pass_yds under,86,-0.1252,0.1046,3 stat
+,0.5,Model B+ rush_yds over,358,-0.0665,0.0498,3 stat
+,0.5408,Model B+ rush_yds under,1067,0.0175,0.0288,3 stat
+,0.5009,Model B+ rec_yds over,1098,-0.0641,0.0283,3 stat
+,0.5374,Model B+ rec_yds under,1684,0.0102,0.023,3 stat
+,0.536,Model B+ receptions over,500,-0.0475,0.0404,3 stat
+,0.5811,Model B+ receptions under,943,0.0289,0.0288,3 stat
+,0.5,Model F pass_yds over,138,-0.0544,0.0805,3 stat
+,0.5513,Model F pass_yds under,78,0.0293,0.109,3 stat
+,0.4975,Model F rush_yds over,402,-0.071,0.0469,3 stat
+,0.5417,Model F rush_yds under,1006,0.0217,0.0297,3 stat
+,0.5082,Model F rec_yds over,1163,-0.0502,0.0274,3 stat
+,0.5317,Model F rec_yds under,1625,0.0016,0.0234,3 stat
+,0.537,Model F receptions over,486,-0.0477,0.041,3 stat
+,0.5879,Model F receptions under,927,0.0442,0.029,3 stat
+,0.5078,pass_yds 2025,319,-0.0455,0.0526,4 all overs
+,0.4922,pass_yds 2025,319,-0.0778,0.0533,4 all unders
+,0.5078,pass_yds both,319,-0.0455,0.0526,4 all overs
+,0.4922,pass_yds both,319,-0.0778,0.0533,4 all unders
+,0.4845,rush_yds 2024,1034,-0.0956,0.0291,4 all overs
+,0.5155,rush_yds 2024,1034,-0.0332,0.0294,4 all unders
+,0.4812,rush_yds 2025,1037,-0.0999,0.0291,4 all overs
+,0.5188,rush_yds 2025,1037,-0.0149,0.0294,4 all unders
+,0.4829,rush_yds both,2071,-0.0977,0.0206,4 all overs
+,0.5171,rush_yds both,2071,-0.024,0.0208,4 all unders
+,0.4923,rec_yds 2024,2277,-0.0796,0.0196,4 all overs
+,0.5077,rec_yds 2024,2277,-0.0466,0.0198,4 all unders
+,0.4676,rec_yds 2025,2192,-0.1245,0.02,4 all overs
+,0.5324,rec_yds 2025,2192,0.0023,0.0202,4 all unders
+,0.4802,rec_yds both,4469,-0.1017,0.014,4 all overs
+,0.5198,rec_yds both,4469,-0.0226,0.0141,4 all unders
+,0.4615,receptions 2025,2171,-0.1294,0.0206,4 all overs
+,0.5385,receptions 2025,2171,-0.0018,0.0202,4 all unders
+,0.4615,receptions both,2171,-0.1294,0.0206,4 all overs
+,0.5385,receptions both,2171,-0.0018,0.0202,4 all unders
+,0.4899,ALL 2024,3311,-0.0846,0.0163,4 all overs
+,0.5101,ALL 2024,3311,-0.0424,0.0164,4 all unders
+,0.47,ALL 2025,5719,-0.1175,0.0125,4 all overs
+,0.53,ALL 2025,5719,-0.0068,0.0125,4 all unders
+,0.4773,ALL both,9030,-0.1054,0.0099,4 all overs
+,0.5227,ALL both,9030,-0.0198,0.0099,4 all unders
+1.0544,0.5221,Model B rush_yds fit 2024 test 2025 over raw,452,-0.0223,0.0441,5 correction
+1.0544,0.5199,Model B rush_yds fit 2024 test 2025 over corrected,552,-0.0258,0.0399,5 correction
+1.0544,0.5971,Model B rush_yds fit 2024 test 2025 under raw,273,0.1222,0.0559,5 correction
+1.0544,0.6033,Model B rush_yds fit 2024 test 2025 under corrected,184,0.1345,0.068,5 correction
+1.0421,0.4903,Model B rush_yds fit 2025 test 2024 over raw,412,-0.087,0.0462,5 correction
+1.0421,0.5021,Model B rush_yds fit 2025 test 2024 over corrected,482,-0.0641,0.0427,5 correction
+1.0421,0.538,Model B rush_yds fit 2025 test 2024 under raw,303,0.0054,0.0542,5 correction
+1.0421,0.5642,Model B rush_yds fit 2025 test 2024 under corrected,218,0.0477,0.0636,5 correction
+1.021,0.4794,Model B rec_yds fit 2024 test 2025 over raw,1264,-0.1034,0.0263,5 correction
+1.021,0.4798,Model B rec_yds fit 2024 test 2025 over corrected,1336,-0.1027,0.0256,5 correction
+1.021,0.5469,Model B rec_yds fit 2024 test 2025 under raw,320,0.0287,0.0528,5 correction
+1.021,0.5564,Model B rec_yds fit 2024 test 2025 under corrected,257,0.0456,0.0589,5 correction
+0.9809,0.5042,Model B rec_yds fit 2025 test 2024 over raw,1323,-0.0562,0.0257,5 correction
+0.9809,0.5041,Model B rec_yds fit 2025 test 2024 over corrected,1222,-0.0563,0.0268,5 correction
+0.9809,0.518,Model B rec_yds fit 2025 test 2024 under raw,361,-0.0181,0.0499,5 correction
+0.9809,0.5155,Model B rec_yds fit 2025 test 2024 under corrected,419,-0.0238,0.0463,5 correction
+1.0428,0.5214,Model B+ rush_yds fit 2024 test 2025 over raw,468,-0.0231,0.0433,5 correction
+1.0428,0.5171,Model B+ rush_yds fit 2024 test 2025 over corrected,555,-0.0312,0.0398,5 correction
+1.0428,0.5991,Model B+ rush_yds fit 2024 test 2025 under raw,222,0.1336,0.0622,5 correction
+1.0428,0.593,Model B+ rush_yds fit 2024 test 2025 under corrected,172,0.1174,0.0708,5 correction
+1.0301,0.5036,Model B+ rush_yds fit 2025 test 2024 over raw,417,-0.0617,0.046,5 correction
+1.0301,0.5032,Model B+ rush_yds fit 2025 test 2024 over corrected,475,-0.0625,0.043,5 correction
+1.0301,0.5576,Model B+ rush_yds fit 2025 test 2024 under raw,269,0.0467,0.0575,5 correction
+1.0301,0.5475,Model B+ rush_yds fit 2025 test 2024 under corrected,221,0.0222,0.0636,5 correction
+1.0171,0.4838,Model B+ rec_yds fit 2024 test 2025 over raw,1325,-0.0953,0.0257,5 correction
+1.0171,0.479,Model B+ rec_yds fit 2024 test 2025 over corrected,1384,-0.1033,0.0252,5 correction
+1.0171,0.5724,Model B+ rec_yds fit 2024 test 2025 under raw,304,0.0755,0.0538,5 correction
+1.0171,0.5802,Model B+ rec_yds fit 2024 test 2025 under corrected,262,0.0858,0.0578,5 correction
+0.9745,0.5094,Model B+ rec_yds fit 2025 test 2024 over raw,1376,-0.0469,0.0252,5 correction
+0.9745,0.5114,Model B+ rec_yds fit 2025 test 2024 over corrected,1226,-0.0425,0.0267,5 correction
+0.9745,0.5433,Model B+ rec_yds fit 2025 test 2024 under raw,335,0.0281,0.0518,5 correction
+0.9745,0.5434,Model B+ rec_yds fit 2025 test 2024 under corrected,403,0.0275,0.0471,5 correction
+1.0451,0.5224,Model C rush_yds fit 2024 test 2025 over raw,469,-0.0222,0.0432,5 correction
+1.0451,0.5214,Model C rush_yds fit 2024 test 2025 over corrected,560,-0.0234,0.0396,5 correction
+1.0451,0.6026,Model C rush_yds fit 2024 test 2025 under raw,234,0.1381,0.0604,5 correction
+1.0451,0.6108,Model C rush_yds fit 2024 test 2025 under corrected,167,0.1504,0.0713,5 correction
+1.0307,0.493,Model C rush_yds fit 2025 test 2024 over raw,430,-0.0821,0.0452,5 correction
+1.0307,0.4937,Model C rush_yds fit 2025 test 2024 over corrected,478,-0.08,0.0429,5 correction
+1.0307,0.5231,Model C rush_yds fit 2025 test 2024 under raw,260,-0.0236,0.0585,5 correction
+1.0307,0.5514,Model C rush_yds fit 2025 test 2024 under corrected,214,0.0295,0.0643,5 correction
+1.0204,0.4813,Model C rec_yds fit 2024 test 2025 over raw,1259,-0.0998,0.0264,5 correction
+1.0204,0.4788,Model C rec_yds fit 2024 test 2025 over corrected,1347,-0.1044,0.0255,5 correction
+1.0204,0.5506,Model C rec_yds fit 2024 test 2025 under raw,316,0.0356,0.0531,5 correction
+1.0204,0.5603,Model C rec_yds fit 2024 test 2025 under corrected,257,0.0529,0.0588,5 correction
+0.9784,0.5019,Model C rec_yds fit 2025 test 2024 over raw,1327,-0.0606,0.0257,5 correction
+0.9784,0.4992,Model C rec_yds fit 2025 test 2024 over corrected,1222,-0.0654,0.0268,5 correction
+0.9784,0.5242,Model C rec_yds fit 2025 test 2024 under raw,351,-0.0067,0.0506,5 correction
+0.9784,0.5167,Model C rec_yds fit 2025 test 2024 under corrected,420,-0.0218,0.0462,5 correction
+1.0536,0.5145,Model D rush_yds fit 2024 test 2025 over raw,447,-0.0364,0.0443,5 correction
+1.0536,0.5138,Model D rush_yds fit 2024 test 2025 over corrected,545,-0.0376,0.0402,5 correction
+1.0536,0.6,Model D rush_yds fit 2024 test 2025 under raw,275,0.1315,0.0557,5 correction
+1.0536,0.6064,Model D rush_yds fit 2024 test 2025 under corrected,188,0.1407,0.0672,5 correction
+1.0431,0.4844,Model D rush_yds fit 2025 test 2024 over raw,417,-0.0978,0.0459,5 correction
+1.0431,0.4878,Model D rush_yds fit 2025 test 2024 over corrected,490,-0.0911,0.0424,5 correction
+1.0431,0.5455,Model D rush_yds fit 2025 test 2024 under raw,297,0.0198,0.0547,5 correction
+1.0431,0.5333,Model D rush_yds fit 2025 test 2024 under corrected,225,-0.0098,0.063,5 correction
+1.0246,0.4802,Model D rec_yds fit 2024 test 2025 over raw,1262,-0.102,0.0264,5 correction
+1.0246,0.4736,Model D rec_yds fit 2024 test 2025 over corrected,1362,-0.1143,0.0254,5 correction
+1.0246,0.5705,Model D rec_yds fit 2024 test 2025 under raw,305,0.0737,0.0538,5 correction
+1.0246,0.5573,Model D rec_yds fit 2024 test 2025 under corrected,253,0.0475,0.0593,5 correction
+0.9792,0.4988,Model D rec_yds fit 2025 test 2024 over raw,1303,-0.0661,0.0259,5 correction
+0.9792,0.5008,Model D rec_yds fit 2025 test 2024 over corrected,1208,-0.0623,0.0269,5 correction
+0.9792,0.5027,Model D rec_yds fit 2025 test 2024 under raw,364,-0.0475,0.0497,5 correction
+0.9792,0.5094,Model D rec_yds fit 2025 test 2024 under corrected,424,-0.0383,0.0461,5 correction
+1.0516,0.5222,Model E rush_yds fit 2024 test 2025 over raw,473,-0.0215,0.0431,5 correction
+1.0516,0.5114,Model E rush_yds fit 2024 test 2025 over corrected,569,-0.0413,0.0393,5 correction
+1.0516,0.6008,Model E rush_yds fit 2024 test 2025 under raw,263,0.1341,0.057,5 correction
+1.0516,0.6185,Model E rush_yds fit 2024 test 2025 under corrected,173,0.1643,0.0697,5 correction
+1.0369,0.4737,Model E rush_yds fit 2025 test 2024 over raw,418,-0.1181,0.0458,5 correction
+1.0369,0.4768,Model E rush_yds fit 2025 test 2024 over corrected,495,-0.1123,0.0421,5 correction
+1.0369,0.5104,Model E rush_yds fit 2025 test 2024 under raw,288,-0.0475,0.0557,5 correction
+1.0369,0.5164,Model E rush_yds fit 2025 test 2024 under corrected,213,-0.0427,0.0648,5 correction
+1.021,0.4773,Model E rec_yds fit 2024 test 2025 over raw,1276,-0.1075,0.0262,5 correction
+1.021,0.4745,Model E rec_yds fit 2024 test 2025 over corrected,1372,-0.1126,0.0253,5 correction
+1.021,0.557,Model E rec_yds fit 2024 test 2025 under raw,307,0.0475,0.0538,5 correction
+1.021,0.5598,Model E rec_yds fit 2024 test 2025 under corrected,259,0.0554,0.0584,5 correction
+0.9801,0.4985,Model E rec_yds fit 2025 test 2024 over raw,1310,-0.0679,0.0259,5 correction
+0.9801,0.4976,Model E rec_yds fit 2025 test 2024 over corrected,1236,-0.0695,0.0266,5 correction
+0.9801,0.5282,Model E rec_yds fit 2025 test 2024 under raw,354,-0.0007,0.0505,5 correction
+0.9801,0.527,Model E rec_yds fit 2025 test 2024 under corrected,408,-0.006,0.047,5 correction
+1.0408,0.5259,Model F rush_yds fit 2024 test 2025 over raw,502,-0.0146,0.0418,5 correction
+1.0408,0.5226,Model F rush_yds fit 2024 test 2025 over corrected,574,-0.0208,0.0391,5 correction
+1.0408,0.5829,Model F rush_yds fit 2024 test 2025 under raw,211,0.107,0.0642,5 correction
+1.0408,0.5621,Model F rush_yds fit 2024 test 2025 under corrected,169,0.0645,0.0722,5 correction
+1.0158,0.5058,Model F rush_yds fit 2025 test 2024 over raw,429,-0.0578,0.0453,5 correction
+1.0158,0.5,Model F rush_yds fit 2025 test 2024 over corrected,456,-0.0685,0.0439,5 correction
+1.0158,0.5365,Model F rush_yds fit 2025 test 2024 under raw,274,0.0025,0.0571,5 correction
+1.0158,0.5556,Model F rush_yds fit 2025 test 2024 under corrected,243,0.039,0.0605,5 correction
+1.0014,0.4808,Model F rec_yds fit 2024 test 2025 over raw,1327,-0.1001,0.0257,5 correction
+1.0014,0.4798,Model F rec_yds fit 2024 test 2025 over corrected,1334,-0.102,0.0257,5 correction
+1.0014,0.5436,Model F rec_yds fit 2024 test 2025 under raw,298,0.0174,0.0546,5 correction
+1.0014,0.5427,Model F rec_yds fit 2024 test 2025 under corrected,293,0.0156,0.0551,5 correction
+0.9719,0.5053,Model F rec_yds fit 2025 test 2024 over raw,1405,-0.0545,0.025,5 correction
+0.9719,0.505,Model F rec_yds fit 2025 test 2024 over corrected,1311,-0.055,0.0258,5 correction
+0.9719,0.5517,Model F rec_yds fit 2025 test 2024 under raw,290,0.0415,0.0555,5 correction
+0.9719,0.543,Model F rec_yds fit 2025 test 2024 under corrected,372,0.0253,0.0492,5 correction
