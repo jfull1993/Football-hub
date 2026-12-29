@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projections - Football Data Hub</title>
+<script src="hub.js" defer></script>
+<style>
+:root{--bg:#f4f6f2;--card:#fff;--ink:#14201a;--muted:#55605a;--line:#d9ded8;--accent:#1f6f4a;--out-bg:#fbe3e0;--out:#8a1f11;--q-bg:#fff0cc;--q:#6b4a00;--ok-bg:#ddf0e4;--ok:#14502f;--gr-bg:#e8ece7;--gr:#34403a}
+@media (prefers-color-scheme:dark){:root{--bg:#101612;--card:#18211b;--ink:#e8efe9;--muted:#a3b0a7;--line:#2c3a31;--accent:#6fcf9b;--out-bg:#4a1d18;--out:#ffb4a8;--q-bg:#4a3a10;--q:#ffd98a;--ok-bg:#173a27;--ok:#9be3b9;--gr-bg:#243029;--gr:#c4d0c8}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.4}
+.wrap{max-width:1100px;margin:0 auto;padding:20px 16px 80px;display:flex;flex-direction:column;gap:16px}
+h1{margin:0;font-size:28px}h3{margin:0;font-size:16px}
+.muted{color:var(--muted);font-size:13px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:10px}
+.controls{display:flex;gap:10px;flex-wrap:wrap;align-items:flex-end}
+.controls label{display:flex;flex-direction:column;gap:3px}
+input,select,button{font:inherit;padding:8px 10px;min-height:40px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+input.px{width:90px}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th{text-align:left;font-size:12px;color:var(--muted);padding:6px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
+td{padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:middle}
+td.n,th.n{text-align:right;white-space:nowrap}
+tr.pick{cursor:pointer}
+tr.pick:hover td{background:var(--gr-bg)}
+tr.sel td{background:var(--gr-bg);font-weight:600}
+.pos{color:var(--ok);font-weight:600}.neg{color:var(--out);font-weight:600}
+.hubnote{padding:12px 14px;border-radius:10px;background:var(--q-bg);color:var(--q);font-size:14px}
+td:first-child,th:first-child{background:var(--card)}
+tr.pick:hover td:first-child,tr.sel td:first-child{background:var(--gr-bg)}
+@media (max-width:1024px){
+.tw table:not(.stack) td:first-child,.tw table:not(.stack) th:first-child{position:sticky;left:0;z-index:1;box-shadow:1px 0 0 var(--line)}
+}
+@media (max-width:640px){
+.wrap{padding:12px 10px 70px;gap:12px}
+h1{font-size:22px}h3{font-size:15px}
+.card{padding:12px;border-radius:10px}
+.controls{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.controls select,.controls input{width:100%;min-height:44px;font-size:16px}
+#q{grid-column:1/-1}
+table{font-size:12.5px}
+th{padding:5px 6px;font-size:11px}
+td{padding:6px 6px}
+table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+table.stack thead{display:none}
+table.stack tr{border:1px solid var(--line);border-radius:10px;margin-bottom:10px;padding:6px 10px;background:var(--card)}
+table.stack td{border:0;padding:3px 0;display:flex;gap:10px;justify-content:space-between;align-items:center;text-align:right}
+table.stack td:empty{display:none}
+table.stack td::before{content:attr(data-label);color:var(--muted);font-size:11px;text-align:left;flex:0 0 96px}
+table.stack td:first-child{font-weight:600}
+table.stack td .muted{display:inline}
+input.px{width:100px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div>
+    <h1>Projections</h1>
+    <div class="muted">The model's expected number for each player this week, and its chance of reaching each step (for example 60+ receiving yards). Tap a player to see the steps and compare them with a prediction-market price.</div>
+  </div>
+  <div class="card">
+    <div class="controls">
+      <label class="muted">Stat <select id="stat"></select></label>
+      <label class="muted">Game day <select id="day"></select></label>
+      <label class="muted">Sort <select id="sort"><option value="proj">Highest projection</option><option value="name">Player name</option></select></label>
+      <label class="muted">Fee per contract (cents) <input id="fee" type="number" inputmode="decimal" min="0" max="10" step="0.5" value="2"></label>
+      <label class="muted" style="flex:1 1 220px">Search player <input id="q" type="search" placeholder="For example Kelce" autocomplete="off"></label>
+    </div>
+    <div class="muted" id="note"></div>
+  </div>
+  <div id="detail"></div>
+  <div class="card">
+    <div class="tw" id="list"></div>
+  </div>
+</div>
+
+<script>
+const $ = id => document.getElementById(id);
+const esc = s => String(s === null || s === undefined ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const num = v => (v === "" || v === undefined || v === null ? null : (isNaN(Number(v)) ? null : Number(v)));
+const f1 = v => v === null ? "-" : String(Math.round(v * 10) / 10);
+function lsSet(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+function lsGet(k) { try { return localStorage.getItem(k) || ""; } catch (e) { return ""; } }
+function parseCSV(text) {
+  const rows = [];
+  let row = [], f = "", q = false;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (q) {
+      if (c === '"') { if (text[i + 1] === '"') { f += '"'; i++; } else { q = false; } } else { f += c; }
+    } else if (c === '"') { q = true; }
+    else if (c === ",") { row.push(f); f = ""; }
+    else if (c === "\n") { row.push(f); rows.push(row); row = []; f = ""; }
+    else if (c !== "\r") { f += c; }
+  }
+  if (f !== "" || row.length) { row.push(f); rows.push(row); }
+  const head = rows.shift() || [];
+  return rows.filter(r => r.length > 1 || r[0]).map(r => Object.fromEntries(head.map((h, i) => [h, r[i] === undefined ? "" : r[i]])));
+}
+async function loadCSV(path) {
+  const res = await fetch(path + "?t=" + Date.now(), { cache: "no-store" });
+  if (!res.ok) throw new Error(path + " not found (" + res.status + ")");
+  return parseCSV(await res.text());
+}
+function tbl(head, rows, nums, stack) {
+  nums = nums || [];
+  if (stack) rows = rows.map(r => { let i = 0; return r.replace(/<td(?=[ >])/g, m => '<td data-label="' + esc(head[i++] || "") + '"'); });
+  return '<table' + (stack ? ' class="stack"' : "") + '><thead><tr>' + head.map((h, i) => "<th" + (nums.indexOf(i) >= 0 ? ' class="n"' : "") + ">" + esc(h) + "</th>").join("") + "</tr></thead><tbody>" + rows.join("") + "</tbody></table>";
+}
+const td = (v, n, c) => "<td" + (n || c ? ' class="' + (n ? "n " : "") + (c || "") + '"' : "") + ">" + v + "</td>";
+function fmtDay(d) { const dt = new Date(d + "T12:00:00"); return isNaN(dt) ? d : dt.toLocaleDateString(undefined, { weekday: "short", month: "short", day: "numeric" }); }
+
+const STATS = { rec_yds: ["Receiving yards", "yds"], receptions: ["Receptions", "rec"], rush_yds: ["Rushing yards", "yds"], carries: ["Carries", "car"],
+  pass_yds: ["Passing yards", "yds"], completions: ["Completions", "comp"], pass_tds: ["Passing TDs", "TD"], anytime_td: ["Anytime touchdown", ""] };
+let PROPS = [], LAD = {}, SEL = "";
+
+function chanceCell(p) { return p === null ? "-" : Math.round(p * 100) + "%"; }
+function ladderHTML(r) {
+  const fee = num($("fee").value) || 0;
+  const unit = STATS[r.stat][1];
+  let steps = LAD[r.gsis_id + "|" + r.stat] || [];
+  if (r.stat === "anytime_td") steps = [{ x: 1, p: r.proj }];
+  if (!steps.length) return '<div class="muted">No step chances are saved for this prop yet.</div>';
+  const rows = steps.map(s => {
+    const yes = s.p * 100, no = 100 - yes;
+    const yw = Math.floor(yes - fee), nw = Math.floor(no - fee);
+    return '<tr data-x="' + s.x + '" data-p="' + s.p + '">' + td(esc(r.stat === "anytime_td" ? "Scores a touchdown" : s.x + "+ " + unit)) + td(chanceCell(s.p), 1) + td(yw > 0 ? "up to " + yw + "\u00A2" : "-", 1) +
+      td(nw > 0 ? "up to " + nw + "\u00A2" : "-", 1) + '<td class="n"><input class="px" type="number" inputmode="decimal" min="1" max="99" step="1" placeholder="Yes price" aria-label="Yes contract price in cents"></td>' + '<td class="n edge muted">-</td></tr>';
+  });
+  return tbl(["Step", "Model chance", "Buy Yes at", "Buy No at", "Market Yes price (\u00A2)", "Gap"], rows, [1, 2, 3, 4, 5], true);
+}
+function drawDetail() {
+  const r = PROPS.find(p => p.key === SEL);
+  if (!r) { $("detail").innerHTML = ""; return; }
+  const bits = [];
+  bits.push("Projected " + f1(r.proj) + (STATS[r.stat][1] ? " " + STATS[r.stat][1] : ""));
+  if (r.lo !== null && r.hi !== null) bits.push("likely range " + f1(r.lo) + " to " + f1(r.hi));
+  if (r.bookLine !== null) bits.push("sportsbook line " + r.bookLine + (r.pBook !== null ? ", model chance of the Over " + chanceCell(r.pBook) : ""));
+  $("detail").innerHTML = '<div class="card"><h3>' + esc(r.name) + ' <span class="muted">' + esc(r.pos) + " \u00B7 " + esc(r.team) + " " + (r.home ? "vs" : "@") + " " + esc(r.opp) + " \u00B7 " + esc(fmtDay(r.day)) + " \u00B7 " + esc(STATS[r.stat][0]) + "</span></h3>" +
+    '<div>' + esc(bits.join(" \u00B7 ")) + "</div>" +
+    '<div class="tw">' + ladderHTML(r) + "</div>" +
+    '<div class="muted">"Buy Yes at" is the highest price in cents that still leaves the model at least break-even after the fee. Type the market price to see the gap. The model has not beaten the sportsbook on average in testing, so treat a gap of a few cents as noise and look for big ones. Fees are charged per contract and differ by platform, so change the fee above if yours is different.</div></div>';
+}
+function edgeFor(price, p, fee) {
+  const yes = 100 * p - price - fee, no = price - 100 * p - fee;
+  if (yes > 0) return '<span class="pos">Yes +' + f1(yes) + "\u00A2</span>";
+  if (no > 0) return '<span class="pos">No +' + f1(no) + "\u00A2</span>";
+  return "none";
+}
+function draw() {
+  const stat = $("stat").value, day = $("day").value, q = $("q").value.trim().toLowerCase(), sort = $("sort").value;
+  lsSet("hubProjStat", stat);
+  let list = PROPS.filter(r => r.stat === stat && (!day || r.day === day) && (!q || r.name.toLowerCase().indexOf(q) >= 0));
+  list.sort((a, b) => sort === "name" ? a.name.localeCompare(b.name) : (b.proj - a.proj));
+  list = list.slice(0, 120);
+  const isTd = stat === "anytime_td";
+  const head = isTd ? ["Player", "Game", "Chance to score", "Sportsbook price"] : ["Player", "Game", "Projected", "Likely range", "Sportsbook line", "Chance of Over"];
+  const rows = list.map(r => '<tr class="pick' + (r.key === SEL ? " sel" : "") + '" data-key="' + esc(r.key) + '">' +
+    td(esc(r.name) + ' <span class="muted">' + esc(r.pos) + " \u00B7 " + esc(r.team) + "</span>") + td((r.home ? "vs " : "@ ") + esc(r.opp) + ' <span class="muted">' + esc(fmtDay(r.day)) + "</span>") +
+    (isTd ? td(chanceCell(r.proj), 1) + td("-", 1) :
+      td(f1(r.proj), 1) + td(r.lo !== null && r.hi !== null ? f1(r.lo) + " - " + f1(r.hi) : "-", 1) + td(r.bookLine === null ? "-" : r.bookLine, 1) + td(r.pBook === null ? "-" : chanceCell(r.pBook), 1)) + "</tr>");
+  $("list").innerHTML = rows.length ? tbl(head, rows, isTd ? [2, 3] : [2, 3, 4, 5], true) : '<div class="muted">No players match.</div>';
+}
+async function init() {
+  $("stat").innerHTML = Object.keys(STATS).map(s => '<option value="' + s + '">' + STATS[s][0] + "</option>").join("");
+  const saved = lsGet("hubProjStat");
+  $("stat").value = STATS[saved] ? saved : "rec_yds";
+  let props = [], pb = [], lad = [];
+  try { props = await loadCSV("data/props.csv"); } catch (e) {}
+  try { pb = await loadCSV("data/props_b.csv"); } catch (e) {}
+  try { lad = await loadCSV("data/props_ladder.csv"); } catch (e) {}
+  if (!props.length) { $("note").textContent = "No upcoming props yet. They appear once the weekly data run has finished."; return; }
+  const bmap = {};
+  pb.forEach(r => { bmap[r.gsis_id + "|" + r.stat] = r; });
+  lad.forEach(r => { (LAD[r.gsis_id + "|" + r.stat] = LAD[r.gsis_id + "|" + r.stat] || []).push({ x: +r.threshold, p: +r.p_at_least }); });
+  Object.keys(LAD).forEach(k => LAD[k].sort((a, b) => a.x - b.x));
+  const seen = new Set();
+  props.forEach(r => {
+    if (!STATS[r.stat]) return;
+    const key = r.game_id + "|" + r.gsis_id + "|" + r.stat;
+    if (seen.has(key)) return;
+    seen.add(key);
+    const b = bmap[r.gsis_id + "|" + r.stat];
+    const proj = b && num(b.b_mean) !== null ? num(b.b_mean) : num(r.mean);
+    if (proj === null) return;
+    PROPS.push({ key, gsis_id: r.gsis_id, name: r.name, pos: r.pos, team: r.team, opp: r.opp, home: r.home === "Y", day: r.gameday, stat: r.stat, proj,
+      lo: b ? num(b.b_floor) : num(r.floor), hi: b ? num(b.b_ceiling) : num(r.ceiling), bookLine: b ? num(b.book_line) : null, pBook: b ? num(b.b_p_at_book) : null });
+  });
+  const days = Array.from(new Set(PROPS.map(r => r.day))).sort();
+  $("day").innerHTML = '<option value="">All days</option>' + days.map(d => '<option value="' + d + '">' + esc(fmtDay(d)) + "</option>").join("");
+  $("note").textContent = PROPS.length + " projections. " + (lad.length ? "" : "The step chances (60+ yards and so on) have not been built yet; run the Projection steps workflow in GitHub Actions.");
+  ["stat", "day", "sort"].forEach(id => $(id).addEventListener("change", () => { draw(); }));
+  $("q").addEventListener("input", draw);
+  $("fee").addEventListener("input", drawDetail);
+  document.body.addEventListener("input", ev => {
+    const t = ev.target;
+    if (!(t instanceof HTMLInputElement) || !t.classList.contains("px")) return;
+    const tr = t.closest("tr"), cell = tr && tr.querySelector(".edge");
+    if (!cell) return;
+    const price = num(t.value), fee = num($("fee").value) || 0;
+    cell.innerHTML = price === null ? "-" : edgeFor(price, +tr.dataset.p, fee);
+    cell.classList.toggle("muted", price === null);
+  });
+  document.body.addEventListener("click", ev => {
+    const t = ev.target instanceof HTMLElement ? ev.target : null;
+    const row = t && t.closest("tr[data-key]");
+    if (!row) return;
+    SEL = row.dataset.key;
+    drawDetail(); draw();
+    $("detail").scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+  draw();
+}
+init();
+</script>
+</body>
+</html>
