@@ -58,12 +58,30 @@ def flt(v):
 
 
 # ------------------------------------------------------------------ games, rest, travel, referees
+OFFICIALS_URL = "https://github.com/nflverse/nflverse-data/releases/download/officials/officials.csv"
+
+
+def officials_referees():
+    """game_id -> head referee from the nflverse officials file (the schedule file leaves many recent games blank)."""
+    out = {}
+    try:
+        for r in csv.DictReader(io.StringIO(get(OFFICIALS_URL).decode("utf-8"))):
+            if (r.get("position") or "").strip().lower() in ("referee", "r") and r.get("official_name"):
+                out[r["game_id"]] = r["official_name"].strip()
+    except Exception as e:
+        print("  officials file not available, using the schedule file only: " + str(e)[:100])
+    return out
+
+
 def load_all_games():
     text = get(GAMES_URL).decode("utf-8")
+    refs = officials_referees()
     out = []
     for g in csv.DictReader(io.StringIO(text)):
         if g.get("game_type") not in (None, "", "REG"):
             continue
+        if not (g.get("referee") or "").strip() and refs.get(g.get("game_id")):
+            g["referee"] = refs[g["game_id"]]
         out.append(g)
     return out
 
