@@ -8,15 +8,17 @@ What is added to the standard grade:
   Opponent-adjusted EPA   each game's EPA is moved up or down by how tough that defense has been to every other quarterback
   Rushing EPA             points added on designed quarterback runs (scrambles are already in the dropbacks), per dropback
   Interception-worthy     share of throws charted as interception-worthy (FTN charting), a steadier read than actual interceptions
+  Pressure-to-sack rate   share of pressures (Pro Football Reference charting) that ended in a sack, how he handles pressure
+  Bad-throw rate          share of throws charted as not catchable with normal effort (Pro Football Reference charting)
 And these are shown for context but do not change the grade:
   Hit or sack rate        sacks plus quarterback hits per dropback (a line and pocket measure)
   Play-action, throwaway, out-of-pocket and receiver-drop rates (FTN charting)
   Time to throw, aggressiveness, average intended air yards (NFL Next Gen Stats)
-  Pressure rate, blitz rate faced, share of pressures that became sacks, bad-throw rate (Pro Football Reference charting)
+  Pressure rate and blitz rate faced (Pro Football Reference charting)
   Contested-ball rate and completion rate on contested throws (FTN charting)
 
-Weights: adjusted EPA 40, completion over expected 15, success rate 10, rushing EPA 10, sack rate 5, turnover rate 5,
-interception-worthy rate 10, explosive rate 5. If a source is missing for a game, its weight is spread over the rest.
+Weights: adjusted EPA 35, completion over expected 15, success rate 10, rushing EPA 10, sack rate 3, pressure-to-sack rate 4,
+turnover rate 5, interception-worthy rate 8, bad-throw rate 5, explosive rate 5. If a source is missing for a game, its weight is spread over the rest.
 Every extra source is optional: if a download fails the run carries on and says so in the log."""
 import csv
 import io
@@ -36,8 +38,9 @@ NGS_URLS = [BASE + "nextgen_stats/ngs_passing.csv.gz", BASE + "nextgen_stats/ngs
 SHRINK = 100  # dropbacks of league-average play mixed into each defense's number, so early weeks are not over-trusted
 
 # metric -> (weight, +1 higher is better / -1 lower is better, short name for its component grade)
-PLUS = {"adj_epa_db": (0.40, 1, "g_aepa"), "cpoe": (0.15, 1, "g_cpoe"), "success": (0.10, 1, "g_succ"), "rush_epa_db": (0.10, 1, "g_rush"),
-        "sack_rate": (0.05, -1, "g_sack"), "to_rate": (0.05, -1, "g_to"), "iw_rate": (0.10, -1, "g_iw"), "expl_rate": (0.05, 1, "g_expl")}
+PLUS = {"adj_epa_db": (0.35, 1, "g_aepa"), "cpoe": (0.15, 1, "g_cpoe"), "success": (0.10, 1, "g_succ"), "rush_epa_db": (0.10, 1, "g_rush"),
+        "sack_rate": (0.03, -1, "g_sack"), "p2s_rate": (0.04, -1, "g_p2s"), "to_rate": (0.05, -1, "g_to"), "iw_rate": (0.08, -1, "g_iw"),
+        "bad_rate": (0.05, -1, "g_bad"), "expl_rate": (0.05, 1, "g_expl")}
 INFO = ["hit_rate", "pa_rate", "ta_rate", "drop_rate", "oop_rate", "ttt", "aggr", "iay", "press_rate", "p2s_rate", "blitz_rate", "bad_rate", "co_rate", "co_cmp"]
 CORE = ["epa_db", "cpoe", "success", "sack_rate", "to_rate", "expl_rate"]
 NEW = ["adj_epa_db", "rush_epa_db", "rushes", "iw_rate"] + INFO
