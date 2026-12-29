@@ -52,7 +52,7 @@ NGSR_URLS = [BASE + "nextgen_stats/ngs_receiving.csv.gz", BASE + "nextgen_stats/
 PART_URLS = [BASE + "pbp_participation/pbp_participation_{y}.csv", BASE + "pbp_participation/pbp_participation_{y}.csv.gz"]
 GT_LOW, GT_HIGH = 0.05, 0.95  # win probability outside this range is garbage time
 NGS_URLS = [BASE + "nextgen_stats/ngs_passing.csv.gz", BASE + "nextgen_stats/ngs_passing.csv"]
-FFO_URLS = [BASE + "ff_opportunity/ff_opportunity_{y}.csv", BASE + "ff_opportunity/ff_opportunity_{y}.csv.gz"]
+FFO_URLS = ["https://github.com/ffverse/ffopportunity/releases/download/latest-data/ep_weekly_{y}.csv", "https://github.com/ffverse/ffopportunity/releases/download/latest-data/ep_weekly_{y}.csv.gz"]
 SHRINK = 100  # dropbacks of league-average play mixed into each defense's number, so early weeks are not over-trusted
 
 # metric -> (weight, +1 higher is better / -1 lower is better, short name for its component grade)
@@ -237,7 +237,7 @@ def load_part(y):
 
 
 def load_ffo(years):
-    """Fantasy points and expected fantasy points by (season, week, gsis_id), from nflverse ff_opportunity. Returns {} if missing."""
+    """Fantasy points and expected fantasy points by (season, week, gsis_id), from the ffverse ffopportunity releases. Returns {} if missing."""
     out = {}
     for y in years:
         try:
