@@ -315,7 +315,49 @@ function renderTeams() {
   $("tOut").innerHTML = "<h3>" + esc(t) + " in " + ($("season").value || "all seasons") + "</h3>" + tbl(SUM_HEAD.map((h, i) => i === 0 ? "Split" : h), split, [1, 2, 3, 4, 5, 6, 7]) +
     '<h3 style="margin-top:8px">Season over season</h3>' + tbl(SUM_HEAD.map((h, i) => i === 0 ? "Season" : h), bySeason, [1, 2, 3, 4, 5, 6, 7]) +
     '<h3 style="margin-top:8px">By referee (' + ($("season").value || "all seasons") + ", every referee who has worked this team's games)</h3>" + (byRef.length ? tbl(SUM_HEAD.map((h, i) => i === 0 ? "Referee" : h), byRef, [1, 2, 3, 4, 5, 6, 7]) : '<div class="muted">Not enough games with the same referee yet.</div>') +
+    '<div id="tPen"></div>' +
     '<div class="muted">"Vs spread" counts a win when the team beat the betting spread. "Avg vs spread" is how many points per game the team beat (+) or missed (-) the market expectation by. Over-Under compares total points with the game total.</div>';
+  teamPens(t, all.filter(v => baseScope(v.g)));
+}
+
+/* Penalties in the selected team's games, by referee and game by game */
+function teamPens(t, views) {
+  loadPens().then(() => {
+    const box = $("tPen");
+    if (!box || $("tTeam").value !== t) return;
+    if (PENFAIL || !Object.keys(PEN).length) { box.innerHTML = ""; return; }
+    const label = $("season").value || "all seasons";
+    const gs = views.map(v => v.g).filter(g => penGame(g));
+    if (!gs.length) { box.innerHTML = '<h3 style="margin-top:8px">Penalties in ' + esc(t) + " games</h3><div class=\"muted\">No penalty data for these games yet.</div>"; return; }
+    const lg = penAgg(G.filter(g => g.played && baseScope(g) && penGame(g)));
+    const half = lg.n ? lg.flags / lg.n / 2 : 0;
+    const flagsOf = games => { let m = 0, o = 0; games.forEach(g => (PEN[g.game_id] || []).forEach(r => { if (r.team === t) m += r.flags; else o += r.flags; })); return { m, o }; };
+    const row = (name, games, base) => {
+      const a = penAgg(games), f = flagsOf(games), n = a.n;
+      const cell = (v, l) => n ? '<td class="n">' + r1(v / n) + (lg.n ? ' <span class="muted">(' + sg(v / n - l) + ")</span>" : "") + "</td>" : td("-", 1);
+      return "<tr" + (base ? ' class="base"' : "") + ">" + td(esc(name)) + td(n, 1) + PEN_COLS.map(c => cell(a[c[1]], lg.n ? lg[c[1]] / lg.n : 0)).join("") + cell(f.m, half) + cell(f.o, half) + "</tr>";
+    };
+    const byRef = {};
+    gs.forEach(g => { const k = g.referee || "Not recorded"; (byRef[k] = byRef[k] || []).push(g); });
+    const refRows = [row("All " + t + " games", gs, true)].concat(Object.keys(byRef).sort((x, y) => byRef[y].length - byRef[x].length).map(k => row(k, byRef[k], false)));
+    const head = ["Referee", "Games"].concat(PEN_COLS.map(c => c[0]), [t + " flags", "Opponent flags"]);
+    const nums = head.map((h, i) => i).slice(1);
+    const sorted = gs.slice().sort((a, b) => b.gameday.localeCompare(a.gameday));
+    const shown = sorted.slice(0, 40);
+    const gl = shown.map(g => {
+      const v = teamView(g, t), rows = PEN[g.game_id];
+      const mine = rows.filter(r => r.team === t).reduce((a, r) => a + r.flags, 0), theirs = rows.filter(r => r.team !== t).reduce((a, r) => a + r.flags, 0);
+      const parts = Object.keys(PEN_SHORT).map(k => [k, rows.reduce((a, r) => a + (r[k] || 0), 0)]).filter(x => x[1]).map(x => x[1] + " " + PEN_SHORT[x[0]]);
+      return "<tr>" + td(esc(fmtDay(g.gameday))) + td((v.home ? "vs " : "@ ") + esc(v.opp)) + td(esc(g.referee || "not recorded")) + td(mine + theirs, 1) + td(mine, 1) + td(theirs, 1) + td(esc(parts.join(", "))) + "</tr>";
+    });
+    const missing = views.length - gs.length;
+    box.innerHTML = '<h3 style="margin-top:8px">Penalties in ' + esc(t) + " games, by referee (" + esc(label) + ")</h3>" +
+      tbl(head, refRows, nums) +
+      '<div class="muted">Per game, both teams combined, except the last two columns (one team each). The number in brackets is the difference from the league average per game' +
+      (missing > 0 ? ". " + missing + " of this team's games have no penalty data yet." : ".") + "</div>" +
+      '<h3 style="margin-top:8px">Penalties game by game' + (sorted.length > shown.length ? " (latest " + shown.length + ")" : "") + "</h3>" +
+      tbl(["Date", "Opponent", "Referee", "All flags", t + " flags", "Opponent flags", "Calls"], gl, [3, 4, 5], true);
+  });
 }
 
 /* ---------- Players ---------- */
