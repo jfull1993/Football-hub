@@ -8,9 +8,12 @@ Writes:
 
 Everything is rebuilt each run. If a season's player file cannot be loaded, that season is skipped and the rest is kept."""
 import csv
+import datetime
 import io
+import json
 import os
 import sys
+import time
 
 from fetch_splits import GAMES_URL, YEARS_BACK, current_season, get, load_stats, norm_team, to_float
 
@@ -41,6 +44,68 @@ def num_text(v):
 
 def clean(v):
     return "" if v is None else str(v).strip()
+
+
+OFFICIALS_URL = "https://github.com/nflverse/nflverse-data/releases/download/officials/officials.csv"
+ESPN = "https://site.api.espn.com/apis/site/v2/sports/football/nfl/"
+ESPN_TEAM = {"WSH": "WAS", "JAC": "JAX", "LAR": "LA", "STL": "LA", "SD": "LAC", "OAK": "LV"}
+
+
+def officials_referees():
+    """game_id -> head referee, from the nflverse officials file (it covers every game that has been played)."""
+    out = {}
+    try:
+        text = get(OFFICIALS_URL).decode("utf-8")
+        for r in csv.DictReader(io.StringIO(text)):
+            if (r.get("position") or "").strip().lower() in ("referee", "r") and r.get("official_name"):
+                out[r["game_id"]] = r["official_name"].strip()
+    except Exception as e:
+        print("  officials file not available: " + str(e)[:100])
+    return out
+
+
+def espn_json(path):
+    return json.loads(get(ESPN + path).decode("utf-8"))
+
+
+def espn_fill(rows):
+    """For games still without a referee that are close to now, ask ESPN (it lists the crew once the NFL assigns it)."""
+    today = datetime.date.today()
+    need = [r for r in rows if not r["referee"] and r["gameday"]
+            and abs((datetime.date.fromisoformat(r["gameday"]) - today).days) <= 9]
+    if not need:
+        return 0
+    found = 0
+    by_day = {}
+    for r in need:
+        by_day.setdefault(r["gameday"], []).append(r)
+    for day, rs in sorted(by_day.items()):
+        try:
+            sb = espn_json("scoreboard?dates=" + day.replace("-", ""))
+        except Exception as e:
+            print("  ESPN scoreboard " + day + ": " + str(e)[:80])
+            continue
+        events = {}
+        for ev in sb.get("events") or []:
+            comp = (ev.get("competitions") or [{}])[0]
+            teams = frozenset(ESPN_TEAM.get(t["team"]["abbreviation"], t["team"]["abbreviation"]) for t in comp.get("competitors") or [])
+            events[teams] = ev["id"]
+        for r in rs:
+            eid = events.get(frozenset([r["home"], r["away"]]))
+            if not eid:
+                continue
+            try:
+                info = (espn_json("summary?event=" + str(eid)).get("gameInfo") or {}).get("officials") or []
+            except Exception:
+                continue
+            for o in info:
+                pos = ((o.get("position") or {}).get("displayName") or (o.get("position") or {}).get("name") or "").lower()
+                if pos == "referee" and (o.get("fullName") or o.get("displayName")):
+                    r["referee"] = (o.get("fullName") or o.get("displayName")).strip()
+                    found += 1
+                    break
+            time.sleep(0.3)
+    return found
 
 
 def load_all_games(first_season):
@@ -124,6 +189,17 @@ def main():
         print("No games loaded; nothing written.")
         sys.exit(1)
     grows = sorted((game_row(g) for g in games), key=lambda r: (r["gameday"], r["gametime"]))
+    refs = officials_referees()
+    filled = 0
+    for r in grows:
+        if not r["referee"] and refs.get(r["game_id"]):
+            r["referee"] = refs[r["game_id"]]
+            filled += 1
+    print(f"Referees: filled {filled} blank games from the officials file.")
+    try:
+        print(f"Referees: found {espn_fill(grows)} more from ESPN (games within about a week).")
+    except Exception as e:
+        print("  ESPN referee lookup skipped: " + str(e)[:100])
     write_csv(GAMES_OUT, GAME_FIELDS, grows)
     print(f"Saved {len(grows)} games ({this_season - GAME_YEARS + 1} to {this_season}).")
 
