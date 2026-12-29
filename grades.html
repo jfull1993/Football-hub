@@ -45,6 +45,23 @@ tr.pick:hover td:first-child,tr.sel td:first-child{background:var(--gr-bg)}
 .chips button:disabled{opacity:.45;cursor:default;color:var(--muted)}
 details summary{cursor:pointer;font-weight:600}
 details p{margin:8px 0 0}
+dl.gl{margin:10px 0 0;display:grid;gap:10px}
+dl.gl dt{font-weight:700;font-size:14px}
+dl.gl dd{margin:2px 0 0;font-size:13px;color:var(--muted)}
+dl.gl dd b{color:var(--ink)}
+.tags{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.tag{display:inline-flex;align-items:center;gap:6px;padding:4px 6px 4px 10px;border-radius:999px;border:1px solid var(--line);font-size:13px;font-weight:600}
+.tag i{width:10px;height:10px;border-radius:50%;display:inline-block}
+.tag button{min-height:0;padding:0 6px;border:0;background:none;color:var(--muted);cursor:pointer;font-size:16px;line-height:1}
+button.sm{min-height:34px;padding:2px 12px;border-radius:999px;cursor:pointer;font-size:13px;font-weight:600;color:var(--accent)}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.tile{border:1px solid var(--line);border-radius:10px;padding:8px 10px}
+.tile b{display:block;font-size:16px}
+.tile span{font-size:12px;color:var(--muted)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media (max-width:640px){.two{grid-template-columns:1fr}}
+#cv svg{display:block;width:100%}
+#cv text{fill:var(--muted);font-size:11px}
 @media (max-width:1024px){
 .tw table:not(.stack) td:first-child,.tw table:not(.stack) th:first-child{position:sticky;left:0;z-index:1;box-shadow:1px 0 0 var(--line)}
 }
@@ -55,7 +72,8 @@ h1{font-size:22px}h3{font-size:15px}
 .controls{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .controls select,.controls input{width:100%;min-height:44px;font-size:16px}
 .controls input[type=checkbox]{width:20px;min-height:0}
-#q{grid-column:1/-1}
+#q,#addp{grid-column:1/-1}
+.controls input[list]{width:100%}
 table{font-size:12.5px}
 th{padding:5px 6px;font-size:11px}
 td{padding:6px 6px}
@@ -80,14 +98,35 @@ table.stack td .muted{display:inline}
     <div class="chips" id="chips" role="group" aria-label="Position"></div>
     <div class="controls">
       <label class="muted">Season <select id="season"></select></label>
+      <label class="muted">View <select id="mode"><option value="full">Full season</option><option value="thru">Through a week</option><option value="one">One week only</option></select></label>
+      <label class="muted">Week <select id="week" disabled></select></label>
+      <label class="muted">Grade version <select id="ver"><option value="std">Standard</option><option value="plus">Plus (extra stats)</option></select></label>
       <label class="muted">Sort <select id="sort"></select></label>
       <label class="muted chk"><input id="small" type="checkbox"> Include small samples</label>
+      <label class="muted chk" id="ctxl" style="display:none"><input id="ctx" type="checkbox"> Show context stats</label>
       <label class="muted" style="flex:1 1 220px">Search <input id="q" type="search" placeholder="For example Mahomes" autocomplete="off"></label>
     </div>
     <div class="muted" id="note"></div>
+    <div class="muted" id="wknote"></div>
     <details><summary>How a grade is made</summary>
-      <p class="muted" id="how"></p>
+      <div id="how"></div>
     </details>
+    <details><summary>What Plus changes</summary>
+      <div id="moves"></div>
+    </details>
+  </div>
+  <div class="card">
+    <h3>Year over year</h3>
+    <div class="muted" id="cnote"></div>
+    <div class="controls">
+      <label class="muted">Chart <select id="cmetric"><option value="rank">Rank (1 is best)</option><option value="grade">Grade</option></select></label>
+      <label class="muted" style="flex:1 1 220px">Add a player <input id="addp" list="plist" placeholder="Type a name" autocomplete="off"></label>
+      <button type="button" class="sm" id="top5">Top 5 this season</button>
+      <button type="button" class="sm" id="clr">Clear</button>
+    </div>
+    <datalist id="plist"></datalist>
+    <div class="tags" id="tags"></div>
+    <div id="cv"></div>
   </div>
   <div id="detail"></div>
   <div class="card"><div class="tw" id="list"></div></div>
@@ -129,68 +168,308 @@ function pill(g) {
   const c = g >= 80 ? "g5" : g >= 66 ? "g4" : g >= 54 ? "g3" : g >= 44 ? "g2" : "g1";
   return '<span class="g ' + c + '">' + g + "</span>";
 }
-const NUMF = ["season", "week", "games", "dropbacks", "attempts", "completions", "yards", "tds", "ints", "sacks", "epa_db", "cpoe", "success", "sack_rate", "to_rate", "expl_rate", "g_epa", "g_cpoe", "g_succ", "g_sack", "g_to", "g_expl", "grade", "rank"];
+const NUMF = ["season", "week", "games", "dropbacks", "attempts", "completions", "yards", "tds", "ints", "sacks", "epa_db", "cpoe", "success", "sack_rate", "to_rate", "expl_rate", "g_epa", "g_cpoe", "g_succ", "g_sack", "g_to", "g_expl", "grade", "rank",
+  "adj_epa_db", "rush_epa_db", "rushes", "iw_rate", "hit_rate", "pa_rate", "ta_rate", "drop_rate", "oop_rate", "ttt", "aggr", "iay", "g_aepa", "g_rush", "g_iw", "press_rate", "p2s_rate", "blitz_rate", "bad_rate", "co_rate", "co_cmp"];
 function conv(r) { NUMF.forEach(k => { if (k in r) r[k] = num(r[k]); }); return r; }
 const sgn = v => (v >= 0 ? "+" : "") + v.toFixed(1);
+const sgn2 = v => (v >= 0 ? "+" : "") + v.toFixed(2);
 
-/* One block of settings per position. To add a position: add a block here, a script that writes its two data files, and set ready by loading them. */
+/* Glossary entries, shared by the standard and plus versions. */
+const G = {
+  dropback: ["Dropback", "A play where the quarterback drops back to pass: throws, sacks and scrambles. Spikes and kneel-downs are left out. Most numbers here are per dropback, so a quarterback who throws a lot is not helped or hurt for it."],
+  epa: w => ["EPA per dropback (" + w + "% of the grade)", "EPA is expected points added. Every spot on the field, down and distance has an average number of points the offense goes on to score. A play's EPA is how much it moved that number: a 30-yard gain on 3rd and 8 adds a lot, a sack on 2nd and 5 costs some, an interception costs a lot. EPA per dropback is the average over all his dropbacks. <b>About +0.03 is average, +0.17 or more is among the best tenth, -0.09 or less is among the worst tenth.</b>"],
+  aepa: w => ["Opponent-adjusted EPA per dropback (" + w + "%)", "The same EPA per dropback, but each game is nudged up or down by how tough that defense has been to every other quarterback that season. Light up a great defense and you get a little extra credit; pad your numbers against a weak one and you lose a little. Defenses with only a few games played are pulled toward average so early weeks are not over-trusted. Read it on the same scale as plain EPA per dropback."],
+  cpoe: w => ["Completion over expected, CPOE (" + w + "%)", "A model estimates how likely each throw is to be caught, based on things like how far downfield it went and where it was thrown. CPOE is his actual completion rate minus that expected rate. It gives credit for hard completions and takes it away for missing easy ones. <b>About 0 is average, +4.4 or more is among the best tenth, -5.4 or less is among the worst tenth.</b>"],
+  success: w => ["Success rate (" + w + "%)", "The share of dropbacks with positive EPA, meaning the play left the offense better off than before the snap. It rewards staying on schedule and is not thrown off by one huge play. <b>About 44% is average, 50% or more is strong.</b>"],
+  rush: w => ["Rushing EPA per dropback (" + w + "%)", "Points added on the quarterback's designed runs (sneaks, read-options, keepers), divided by his dropbacks. Scrambles are already counted inside his dropbacks, so they are not counted twice. It gives credit to quarterbacks who win with their legs; most pocket passers sit near zero."],
+  sack: w => ["Sack rate (" + w + "%, fewer is better)", "Sacks per dropback. It is partly the quarterback holding the ball and partly the offensive line. <b>About 7% is average, 4% or less is very good, 10% or more is high.</b>"],
+  to: w => ["Turnover rate (" + w + "%, fewer is better)", "Interceptions plus lost fumbles per dropback. <b>About 2.3% is average, 1.5% or less is very good, 3.6% or more is poor.</b> Turnovers swing a lot from luck, which is why they carry little weight."],
+  iw: w => ["Interception-worthy rate (" + w + "%, fewer is better)", "Share of his throws that charters marked as interception-worthy, whether or not the defender caught it. It is a steadier read on careless throws than actual interceptions, which depend on bounces and dropped picks. Needs the charting data; if a game has none, this part's weight is spread over the others."],
+  expl: w => ["Explosive completions (" + w + "%)", "Completions of 20 or more yards, per pass attempt. It rewards quarterbacks who create big plays. <b>About 9% is average, 11% or more is strong, under 7% means mostly short gains.</b>"],
+  scale: ["The 0-100 scale", "Each stat is turned into how many standard deviations above or below the average quarterback it is (a standard deviation is the typical size of the gap between players). The stats are blended with the weights above, then <b>60 is average, 72 is one standard deviation better (roughly the top 1 in 6), 84 is two (roughly the top 1 in 40)</b>. Grades are kept between 20 and 99."],
+  small: ["Small sample", "A season under 150 dropbacks, or a game under 15, is marked small sample and hidden by default. A handful of plays can swing every number, so those grades are not trusted and are not ranked."],
+  week: ["Through a week / one week only", "Through a week combines every game up to that week using the average of his game grades, weighted by dropbacks. Because single games swing more than a full season, these grades sit a little closer to 60 than full-season grades. One week only is just that game's grade."],
+  hit: ["Hit or sack rate (context only)", "Sacks plus times he was hit as he threw, per dropback. It describes how much pressure he faced and how much of it his line allowed. It is not in the grade because it is as much the line's number as his. Fewer is better."],
+  pa: ["Play-action rate (context only)", "Share of his dropbacks that began with a run fake. It describes the offense's style. It is not in the grade."],
+  ta: ["Throwaway rate (context only)", "Share of his attempts thrown away on purpose. A quarterback who throws it away avoids sacks and bad plays, but also gives up chances. It is not in the grade."],
+  drop: ["Receiver drop rate (context only)", "Share of his attempts that were catchable and dropped. A high number means his receivers are costing his completion rate, which is useful context for his completion numbers. It is not in the grade."],
+  oop: ["Out-of-pocket rate (context only)", "Share of his dropbacks where he was outside the pocket when he threw or ran. High numbers mean a lot of scrambling and extended plays, which can be skill or a collapsing line. It is not in the grade."],
+  ttt: ["Time to throw (context only)", "Average seconds from the snap to the throw, from NFL Next Gen Stats. Quick releases protect a quarterback; long ones can mean he is waiting for deep routes or holding the ball. It is a style number, so it is not in the grade."],
+  aggr: ["Aggressiveness (context only)", "From NFL Next Gen Stats: the share of his throws into tight windows, where a defender is within about a yard of the receiver. Higher means he takes more risks. It is a style number and is not in the grade."],
+  iay: ["Average intended air yards (context only)", "How far downfield his throws are aimed on average, from NFL Next Gen Stats. Higher means a more downfield passer. It is a style number and is not in the grade."],
+  press: ["Pressure rate (context only)", "Share of his dropbacks where Pro Football Reference's charters marked him pressured: hurried, hit or sacked. It is as much a line and scheme number as his, so it is not in the grade. Read it next to his sack rate: a quarterback who is often pressured but rarely sacked is getting the ball out or escaping."],
+  p2s: ["Pressure-to-sack rate (context only, fewer is better)", "Of the times he was pressured, how often it ended in a sack. It is the best free read on how he handles pressure: lower means he escapes, throws it away or gets it out. It is noisy in a single game, and in week views it is an approximate average. It is not in the grade."],
+  blitz: ["Blitz rate faced (context only)", "Share of his dropbacks where the defense blitzed. It shows how often defenses sent extra rushers at him. It is not in the grade."],
+  bad: ["Bad-throw rate (context only, fewer is better)", "Pro Football Reference charts throws that were not catchable with normal effort as bad throws. This is the share of his attempts that were bad, a hand-charted read on accuracy that does not depend on whether the receiver made the catch. It is not in the grade yet."],
+  co: ["Contested-ball rate (context only)", "Share of his attempts charted as contested: a defender in position to break up the catch. Higher means he throws into tighter windows more often."],
+  cocmp: ["Contested completion rate (context only)", "Of his contested throws, the share that were completed. It is noisy because he may only have a few per game, so look at full-season numbers."],
+  src: ["Where the extra data comes from", "Plays and EPA: nflverse play-by-play. Charting (interception-worthy, play-action, throwaway, drops, out-of-pocket, contested): FTN Data via nflverse, licensed CC BY-SA 4.0. Pressure, blitz and bad-throw charting: Pro Football Reference via nflverse. Time to throw, aggressiveness and air yards: NFL Next Gen Stats via nflverse."]
+};
+
+/* One block of settings per position. To add a position: add a block here, a script that writes its two data files, and set ready by loading them.
+   A position can have a plus version (family block): same page, extra stats. */
 const POS = {
   QB: {
-    label: "QB", noun: "quarterbacks", seasons: "data/grades_qb_seasons.csv", games: "data/grades_qb_games.csv", volume: "dropbacks", volumeLabel: "Dropbacks", minGame: 15,
-    how: "Every dropback (passes, sacks and scrambles, not spikes or kneel-downs) is measured on six things: EPA per dropback (40%), completion rate over what the throw predicts (20%), success rate (15%), sack rate (10%, fewer is better), turnover rate (10%, fewer is better) and completions of 20+ yards per attempt (5%). Each is compared with all quarterbacks that season (150+ dropbacks for a season, 15+ for a game), combined, and stretched onto a 0-100 scale. Quarterbacks below those cutoffs are marked small sample because their numbers move a lot from luck. These grades describe results. They cannot separate the quarterback from his line, receivers and play calling, especially on sacks and turnovers.",
+    label: "QB", noun: "quarterbacks", plus: "QBP", seasons: "data/grades_qb_seasons.csv", games: "data/grades_qb_games.csv", volume: "dropbacks", volumeLabel: "Dropbacks", minGame: 15, minSeason: 150,
+    how: "Every dropback is measured on six things, each compared with all quarterbacks that season, combined using the weights below, and stretched onto a 0-100 scale. These grades describe results. They cannot separate the quarterback from his line, receivers and play calling, especially on sacks and turnovers.",
+    gloss: [G.dropback, G.epa(40), G.cpoe(20), G.success(15), G.sack(10), G.to(10), G.expl(5), G.scale, G.small, G.week],
     metrics: [
       { k: "epa_db", g: "g_epa", label: "EPA per dropback", short: "EPA/dropback", fmt: r => r.epa_db.toFixed(2), low: false },
-      { k: "cpoe", g: "g_cpoe", label: "Completion over expected", short: "Comp. over exp.", fmt: r => sgn(r.cpoe), barFmt: r => sgn(r.cpoe) + " pts", low: false },
+      { k: "cpoe", g: "g_cpoe", w: "attempts", label: "Completion over expected", short: "Comp. over exp.", fmt: r => sgn(r.cpoe), barFmt: r => sgn(r.cpoe) + " pts", low: false },
       { k: "success", g: "g_succ", label: "Success rate", short: "Success", fmt: r => pct(r.success), low: false },
       { k: "sack_rate", g: "g_sack", label: "Sack rate (fewer is better)", short: "Sack rate", fmt: r => pct(r.sack_rate), low: true, sortLabel: "Fewest sacks" },
       { k: "to_rate", g: "g_to", label: "Turnover rate (fewer is better)", short: "Turnover rate", fmt: r => pct(r.to_rate), low: true, sortLabel: "Fewest turnovers" },
-      { k: "expl_rate", g: "g_expl", label: "Explosive completions", short: "Explosive", fmt: r => pct(r.expl_rate), low: false }],
+      { k: "expl_rate", g: "g_expl", w: "attempts", label: "Explosive completions", short: "Explosive", fmt: r => pct(r.expl_rate), low: false }],
+    info: [],
     gameCols: [["Opponent", g => "vs " + esc(g.opp)], ["Comp/Att", g => g.completions + "/" + g.attempts], ["Yards", g => g.yards], ["TD", g => g.tds], ["INT", g => g.ints], ["Sacks", g => g.sacks], ["EPA/dropback", g => g.epa_db.toFixed(2)]]
+  },
+  QBP: {
+    family: "QB", label: "QB", noun: "quarterbacks", seasons: "data/grades_qbp_seasons.csv", games: "data/grades_qbp_games.csv", volume: "dropbacks", volumeLabel: "Dropbacks", minGame: 15, minSeason: 150,
+    how: "The Plus grade starts from the standard grade and adds three things: it adjusts EPA for how tough each defense was, it credits designed quarterback runs, and it swaps part of the turnover score for charted interception-worthy throws. Extra stats that describe style or pressure are shown as context only. These grades still describe results, not the quarterback in isolation.",
+    gloss: [G.dropback, G.aepa(40), G.cpoe(15), G.success(10), G.rush(10), G.sack(5), G.to(5), G.iw(10), G.expl(5), G.scale, G.small, G.week, G.hit, G.pa, G.ta, G.drop, G.oop, G.ttt, G.aggr, G.iay, G.press, G.p2s, G.blitz, G.bad, G.co, G.cocmp, G.src],
+    metrics: [
+      { k: "adj_epa_db", g: "g_aepa", label: "Opponent-adjusted EPA per dropback", short: "Adj. EPA/dropback", fmt: r => r.adj_epa_db.toFixed(2), low: false },
+      { k: "cpoe", g: "g_cpoe", w: "attempts", label: "Completion over expected", short: "Comp. over exp.", fmt: r => sgn(r.cpoe), barFmt: r => sgn(r.cpoe) + " pts", low: false },
+      { k: "success", g: "g_succ", label: "Success rate", short: "Success", fmt: r => pct(r.success), low: false },
+      { k: "rush_epa_db", g: "g_rush", label: "Rushing EPA per dropback", short: "Rushing EPA", fmt: r => sgn2(r.rush_epa_db), low: false },
+      { k: "sack_rate", g: "g_sack", label: "Sack rate (fewer is better)", short: "Sack rate", fmt: r => pct(r.sack_rate), low: true, sortLabel: "Fewest sacks" },
+      { k: "to_rate", g: "g_to", label: "Turnover rate (fewer is better)", short: "Turnover rate", fmt: r => pct(r.to_rate), low: true, sortLabel: "Fewest turnovers" },
+      { k: "iw_rate", g: "g_iw", w: "attempts", label: "Interception-worthy rate (fewer is better)", short: "INT-worthy", fmt: r => pct(r.iw_rate), low: true, sortLabel: "Fewest interception-worthy throws" },
+      { k: "expl_rate", g: "g_expl", w: "attempts", label: "Explosive completions", short: "Explosive", fmt: r => pct(r.expl_rate), low: false }],
+    info: [
+      { k: "hit_rate", label: "Hit or sack rate", short: "Hit/sack", fmt: r => pct(r.hit_rate), low: true, sortLabel: "Fewest hits and sacks (context)" },
+      { k: "pa_rate", w: "dropbacks", label: "Play-action rate", short: "Play-action", fmt: r => pct(r.pa_rate), low: false, sortLabel: "Most play-action (context)" },
+      { k: "ta_rate", w: "attempts", label: "Throwaway rate", short: "Throwaways", fmt: r => pct(r.ta_rate), low: false, sortLabel: "Most throwaways (context)" },
+      { k: "drop_rate", w: "attempts", label: "Receiver drop rate", short: "Drops", fmt: r => pct(r.drop_rate), low: false, sortLabel: "Most drops by receivers (context)" },
+      { k: "oop_rate", w: "dropbacks", label: "Out-of-pocket rate", short: "Out of pocket", fmt: r => pct(r.oop_rate), low: false, sortLabel: "Most out of pocket (context)" },
+      { k: "ttt", w: "attempts", label: "Time to throw", short: "Time to throw", fmt: r => r.ttt.toFixed(2) + " s", low: false, sortLabel: "Longest time to throw (context)" },
+      { k: "aggr", w: "attempts", label: "Aggressiveness", short: "Aggress.", fmt: r => r.aggr.toFixed(1) + "%", low: false, sortLabel: "Most aggressive (context)" },
+      { k: "iay", w: "attempts", label: "Average intended air yards", short: "Air yards", fmt: r => r.iay.toFixed(1), low: false, sortLabel: "Deepest throws (context)" },
+      { k: "press_rate", w: "dropbacks", label: "Pressure rate", short: "Pressured", fmt: r => pct(r.press_rate), low: true, sortLabel: "Fewest pressures (context)" },
+      { k: "p2s_rate", w: "dropbacks", label: "Pressure-to-sack rate", short: "Pressure to sack", fmt: r => pct(r.p2s_rate), low: true, sortLabel: "Lowest pressure-to-sack rate (context)" },
+      { k: "blitz_rate", w: "dropbacks", label: "Blitz rate faced", short: "Blitzed", fmt: r => pct(r.blitz_rate), low: false, sortLabel: "Most blitzed (context)" },
+      { k: "bad_rate", w: "attempts", label: "Bad-throw rate", short: "Bad throws", fmt: r => pct(r.bad_rate), low: true, sortLabel: "Fewest bad throws (context)" },
+      { k: "co_rate", w: "attempts", label: "Contested-ball rate", short: "Contested", fmt: r => pct(r.co_rate), low: false, sortLabel: "Most contested throws (context)" },
+      { k: "co_cmp", w: "attempts", label: "Contested completion rate", short: "Contested cmp", fmt: r => pct(r.co_cmp), low: false, sortLabel: "Best contested completion rate (context)" }],
+    gameCols: [["Opponent", g => "vs " + esc(g.opp)], ["Comp/Att", g => g.completions + "/" + g.attempts], ["Yards", g => g.yards], ["TD", g => g.tds], ["INT", g => g.ints], ["Sacks", g => g.sacks], ["Adj. EPA/dropback", g => g.adj_epa_db === null ? "-" : g.adj_epa_db.toFixed(2)]]
   },
   RB: { label: "RB", noun: "running backs", ready: false },
   WR: { label: "WR", noun: "receivers", ready: false },
   TE: { label: "TE", noun: "tight ends", ready: false }
 };
-let CUR = "QB", DATA = {}, SEL = "";
+const PAL = ["#2a7fbf", "#d9822b", "#8e5bb5", "#c2433d", "#1f9e89", "#b8a100", "#5a6b7a", "#d0579b"];
+let CUR = "QB", DATA = {}, SEL = "", TREND = [], COLORS = {}, LABELS = {};
+const fam = k => POS[k].family || k;
+const plusReady = f => !!(POS[f].plus && POS[POS[f].plus].ready);
+const allM = P => P.metrics.concat(P.info || []);
+const fv = (m, r) => (r[m.k] === null || r[m.k] === undefined || isNaN(r[m.k]) ? "-" : m.fmt(r));
 
-function setupPos() {
+function wavgN(rows, key, w) {
+  let n = 0, d = 0;
+  rows.forEach(r => { const v = r[key], x = r[w]; if (v !== null && v !== undefined && !isNaN(v) && x) { n += v * x; d += x; } });
+  return d ? n / d : null;
+}
+function ranked(rows) {
+  rows.filter(r => r.sample === "full").sort((a, b) => (b.grade - a.grade) || ((b.epa_db || 0) - (a.epa_db || 0))).forEach((r, i) => { r.rank = i + 1; });
+  return rows;
+}
+/* The list for one season under the current View/Week settings. */
+function viewRows(season) {
+  const P = POS[CUR], D = DATA[CUR], mode = $("mode").value, wk = +$("week").value;
+  if (mode === "full" || !wk) { const rows = D.seas.filter(r => r.season === season).map(r => Object.assign({}, r)); return rows.some(r => r.rank) ? rows : ranked(rows); }
+  const gs = D.games.filter(g => g.season === season && (mode === "one" ? g.week === wk : g.week <= wk));
+  if (mode === "one") return ranked(gs.map(g => Object.assign({}, g, { games: 1, rank: null })));
+  const by = {};
+  gs.forEach(g => { (by[g.gsis_id] = by[g.gsis_id] || []).push(g); });
+  const need = Math.max(P.minGame, Math.round(P.minSeason * Math.min(wk, 18) / 18));
+  const rows = Object.keys(by).map(id => {
+    const L = by[id].sort((a, b) => a.week - b.week), last = L[L.length - 1];
+    const sum = k => L.reduce((t, g) => t + (g[k] || 0), 0);
+    const r = { season, gsis_id: id, name: last.name, team: last.team, games: L.length, dropbacks: sum("dropbacks"), attempts: sum("attempts"), completions: sum("completions"), yards: sum("yards"), tds: sum("tds"), ints: sum("ints"), sacks: sum("sacks"), rushes: sum("rushes"), rank: null };
+    r.epa_db = wavgN(L, "epa_db", "dropbacks") || 0;
+    allM(P).forEach(m => { r[m.k] = wavgN(L, m.k, m.w || "dropbacks"); });
+    P.metrics.forEach(m => { const v = wavgN(L, m.g, "dropbacks"); r[m.g] = v === null ? null : Math.round(v); });
+    r.grade = Math.round(wavgN(L, "grade", "dropbacks") || 0);
+    r.sample = r.dropbacks >= need ? "full" : "small";
+    return r;
+  });
+  return ranked(rows);
+}
+function viewLabel() {
+  const mode = $("mode").value, wk = $("week").value;
+  return mode === "thru" && wk ? "through week " + wk : mode === "one" && wk ? "week " + wk + " only" : "full season";
+}
+function fillWeeks() {
+  const season = +$("season").value, keep = $("week").value;
+  const weeks = Array.from(new Set(DATA[CUR].games.filter(g => g.season === season).map(g => g.week))).sort((a, b) => a - b);
+  $("week").innerHTML = weeks.map(w => "<option>" + w + "</option>").join("");
+  if (weeks.indexOf(+keep) >= 0) $("week").value = keep; else if (weeks.length) $("week").value = weeks[weeks.length - 1];
+  $("week").disabled = $("mode").value === "full" || !weeks.length;
+}
+function weekNote() {
+  const mode = $("mode").value, P = POS[CUR], wk = +$("week").value;
+  $("wknote").textContent = mode === "thru" ? "Showing every game up to week " + wk + ". Grades are the dropback-weighted average of his game grades, so they sit a little closer to 60 than full-season grades. A full sample here is about " + Math.max(P.minGame, Math.round(P.minSeason * Math.min(wk, 18) / 18)) + "+ dropbacks."
+    : mode === "one" ? "Showing only week " + wk + " games. Single-game grades swing a lot; games under " + P.minGame + " dropbacks are small samples." : "";
+}
+function syncVer() {
+  const f = fam(CUR), ok = plusReady(f);
+  $("ver").value = POS[CUR].family ? "plus" : "std";
+  $("ver").querySelector('option[value="plus"]').disabled = !ok;
+  $("ver").disabled = !ok;
+  $("ctxl").style.display = (POS[CUR].info || []).length ? "" : "none";
+}
+function setupPos(keep) {
   const P = POS[CUR];
-  $("sort").innerHTML = '<option value="grade">Overall grade</option>' + P.metrics.map(m => '<option value="' + m.k + '">' + (m.sortLabel || m.label) + "</option>").join("") + '<option value="name">Name</option>';
-  $("how").textContent = P.how;
+  const prevSeason = $("season").value, prevSort = $("sort").value;
+  $("sort").innerHTML = '<option value="grade">Overall grade</option>' + P.metrics.map(m => '<option value="' + m.k + '">' + (m.sortLabel || m.label) + "</option>").join("") + (P.info || []).map(m => '<option value="' + m.k + '">' + m.sortLabel + "</option>").join("") + '<option value="name">Name</option>';
+  if (keep && Array.prototype.some.call($("sort").options, o => o.value === prevSort)) $("sort").value = prevSort;
+  $("how").innerHTML = '<p class="muted">' + esc(P.how) + '</p><dl class="gl">' + P.gloss.map(g => "<div><dt>" + esc(g[0]) + "</dt><dd>" + g[1] + "</dd></div>").join("") + "</dl>";
   const seasons = Array.from(new Set(DATA[CUR].seas.map(r => r.season))).sort((a, b) => b - a);
   $("season").innerHTML = seasons.map(s => "<option>" + s + "</option>").join("");
-  $("note").textContent = DATA[CUR].seas.filter(r => r.season === seasons[0] && r.sample === "full").length + " " + P.noun + " graded in " + seasons[0] + ". Small samples are hidden until you tick the box.";
-  SEL = "";
-  $("detail").innerHTML = "";
+  if (keep && seasons.indexOf(+prevSeason) >= 0) $("season").value = prevSeason;
+  if (!keep) { $("mode").value = "full"; SEL = ""; $("detail").innerHTML = ""; }
+  fillWeeks(); weekNote();
+  LABELS = {};
+  const latest = {};
+  DATA[CUR].seas.forEach(r => { if (!latest[r.gsis_id] || r.season > latest[r.gsis_id].season) latest[r.gsis_id] = r; });
+  Object.keys(latest).forEach(id => { LABELS[latest[id].name + " (" + latest[id].team + ")"] = id; });
+  $("plist").innerHTML = Object.keys(LABELS).sort().map(l => '<option value="' + esc(l) + '"></option>').join("");
+  if (!keep) topFive();
+  syncVer();
+}
+function topFive() {
+  const season = +$("season").value;
+  TREND = viewRows(season).filter(r => r.sample === "full").sort((a, b) => (a.rank || 99) - (b.rank || 99)).slice(0, 5).map(r => r.gsis_id);
+  COLORS = {};
+}
+function colorOf(id) {
+  if (!COLORS[id]) { const used = TREND.map(t => COLORS[t]); COLORS[id] = PAL.find(c => used.indexOf(c) < 0) || PAL[0]; }
+  return COLORS[id];
+}
+function nameOf(id) {
+  const rows = DATA[CUR].seas.filter(r => r.gsis_id === id).sort((a, b) => b.season - a.season);
+  return rows.length ? rows[0].name : id;
+}
+function toggleTrend(id) {
+  const i = TREND.indexOf(id);
+  if (i >= 0) { TREND.splice(i, 1); delete COLORS[id]; }
+  else { if (TREND.length >= 8) { delete COLORS[TREND[0]]; TREND.shift(); } TREND.push(id); colorOf(id); }
+  drawChart(); drawDetail();
 }
 function drawChips() {
-  $("chips").innerHTML = Object.keys(POS).map(k => '<button type="button" data-pos="' + k + '" aria-pressed="' + (k === CUR) + '"' + (POS[k].ready ? "" : ' disabled title="Coming soon"') + ">" + POS[k].label + "</button>").join("");
+  $("chips").innerHTML = Object.keys(POS).filter(k => !POS[k].family).map(k => '<button type="button" data-pos="' + k + '" aria-pressed="' + (k === fam(CUR)) + '"' + (POS[k].ready ? "" : ' disabled title="Coming soon"') + ">" + POS[k].label + "</button>").join("");
 }
 function draw() {
-  const P = POS[CUR], seas = DATA[CUR].seas;
+  const P = POS[CUR];
   const season = +$("season").value, sort = $("sort").value, q = $("q").value.trim().toLowerCase(), small = $("small").checked;
-  let list = seas.filter(r => r.season === season && (small || r.sample === "full") && (!q || r.name.toLowerCase().indexOf(q) >= 0));
+  const all = viewRows(season);
+  let list = all.filter(r => (small || r.sample === "full") && (!q || r.name.toLowerCase().indexOf(q) >= 0));
+  const cols = P.metrics.concat($("ctx").checked ? (P.info || []) : []);
   if (sort === "name") list.sort((a, b) => a.name.localeCompare(b.name));
   else if (sort === "grade") list.sort((a, b) => (a.sample === b.sample ? 0 : a.sample === "full" ? -1 : 1) || b.grade - a.grade);
-  else { const m = P.metrics.find(x => x.k === sort), dir = m && m.low ? 1 : -1; list.sort((a, b) => dir * (a[sort] - b[sort])); }
-  const head = [P.label, "Team", "Games", P.volumeLabel, "Grade"].concat(P.metrics.map(m => m.short));
+  else {
+    const m = allM(P).find(x => x.k === sort), dir = m && m.low ? 1 : -1, miss = dir === 1 ? Infinity : -Infinity;
+    const val = r => (r[sort] === null || r[sort] === undefined || isNaN(r[sort]) ? miss : r[sort]);
+    list.sort((a, b) => { const x = val(a), y = val(b); return x === y ? 0 : dir * (x - y); });
+  }
+  $("note").textContent = all.filter(r => r.sample === "full").length + " " + P.noun + " graded for " + season + " (" + viewLabel() + ", " + (POS[CUR].family ? "Plus" : "Standard") + " grade). Small samples are hidden until you tick the box.";
+  const head = [P.label, "Rank", "Team", "Games", P.volumeLabel, "Grade"].concat(cols.map(m => m.short));
   const rows = list.map(r => '<tr class="pick' + (r.gsis_id === SEL ? " sel" : "") + '" data-id="' + esc(r.gsis_id) + '">' +
-    td(esc(r.name) + (r.sample === "small" ? ' <span class="muted">small sample</span>' : "")) + td(esc(r.team)) + td(r.games, 1) + td(r[P.volume], 1) + td(pill(r.grade), 1) +
-    P.metrics.map(m => td(m.fmt(r), 1)).join("") + "</tr>");
-  $("list").innerHTML = rows.length ? tbl(head, rows, head.map((h, i) => i).filter(i => i >= 2), true) : '<div class="muted">No players match.</div>';
+    td(esc(r.name) + (r.sample === "small" ? ' <span class="muted">small sample</span>' : "")) + td(r.rank || "", 1) + td(esc(r.team)) + td(r.games, 1) + td(r[P.volume], 1) + td(pill(r.grade), 1) +
+    cols.map(m => td(fv(m, r), 1)).join("") + "</tr>");
+  $("list").innerHTML = rows.length ? tbl(head, rows, head.map((h, i) => i).filter(i => i >= 1 && i !== 2), true) : '<div class="muted">No players match.</div>';
+}
+function otherLine(r) {
+  if ($("mode").value !== "full") return "";
+  const f = fam(CUR), ok = POS[f].plus && POS[POS[f].plus].ready;
+  if (!ok) return "";
+  const ok2 = POS[CUR].family ? f : POS[f].plus;
+  const o = DATA[ok2].seas.find(x => x.gsis_id === r.gsis_id && x.season === r.season);
+  if (!o) return "";
+  return '<div class="muted">' + (POS[CUR].family ? "Standard" : "Plus") + " version: grade " + o.grade + (o.sample !== "full" ? ", small sample" : o.rank ? ", rank " + o.rank : "") + "</div>";
 }
 function drawDetail() {
-  const P = POS[CUR];
-  const r = DATA[CUR].seas.find(x => x.gsis_id === SEL && x.season === +$("season").value);
+  const P = POS[CUR], mode = $("mode").value, wk = +$("week").value;
+  const season = +$("season").value;
+  const r = viewRows(season).find(x => x.gsis_id === SEL);
   if (!r) { $("detail").innerHTML = ""; return; }
-  const bars = P.metrics.map(m => '<div class="bar"><div class="t"><span>' + m.label + '</span><span>' + pill(r[m.g]) + " &nbsp;" + (m.barFmt || m.fmt)(r) + '</span></div><div class="tr"><div class="f" style="width:' + Math.max(0, Math.min(100, r[m.g])) + '%"></div></div></div>').join("");
-  const gs = DATA[CUR].games.filter(g => g.gsis_id === SEL && g.season === r.season).sort((a, b) => a.week - b.week);
+  const bars = P.metrics.filter(m => r[m.g] !== null && r[m.g] !== undefined).map(m => '<div class="bar"><div class="t"><span>' + m.label + '</span><span>' + pill(r[m.g]) + " &nbsp;" + (m.barFmt || m.fmt)(r) + '</span></div><div class="tr"><div class="f" style="width:' + Math.max(0, Math.min(100, r[m.g])) + '%"></div></div></div>').join("");
+  const tiles = (P.info || []).filter(m => r[m.k] !== null && r[m.k] !== undefined && !isNaN(r[m.k])).map(m => '<div class="tile"><b>' + m.fmt(r) + "</b><span>" + m.label + "</span></div>").join("");
+  const gs = DATA[CUR].games.filter(g => g.gsis_id === SEL && g.season === r.season && (mode === "full" || !wk || (mode === "one" ? g.week === wk : g.week <= wk))).sort((a, b) => a.week - b.week);
   const strip = gs.map(g => '<div class="' + (g.sample === "small" ? "sm" : "") + '" style="height:' + Math.max(6, g.grade * 0.7) + 'px" title="Week ' + g.week + ': ' + g.grade + '"></div>').join("");
   const head = ["Week", "Grade", P.volumeLabel].concat(P.gameCols.map(c => c[0]));
   const rows = gs.map(g => "<tr>" + td(g.week) + td(pill(g.grade) + (g.sample === "small" ? ' <span class="muted">small</span>' : ""), 1) + td(g[P.volume], 1) + P.gameCols.map(c => td(c[1](g), 1)).join("") + "</tr>");
-  $("detail").innerHTML = '<div class="card"><h3>' + esc(r.name) + ' <span class="muted">' + esc(r.team) + " &middot; " + r.season + " &middot; grade " + r.grade + (r.rank ? " &middot; rank " + r.rank : "") + " &middot; " + r[P.volume] + " " + P.volumeLabel.toLowerCase() + "</span></h3>" +
-    '<div class="bars">' + bars + "</div>" + (gs.length ? '<div class="muted">Grade by week (faded bars are games under ' + P.minGame + ' ' + P.volumeLabel.toLowerCase() + ')</div><div class="strip">' + strip + '</div><div class="tw">' + tbl(head, rows, head.map((h, i) => i).filter(i => i >= 1), true) + "</div>" : "") + "</div>";
+  const on = TREND.indexOf(SEL) >= 0;
+  $("detail").innerHTML = '<div class="card"><h3>' + esc(r.name) + ' <span class="muted">' + esc(r.team) + " &middot; " + r.season + " (" + viewLabel() + ") &middot; grade " + r.grade + (r.rank ? " &middot; rank " + r.rank : "") + " &middot; " + r[P.volume] + " " + P.volumeLabel.toLowerCase() + "</span></h3>" + otherLine(r) +
+    '<div><button type="button" class="sm" data-chart="' + esc(SEL) + '">' + (on ? "Remove from year-over-year chart" : "Add to year-over-year chart") + "</button></div>" +
+    '<div class="bars">' + bars + "</div>" + (tiles ? '<div class="muted">Context stats (not part of the grade)</div><div class="tiles">' + tiles + "</div>" : "") +
+    (gs.length ? '<div class="muted">Grade by week (faded bars are games under ' + P.minGame + ' ' + P.volumeLabel.toLowerCase() + ')</div><div class="strip">' + strip + '</div><div class="tw">' + tbl(head, rows, head.map((h, i) => i).filter(i => i >= 1), true) + "</div>" : "") + "</div>";
 }
+function drawMoves() {
+  const el = $("moves"), f = fam(CUR), pk = POS[f].plus;
+  if (!pk || !POS[pk].ready) { el.innerHTML = '<div class="muted">The Plus grades have not been built yet. Run Build QB grades plus in GitHub Actions.</div>'; return; }
+  const season = +$("season").value;
+  const get = key => {
+    const rows = DATA[key].seas.filter(r => r.season === season && r.sample === "full").map(r => Object.assign({}, r));
+    if (!rows.some(r => r.rank)) rows.sort((x, y) => y.grade - x.grade).forEach((r, i) => { r.rank = i + 1; });
+    const m = {}; rows.filter(r => r.rank).forEach(r => { m[r.gsis_id] = r; }); return m;
+  };
+  const a = get(f), b = get(pk);
+  const both = Object.keys(a).filter(id => b[id]).map(id => ({ name: a[id].name, s: a[id], p: b[id], d: a[id].rank - b[id].rank }));
+  if (!both.length) { el.innerHTML = '<div class="muted">Nothing to compare for ' + season + '.</div>'; return; }
+  const avg = both.reduce((t, x) => t + Math.abs(x.d), 0) / both.length;
+  const row = x => "<tr>" + td(esc(x.name)) + td("#" + x.s.rank + " &rarr; #" + x.p.rank, 1) + td(x.s.grade + " &rarr; " + x.p.grade, 1) + "</tr>";
+  const up = both.filter(x => x.d > 0).sort((x, y) => y.d - x.d).slice(0, 6), down = both.filter(x => x.d < 0).sort((x, y) => x.d - y.d).slice(0, 6);
+  const h = ["Quarterback", "Rank", "Grade"];
+  el.innerHTML = '<p class="muted">Full-season ' + season + ' grades, standard against Plus. On average a quarterback moves ' + avg.toFixed(1) + ' places. Quarterbacks who run a lot, or who faced tougher defenses, can rise; those whose numbers came against weak defenses can fall.</p>' +
+    '<div class="two"><div><h3>Rise most with Plus</h3><div class="tw">' + (up.length ? tbl(h, up.map(row), [1, 2], false) : '<div class="muted">None.</div>') + '</div></div><div><h3>Fall most with Plus</h3><div class="tw">' + (down.length ? tbl(h, down.map(row), [1, 2], false) : '<div class="muted">None.</div>') + "</div></div></div>";
+}
+function drawChart() {
+  const el = $("cv"), D = DATA[CUR], metric = $("cmetric").value;
+  const seasons = Array.from(new Set(D.seas.map(r => r.season))).sort((a, b) => a - b);
+  const per = {}; let maxRank = 2;
+  seasons.forEach(s => { const m = {}; viewRows(s).forEach(r => { if (r.sample === "full" && r.rank) { m[r.gsis_id] = r; if (r.rank > maxRank) maxRank = r.rank; } }); per[s] = m; });
+  const lab = viewLabel();
+  $("cnote").textContent = (metric === "rank" ? "Where each player ranks among " + POS[CUR].noun + " in every season, " : "Each player's grade in every season, ") + "measured " + lab + " (" + (POS[CUR].family ? "Plus" : "Standard") + " grade). Change View and Week above to compare any point in the year. A gap in a line means a small sample or no games that season.";
+  $("tags").innerHTML = TREND.map(id => '<span class="tag"><i style="background:' + colorOf(id) + '"></i>' + esc(nameOf(id)) + '<button type="button" data-rm="' + esc(id) + '" aria-label="Remove">&times;</button></span>').join("");
+  if (!TREND.length) { el.innerHTML = '<div class="muted">No players on the chart. Add one above, or tap a player below and use the add button.</div>'; return; }
+  const W = Math.max(280, el.clientWidth || 600), H = 300, L = 34, R = 16, T = 14, B = 28;
+  const pw = W - L - R, ph = H - T - B;
+  const vals = [];
+  TREND.forEach(id => seasons.forEach(s => { const r = per[s][id]; if (r) vals.push(r.grade); }));
+  let lo = 30, hi = 100;
+  if (vals.length) { lo = Math.max(20, Math.floor((Math.min.apply(null, vals) - 4) / 10) * 10); hi = Math.min(100, Math.ceil((Math.max.apply(null, vals) + 4) / 10) * 10); if (hi <= lo) hi = lo + 10; }
+  const xs = i => seasons.length === 1 ? L + pw / 2 : L + pw * i / (seasons.length - 1);
+  const ys = r => metric === "rank" ? T + ph * (r.rank - 1) / (maxRank - 1) : T + ph * (1 - (r.grade - lo) / (hi - lo));
+  let g = "";
+  const ticks = [];
+  if (metric === "rank") { ticks.push(1); for (let k = 5; k <= maxRank; k += 5) ticks.push(k); }
+  else { for (let k = lo; k <= hi; k += 10) ticks.push(k); }
+  ticks.forEach(k => { const y = metric === "rank" ? T + ph * (k - 1) / (maxRank - 1) : T + ph * (1 - (k - lo) / (hi - lo)); g += '<line x1="' + L + '" x2="' + (W - R) + '" y1="' + y + '" y2="' + y + '" style="stroke:var(--line)" stroke-width="1"/><text x="' + (L - 6) + '" y="' + (y + 4) + '" text-anchor="end">' + k + "</text>"; });
+  seasons.forEach((s, i) => { g += '<text x="' + xs(i) + '" y="' + (H - 8) + '" text-anchor="middle">' + s + "</text>"; });
+  TREND.forEach(id => {
+    const c = colorOf(id); let d = "", pen = false, pts = "";
+    seasons.forEach((s, i) => {
+      const r = per[s][id];
+      if (!r) { pen = false; return; }
+      const x = xs(i), y = ys(r);
+      d += (pen ? "L" : "M") + x.toFixed(1) + " " + y.toFixed(1) + " "; pen = true;
+      pts += '<circle cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" r="4.5" fill="' + c + '" style="stroke:var(--card)" stroke-width="1.5"><title>' + esc(nameOf(id)) + " " + s + ": rank " + r.rank + ", grade " + r.grade + "</title></circle>";
+    });
+    g += '<path d="' + d + '" fill="none" stroke="' + c + '" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>' + pts;
+  });
+  const head = ["Player"].concat(seasons.map(String));
+  const rows = TREND.map(id => "<tr>" + td('<i style="display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;background:' + colorOf(id) + '"></i>' + esc(nameOf(id))) + seasons.map(s => { const r = per[s][id]; return td(r ? (metric === "rank" ? "#" + r.rank + ' <span class="muted">(' + r.grade + ")</span>" : r.grade + ' <span class="muted">(#' + r.rank + ")</span>") : '<span class="muted">-</span>', 1); }).join("") + "</tr>");
+  el.innerHTML = '<svg viewBox="0 0 ' + W + " " + H + '" width="' + W + '" height="' + H + '" role="img" aria-label="Year over year ' + metric + ' chart">' + g + "</svg>" +
+    '<div class="muted">' + (metric === "rank" ? "Higher on the chart is a better rank. Numbers in the table are rank, with grade in brackets." : "Numbers in the table are grade, with rank in brackets.") + '</div><div class="tw">' + tbl(head, rows, head.map((h, i) => i).filter(i => i > 0), false) + "</div>";
+}
+function addByLabel() {
+  const v = $("addp").value.trim(), id = LABELS[v];
+  if (!id) return;
+  if (TREND.indexOf(id) < 0) toggleTrend(id);
+  $("addp").value = "";
+}
+function redrawAll() { weekNote(); draw(); drawDetail(); drawChart(); drawMoves(); }
 async function init() {
   for (const k of Object.keys(POS)) {
     const P = POS[k];
@@ -204,28 +483,49 @@ async function init() {
     } catch (e) { P.ready = false; }
   }
   if (!DATA[CUR]) {
-    const first = Object.keys(POS).find(k => POS[k].ready);
+    const first = Object.keys(POS).find(k => POS[k].ready && !POS[k].family);
     if (!first) { drawChips(); $("note").textContent = "No grades yet. Run the Build QB grades workflow in GitHub Actions, then refresh."; return; }
     CUR = first;
   }
-  drawChips(); setupPos();
+  drawChips(); setupPos(false);
   $("chips").addEventListener("click", ev => {
     const b = ev.target instanceof HTMLElement ? ev.target.closest("button[data-pos]") : null;
-    if (!b || b.disabled || b.dataset.pos === CUR) return;
-    CUR = b.dataset.pos;
-    drawChips(); setupPos(); draw();
+    if (!b || b.disabled || b.dataset.pos === fam(CUR)) return;
+    const k = b.dataset.pos;
+    CUR = ($("ver").value === "plus" && plusReady(k)) ? POS[k].plus : k;
+    drawChips(); setupPos(false); redrawAll();
   });
-  ["season", "sort", "small"].forEach(id => $(id).addEventListener("change", () => { drawDetail(); draw(); }));
+  $("ver").addEventListener("change", () => {
+    const f = fam(CUR);
+    CUR = ($("ver").value === "plus" && plusReady(f)) ? POS[f].plus : f;
+    setupPos(true); redrawAll();
+  });
+  $("season").addEventListener("change", () => { fillWeeks(); redrawAll(); });
+  $("mode").addEventListener("change", () => { fillWeeks(); redrawAll(); });
+  $("week").addEventListener("change", redrawAll);
+  ["sort", "small", "ctx"].forEach(id => $(id).addEventListener("change", () => { drawDetail(); draw(); }));
+  $("cmetric").addEventListener("change", drawChart);
   $("q").addEventListener("input", draw);
+  $("addp").addEventListener("input", addByLabel);
+  $("addp").addEventListener("change", addByLabel);
+  $("top5").addEventListener("click", () => { topFive(); drawChart(); drawDetail(); });
+  $("clr").addEventListener("click", () => { TREND = []; COLORS = {}; drawChart(); drawDetail(); });
+  let rt = 0;
+  window.addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(drawChart, 150); });
   document.body.addEventListener("click", ev => {
     const t = ev.target instanceof HTMLElement ? ev.target : null;
-    const row = t && t.closest("tr[data-id]");
+    if (!t) return;
+    const add = t.closest("button[data-chart]");
+    if (add) { toggleTrend(add.dataset.chart); return; }
+    const rm = t.closest("button[data-rm]");
+    if (rm) { toggleTrend(rm.dataset.rm); return; }
+    const row = t.closest("tr[data-id]");
     if (!row) return;
     SEL = row.dataset.id;
     drawDetail(); draw();
     $("detail").scrollIntoView({ behavior: "smooth", block: "start" });
   });
-  draw();
+  draw(); drawChart(); drawMoves();
 }
 init();
 </script>
