@@ -187,4 +187,47 @@ function drawDetail() {
   const gs = DATA[CUR].games.filter(g => g.gsis_id === SEL && g.season === r.season).sort((a, b) => a.week - b.week);
   const strip = gs.map(g => '<div class="' + (g.sample === "small" ? "sm" : "") + '" style="height:' + Math.max(6, g.grade * 0.7) + 'px" title="Week ' + g.week + ': ' + g.grade + '"></div>').join("");
   const head = ["Week", "Grade", P.volumeLabel].concat(P.gameCols.map(c => c[0]));
-  const rows = gs.map(g => "<tr>" + td(g.week) + td(pill(g.grade) + (g.sample === "small" ? ' <span class="muted">small</span>' : ""), 1) + td(g[P.volume], 1) + P.gameCols.map(c => td(c[1](g), 1)).join("") +
+  const rows = gs.map(g => "<tr>" + td(g.week) + td(pill(g.grade) + (g.sample === "small" ? ' <span class="muted">small</span>' : ""), 1) + td(g[P.volume], 1) + P.gameCols.map(c => td(c[1](g), 1)).join("") + "</tr>");
+  $("detail").innerHTML = '<div class="card"><h3>' + esc(r.name) + ' <span class="muted">' + esc(r.team) + " &middot; " + r.season + " &middot; grade " + r.grade + (r.rank ? " &middot; rank " + r.rank : "") + " &middot; " + r[P.volume] + " " + P.volumeLabel.toLowerCase() + "</span></h3>" +
+    '<div class="bars">' + bars + "</div>" + (gs.length ? '<div class="muted">Grade by week (faded bars are games under ' + P.minGame + ' ' + P.volumeLabel.toLowerCase() + ')</div><div class="strip">' + strip + '</div><div class="tw">' + tbl(head, rows, head.map((h, i) => i).filter(i => i >= 1), true) + "</div>" : "") + "</div>";
+}
+async function init() {
+  for (const k of Object.keys(POS)) {
+    const P = POS[k];
+    if (!P.seasons) continue;
+    try {
+      const seas = (await loadCSV(P.seasons)).map(conv);
+      let games = [];
+      try { games = (await loadCSV(P.games)).map(conv); } catch (e) {}
+      DATA[k] = { seas, games };
+      P.ready = seas.length > 0;
+    } catch (e) { P.ready = false; }
+  }
+  if (!DATA[CUR]) {
+    const first = Object.keys(POS).find(k => POS[k].ready);
+    if (!first) { drawChips(); $("note").textContent = "No grades yet. Run the Build QB grades workflow in GitHub Actions, then refresh."; return; }
+    CUR = first;
+  }
+  drawChips(); setupPos();
+  $("chips").addEventListener("click", ev => {
+    const b = ev.target instanceof HTMLElement ? ev.target.closest("button[data-pos]") : null;
+    if (!b || b.disabled || b.dataset.pos === CUR) return;
+    CUR = b.dataset.pos;
+    drawChips(); setupPos(); draw();
+  });
+  ["season", "sort", "small"].forEach(id => $(id).addEventListener("change", () => { drawDetail(); draw(); }));
+  $("q").addEventListener("input", draw);
+  document.body.addEventListener("click", ev => {
+    const t = ev.target instanceof HTMLElement ? ev.target : null;
+    const row = t && t.closest("tr[data-id]");
+    if (!row) return;
+    SEL = row.dataset.id;
+    drawDetail(); draw();
+    $("detail").scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+  draw();
+}
+init();
+</script>
+</body>
+</html>
