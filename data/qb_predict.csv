@@ -1,0 +1,181 @@
+stat,label,kind,group,n,corr
+epa_db,EPA per dropback (plain),summary,all,407,0.431
+epa_db,EPA per dropback (plain),summary,week 6,138,0.495
+epa_db,EPA per dropback (plain),summary,week 9,137,0.494
+epa_db,EPA per dropback (plain),summary,week 12,132,0.317
+adj_epa_db,Opponent-adjusted EPA per dropback,summary,all,407,0.403
+adj_epa_db,Opponent-adjusted EPA per dropback,summary,week 6,138,0.478
+adj_epa_db,Opponent-adjusted EPA per dropback,summary,week 9,137,0.449
+adj_epa_db,Opponent-adjusted EPA per dropback,summary,week 12,132,0.299
+grade_std,Standard grade,summary,all,407,0.437
+grade_std,Standard grade,summary,week 6,138,0.494
+grade_std,Standard grade,summary,week 9,137,0.511
+grade_std,Standard grade,summary,week 12,132,0.321
+grade_plus,Grade+ (Plus grade),summary,all,407,0.421
+grade_plus,Grade+ (Plus grade),summary,week 6,138,0.488
+grade_plus,Grade+ (Plus grade),summary,week 9,137,0.474
+grade_plus,Grade+ (Plus grade),summary,week 12,132,0.317
+cpoe,Completion over expected,graded,all,407,0.255
+cpoe,Completion over expected,graded,week 6,138,0.254
+cpoe,Completion over expected,graded,week 9,137,0.336
+cpoe,Completion over expected,graded,week 12,132,0.183
+success,Success rate,graded,all,407,0.408
+success,Success rate,graded,week 6,138,0.455
+success,Success rate,graded,week 9,137,0.48
+success,Success rate,graded,week 12,132,0.306
+rush_epa_db,Rushing EPA per dropback,graded,all,407,0.064
+rush_epa_db,Rushing EPA per dropback,graded,week 6,138,0.136
+rush_epa_db,Rushing EPA per dropback,graded,week 9,137,-0.012
+rush_epa_db,Rushing EPA per dropback,graded,week 12,132,0.073
+sack_rate,Sack rate,graded,all,407,0.323
+sack_rate,Sack rate,graded,week 6,138,0.363
+sack_rate,Sack rate,graded,week 9,137,0.333
+sack_rate,Sack rate,graded,week 12,132,0.291
+qbf_rate,QB-fault sack rate,graded,all,407,0.202
+qbf_rate,QB-fault sack rate,graded,week 6,138,0.161
+qbf_rate,QB-fault sack rate,graded,week 9,137,0.228
+qbf_rate,QB-fault sack rate,graded,week 12,132,0.223
+p2s_rate,Pressure-to-sack rate,graded,all,407,0.221
+p2s_rate,Pressure-to-sack rate,graded,week 6,138,0.303
+p2s_rate,Pressure-to-sack rate,graded,week 9,137,0.187
+p2s_rate,Pressure-to-sack rate,graded,week 12,132,0.187
+to_rate,Turnover rate,graded,all,407,0.203
+to_rate,Turnover rate,graded,week 6,138,0.306
+to_rate,Turnover rate,graded,week 9,137,0.255
+to_rate,Turnover rate,graded,week 12,132,0.054
+iw_rate,Interception-worthy rate,graded,all,407,0.203
+iw_rate,Interception-worthy rate,graded,week 6,138,0.191
+iw_rate,Interception-worthy rate,graded,week 9,137,0.242
+iw_rate,Interception-worthy rate,graded,week 12,132,0.18
+bad_rate,Bad-throw rate,graded,all,407,0.119
+bad_rate,Bad-throw rate,graded,week 6,138,0.091
+bad_rate,Bad-throw rate,graded,week 9,137,0.169
+bad_rate,Bad-throw rate,graded,week 12,132,0.098
+catch_rate,Catchable-ball rate,graded,all,407,0.132
+catch_rate,Catchable-ball rate,graded,week 6,138,0.183
+catch_rate,Catchable-ball rate,graded,week 9,137,0.183
+catch_rate,Catchable-ball rate,graded,week 12,132,0.041
+expl_rate,Explosive completions,graded,all,407,0.239
+expl_rate,Explosive completions,graded,week 6,138,0.207
+expl_rate,Explosive completions,graded,week 9,137,0.308
+expl_rate,Explosive completions,graded,week 12,132,0.21
+grade_l4,Grade+ over his last four games,summary,all,407,0.353
+grade_l4,Grade+ over his last four games,summary,week 6,138,0.422
+grade_l4,Grade+ over his last four games,summary,week 9,137,0.404
+grade_l4,Grade+ over his last four games,summary,week 12,132,0.247
+blend_150,Career-blended Grade+ (light: 150),summary,all,407,0.429
+blend_150,Career-blended Grade+ (light: 150),summary,week 6,138,0.491
+blend_150,Career-blended Grade+ (light: 150),summary,week 9,137,0.467
+blend_150,Career-blended Grade+ (light: 150),summary,week 12,132,0.343
+blend_300,Career-blended Grade+ (medium: 300),summary,all,407,0.402
+blend_300,Career-blended Grade+ (medium: 300),summary,week 6,138,0.453
+blend_300,Career-blended Grade+ (medium: 300),summary,week 9,137,0.431
+blend_300,Career-blended Grade+ (medium: 300),summary,week 12,132,0.334
+blend_600,Career-blended Grade+ (heavy: 600),summary,all,407,0.363
+blend_600,Career-blended Grade+ (heavy: 600),summary,week 6,138,0.407
+blend_600,Career-blended Grade+ (heavy: 600),summary,week 9,137,0.383
+blend_600,Career-blended Grade+ (heavy: 600),summary,week 12,132,0.31
+hit_rate,Hit or sack rate,context,all,407,0.268
+hit_rate,Hit or sack rate,context,week 6,138,0.247
+hit_rate,Hit or sack rate,context,week 9,137,0.308
+hit_rate,Hit or sack rate,context,week 12,132,0.252
+epa_pa,EPA with play-action,context,all,407,0.209
+epa_pa,EPA with play-action,context,week 6,138,0.253
+epa_pa,EPA with play-action,context,week 9,137,0.272
+epa_pa,EPA with play-action,context,week 12,132,0.117
+epa_npa,EPA without play-action,context,all,407,0.411
+epa_npa,EPA without play-action,context,week 6,138,0.47
+epa_npa,EPA without play-action,context,week 9,137,0.464
+epa_npa,EPA without play-action,context,week 12,132,0.313
+epa_sg,EPA from shotgun,context,all,407,0.424
+epa_sg,EPA from shotgun,context,week 6,138,0.482
+epa_sg,EPA from shotgun,context,week 9,137,0.468
+epa_sg,EPA from shotgun,context,week 12,132,0.334
+epa_uc,EPA under center,context,all,406,0.173
+epa_uc,EPA under center,context,week 6,137,0.156
+epa_uc,EPA under center,context,week 9,137,0.253
+epa_uc,EPA under center,context,week 12,132,0.116
+epa_oo,EPA out of the pocket,context,all,407,0.256
+epa_oo,EPA out of the pocket,context,week 6,138,0.363
+epa_oo,EPA out of the pocket,context,week 9,137,0.341
+epa_oo,EPA out of the pocket,context,week 12,132,0.048
+epa_pk,EPA from the pocket,context,all,407,0.407
+epa_pk,EPA from the pocket,context,week 6,138,0.436
+epa_pk,EPA from the pocket,context,week 9,137,0.453
+epa_pk,EPA from the pocket,context,week 12,132,0.345
+epa_prs,EPA under pressure,context,all,331,0.207
+epa_prs,EPA under pressure,context,week 6,110,0.248
+epa_prs,EPA under pressure,context,week 9,112,0.276
+epa_prs,EPA under pressure,context,week 12,109,0.113
+epa_cln,EPA with a clean pocket,context,all,331,0.352
+epa_cln,EPA with a clean pocket,context,week 6,110,0.386
+epa_cln,EPA with a clean pocket,context,week 9,112,0.334
+epa_cln,EPA with a clean pocket,context,week 12,109,0.348
+epa_man,EPA against man coverage,context,all,331,0.287
+epa_man,EPA against man coverage,context,week 6,110,0.343
+epa_man,EPA against man coverage,context,week 9,112,0.311
+epa_man,EPA against man coverage,context,week 12,109,0.221
+epa_zone,EPA against zone coverage,context,all,331,0.361
+epa_zone,EPA against zone coverage,context,week 6,110,0.365
+epa_zone,EPA against zone coverage,context,week 9,112,0.392
+epa_zone,EPA against zone coverage,context,week 12,109,0.335
+line_sack_rate,Sacks that were not his fault,context,all,407,0.185
+line_sack_rate,Sacks that were not his fault,context,week 6,138,0.251
+line_sack_rate,Sacks that were not his fault,context,week 9,137,0.16
+line_sack_rate,Sacks that were not his fault,context,week 12,132,0.157
+rec_sep,Receiver separation,context,all,407,0.163
+rec_sep,Receiver separation,context,week 6,138,0.198
+rec_sep,Receiver separation,context,week 9,137,0.2
+rec_sep,Receiver separation,context,week 12,132,0.104
+rec_yacoe,Receiver yards after catch over expected,context,all,407,0.223
+rec_yacoe,Receiver yards after catch over expected,context,week 6,138,0.237
+rec_yacoe,Receiver yards after catch over expected,context,week 9,137,0.255
+rec_yacoe,Receiver yards after catch over expected,context,week 12,132,0.186
+press_rate,Pressure rate,context,all,407,0.196
+press_rate,Pressure rate,context,week 6,138,0.146
+press_rate,Pressure rate,context,week 9,137,0.258
+press_rate,Pressure rate,context,week 12,132,0.191
+epa_blitz,EPA against the blitz,context,all,407,0.349
+epa_blitz,EPA against the blitz,context,week 6,138,0.372
+epa_blitz,EPA against the blitz,context,week 9,137,0.367
+epa_blitz,EPA against the blitz,context,week 12,132,0.318
+epa_noblitz,EPA without a blitz,context,all,407,0.385
+epa_noblitz,EPA without a blitz,context,week 6,138,0.447
+epa_noblitz,EPA without a blitz,context,week 9,137,0.449
+epa_noblitz,EPA without a blitz,context,week 12,132,0.266
+third_epa,Third and fourth down EPA,context,all,407,0.323
+third_epa,Third and fourth down EPA,context,week 6,138,0.39
+third_epa,Third and fourth down EPA,context,week 9,137,0.369
+third_epa,Third and fourth down EPA,context,week 12,132,0.221
+rz_epa,Red zone EPA,context,all,407,0.157
+rz_epa,Red zone EPA,context,week 6,138,0.153
+rz_epa,Red zone EPA,context,week 9,137,0.228
+rz_epa,Red zone EPA,context,week 12,132,0.101
+wpa_100,Win probability added,context,all,407,0.361
+wpa_100,Win probability added,context,week 6,138,0.405
+wpa_100,Win probability added,context,week 9,137,0.393
+wpa_100,Win probability added,context,week 12,132,0.298
+air_epa,Air EPA per completion,context,all,407,0.151
+air_epa,Air EPA per completion,context,week 6,138,0.192
+air_epa,Air EPA per completion,context,week 9,137,0.186
+air_epa,Air EPA per completion,context,week 12,132,0.077
+yac_epa,YAC EPA per completion,context,all,407,0.239
+yac_epa,YAC EPA per completion,context,week 6,138,0.263
+yac_epa,YAC EPA per completion,context,week 9,137,0.224
+yac_epa,YAC EPA per completion,context,week 12,132,0.238
+epa_short,EPA on short throws,context,all,407,0.364
+epa_short,EPA on short throws,context,week 6,138,0.387
+epa_short,EPA on short throws,context,week 9,137,0.405
+epa_short,EPA on short throws,context,week 12,132,0.313
+epa_mid,EPA on middle throws,context,all,407,0.188
+epa_mid,EPA on middle throws,context,week 6,138,0.28
+epa_mid,EPA on middle throws,context,week 9,137,0.209
+epa_mid,EPA on middle throws,context,week 12,132,0.079
+epa_deep,EPA on deep throws,context,all,407,0.226
+epa_deep,EPA on deep throws,context,week 6,138,0.221
+epa_deep,EPA on deep throws,context,week 9,137,0.327
+epa_deep,EPA on deep throws,context,week 12,132,0.134
+fpoe,Fantasy points over expected,context,all,0,
+fpoe,Fantasy points over expected,context,week 6,0,
+fpoe,Fantasy points over expected,context,week 9,0,
+fpoe,Fantasy points over expected,context,week 12,0,
