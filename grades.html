@@ -169,13 +169,14 @@ function pill(g) {
   return '<span class="g ' + c + '">' + g + "</span>";
 }
 const NUMF = ["season", "week", "games", "dropbacks", "attempts", "completions", "yards", "tds", "ints", "sacks", "epa_db", "cpoe", "success", "sack_rate", "to_rate", "expl_rate", "g_epa", "g_cpoe", "g_succ", "g_sack", "g_to", "g_expl", "grade", "rank",
-  "adj_epa_db", "rush_epa_db", "rushes", "iw_rate", "hit_rate", "pa_rate", "ta_rate", "drop_rate", "oop_rate", "ttt", "aggr", "iay", "g_aepa", "g_rush", "g_iw", "press_rate", "p2s_rate", "blitz_rate", "bad_rate", "co_rate", "co_cmp"];
+  "adj_epa_db", "rush_epa_db", "rushes", "iw_rate", "hit_rate", "pa_rate", "ta_rate", "drop_rate", "oop_rate", "ttt", "aggr", "iay", "g_aepa", "g_rush", "g_iw", "g_p2s", "g_bad", "press_rate", "p2s_rate", "blitz_rate", "bad_rate", "co_rate", "co_cmp"];
 function conv(r) { NUMF.forEach(k => { if (k in r) r[k] = num(r[k]); }); return r; }
 const sgn = v => (v >= 0 ? "+" : "") + v.toFixed(1);
 const sgn2 = v => (v >= 0 ? "+" : "") + v.toFixed(2);
 
 /* Glossary entries, shared by the standard and plus versions. */
 const G = {
+  gp: ["Grade and Grade+", "Grade is the standard grade. Grade+ is the Plus grade, which adds opponent adjustment, quarterback running, charted interception-worthy and bad throws, and how often pressure turns into a sack. Both are always shown side by side. The Grade version menu changes which stats and rank you see."],
   dropback: ["Dropback", "A play where the quarterback drops back to pass: throws, sacks and scrambles. Spikes and kneel-downs are left out. Most numbers here are per dropback, so a quarterback who throws a lot is not helped or hurt for it."],
   epa: w => ["EPA per dropback (" + w + "% of the grade)", "EPA is expected points added. Every spot on the field, down and distance has an average number of points the offense goes on to score. A play's EPA is how much it moved that number: a 30-yard gain on 3rd and 8 adds a lot, a sack on 2nd and 5 costs some, an interception costs a lot. EPA per dropback is the average over all his dropbacks. <b>About +0.03 is average, +0.17 or more is among the best tenth, -0.09 or less is among the worst tenth.</b>"],
   aepa: w => ["Opponent-adjusted EPA per dropback (" + w + "%)", "The same EPA per dropback, but each game is nudged up or down by how tough that defense has been to every other quarterback that season. Light up a great defense and you get a little extra credit; pad your numbers against a weak one and you lose a little. Defenses with only a few games played are pulled toward average so early weeks are not over-trusted. Read it on the same scale as plain EPA per dropback."],
@@ -198,9 +199,9 @@ const G = {
   aggr: ["Aggressiveness (context only)", "From NFL Next Gen Stats: the share of his throws into tight windows, where a defender is within about a yard of the receiver. Higher means he takes more risks. It is a style number and is not in the grade."],
   iay: ["Average intended air yards (context only)", "How far downfield his throws are aimed on average, from NFL Next Gen Stats. Higher means a more downfield passer. It is a style number and is not in the grade."],
   press: ["Pressure rate (context only)", "Share of his dropbacks where Pro Football Reference's charters marked him pressured: hurried, hit or sacked. It is as much a line and scheme number as his, so it is not in the grade. Read it next to his sack rate: a quarterback who is often pressured but rarely sacked is getting the ball out or escaping."],
-  p2s: ["Pressure-to-sack rate (context only, fewer is better)", "Of the times he was pressured, how often it ended in a sack. It is the best free read on how he handles pressure: lower means he escapes, throws it away or gets it out. It is noisy in a single game, and in week views it is an approximate average. It is not in the grade."],
+  p2s: w => ["Pressure-to-sack rate (" + w + "%, fewer is better)", "Of the times he was pressured, how often it ended in a sack. It is the best free read on how he handles pressure: lower means he escapes, throws it away or gets it out. It is noisy in a single game, and in week views it is an approximate average, which is why it carries a small weight. It needs the Pro Football Reference data; if a game has none, this part's weight is spread over the others."],
   blitz: ["Blitz rate faced (context only)", "Share of his dropbacks where the defense blitzed. It shows how often defenses sent extra rushers at him. It is not in the grade."],
-  bad: ["Bad-throw rate (context only, fewer is better)", "Pro Football Reference charts throws that were not catchable with normal effort as bad throws. This is the share of his attempts that were bad, a hand-charted read on accuracy that does not depend on whether the receiver made the catch. It is not in the grade yet."],
+  bad: w => ["Bad-throw rate (" + w + "%, fewer is better)", "Pro Football Reference charts throws that were not catchable with normal effort as bad throws. This is the share of his attempts that were bad, a hand-charted read on accuracy that does not depend on whether the receiver made the catch. It needs the Pro Football Reference data; if a game has none, this part's weight is spread over the others."],
   co: ["Contested-ball rate (context only)", "Share of his attempts charted as contested: a defender in position to break up the catch. Higher means he throws into tighter windows more often."],
   cocmp: ["Contested completion rate (context only)", "Of his contested throws, the share that were completed. It is noisy because he may only have a few per game, so look at full-season numbers."],
   src: ["Where the extra data comes from", "Plays and EPA: nflverse play-by-play. Charting (interception-worthy, play-action, throwaway, drops, out-of-pocket, contested): FTN Data via nflverse, licensed CC BY-SA 4.0. Pressure, blitz and bad-throw charting: Pro Football Reference via nflverse. Time to throw, aggressiveness and air yards: NFL Next Gen Stats via nflverse."]
@@ -212,7 +213,7 @@ const POS = {
   QB: {
     label: "QB", noun: "quarterbacks", plus: "QBP", seasons: "data/grades_qb_seasons.csv", games: "data/grades_qb_games.csv", volume: "dropbacks", volumeLabel: "Dropbacks", minGame: 15, minSeason: 150,
     how: "Every dropback is measured on six things, each compared with all quarterbacks that season, combined using the weights below, and stretched onto a 0-100 scale. These grades describe results. They cannot separate the quarterback from his line, receivers and play calling, especially on sacks and turnovers.",
-    gloss: [G.dropback, G.epa(40), G.cpoe(20), G.success(15), G.sack(10), G.to(10), G.expl(5), G.scale, G.small, G.week],
+    gloss: [G.gp, G.dropback, G.epa(40), G.cpoe(20), G.success(15), G.sack(10), G.to(10), G.expl(5), G.scale, G.small, G.week],
     metrics: [
       { k: "epa_db", g: "g_epa", label: "EPA per dropback", short: "EPA/dropback", fmt: r => r.epa_db.toFixed(2), low: false },
       { k: "cpoe", g: "g_cpoe", w: "attempts", label: "Completion over expected", short: "Comp. over exp.", fmt: r => sgn(r.cpoe), barFmt: r => sgn(r.cpoe) + " pts", low: false },
@@ -225,16 +226,18 @@ const POS = {
   },
   QBP: {
     family: "QB", label: "QB", noun: "quarterbacks", seasons: "data/grades_qbp_seasons.csv", games: "data/grades_qbp_games.csv", volume: "dropbacks", volumeLabel: "Dropbacks", minGame: 15, minSeason: 150,
-    how: "The Plus grade starts from the standard grade and adds three things: it adjusts EPA for how tough each defense was, it credits designed quarterback runs, and it swaps part of the turnover score for charted interception-worthy throws. Extra stats that describe style or pressure are shown as context only. These grades still describe results, not the quarterback in isolation.",
-    gloss: [G.dropback, G.aepa(40), G.cpoe(15), G.success(10), G.rush(10), G.sack(5), G.to(5), G.iw(10), G.expl(5), G.scale, G.small, G.week, G.hit, G.pa, G.ta, G.drop, G.oop, G.ttt, G.aggr, G.iay, G.press, G.p2s, G.blitz, G.bad, G.co, G.cocmp, G.src],
+    how: "The Plus grade starts from the standard grade and adds five things: it adjusts EPA for how tough each defense was, it credits designed quarterback runs, it adds charted interception-worthy throws and bad throws, and it adds how often pressure turns into a sack against him. Extra stats that describe style are shown as context only. These grades still describe results, not the quarterback in isolation.",
+    gloss: [G.gp, G.dropback, G.aepa(35), G.cpoe(15), G.success(10), G.rush(10), G.sack(3), G.p2s(4), G.to(5), G.iw(8), G.bad(5), G.expl(5), G.scale, G.small, G.week, G.hit, G.pa, G.ta, G.drop, G.oop, G.ttt, G.aggr, G.iay, G.press, G.blitz, G.co, G.cocmp, G.src],
     metrics: [
       { k: "adj_epa_db", g: "g_aepa", label: "Opponent-adjusted EPA per dropback", short: "Adj. EPA/dropback", fmt: r => r.adj_epa_db.toFixed(2), low: false },
       { k: "cpoe", g: "g_cpoe", w: "attempts", label: "Completion over expected", short: "Comp. over exp.", fmt: r => sgn(r.cpoe), barFmt: r => sgn(r.cpoe) + " pts", low: false },
       { k: "success", g: "g_succ", label: "Success rate", short: "Success", fmt: r => pct(r.success), low: false },
       { k: "rush_epa_db", g: "g_rush", label: "Rushing EPA per dropback", short: "Rushing EPA", fmt: r => sgn2(r.rush_epa_db), low: false },
       { k: "sack_rate", g: "g_sack", label: "Sack rate (fewer is better)", short: "Sack rate", fmt: r => pct(r.sack_rate), low: true, sortLabel: "Fewest sacks" },
+      { k: "p2s_rate", g: "g_p2s", w: "dropbacks", label: "Pressure-to-sack rate (fewer is better)", short: "Pressure to sack", fmt: r => pct(r.p2s_rate), low: true, sortLabel: "Lowest pressure-to-sack rate" },
       { k: "to_rate", g: "g_to", label: "Turnover rate (fewer is better)", short: "Turnover rate", fmt: r => pct(r.to_rate), low: true, sortLabel: "Fewest turnovers" },
       { k: "iw_rate", g: "g_iw", w: "attempts", label: "Interception-worthy rate (fewer is better)", short: "INT-worthy", fmt: r => pct(r.iw_rate), low: true, sortLabel: "Fewest interception-worthy throws" },
+      { k: "bad_rate", g: "g_bad", w: "attempts", label: "Bad-throw rate (fewer is better)", short: "Bad throws", fmt: r => pct(r.bad_rate), low: true, sortLabel: "Fewest bad throws" },
       { k: "expl_rate", g: "g_expl", w: "attempts", label: "Explosive completions", short: "Explosive", fmt: r => pct(r.expl_rate), low: false }],
     info: [
       { k: "hit_rate", label: "Hit or sack rate", short: "Hit/sack", fmt: r => pct(r.hit_rate), low: true, sortLabel: "Fewest hits and sacks (context)" },
@@ -246,9 +249,7 @@ const POS = {
       { k: "aggr", w: "attempts", label: "Aggressiveness", short: "Aggress.", fmt: r => r.aggr.toFixed(1) + "%", low: false, sortLabel: "Most aggressive (context)" },
       { k: "iay", w: "attempts", label: "Average intended air yards", short: "Air yards", fmt: r => r.iay.toFixed(1), low: false, sortLabel: "Deepest throws (context)" },
       { k: "press_rate", w: "dropbacks", label: "Pressure rate", short: "Pressured", fmt: r => pct(r.press_rate), low: true, sortLabel: "Fewest pressures (context)" },
-      { k: "p2s_rate", w: "dropbacks", label: "Pressure-to-sack rate", short: "Pressure to sack", fmt: r => pct(r.p2s_rate), low: true, sortLabel: "Lowest pressure-to-sack rate (context)" },
       { k: "blitz_rate", w: "dropbacks", label: "Blitz rate faced", short: "Blitzed", fmt: r => pct(r.blitz_rate), low: false, sortLabel: "Most blitzed (context)" },
-      { k: "bad_rate", w: "attempts", label: "Bad-throw rate", short: "Bad throws", fmt: r => pct(r.bad_rate), low: true, sortLabel: "Fewest bad throws (context)" },
       { k: "co_rate", w: "attempts", label: "Contested-ball rate", short: "Contested", fmt: r => pct(r.co_rate), low: false, sortLabel: "Most contested throws (context)" },
       { k: "co_cmp", w: "attempts", label: "Contested completion rate", short: "Contested cmp", fmt: r => pct(r.co_cmp), low: false, sortLabel: "Best contested completion rate (context)" }],
     gameCols: [["Opponent", g => "vs " + esc(g.opp)], ["Comp/Att", g => g.completions + "/" + g.attempts], ["Yards", g => g.yards], ["TD", g => g.tds], ["INT", g => g.ints], ["Sacks", g => g.sacks], ["Adj. EPA/dropback", g => g.adj_epa_db === null ? "-" : g.adj_epa_db.toFixed(2)]]
@@ -274,8 +275,8 @@ function ranked(rows) {
   return rows;
 }
 /* The list for one season under the current View/Week settings. */
-function viewRows(season) {
-  const P = POS[CUR], D = DATA[CUR], mode = $("mode").value, wk = +$("week").value;
+function viewRows(season, key) {
+  const K = key || CUR, P = POS[K], D = DATA[K], mode = $("mode").value, wk = +$("week").value;
   if (mode === "full" || !wk) { const rows = D.seas.filter(r => r.season === season).map(r => Object.assign({}, r)); return rows.some(r => r.rank) ? rows : ranked(rows); }
   const gs = D.games.filter(g => g.season === season && (mode === "one" ? g.week === wk : g.week <= wk));
   if (mode === "one") return ranked(gs.map(g => Object.assign({}, g, { games: 1, rank: null })));
@@ -373,11 +374,20 @@ function draw() {
     list.sort((a, b) => { const x = val(a), y = val(b); return x === y ? 0 : dir * (x - y); });
   }
   $("note").textContent = all.filter(r => r.sample === "full").length + " " + P.noun + " graded for " + season + " (" + viewLabel() + ", " + (POS[CUR].family ? "Plus" : "Standard") + " grade). Small samples are hidden until you tick the box.";
-  const head = [P.label, "Rank", "Team", "Games", P.volumeLabel, "Grade"].concat(cols.map(m => m.short));
+  const f = fam(CUR), both = plusReady(f);
+  const gS = both ? gradeMap(f, season) : null, gP = both ? gradeMap(POS[f].plus, season) : null;
+  const gp = (map, r) => (map[r.gsis_id] ? pill(map[r.gsis_id].grade) : '<span class="muted">-</span>');
+  const head = [P.label, "Rank" + (both ? (POS[CUR].family ? " (Plus)" : " (Standard)") : ""), "Team", "Games", P.volumeLabel, "Grade"].concat(both ? ["Grade+"] : []).concat(cols.map(m => m.short));
   const rows = list.map(r => '<tr class="pick' + (r.gsis_id === SEL ? " sel" : "") + '" data-id="' + esc(r.gsis_id) + '">' +
-    td(esc(r.name) + (r.sample === "small" ? ' <span class="muted">small sample</span>' : "")) + td(r.rank || "", 1) + td(esc(r.team)) + td(r.games, 1) + td(r[P.volume], 1) + td(pill(r.grade), 1) +
+    td(esc(r.name) + (r.sample === "small" ? ' <span class="muted">small sample</span>' : "")) + td(r.rank || "", 1) + td(esc(r.team)) + td(r.games, 1) + td(r[P.volume], 1) +
+    td(both ? gp(gS, r) : pill(r.grade), 1) + (both ? td(gp(gP, r), 1) : "") +
     cols.map(m => td(fv(m, r), 1)).join("") + "</tr>");
   $("list").innerHTML = rows.length ? tbl(head, rows, head.map((h, i) => i).filter(i => i >= 1 && i !== 2), true) : '<div class="muted">No players match.</div>';
+}
+function gradeMap(key, season) {
+  const m = {};
+  viewRows(season, key).forEach(r => { m[r.gsis_id] = r; });
+  return m;
 }
 function otherLine(r) {
   if ($("mode").value !== "full") return "";
@@ -400,7 +410,13 @@ function drawDetail() {
   const head = ["Week", "Grade", P.volumeLabel].concat(P.gameCols.map(c => c[0]));
   const rows = gs.map(g => "<tr>" + td(g.week) + td(pill(g.grade) + (g.sample === "small" ? ' <span class="muted">small</span>' : ""), 1) + td(g[P.volume], 1) + P.gameCols.map(c => td(c[1](g), 1)).join("") + "</tr>");
   const on = TREND.indexOf(SEL) >= 0;
-  $("detail").innerHTML = '<div class="card"><h3>' + esc(r.name) + ' <span class="muted">' + esc(r.team) + " &middot; " + r.season + " (" + viewLabel() + ") &middot; grade " + r.grade + (r.rank ? " &middot; rank " + r.rank : "") + " &middot; " + r[P.volume] + " " + P.volumeLabel.toLowerCase() + "</span></h3>" + otherLine(r) +
+  const f = fam(CUR), both = plusReady(f);
+  let gtxt = "grade " + r.grade;
+  if (both) {
+    const a = gradeMap(f, season)[SEL], b = gradeMap(POS[f].plus, season)[SEL];
+    gtxt = "Grade " + (a ? a.grade : "-") + " &middot; Grade+ " + (b ? b.grade : "-");
+  }
+  $("detail").innerHTML = '<div class="card"><h3>' + esc(r.name) + ' <span class="muted">' + esc(r.team) + " &middot; " + r.season + " (" + viewLabel() + ") &middot; " + gtxt + (r.rank ? " &middot; rank " + r.rank + (both ? (POS[CUR].family ? " (Plus)" : " (Standard)") : "") : "") + " &middot; " + r[P.volume] + " " + P.volumeLabel.toLowerCase() + "</span></h3>" + otherLine(r) +
     '<div><button type="button" class="sm" data-chart="' + esc(SEL) + '">' + (on ? "Remove from year-over-year chart" : "Add to year-over-year chart") + "</button></div>" +
     '<div class="bars">' + bars + "</div>" + (tiles ? '<div class="muted">Context stats (not part of the grade)</div><div class="tiles">' + tiles + "</div>" : "") +
     (gs.length ? '<div class="muted">Grade by week (faded bars are games under ' + P.minGame + ' ' + P.volumeLabel.toLowerCase() + ')</div><div class="strip">' + strip + '</div><div class="tw">' + tbl(head, rows, head.map((h, i) => i).filter(i => i >= 1), true) + "</div>" : "") + "</div>";
