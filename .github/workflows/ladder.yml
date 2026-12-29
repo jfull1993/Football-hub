@@ -1,0 +1,32 @@
+name: Projection steps
+
+on:
+  schedule:
+    - cron: "30 15 * * 3,5"
+    - cron: "30 17 * * 0"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install packages
+        run: pip install numpy scikit-learn
+      - name: Build projection steps (chance of reaching each number)
+        run: python scripts/fetch_ladder.py
+      - name: Save results
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || git commit -m "Update projection steps"
+          git pull --rebase
+          git push
