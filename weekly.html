@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weekly - Football Data Hub</title>
+<script src="hub.js" defer></script>
+<style>
+:root{--bg:#f4f6f2;--card:#fff;--ink:#14201a;--muted:#55605a;--line:#d9ded8;--accent:#1f6f4a;--out-bg:#fbe3e0;--out:#8a1f11;--q-bg:#fff0cc;--q:#6b4a00;--ok-bg:#ddf0e4;--ok:#14502f;--gr-bg:#e8ece7;--gr:#34403a}
+@media (prefers-color-scheme:dark){:root{--bg:#101612;--card:#18211b;--ink:#e8efe9;--muted:#a3b0a7;--line:#2c3a31;--accent:#6fcf9b;--out-bg:#4a1d18;--out:#ffb4a8;--q-bg:#4a3a10;--q:#ffd98a;--ok-bg:#173a27;--ok:#9be3b9;--gr-bg:#243029;--gr:#c4d0c8}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.4}
+.wrap{max-width:1100px;margin:0 auto;padding:20px 16px 80px;display:flex;flex-direction:column;gap:16px}
+h1{margin:0;font-size:28px}h3{margin:0;font-size:16px}
+.muted{color:var(--muted);font-size:13px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:10px}
+.controls{display:flex;gap:10px;flex-wrap:wrap;align-items:flex-end}
+.controls label{display:flex;flex-direction:column;gap:3px}
+input,select,button{font:inherit;padding:8px 10px;min-height:40px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
+.tile{border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--gr-bg)}
+.tile .v{font-size:22px;font-weight:700}
+.tile .l{font-size:12px;color:var(--muted)}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th{text-align:left;font-size:12px;color:var(--muted);padding:6px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
+td{padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+td.n,th.n{text-align:right;white-space:nowrap}
+tr.pick{cursor:pointer}
+tr.pick:hover td{background:var(--gr-bg)}
+tr.sel td{background:var(--gr-bg);font-weight:700}
+.pos{color:var(--ok);font-weight:600}.neg{color:var(--out);font-weight:600}
+.hubnote{padding:12px 14px;border-radius:10px;background:var(--q-bg);color:var(--q);font-size:14px}
+td:first-child,th:first-child{background:var(--card)}
+tr.pick:hover td:first-child,tr.sel td:first-child{background:var(--gr-bg)}
+@media (max-width:1024px){
+.tw table:not(.stack) td:first-child,.tw table:not(.stack) th:first-child{position:sticky;left:0;z-index:1;box-shadow:1px 0 0 var(--line)}
+}
+@media (max-width:640px){
+.wrap{padding:12px 10px 70px;gap:12px}
+h1{font-size:22px}h3{font-size:15px}
+.card{padding:12px;border-radius:10px}
+.controls{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.controls select{width:100%;min-height:44px;font-size:16px}
+.tiles{grid-template-columns:1fr 1fr}
+table{font-size:12.5px}
+th{padding:5px 6px;font-size:11px}
+td{padding:6px 6px}
+table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+table.stack thead{display:none}
+table.stack tr{border:1px solid var(--line);border-radius:10px;margin-bottom:10px;padding:6px 10px;background:var(--card)}
+table.stack td{border:0;padding:3px 0;display:flex;gap:10px;justify-content:space-between;text-align:right}
+table.stack td:empty{display:none}
+table.stack td::before{content:attr(data-label);color:var(--muted);font-size:11px;text-align:left;flex:0 0 70px;padding-top:1px}
+table.stack td:first-child{font-weight:600}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div>
+    <h1>Weekly read-out</h1>
+    <div class="muted">Every prop the models suggested, and how it did. A week runs Tuesday to Monday. Profit is counted in units at the usual -110 price, because the real price is not saved with each pick, so treat it as a guide.</div>
+  </div>
+  <div class="card">
+    <div class="controls">
+      <label class="muted">Model <select id="model"></select></label>
+      <label class="muted">What counts as a pick <select id="thr">
+        <option value="0.10">Strong leans (60%+ / 40%-)</option>
+        <option value="0.05" selected>Clear leans (55%+ / 45%-)</option>
+        <option value="0">Every lean</option></select></label>
+      <label class="muted">Side <select id="side"><option value="">Over and Under</option><option value="over">Overs only</option><option value="under">Unders only</option></select></label>
+      <label class="muted">Stat <select id="stat"></select></label>
+      <label class="muted">Week <select id="week"></select></label>
+    </div>
+    <div class="muted" id="note"></div>
+  </div>
+  <div class="card" id="sumCard">
+    <h3 id="sumTitle"></h3>
+    <div class="tiles" id="tiles"></div>
+    <div id="byDay"></div>
+    <div id="byStat"></div>
+    <div id="bySide"></div>
+  </div>
+  <div class="card">
+    <h3>Every pick this week</h3>
+    <div class="tw" id="picks"></div>
+  </div>
+  <div class="card">
+    <h3>Week by week (same filters)</h3>
+    <div class="muted">Tap a week to open it above.</div>
+    <div class="tw" id="weeks"></div>
+  </div>
+</div>
+
+<script>
+const $ = id => document.getElementById(id);
+const esc = s => String(s === null || s === undefined ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const num = v => (v === "" || v === undefined || v === null ? null : (isNaN(Number(v)) ? null : Number(v)));
+const r1 = v => String(Math.round(v * 10) / 10);
+const r2 = v => (Math.round(v * 100) / 100).toFixed(2);
+const cls = v => v > 0 ? "pos" : v < 0 ? "neg" : "";
+const sgu = v => (v > 0 ? "+" : "") + r2(v);
+function lsSet(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+function lsGet(k) { try { return localStorage.getItem(k) || ""; } catch (e) { return ""; } }
+function parseCSV(text) {
+  const rows = [];
+  let row = [], f = "", q = false;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (q) {
+      if (c === '"') { if (text[i + 1] === '"') { f += '"'; i++; } else { q = false; } } else { f += c; }
+    } else if (c === '"') { q = true; }
+    else if (c === ",") { row.push(f); f = ""; }
+    else if (c === "\n") { row.push(f); rows.push(row); row = []; f = ""; }
+    else if (c !== "\r") { f += c; }
+  }
+  if (f !== "" || row.length) { row.push(f); rows.push(row); }
+  const head = rows.shift() || [];
+  return rows.filter(r => r.length > 1 || r[0]).map(r => Object.fromEntries(head.map((h, i) => [h, r[i] === undefined ? "" : r[i]])));
+}
+async function loadCSV(path) {
+  const res = await fetch(path + "?t=" + Date.now(), { cache: "no-store" });
+  if (!res.ok) throw new Error(path + " not found (" + res.status + ")");
+  return parseCSV(await res.text());
+}
+function tbl(head, rows, nums, stack) {
+  nums = nums || [];
+  if (stack) rows = rows.map(r => { let i = 0; return r.replace(/<td(?=[ >])/g, m => '<td data-label="' + esc(head[i++] || "") + '"'); });
+  return '<div class="tw"><table' + (stack ? ' class="stack"' : "") + '><thead><tr>' + head.map((h, i) => "<th" + (nums.indexOf(i) >= 0 ? ' class="n"' : "") + ">" + esc(h) + "</th>").join("") + "</tr></thead><tbody>" + rows.join("") + "</tbody></table></div>";
+}
+const td = (v, n, c) => "<td" + (n || c ? ' class="' + (n ? "n " : "") + (c || "") + '"' : "") + ">" + v + "</td>";
+
+const STATS = { pass_yds: "Pass yds", completions: "Completions", pass_tds: "Pass TDs", rush_yds: "Rush yds", carries: "Carries", receptions: "Receptions", rec_yds: "Rec yds" };
+const MODELS = { bp: ["Model B+", "bp_book_p", "bp_p_at_book"], b: ["Model B", "b_book_p", "b_p_at_book"], c: ["Model C", "c_book_p", "c_p_at_book"],
+  d: ["Model D", "d_book_p", "d_p_at_book"], e: ["Model E", "e_book_p", "e_p_at_book"], f: ["Model F", "f_book_p", "f_p_at_book"] };
+const WIN = 100 / 110;
+let ROWS = [];   // every saved prop: graded ones have a result, upcoming ones do not
+
+function ymd(d) { return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); }
+function weekStart(day) {           // Tuesday that starts the week this game day belongs to
+  const d = new Date(day + "T12:00:00");
+  d.setDate(d.getDate() - ((d.getDay() + 5) % 7));
+  return ymd(d);
+}
+function fmtShort(day) { const d = new Date(day + "T12:00:00"); return isNaN(d) ? day : d.toLocaleDateString(undefined, { month: "short", day: "numeric" }); }
+function fmtDay(day) { const d = new Date(day + "T12:00:00"); return isNaN(d) ? day : d.toLocaleDateString(undefined, { weekday: "short", month: "short", day: "numeric" }); }
+function weekLabel(ws) { const e = new Date(ws + "T12:00:00"); e.setDate(e.getDate() + 6); return fmtShort(ws) + " - " + fmtShort(ymd(e)); }
+
+function prepRow(r, graded) {
+  const line = num(r.book_line);
+  if (line === null || !STATS[r.stat]) return null;
+  const o = { day: r.gameday, ws: weekStart(r.gameday), name: r.name, stat: r.stat, team: r.team, line, p: {}, graded };
+  Object.keys(MODELS).forEach(k => { o.p[k] = num(r[graded ? MODELS[k][1] : MODELS[k][2]]); });
+  if (graded) {
+    const a = num(r.actual);
+    if (a === null) return null;
+    o.actual = a;
+  }
+  return o;
+}
+function pickOf(r) {
+  const m = $("model").value, thr = +$("thr").value, p = r.p[m];
+  if (p === null || p === undefined) return null;
+  let side = null;
+  if (thr === 0) side = p > 0.5 ? "over" : p < 0.5 ? "under" : null;
+  else side = p >= 0.5 + thr ? "over" : p <= 0.5 - thr ? "under" : null;
+  if (!side) return null;
+  const f = $("side").value, st = $("stat").value;
+  if (f && side !== f) return null;
+  if (st && r.stat !== st) return null;
+  let res = "pending";
+  if (r.graded) res = r.actual === r.line ? "push" : ((side === "over") === (r.actual > r.line) ? "win" : "loss");
+  return { r, side, conf: side === "over" ? p : 1 - p, res };
+}
+function agg(list) {
+  const a = { n: list.length, w: 0, l: 0, push: 0, pend: 0, units: 0 };
+  list.forEach(x => {
+    if (x.res === "win") { a.w++; a.units += WIN; }
+    else if (x.res === "loss") { a.l++; a.units -= 1; }
+    else if (x.res === "push") a.push++;
+    else a.pend++;
+  });
+  return a;
+}
+const rec = a => a.w + "-" + a.l + (a.push ? "-" + a.push : "");
+const hit = a => (a.w + a.l) ? Math.round(100 * a.w / (a.w + a.l)) + "%" : "-";
+function aggRow(label, list) {
+  const a = agg(list);
+  return "<tr>" + td(esc(label)) + td(a.w + a.l, 1) + td(rec(a), 1) + td(hit(a), 1) + td(a.w + a.l ? sgu(a.units) : "-", 1, cls(a.units)) + (a.pend ? td(a.pend, 1) : td("", 1)) + "</tr>";
+}
+const AGG_HEAD = ["", "Graded", "Record", "Hit rate", "Units", "Pending"];
+
+function draw() {
+  const picks = ROWS.map(pickOf).filter(Boolean);
+  const byWeek = {};
+  picks.forEach(x => { (byWeek[x.r.ws] = byWeek[x.r.ws] || []).push(x); });
+  const weeks = Object.keys(byWeek).sort().reverse();
+  const wsel = $("week");
+  const prev = wsel.value;
+  wsel.innerHTML = weeks.map(w => "<option value=\"" + w + "\">" + esc(weekLabel(w)) + "</option>").join("") || "<option value=\"\">No picks</option>";
+  const wanted = weeks.indexOf(prev) >= 0 ? prev : (weeks.find(w => byWeek[w].some(x => x.res !== "pending")) || weeks[0] || "");
+  wsel.value = wanted;
+  const cur = byWeek[wanted] || [];
+  const a = agg(cur);
+  $("sumTitle").textContent = wanted ? "Week of " + weekLabel(wanted) : "No picks match these filters";
+  const all = agg(picks);
+  const gr = a.w + a.l;
+  $("tiles").innerHTML = [
+    [a.n + "", "Picks suggested"], [gr ? rec(a) : "-", "Record (graded)"], [hit(a), "Hit rate (break-even 52%)"],
+    [gr ? sgu(a.units) : "-", "Units at -110"], [a.pend + "", "Still to play"], [(all.w + all.l) ? hit(all) + " / " + sgu(all.units) : "-", "All weeks: hit rate / units"]
+  ].map((t, i) => '<div class="tile"><div class="v ' + (i === 3 ? cls(a.units) : "") + '">' + esc(t[0]) + '</div><div class="l">' + esc(t[1]) + "</div></div>").join("");
+  const days = Array.from(new Set(cur.map(x => x.r.day))).sort();
+  $("byDay").innerHTML = days.length ? "<h3>By day</h3>" + tbl(["Day"].concat(AGG_HEAD.slice(1)), days.map(d => aggRow(fmtDay(d), cur.filter(x => x.r.day === d))), [1, 2, 3, 4, 5]) : "";
+  const sts = Object.keys(STATS).filter(s => cur.some(x => x.r.stat === s));
+  $("byStat").innerHTML = sts.length ? "<h3>By stat</h3>" + tbl(["Stat"].concat(AGG_HEAD.slice(1)), sts.map(s => aggRow(STATS[s], cur.filter(x => x.r.stat === s))), [1, 2, 3, 4, 5]) : "";
+  $("bySide").innerHTML = cur.length ? "<h3>Overs and Unders</h3>" + tbl(["Side"].concat(AGG_HEAD.slice(1)), ["over", "under"].map(s => aggRow(s === "over" ? "Overs" : "Unders", cur.filter(x => x.side === s))), [1, 2, 3, 4, 5]) : "";
+  const list = cur.slice().sort((x, y) => x.r.day === y.r.day ? y.conf - x.conf : x.r.day.localeCompare(y.r.day));
+  $("picks").innerHTML = list.length ? tbl(["Day", "Player", "Stat", "Line", "Pick", "Result"], list.map(x => {
+    const r = x.r, pickTxt = (x.side === "over" ? "Over " : "Under ") + Math.round(100 * x.conf) + "%";
+    let out = '<span class="muted">Pending</span>';
+    if (x.res !== "pending") out = '<span class="' + (x.res === "win" ? "pos" : x.res === "loss" ? "neg" : "") + '">' + (x.res === "win" ? "Won" : x.res === "loss" ? "Lost" : "Push") + "</span> <span class=\"muted\">(" + r1(r.actual) + ")</span>";
+    return "<tr>" + td(esc(fmtDay(r.day))) + td(esc(r.name) + ' <span class="muted">' + esc(r.team) + "</span>") + td(esc(STATS[r.stat])) + td(r1(r.line), 1) + td(pickTxt) + td(out) + "</tr>";
+  }), [3], true) : '<div class="muted">No picks for this week with these filters.</div>';
+  $("weeks").innerHTML = weeks.length ? tbl(["Week", "Picks", "Graded", "Record", "Hit rate", "Units", "Overs", "Unders"], weeks.map(w => {
+    const l = byWeek[w], g = agg(l), o = agg(l.filter(x => x.side === "over")), u = agg(l.filter(x => x.side === "under"));
+    return '<tr class="pick' + (w === wanted ? " sel" : "") + '" data-w="' + w + '">' + td(esc(weekLabel(w))) + td(g.n, 1) + td(g.w + g.l, 1) + td(rec(g), 1) + td(hit(g), 1) + td(g.w + g.l ? sgu(g.units) : "-", 1, cls(g.units)) + td(rec(o) + " " + (o.units ? "(" + sgu(o.units) + ")" : ""), 1) + td(rec(u) + " " + (u.units ? "(" + sgu(u.units) + ")" : ""), 1) + "</tr>";
+  }), [1, 2, 3, 4, 5, 6, 7]) : "";
+  lsSet("hubWeeklyModel", $("model").value);
+}
+
+async function init() {
+  $("model").innerHTML = Object.keys(MODELS).map(k => "<option value=\"" + k + "\">" + MODELS[k][0] + "</option>").join("");
+  const saved = lsGet("hubWeeklyModel");
+  if (MODELS[saved]) $("model").value = saved;
+  $("stat").innerHTML = '<option value="">All stats</option>' + Object.keys(STATS).map(s => "<option value=\"" + s + "\">" + STATS[s] + "</option>").join("");
+  let graded = [], hist = [];
+  try { graded = await loadCSV("data/graded_picks.csv"); } catch (e) {}
+  try { hist = await loadCSV("data/pick_history.csv"); } catch (e) {}
+  if (!graded.length && !hist.length) { $("note").textContent = "No saved picks yet. They appear after the daily picks run and the grading run in GitHub Actions."; return; }
+  const seen = new Set();
+  graded.forEach(r => {
+    const o = prepRow(r, true);
+    if (!o) return;
+    seen.add(r.game_id + "|" + r.gsis_id + "|" + r.stat);
+    ROWS.push(o);
+  });
+  const latest = {};
+  hist.forEach(r => {
+    const k = r.game_id + "|" + r.gsis_id + "|" + r.stat;
+    if (seen.has(k)) return;
+    if (!latest[k] || r.saved_on > latest[k].saved_on) latest[k] = r;
+  });
+  const today = ymd(new Date());
+  Object.keys(latest).forEach(k => {
+    const r = latest[k];
+    if (r.gameday < today) return;           // an old game that was never graded (no result data)
+    const o = prepRow(r, false);
+    if (o) ROWS.push(o);
+  });
+  $("note").textContent = ROWS.length + " saved props. Picks within one game and one day tend to win or lose together, so judge a model over many weeks, not one night.";
+  ["model", "thr", "side", "stat", "week"].forEach(id => $(id).addEventListener("change", draw));
+  document.body.addEventListener("click", ev => {
+    const t = ev.target instanceof HTMLElement ? ev.target : null;
+    const row = t && t.closest("[data-w]");
+    if (row) { $("week").value = row.dataset.w; draw(); window.scrollTo({ top: 0, behavior: "smooth" }); }
+  });
+  draw();
+}
+init();
+</script>
+</body>
+</html>
