@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QB Grades - Football Data Hub</title>
+<script src="hub.js" defer></script>
+<style>
+:root{--bg:#f4f6f2;--card:#fff;--ink:#14201a;--muted:#55605a;--line:#d9ded8;--accent:#1f6f4a;--out-bg:#fbe3e0;--out:#8a1f11;--q-bg:#fff0cc;--q:#6b4a00;--ok-bg:#ddf0e4;--ok:#14502f;--gr-bg:#e8ece7;--gr:#34403a;--hi-bg:#b9e3c8;--hi:#0d3d22}
+@media (prefers-color-scheme:dark){:root{--bg:#101612;--card:#18211b;--ink:#e8efe9;--muted:#a3b0a7;--line:#2c3a31;--accent:#6fcf9b;--out-bg:#4a1d18;--out:#ffb4a8;--q-bg:#4a3a10;--q:#ffd98a;--ok-bg:#173a27;--ok:#9be3b9;--gr-bg:#243029;--gr:#c4d0c8;--hi-bg:#1f5a38;--hi:#d4f5e1}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.4}
+.wrap{max-width:1100px;margin:0 auto;padding:20px 16px 80px;display:flex;flex-direction:column;gap:16px}
+h1{margin:0;font-size:28px}h3{margin:0;font-size:16px}
+.muted{color:var(--muted);font-size:13px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:10px}
+.controls{display:flex;gap:10px;flex-wrap:wrap;align-items:flex-end}
+.controls label{display:flex;flex-direction:column;gap:3px}
+.controls label.chk{flex-direction:row;align-items:center;gap:6px;min-height:40px}
+input,select,button{font:inherit;padding:8px 10px;min-height:40px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+input[type=checkbox]{min-height:0;width:18px;height:18px;padding:0}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th{text-align:left;font-size:12px;color:var(--muted);padding:6px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
+td{padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:middle}
+td.n,th.n{text-align:right;white-space:nowrap}
+tr.pick{cursor:pointer}
+tr.pick:hover td{background:var(--gr-bg)}
+tr.sel td{background:var(--gr-bg);font-weight:600}
+td:first-child,th:first-child{background:var(--card)}
+tr.pick:hover td:first-child,tr.sel td:first-child{background:var(--gr-bg)}
+.g{display:inline-block;min-width:38px;text-align:center;padding:2px 8px;border-radius:999px;font-weight:700;font-size:13px}
+.g5{background:var(--hi-bg);color:var(--hi)}.g4{background:var(--ok-bg);color:var(--ok)}.g3{background:var(--gr-bg);color:var(--gr)}.g2{background:var(--q-bg);color:var(--q)}.g1{background:var(--out-bg);color:var(--out)}
+.bars{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:8px 18px}
+.bar{display:flex;flex-direction:column;gap:3px;font-size:13px}
+.bar .t{display:flex;justify-content:space-between;gap:8px}
+.bar .tr{height:8px;border-radius:6px;background:var(--gr-bg);overflow:hidden}
+.bar .f{height:100%;background:var(--accent)}
+.strip{display:flex;align-items:flex-end;gap:3px;height:70px;overflow-x:auto}
+.strip div{flex:0 0 14px;background:var(--accent);border-radius:3px 3px 0 0;opacity:.85}
+.strip div.sm{opacity:.35}
+details summary{cursor:pointer;font-weight:600}
+details p{margin:8px 0 0}
+@media (max-width:1024px){
+.tw table:not(.stack) td:first-child,.tw table:not(.stack) th:first-child{position:sticky;left:0;z-index:1;box-shadow:1px 0 0 var(--line)}
+}
+@media (max-width:640px){
+.wrap{padding:12px 10px 70px;gap:12px}
+h1{font-size:22px}h3{font-size:15px}
+.card{padding:12px;border-radius:10px}
+.controls{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.controls select,.controls input{width:100%;min-height:44px;font-size:16px}
+.controls input[type=checkbox]{width:20px;min-height:0}
+#q{grid-column:1/-1}
+table{font-size:12.5px}
+th{padding:5px 6px;font-size:11px}
+td{padding:6px 6px}
+table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+table.stack thead{display:none}
+table.stack tr{border:1px solid var(--line);border-radius:10px;margin-bottom:10px;padding:6px 10px;background:var(--card)}
+table.stack td{border:0;padding:3px 0;display:flex;gap:10px;justify-content:space-between;align-items:center;text-align:right}
+table.stack td:empty{display:none}
+table.stack td::before{content:attr(data-label);color:var(--muted);font-size:11px;text-align:left;flex:0 0 96px}
+table.stack td:first-child{font-weight:600}
+table.stack td .muted{display:inline}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div>
+    <h1>QB Grades</h1>
+    <div class="muted">Our own quarterback grades from play-by-play. 60 is average, 72 is one standard deviation better, 84 is two. Tap a quarterback to see what drives the grade and his game-by-game grades.</div>
+  </div>
+  <div class="card">
+    <div class="controls">
+      <label class="muted">Season <select id="season"></select></label>
+      <label class="muted">Sort <select id="sort"><option value="grade">Overall grade</option><option value="epa_db">EPA per dropback</option><option value="cpoe">Completion over expected</option><option value="success">Success rate</option><option value="sack_rate">Fewest sacks</option><option value="to_rate">Fewest turnovers</option><option value="name">Name</option></select></label>
+      <label class="muted chk"><input id="small" type="checkbox"> Include small samples</label>
+      <label class="muted" style="flex:1 1 220px">Search <input id="q" type="search" placeholder="For example Mahomes" autocomplete="off"></label>
+    </div>
+    <div class="muted" id="note"></div>
+    <details><summary>How a grade is made</summary>
+      <p class="muted">Every dropback (passes, sacks and scrambles, not spikes or kneel-downs) is measured on six things: EPA per dropback (40%), completion rate over what the throw predicts (20%), success rate (15%), sack rate (10%, fewer is better), turnover rate (10%, fewer is better) and completions of 20+ yards per attempt (5%). Each is compared with all quarterbacks that season (150+ dropbacks for a season, 15+ for a game), combined, and stretched onto a 0-100 scale. Quarterbacks below those cutoffs are marked small sample because their numbers move a lot from luck. These grades describe results. They cannot separate the quarterback from his line, receivers and play calling, especially on sacks and turnovers.</p>
+    </details>
+  </div>
+  <div id="detail"></div>
+  <div class="card"><div class="tw" id="list"></div></div>
+</div>
+
+<script>
+const $ = id => document.getElementById(id);
+const esc = s => String(s === null || s === undefined ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const num = v => (v === "" || v === undefined || v === null ? null : (isNaN(Number(v)) ? null : Number(v)));
+function parseCSV(text) {
+  const rows = [];
+  let row = [], f = "", q = false;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (q) {
+      if (c === '"') { if (text[i + 1] === '"') { f += '"'; i++; } else { q = false; } } else { f += c; }
+    } else if (c === '"') { q = true; }
+    else if (c === ",") { row.push(f); f = ""; }
+    else if (c === "\n") { row.push(f); rows.push(row); row = []; f = ""; }
+    else if (c !== "\r") { f += c; }
+  }
+  if (f !== "" || row.length) { row.push(f); rows.push(row); }
+  const head = rows.shift() || [];
+  return rows.filter(r => r.length > 1 || r[0]).map(r => Object.fromEntries(head.map((h, i) => [h, r[i] === undefined ? "" : r[i]])));
+}
+async function loadCSV(path) {
+  const res = await fetch(path + "?t=" + Date.now(), { cache: "no-store" });
+  if (!res.ok) throw new Error(path + " not found (" + res.status + ")");
+  return parseCSV(await res.text());
+}
+function tbl(head, rows, nums, stack) {
+  nums = nums || [];
+  if (stack) rows = rows.map(r => { let i = 0; return r.replace(/<td(?=[ >])/g, m => '<td data-label="' + esc(head[i++] || "") + '"'); });
+  return '<table' + (stack ? ' class="stack"' : "") + '><thead><tr>' + head.map((h, i) => "<th" + (nums.indexOf(i) >= 0 ? ' class="n"' : "") + ">" + esc(h) + "</th>").join("") + "</tr></thead><tbody>" + rows.join("") + "</tbody></table>";
+}
+const td = (v, n) => "<td" + (n ? ' class="n"' : "") + ">" + v + "</td>";
+const pct = (v, d) => (v * 100).toFixed(d === undefined ? 1 : d) + "%";
+function pill(g) {
+  const c = g >= 80 ? "g5" : g >= 66 ? "g4" : g >= 54 ? "g3" : g >= 44 ? "g2" : "g1";
+  return '<span class="g ' + c + '">' + g + "</span>";
+}
+const COMPS = [["g_epa", "EPA per dropback", r => r.epa_db.toFixed(2)], ["g_cpoe", "Completion over expected", r => (r.cpoe >= 0 ? "+" : "") + r.cpoe.toFixed(1) + " pts"],
+  ["g_succ", "Success rate", r => pct(r.success)], ["g_sack", "Sack rate (fewer is better)", r => pct(r.sack_rate)],
+  ["g_to", "Turnover rate (fewer is better)", r => pct(r.to_rate)], ["g_expl", "Explosive completions", r => pct(r.expl_rate)]];
+const NUMF = ["season", "week", "games", "dropbacks", "attempts", "completions", "yards", "tds", "ints", "sacks", "epa_db", "cpoe", "success", "sack_rate", "to_rate", "expl_rate", "g_epa", "g_cpoe", "g_succ", "g_sack", "g_to", "g_expl", "grade", "rank"];
+function conv(r) { NUMF.forEach(k => { if (k in r) r[k] = num(r[k]); }); return r; }
+let SEAS = [], GAMES = [], SEL = "";
+
+function draw() {
+  const season = +$("season").value, sort = $("sort").value, q = $("q").value.trim().toLowerCase(), small = $("small").checked;
+  let list = SEAS.filter(r => r.season === season && (small || r.sample === "full") && (!q || r.name.toLowerCase().indexOf(q) >= 0));
+  if (sort === "name") list.sort((a, b) => a.name.localeCompare(b.name));
+  else if (sort === "grade") list.sort((a, b) => (a.sample === b.sample ? 0 : a.sample === "full" ? -1 : 1) || b.grade - a.grade);
+  else { const dir = (sort === "sack_rate" || sort === "to_rate") ? 1 : -1; list.sort((a, b) => dir * (a[sort] - b[sort])); }
+  const head = ["QB", "Team", "Games", "Dropbacks", "Grade", "EPA/dropback", "Comp. over exp.", "Success", "Sack rate", "Turnover rate", "Explosive"];
+  const rows = list.map((r, i) => '<tr class="pick' + (r.gsis_id === SEL ? " sel" : "") + '" data-id="' + esc(r.gsis_id) + '">' +
+    td(esc(r.name) + (r.sample === "small" ? ' <span class="muted">small sample</span>' : "")) + td(esc(r.team)) + td(r.games, 1) + td(r.dropbacks, 1) + td(pill(r.grade), 1) +
+    td(r.epa_db.toFixed(2), 1) + td((r.cpoe >= 0 ? "+" : "") + r.cpoe.toFixed(1), 1) + td(pct(r.success), 1) + td(pct(r.sack_rate), 1) + td(pct(r.to_rate), 1) + td(pct(r.expl_rate), 1) + "</tr>");
+  $("list").innerHTML = rows.length ? tbl(head, rows, [2, 3, 4, 5, 6, 7, 8, 9, 10], true) : '<div class="muted">No quarterbacks match.</div>';
+}
+function drawDetail() {
+  const r = SEAS.find(x => x.gsis_id === SEL && x.season === +$("season").value);
+  if (!r) { $("detail").innerHTML = ""; return; }
+  const bars = COMPS.map(c => '<div class="bar"><div class="t"><span>' + c[1] + '</span><span>' + pill(r[c[0]]) + " &nbsp;" + c[2](r) + '</span></div><div class="tr"><div class="f" style="width:' + Math.max(0, Math.min(100, r[c[0]])) + '%"></div></div></div>').join("");
+  const gs = GAMES.filter(g => g.gsis_id === SEL && g.season === r.season).sort((a, b) => a.week - b.week);
+  const strip = gs.map(g => '<div class="' + (g.sample === "small" ? "sm" : "") + '" style="height:' + Math.max(6, g.grade * 0.7) + 'px" title="Week ' + g.week + ': ' + g.grade + '"></div>').join("");
+  const head = ["Week", "Opponent", "Grade", "Dropbacks", "Comp/Att", "Yards", "TD", "INT", "Sacks", "EPA/dropback"];
+  const rows = gs.map(g => "<tr>" + td(g.week) + td("vs " + esc(g.opp)) + td(pill(g.grade) + (g.sample === "small" ? ' <span class="muted">small</span>' : ""), 1) + td(g.dropbacks, 1) + td(g.completions + "/" + g.attempts, 1) + td(g.yards, 1) + td(g.tds, 1) + td(g.ints, 1) + td(g.sacks, 1) + td(g.epa_db.toFixed(2), 1) + "</tr>");
+  $("detail").innerHTML = '<div class="card"><h3>' + esc(r.name) + ' <span class="muted">' + esc(r.team) + " &middot; " + r.season + " &middot; grade " + r.grade + (r.rank ? " &middot; rank " + r.rank : "") + " &middot; " + r.dropbacks + " dropbacks</span></h3>" +
+    '<div class="bars">' + bars + "</div>" + (gs.length ? '<div class="muted">Grade by week (faded bars are games under 15 dropbacks)</div><div class="strip">' + strip + '</div><div class="tw">' + tbl(head, rows, [2, 3, 4, 5, 6, 7, 8, 9], true) + "</div>" : "") + "</div>";
+}
+async function init() {
+  try { SEAS = (await loadCSV("data/grades_qb_seasons.csv")).map(conv); } catch (e) { $("note").textContent = "No grades yet. Run the Build QB grades workflow in GitHub Actions, then refresh."; return; }
+  try { GAMES = (await loadCSV("data/grades_qb_games.csv")).map(conv); } catch (e) {}
+  const seasons = Array.from(new Set(SEAS.map(r => r.season))).sort((a, b) => b - a);
+  $("season").innerHTML = seasons.map(s => "<option>" + s + "</option>").join("");
+  $("note").textContent = SEAS.filter(r => r.season === seasons[0] && r.sample === "full").length + " quarterbacks graded in " + seasons[0] + ". Small samples are hidden until you tick the box.";
+  ["season", "sort", "small"].forEach(id => $(id).addEventListener("change", () => { drawDetail(); draw(); }));
+  $("q").addEventListener("input", draw);
+  document.body.addEventListener("click", ev => {
+    const t = ev.target instanceof HTMLElement ? ev.target : null;
+    const row = t && t.closest("tr[data-id]");
+    if (!row) return;
+    SEL = row.dataset.id;
+    drawDetail(); draw();
+    $("detail").scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+  draw();
+}
+init();
+</script>
+</body>
+</html>
