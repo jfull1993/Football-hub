@@ -24,7 +24,8 @@ LINE_STATS = ["pass_yds", "completions", "pass_tds", "rush_yds", "carries", "rec
 ALL_STATS = LINE_STATS + ["anytime_td"]
 GRADED_FIELDS = ["gameday", "game_id", "gsis_id", "name", "pos", "team", "stat", "saved_on", "actual",
                  "a_line", "a_p", "a_over", "b_line", "b_p", "b_over", "book_line", "bk_over",
-                 "b_book_p", "bp_book_p", "c_book_p", "d_book_p", "e_book_p", "f_book_p", "book_p", "a_mean", "b_mean", "c_mean", "d_mean", "e_mean", "f_mean"]
+                 "b_book_p", "bp_book_p", "c_book_p", "d_book_p", "e_book_p", "f_book_p", "book_p", "a_mean", "b_mean", "c_mean", "d_mean", "e_mean", "f_mean",
+                 "book_over_price", "book_under_price", "best_over_price", "best_under_price"]
 REPORT_FIELDS = ["stat", "source", "n", "avg_pred_over", "actual_over", "gap", "brier", "book_brier_same_props",
                  "pick_hit_rate", "first_gameday", "last_gameday", "updated"]
 SOURCES = [("Model A", "a_p", "a_over"), ("Model B", "b_book_p", "bk_over"),
@@ -105,7 +106,9 @@ def grade(history, actuals, today):
                "d_book_p": "" if td else r.get("d_p_at_book", ""), "d_mean": r.get("d_mean", ""),
                "e_book_p": "" if td else r.get("e_p_at_book", ""), "e_mean": r.get("e_mean", ""),
                "f_book_p": "" if td else r.get("f_p_at_book", ""), "f_mean": r.get("f_mean", ""), "book_p": r.get("book_p_over", ""),
-               "a_mean": r.get("a_mean", ""), "b_mean": r.get("b_mean", "")}
+               "a_mean": r.get("a_mean", ""), "b_mean": r.get("b_mean", ""),
+               "book_over_price": r.get("book_over_price", ""), "book_under_price": r.get("book_under_price", ""),
+               "best_over_price": r.get("best_over_price", ""), "best_under_price": r.get("best_under_price", "")}
         row["a_over"] = a if td else outcome(a, a_line)
         row["b_over"] = a if td else outcome(a, b_line)
         row["bk_over"] = a if td else outcome(a, bk_line)
