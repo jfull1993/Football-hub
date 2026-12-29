@@ -175,7 +175,7 @@ epa_deep,EPA on deep throws,context,all,407,0.226
 epa_deep,EPA on deep throws,context,week 6,138,0.221
 epa_deep,EPA on deep throws,context,week 9,137,0.327
 epa_deep,EPA on deep throws,context,week 12,132,0.134
-fpoe,Fantasy points over expected,context,all,0,
-fpoe,Fantasy points over expected,context,week 6,0,
-fpoe,Fantasy points over expected,context,week 9,0,
-fpoe,Fantasy points over expected,context,week 12,0,
+fpoe,Fantasy points over expected,context,all,407,0.107
+fpoe,Fantasy points over expected,context,week 6,138,0.171
+fpoe,Fantasy points over expected,context,week 9,137,0.158
+fpoe,Fantasy points over expected,context,week 12,132,-0.011
