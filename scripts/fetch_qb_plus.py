@@ -12,6 +12,8 @@ And these are shown for context but do not change the grade:
   Hit or sack rate        sacks plus quarterback hits per dropback (a line and pocket measure)
   Play-action, throwaway, out-of-pocket and receiver-drop rates (FTN charting)
   Time to throw, aggressiveness, average intended air yards (NFL Next Gen Stats)
+  Pressure rate, blitz rate faced, share of pressures that became sacks, bad-throw rate (Pro Football Reference charting)
+  Contested-ball rate and completion rate on contested throws (FTN charting)
 
 Weights: adjusted EPA 40, completion over expected 15, success rate 10, rushing EPA 10, sack rate 5, turnover rate 5,
 interception-worthy rate 10, explosive rate 5. If a source is missing for a game, its weight is spread over the rest.
@@ -23,19 +25,20 @@ import sys
 from collections import Counter, defaultdict
 
 import fetch_qb_grades as base
-from fetch_context import BASE, PBP_URLS, download, write_csv
+from fetch_context import BASE, PBP_URLS, PLAYERS_URLS, download, write_csv
 from fetch_splits import YEARS_BACK, current_season, norm_team, to_float
 
 OUT_GAMES = "data/grades_qbp_games.csv"
 OUT_SEASONS = "data/grades_qbp_seasons.csv"
 FTN_URLS = [BASE + "ftn_charting/ftn_charting_{y}.csv", BASE + "ftn_charting/ftn_charting_{y}.csv.gz"]
+PFR_URLS = [BASE + "pfr_advstats/advstats_week_pass_{y}.csv", BASE + "pfr_advstats/advstats_week_pass_{y}.csv.gz"]
 NGS_URLS = [BASE + "nextgen_stats/ngs_passing.csv.gz", BASE + "nextgen_stats/ngs_passing.csv"]
 SHRINK = 100  # dropbacks of league-average play mixed into each defense's number, so early weeks are not over-trusted
 
 # metric -> (weight, +1 higher is better / -1 lower is better, short name for its component grade)
 PLUS = {"adj_epa_db": (0.40, 1, "g_aepa"), "cpoe": (0.15, 1, "g_cpoe"), "success": (0.10, 1, "g_succ"), "rush_epa_db": (0.10, 1, "g_rush"),
         "sack_rate": (0.05, -1, "g_sack"), "to_rate": (0.05, -1, "g_to"), "iw_rate": (0.10, -1, "g_iw"), "expl_rate": (0.05, 1, "g_expl")}
-INFO = ["hit_rate", "pa_rate", "ta_rate", "drop_rate", "oop_rate", "ttt", "aggr", "iay"]
+INFO = ["hit_rate", "pa_rate", "ta_rate", "drop_rate", "oop_rate", "ttt", "aggr", "iay", "press_rate", "p2s_rate", "blitz_rate", "bad_rate", "co_rate", "co_cmp"]
 CORE = ["epa_db", "cpoe", "success", "sack_rate", "to_rate", "expl_rate"]
 NEW = ["adj_epa_db", "rush_epa_db", "rushes", "iw_rate"] + INFO
 COMPS = [v[2] for v in PLUS.values()]
@@ -69,7 +72,7 @@ def load_ftn(y):
             continue
         out[(row["nflverse_game_id"], int(pid))] = {
             "iw": truthy(row.get("is_interception_worthy")), "ta": truthy(row.get("is_throw_away")), "pa": truthy(row.get("is_play_action")),
-            "dr": truthy(row.get("is_drop")), "oop": truthy(row.get("is_qb_out_of_pocket"))}
+            "dr": truthy(row.get("is_drop")), "oop": truthy(row.get("is_qb_out_of_pocket")), "co": truthy(row.get("is_contested_ball"))}
     print("  %d: FTN charting loaded (%d plays)" % (y, len(out)))
     return out
 
@@ -93,6 +96,54 @@ def load_ngs():
         out[(int(float(row["season"])), int(wk), gid)] = {"att": att, "ttt": to_float(row.get("avg_time_to_throw")),
                                                           "aggr": to_float(row.get("aggressiveness")), "iay": to_float(row.get("avg_intended_air_yards"))}
     print("  Next Gen Stats loaded (%d quarterback-games)" % len(out))
+    return out
+
+
+def pick(row, names):
+    for n in names:
+        if n in row and row[n] not in (None, ""):
+            return to_float(row[n])
+    return None
+
+
+def load_pfr(years):
+    """Pro Football Reference weekly passing charting by (season, week, gsis_id): pressures, blitzes, bad throws.
+    PFR ids are matched to nflverse ids through the players file. Returns {} if anything is missing."""
+    try:
+        pfr_to_gsis = {}
+        for r in csv.DictReader(io.StringIO(download(PLAYERS_URLS))):
+            if r.get("pfr_id") and r.get("gsis_id"):
+                pfr_to_gsis[r["pfr_id"]] = r["gsis_id"]
+    except Exception as e:
+        print("  PFR charting skipped: no player id list (%s)" % e)
+        return {}
+    out = {}
+    for y in years:
+        try:
+            text = download(PFR_URLS, y)
+        except Exception as e:
+            print("  %d: PFR charting not available (%s)" % (y, e))
+            continue
+        seen = rows = matched = 0
+        for row in csv.DictReader(io.StringIO(text)):
+            seen += 1
+            if row.get("game_type") not in (None, "", "REG"):
+                continue
+            pid = row.get("pfr_player_id") or row.get("pfr_id") or ""
+            wk = pick(row, ["week"])
+            press = pick(row, ["times_pressured", "pressures"])
+            if seen == 1 and press is None:
+                print("  %d: PFR file has no pressure column; columns are: %s" % (y, ", ".join(list(row.keys())[:30])))
+            if not pid or wk is None or press is None:
+                continue
+            rows += 1
+            gid = pfr_to_gsis.get(pid)
+            if not gid:
+                continue
+            matched += 1
+            out[(y, int(wk), gid)] = {"press": press, "blitz": pick(row, ["times_blitzed"]) or 0.0,
+                                      "bad": pick(row, ["passing_bad_throws", "bad_throws"]) or 0.0}
+        print("  %d: PFR charting loaded (%d quarterback-games, %d matched to ids)" % (y, rows, matched))
     return out
 
 
@@ -144,6 +195,9 @@ def extra_pass(text, ftn, defs, defgame, lg, ex, rushes):
                     c["iw"] += f["iw"]
                     c["ta"] += f["ta"]
                     c["dr"] += f["dr"]
+                    c["co"] += f["co"]
+                    if f["co"] and row.get("complete_pass") == "1":
+                        c["co_cmp"] += 1
 
 
 def add_adjustment(ex, key, opp, defs, defgame, lg):
@@ -169,6 +223,12 @@ def plus_metrics(c, e):
     m["drop_rate"] = e["dr"] / att if ok and att else None
     m["pa_rate"] = e["pa"] / db if ok else None
     m["oop_rate"] = e["oop"] / db if ok else None
+    m["press_rate"] = e["pf_press"] / db if e["pf_n"] and db else None
+    m["blitz_rate"] = e["pf_blitz"] / db if e["pf_n"] and db else None
+    m["p2s_rate"] = min(1.0, c["sacks"] / e["pf_press"]) if e["pf_n"] and e["pf_press"] else None
+    m["bad_rate"] = e["pf_bad"] / att if e["pf_n"] and att else None
+    m["co_rate"] = e["co"] / att if ok and att else None
+    m["co_cmp"] = e["co_cmp"] / e["co"] if ok and e["co"] else None
     m["ttt"] = e["ttt_w"] / e["ngs_att"] if e["ngs_att"] else None
     m["aggr"] = e["aggr_w"] / e["ngs_att"] if e["ngs_att"] else None
     m["iay"] = e["iay_w"] / e["ngs_att"] if e["ngs_att"] else None
@@ -231,6 +291,7 @@ def main():
         print("No play-by-play could be loaded; leaving existing files untouched.")
         sys.exit(1)
     ngs = load_ngs()
+    pfr = load_pfr(range(this - YEARS_BACK, this + 1))
 
     for key, c in games.items():
         e = ex[key]
@@ -239,6 +300,9 @@ def main():
         r = rushes.get(key)
         if r:
             e["rush_epa"], e["rushes"] = r[0], r[1]
+        p = pfr.get((key[0], key[1], key[3]))
+        if p:
+            e["pf_n"], e["pf_press"], e["pf_blitz"], e["pf_bad"] = 1, p["press"], p["blitz"], p["bad"]
         n = ngs.get((key[0], key[1], key[3]))
         if n and n["ttt"] is not None:
             e["ngs_att"], e["ttt_w"], e["aggr_w"], e["iay_w"] = n["att"], n["ttt"] * n["att"], (n["aggr"] or 0) * n["att"], (n["iay"] or 0) * n["att"]
@@ -279,7 +343,7 @@ def main():
     latest = max(x["season"] for x in out_seasons)
     full = [r for r in out_seasons if r["season"] == latest and r["sample"] == "full"]
     have = lambda k: sum(1 for r in full if r.get(k) is not None)
-    print("Sources in %d: charting on %d of %d quarterbacks, Next Gen on %d of %d." % (latest, have("iw_rate"), len(full), have("ttt"), len(full)))
+    print("Sources in %d: FTN charting on %d of %d quarterbacks, Next Gen on %d, PFR pressure on %d." % (latest, have("iw_rate"), len(full), have("ttt"), have("press_rate")))
     print("Top of this season:", ", ".join("%s %d" % (r["name"], r["grade"]) for r in full[:5]))
 
 
