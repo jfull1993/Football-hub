@@ -20127,3 +20127,461 @@ fetched_at,game,commence_time,book,stat,market,player,line,over_price,under_pric
 2026-12-27 23:54 UTC,JAX@DAL,2026-12-28T01:20:00Z,bovada,rush_yds,player_rush_yds,Javonte Williams,59.5,120,-160,85
 2026-12-27 23:54 UTC,JAX@DAL,2026-12-28T01:20:00Z,bovada,rush_yds,player_rush_yds,Javonte Williams,64.5,155,-210,85
 2026-12-27 23:54 UTC,JAX@DAL,2026-12-28T01:20:00Z,bovada,rush_yds,player_rush_yds,Trevor Lawrence,11.5,-120,-110,85
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,draftkings,anytime_td,player_anytime_td,Jahmyr Gibbs,,-310,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,draftkings,anytime_td,player_anytime_td,Amon-Ra St. Brown,,-105,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,draftkings,anytime_td,player_anytime_td,Cam Skattebo,,130,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,draftkings,anytime_td,player_anytime_td,Sam LaPorta,,135,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,draftkings,anytime_td,player_anytime_td,Jameson Williams,,140,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,draftkings,anytime_td,player_anytime_td,Malik Nabers,,150,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,draftkings,anytime_td,player_anytime_td,Isaiah Likely,,150,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,draftkings,anytime_td,player_anytime_td,Jameis Winston,,285,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,draftkings,anytime_td,player_anytime_td,Tyrone Tracy Jr.,,350,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,draftkings,anytime_td,player_anytime_td,Malachi Fields,,425,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,draftkings,anytime_td,player_anytime_td,Detroit Lions D/ST,,500,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,draftkings,anytime_td,player_anytime_td,Sione Vaki,,600,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,draftkings,anytime_td,player_anytime_td,J.J. McCarthy,,650,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,draftkings,anytime_td,player_anytime_td,New York Giants D/ST,,650,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,draftkings,anytime_td,player_anytime_td,Tay Martin,,700,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,draftkings,anytime_td,player_anytime_td,Brock Wright,,750,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,draftkings,anytime_td,player_anytime_td,Cedrick Wilson,,800,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,draftkings,anytime_td,player_anytime_td,Jared Goff,,900,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,draftkings,anytime_td,player_anytime_td,Jalin Hyatt,,1200,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,draftkings,anytime_td,player_anytime_td,Tyler Conklin,,1400,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,draftkings,anytime_td,player_anytime_td,Xavier Gipson,,1400,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,draftkings,anytime_td,player_anytime_td,Theo Johnson,,1700,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,draftkings,anytime_td,player_anytime_td,Devin Singletary,,2200,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,draftkings,anytime_td,player_anytime_td,Patrick Ricard,,2500,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,draftkings,anytime_td,player_anytime_td,Jacob Saylors,,3000,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,draftkings,anytime_td,player_anytime_td,Chris Manhertz,,3500,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,draftkings,pass_tds,player_pass_tds,Jared Goff,2.5,149,-192,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,draftkings,pass_tds,player_pass_tds,J.J. McCarthy,1.5,133,-171,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,draftkings,pass_yds,player_pass_yds,Jared Goff,257.5,-111,-113,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,draftkings,pass_yds,player_pass_yds,J.J. McCarthy,222.5,-111,-113,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,draftkings,rec_yds,player_reception_yds,Malik Nabers,74.5,-113,-111,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,draftkings,rec_yds,player_reception_yds,Amon-Ra St. Brown,68.5,-110,-114,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,draftkings,rec_yds,player_reception_yds,Jameson Williams,63.5,-111,-113,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,draftkings,rec_yds,player_reception_yds,Isaiah Likely,53.5,-112,-112,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,draftkings,rec_yds,player_reception_yds,Sam LaPorta,41.5,-113,-111,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,draftkings,rec_yds,player_reception_yds,Malachi Fields,37.5,-110,-114,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,draftkings,rec_yds,player_reception_yds,Jahmyr Gibbs,36.5,-109,-115,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,draftkings,rec_yds,player_reception_yds,Tyrone Tracy Jr.,9.5,-106,-118,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,draftkings,rec_yds,player_reception_yds,Cam Skattebo,7.5,-119,-105,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,draftkings,rec_yds,player_reception_yds,Jalin Hyatt,2.5,-114,-110,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,draftkings,receptions,player_receptions,Malik Nabers,6.5,109,-139,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,draftkings,receptions,player_receptions,Amon-Ra St. Brown,5.5,-154,120,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,draftkings,receptions,player_receptions,Isaiah Likely,4.5,-155,122,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,draftkings,receptions,player_receptions,Jahmyr Gibbs,4.5,108,-138,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,draftkings,receptions,player_receptions,Sam LaPorta,4.5,124,-158,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,draftkings,receptions,player_receptions,Jameson Williams,4.5,125,-159,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,draftkings,receptions,player_receptions,Malachi Fields,2.5,-131,103,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,draftkings,receptions,player_receptions,Tyrone Tracy Jr.,1.5,-107,-119,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,draftkings,receptions,player_receptions,Cam Skattebo,1.5,108,-138,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,draftkings,receptions,player_receptions,Jalin Hyatt,0.5,-136,107,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,draftkings,rush_yds,player_rush_yds,Jahmyr Gibbs,105.5,-114,-110,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,draftkings,rush_yds,player_rush_yds,Cam Skattebo,45.5,-110,-114,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,draftkings,rush_yds,player_rush_yds,Tyrone Tracy Jr.,22.5,-111,-113,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,draftkings,rush_yds,player_rush_yds,J.J. McCarthy,14.5,-118,-107,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,draftkings,rush_yds,player_rush_yds,Jared Goff,2.5,-112,-112,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,williamhill_us,anytime_td,player_anytime_td,Jahmyr Gibbs,,-335,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,williamhill_us,anytime_td,player_anytime_td,Amon-Ra St. Brown,,-108,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,williamhill_us,anytime_td,player_anytime_td,Jameson Williams,,134,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,williamhill_us,anytime_td,player_anytime_td,Cam Skattebo,,136,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,williamhill_us,anytime_td,player_anytime_td,Sam LaPorta,,136,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,williamhill_us,anytime_td,player_anytime_td,Isaiah Likely,,145,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,williamhill_us,anytime_td,player_anytime_td,Malik Nabers,,149,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,williamhill_us,anytime_td,player_anytime_td,Jameis Winston,,285,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,williamhill_us,anytime_td,player_anytime_td,Tyrone Tracy Jr.,,350,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,williamhill_us,anytime_td,player_anytime_td,Malachi Fields,,390,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,williamhill_us,anytime_td,player_anytime_td,J.J. McCarthy,,625,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,williamhill_us,anytime_td,player_anytime_td,Tay Martin,,625,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,williamhill_us,anytime_td,player_anytime_td,Sione Vaki,,625,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,williamhill_us,anytime_td,player_anytime_td,Brock Wright,,750,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,williamhill_us,anytime_td,player_anytime_td,Cedrick Wilson,,750,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,williamhill_us,anytime_td,player_anytime_td,Jared Goff,,750,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,williamhill_us,anytime_td,player_anytime_td,Jalin Hyatt,,1100,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,williamhill_us,anytime_td,player_anytime_td,Xavier Gipson,,1300,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,williamhill_us,anytime_td,player_anytime_td,Tyler Conklin,,1300,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,williamhill_us,anytime_td,player_anytime_td,Theo Johnson,,1500,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,williamhill_us,anytime_td,player_anytime_td,Devin Singletary,,2000,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,williamhill_us,anytime_td,player_anytime_td,Jacob Saylors,,2600,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,williamhill_us,anytime_td,player_anytime_td,Patrick Ricard,,2600,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,williamhill_us,anytime_td,player_anytime_td,Chris Manhertz,,3500,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,williamhill_us,pass_tds,player_pass_tds,Jared Goff,2.5,160,-205,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,williamhill_us,pass_tds,player_pass_tds,J.J. McCarthy,1.5,134,-170,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,williamhill_us,pass_yds,player_pass_yds,J.J. McCarthy,225.5,-114,-114,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,williamhill_us,pass_yds,player_pass_yds,Jared Goff,257.5,-115,-113,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,williamhill_us,rec_yds,player_reception_yds,Isaiah Likely,54.5,-125,-107,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,williamhill_us,rec_yds,player_reception_yds,Cam Skattebo,7.5,-120,-109,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,williamhill_us,rec_yds,player_reception_yds,Sam LaPorta,41.5,-117,-113,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,williamhill_us,rec_yds,player_reception_yds,Tyrone Tracy Jr.,8.5,-127,-107,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,williamhill_us,rec_yds,player_reception_yds,Jameson Williams,65.5,-125,-107,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,williamhill_us,rec_yds,player_reception_yds,Jahmyr Gibbs,34.5,-115,-113,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,williamhill_us,rec_yds,player_reception_yds,Malachi Fields,37.5,-115,-113,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,williamhill_us,rec_yds,player_reception_yds,Malik Nabers,75.5,-128,-102,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,williamhill_us,rec_yds,player_reception_yds,Amon-Ra St. Brown,67.5,-113,-118,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,williamhill_us,rec_yds,player_reception_yds,Jalin Hyatt,3.5,-112,-117,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,williamhill_us,receptions,player_receptions,Malik Nabers,6.5,100,-128,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,williamhill_us,receptions,player_receptions,Cam Skattebo,1.5,107,-140,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,williamhill_us,receptions,player_receptions,Isaiah Likely,4.5,-175,120,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,williamhill_us,receptions,player_receptions,Sam LaPorta,4.5,124,-162,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,williamhill_us,receptions,player_receptions,Amon-Ra St. Brown,6.5,117,-154,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,williamhill_us,receptions,player_receptions,Jameson Williams,4.5,130,-190,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,williamhill_us,receptions,player_receptions,Tyrone Tracy Jr.,1.5,-113,-113,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,williamhill_us,receptions,player_receptions,Jahmyr Gibbs,4.5,110,-143,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,williamhill_us,receptions,player_receptions,Malachi Fields,2.5,-120,-111,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,williamhill_us,receptions,player_receptions,Jalin Hyatt,0.5,-137,105,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,williamhill_us,rush_yds,player_rush_yds,Cam Skattebo,44.5,-111,-120,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,williamhill_us,rush_yds,player_rush_yds,J.J. McCarthy,14.5,-125,-108,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,williamhill_us,rush_yds,player_rush_yds,Tyrone Tracy Jr.,22.5,-114,-115,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,williamhill_us,rush_yds,player_rush_yds,Jahmyr Gibbs,104.5,-120,-112,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,williamhill_us,rush_yds,player_rush_yds,Jared Goff,2.5,-125,-105,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanduel,anytime_td,player_anytime_td,Jahmyr Gibbs,,-320,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanduel,anytime_td,player_anytime_td,Amon-Ra St. Brown,,-105,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanduel,anytime_td,player_anytime_td,Jameson Williams,,135,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanduel,anytime_td,player_anytime_td,Isaiah Likely,,145,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanduel,anytime_td,player_anytime_td,Malik Nabers,,145,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanduel,anytime_td,player_anytime_td,Sam LaPorta,,140,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanduel,anytime_td,player_anytime_td,Cam Skattebo,,145,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanduel,anytime_td,player_anytime_td,Jameis Winston,,290,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanduel,anytime_td,player_anytime_td,Tyrone Tracy Jr.,,380,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanduel,anytime_td,player_anytime_td,Malachi Fields,,390,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanduel,anytime_td,player_anytime_td,Tay Martin,,650,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanduel,anytime_td,player_anytime_td,J.J. McCarthy,,650,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanduel,anytime_td,player_anytime_td,New York Giants Defense,,700,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanduel,anytime_td,player_anytime_td,Sione Vaki,,750,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanduel,anytime_td,player_anytime_td,Brock Wright,,800,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanduel,anytime_td,player_anytime_td,Cedrick Wilson,,800,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanduel,anytime_td,player_anytime_td,Jared Goff,,850,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanduel,anytime_td,player_anytime_td,Detroit Lions Defense,,950,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanduel,anytime_td,player_anytime_td,Jalin Hyatt,,1200,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanduel,anytime_td,player_anytime_td,Xavier Gipson,,1300,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanduel,anytime_td,player_anytime_td,Tyler Conklin,,1400,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanduel,anytime_td,player_anytime_td,Theo Johnson,,1500,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanduel,anytime_td,player_anytime_td,Devin Singletary,,1900,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanduel,anytime_td,player_anytime_td,Patrick Ricard,,2700,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanduel,anytime_td,player_anytime_td,Chris Manhertz,,3500,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanduel,anytime_td,player_anytime_td,Jacob Saylors,,3500,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanduel,pass_tds,player_pass_tds,J.J. McCarthy,1.5,130,-170,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanduel,pass_tds,player_pass_tds,Jared Goff,2.5,150,-198,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanduel,pass_yds,player_pass_yds,Jared Goff,257.5,-113,-113,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanduel,pass_yds,player_pass_yds,J.J. McCarthy,224.5,-113,-113,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanduel,rec_yds,player_reception_yds,Jameson Williams,64.5,-113,-113,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanduel,rec_yds,player_reception_yds,Sam LaPorta,40.5,-113,-113,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanduel,rec_yds,player_reception_yds,Amon-Ra St. Brown,67.5,-113,-113,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanduel,rec_yds,player_reception_yds,Jalin Hyatt,4.5,-113,-113,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanduel,rec_yds,player_reception_yds,Isaiah Likely,52.5,-113,-113,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanduel,rec_yds,player_reception_yds,Malachi Fields,37.5,-113,-113,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanduel,rec_yds,player_reception_yds,Tyrone Tracy Jr.,8.5,-113,-113,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanduel,rec_yds,player_reception_yds,Malik Nabers,74.5,-113,-113,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanduel,rec_yds,player_reception_yds,Jahmyr Gibbs,33.5,-113,-113,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanduel,rec_yds,player_reception_yds,Cam Skattebo,7.5,-113,-113,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanduel,receptions,player_receptions,Malik Nabers,6.5,112,-148,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanduel,receptions,player_receptions,Tyrone Tracy Jr.,1.5,-112,-118,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanduel,receptions,player_receptions,Jameson Williams,4.5,120,-160,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanduel,receptions,player_receptions,Amon-Ra St. Brown,6.5,116,-154,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanduel,receptions,player_receptions,Cam Skattebo,1.5,112,-148,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanduel,receptions,player_receptions,Sam LaPorta,3.5,-148,112,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanduel,receptions,player_receptions,Isaiah Likely,4.5,-148,112,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanduel,receptions,player_receptions,Malachi Fields,2.5,-130,-102,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanduel,receptions,player_receptions,Jahmyr Gibbs,4.5,116,-154,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanduel,rush_yds,player_rush_yds,Jared Goff,2.5,-113,-113,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanduel,rush_yds,player_rush_yds,Jahmyr Gibbs,103.5,-113,-113,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanduel,rush_yds,player_rush_yds,Cam Skattebo,44.5,-113,-113,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanduel,rush_yds,player_rush_yds,J.J. McCarthy,14.5,-113,-113,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanduel,rush_yds,player_rush_yds,Tyrone Tracy Jr.,22.5,-113,-113,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Tyler Conklin,,1400,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Brock Wright,,750,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Sione Vaki,,600,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Jahmyr Gibbs,,-333,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Jared Goff,,800,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Jameson Williams,,130,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Sam LaPorta,,130,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Amon-Ra St. Brown,,-111,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Jacob Saylors,,1900,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Tay Martin,,600,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Thomas Fidone,,1700,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Isaiah Likely,,140,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Jalin Hyatt,,1100,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Tyrone Tracy Jr.,,350,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Malik Nabers,,150,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Malachi Fields,,350,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Theo Johnson,,1400,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Jameis Winston,,290,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Cam Skattebo,,130,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Xavier Gipson,,1300,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Devin Singletary,,1900,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Patrick Ricard,,2400,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betonlineag,anytime_td,player_anytime_td,J.J. McCarthy,,550,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betonlineag,anytime_td,player_anytime_td,Chris Manhertz,,3400,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betonlineag,pass_tds,player_pass_tds,J.J. McCarthy,1.5,128,-167,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betonlineag,pass_tds,player_pass_tds,Jared Goff,2.5,152,-200,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betonlineag,pass_yds,player_pass_yds,J.J. McCarthy,223.5,-123,-105,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betonlineag,pass_yds,player_pass_yds,Jared Goff,257.5,-112,-115,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betonlineag,rec_yds,player_reception_yds,Jahmyr Gibbs,33.5,-111,-116,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betonlineag,rec_yds,player_reception_yds,Malachi Fields,37.5,-114,-114,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betonlineag,rec_yds,player_reception_yds,Isaiah Likely,55.5,-120,-108,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betonlineag,rec_yds,player_reception_yds,Amon-Ra St. Brown,68.5,-114,-114,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betonlineag,rec_yds,player_reception_yds,Jalin Hyatt,4.5,-116,-111,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betonlineag,rec_yds,player_reception_yds,Jameson Williams,65.5,-114,-114,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betonlineag,rec_yds,player_reception_yds,Cam Skattebo,7.5,-118,-110,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betonlineag,rec_yds,player_reception_yds,Malik Nabers,76.5,-114,-114,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betonlineag,rec_yds,player_reception_yds,Tyrone Tracy Jr.,9.5,-110,-118,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betonlineag,rec_yds,player_reception_yds,Sam LaPorta,41.5,-115,-112,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betonlineag,receptions,player_receptions,Jahmyr Gibbs,4.5,112,-145,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betonlineag,receptions,player_receptions,Cam Skattebo,1.5,109,-141,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betonlineag,receptions,player_receptions,Tyrone Tracy Jr.,1.5,-109,-119,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betonlineag,receptions,player_receptions,Malachi Fields,2.5,-128,-101,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betonlineag,receptions,player_receptions,Amon-Ra St. Brown,6.5,118,-154,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betonlineag,receptions,player_receptions,Sam LaPorta,4.5,124,-161,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betonlineag,receptions,player_receptions,Jameson Williams,4.5,115,-149,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betonlineag,receptions,player_receptions,Malik Nabers,6.5,110,-143,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betonlineag,receptions,player_receptions,Isaiah Likely,5.5,110,-143,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betonlineag,rush_yds,player_rush_yds,J.J. McCarthy,14.5,-120,-108,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betonlineag,rush_yds,player_rush_yds,Tyrone Tracy Jr.,22.5,-114,-114,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betonlineag,rush_yds,player_rush_yds,Cam Skattebo,45.5,-114,-114,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betonlineag,rush_yds,player_rush_yds,Jahmyr Gibbs,105.5,-115,-112,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betrivers,anytime_td,player_anytime_td,Isaiah Likely,,160,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betrivers,anytime_td,player_anytime_td,Jameis Winston,,290,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betrivers,anytime_td,player_anytime_td,Sam LaPorta,,138,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betrivers,anytime_td,player_anytime_td,Chris Manhertz,,1900,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betrivers,anytime_td,player_anytime_td,J.J. McCarthy,,700,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betrivers,anytime_td,player_anytime_td,Devin Singletary,,1300,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betrivers,anytime_td,player_anytime_td,Jacob Saylors,,1700,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betrivers,anytime_td,player_anytime_td,Amon-Ra St. Brown,,-107,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betrivers,anytime_td,player_anytime_td,Malachi Fields,,325,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betrivers,anytime_td,player_anytime_td,Jahmyr Gibbs,,-400,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betrivers,anytime_td,player_anytime_td,Jared Goff,,700,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betrivers,anytime_td,player_anytime_td,Tyler Conklin,,1050,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betrivers,anytime_td,player_anytime_td,Jalin Hyatt,,540,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betrivers,anytime_td,player_anytime_td,Tyrone Tracy Jr.,,410,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betrivers,anytime_td,player_anytime_td,Xavier Gipson,,1050,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betrivers,anytime_td,player_anytime_td,Jameson Williams,,133,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betrivers,anytime_td,player_anytime_td,Brock Wright,,850,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betrivers,anytime_td,player_anytime_td,Tay Martin,,650,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betrivers,anytime_td,player_anytime_td,Theo Johnson,,1050,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betrivers,anytime_td,player_anytime_td,Cedrick Wilson,,850,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betrivers,anytime_td,player_anytime_td,Sione Vaki,,510,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betrivers,anytime_td,player_anytime_td,Malik Nabers,,160,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betrivers,anytime_td,player_anytime_td,Cam Skattebo,,133,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betrivers,anytime_td,player_anytime_td,Patrick Ricard,,2400,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betrivers,pass_tds,player_pass_tds,Jared Goff,2.5,165,-225,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betrivers,pass_tds,player_pass_tds,J.J. McCarthy,1.5,132,-180,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betrivers,pass_yds,player_pass_yds,Jared Goff,261.5,-114,-117,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betrivers,pass_yds,player_pass_yds,J.J. McCarthy,227.5,-115,-115,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betrivers,rec_yds,player_reception_yds,Isaiah Likely,54.5,-113,-118,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betrivers,rec_yds,player_reception_yds,Malachi Fields,37.5,-117,-114,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betrivers,rec_yds,player_reception_yds,Cam Skattebo,10.5,-113,-118,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betrivers,rec_yds,player_reception_yds,Jahmyr Gibbs,37.5,-114,-117,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betrivers,rec_yds,player_reception_yds,Sam LaPorta,42.5,-117,-114,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betrivers,rec_yds,player_reception_yds,Malik Nabers,73.5,-117,-113,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betrivers,rec_yds,player_reception_yds,Jameson Williams,65.5,-115,-115,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betrivers,rec_yds,player_reception_yds,Tyrone Tracy Jr.,9.5,-114,-117,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betrivers,rec_yds,player_reception_yds,Amon-Ra St. Brown,66.5,-115,-115,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betrivers,receptions,player_receptions,Malachi Fields,2.5,-130,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betrivers,receptions,player_receptions,Malik Nabers,5.5,-157,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betrivers,receptions,player_receptions,Jahmyr Gibbs,4.5,100,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betrivers,receptions,player_receptions,Tyrone Tracy Jr.,1.5,-103,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betrivers,receptions,player_receptions,Amon-Ra St. Brown,5.5,-157,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betrivers,receptions,player_receptions,Sam LaPorta,4.5,114,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betrivers,receptions,player_receptions,Isaiah Likely,4.5,-137,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betrivers,receptions,player_receptions,Cam Skattebo,1.5,-114,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betrivers,receptions,player_receptions,Jameson Williams,4.5,123,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betrivers,rush_yds,player_rush_yds,J.J. McCarthy,12.5,-122,-109,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betrivers,rush_yds,player_rush_yds,Jared Goff,3.5,-113,-117,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betrivers,rush_yds,player_rush_yds,Tyrone Tracy Jr.,24.5,-113,-118,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betrivers,rush_yds,player_rush_yds,Cam Skattebo,47.5,-113,-118,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betrivers,rush_yds,player_rush_yds,Jahmyr Gibbs,107.5,-114,-117,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanatics,anytime_td,player_anytime_td,Tyler Conklin,,1300,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanatics,anytime_td,player_anytime_td,Amon-Ra St. Brown,,-110,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanatics,anytime_td,player_anytime_td,Brock Wright,,750,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanatics,anytime_td,player_anytime_td,Tay Martin,,650,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanatics,anytime_td,player_anytime_td,Jameson Williams,,140,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanatics,anytime_td,player_anytime_td,Jacob Saylors,,2800,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanatics,anytime_td,player_anytime_td,Jahmyr Gibbs,,-320,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanatics,anytime_td,player_anytime_td,Sam LaPorta,,135,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanatics,anytime_td,player_anytime_td,Sione Vaki,,700,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanatics,anytime_td,player_anytime_td,Detroit Lions D/ST,,500,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanatics,anytime_td,player_anytime_td,Patrick Ricard,,3000,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanatics,anytime_td,player_anytime_td,Chris Manhertz,,3500,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanatics,anytime_td,player_anytime_td,Devin Singletary,,2200,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanatics,anytime_td,player_anytime_td,Isaiah Likely,,140,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanatics,anytime_td,player_anytime_td,Xavier Gipson,,1300,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanatics,anytime_td,player_anytime_td,Jalin Hyatt,,1200,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanatics,anytime_td,player_anytime_td,Malik Nabers,,145,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanatics,anytime_td,player_anytime_td,Tyrone Tracy Jr.,,380,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanatics,anytime_td,player_anytime_td,Theo Johnson,,1700,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanatics,anytime_td,player_anytime_td,Cam Skattebo,,135,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanatics,anytime_td,player_anytime_td,Malachi Fields,,420,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanatics,anytime_td,player_anytime_td,New York Giants D/ST,,650,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanatics,anytime_td,player_anytime_td,Jared Goff,,750,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanatics,anytime_td,player_anytime_td,J.J. McCarthy,,650,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanatics,anytime_td,player_anytime_td,Cedrick Wilson,,750,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanatics,pass_tds,player_pass_tds,J.J. McCarthy,1.5,115,-150,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanatics,pass_yds,player_pass_yds,J.J. McCarthy,220.5,-115,-115,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanatics,rec_yds,player_reception_yds,Cam Skattebo,10.5,115,-155,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanatics,receptions,player_receptions,Isaiah Likely,4.5,-170,125,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,fanatics,rush_yds,player_rush_yds,J.J. McCarthy,15.5,100,-135,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betmgm,anytime_td,player_anytime_td,Detroit Lions D/ST,,550,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betmgm,anytime_td,player_anytime_td,J.J. McCarthy,,575,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betmgm,anytime_td,player_anytime_td,Jalin Hyatt,,1150,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betmgm,anytime_td,player_anytime_td,Malachi Fields,,380,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betmgm,anytime_td,player_anytime_td,Malik Nabers,,150,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betmgm,anytime_td,player_anytime_td,New York Giants D/ST,,775,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betmgm,anytime_td,player_anytime_td,Jared Goff,,1050,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betmgm,anytime_td,player_anytime_td,Patrick Ricard,,2800,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betmgm,anytime_td,player_anytime_td,Xavier Gipson,,1150,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betmgm,anytime_td,player_anytime_td,Cam Skattebo,,125,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betmgm,anytime_td,player_anytime_td,Devin Singletary,,1750,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betmgm,anytime_td,player_anytime_td,Isaiah Likely,,160,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betmgm,anytime_td,player_anytime_td,Sam LaPorta,,140,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betmgm,anytime_td,player_anytime_td,Tyrone Tracy Jr.,,380,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betmgm,pass_tds,player_pass_tds,J.J. McCarthy,1.5,120,-160,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betmgm,pass_tds,player_pass_tds,Jared Goff,2.5,165,-220,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betmgm,pass_yds,player_pass_yds,J.J. McCarthy,223.5,-125,-105,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betmgm,pass_yds,player_pass_yds,Jared Goff,258.5,-115,-115,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betmgm,rec_yds,player_reception_yds,Malachi Fields,36.5,-111,-118,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betmgm,rec_yds,player_reception_yds,Jalin Hyatt,4.5,-120,-111,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betmgm,rec_yds,player_reception_yds,Isaiah Likely,55.5,-115,-115,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betmgm,rec_yds,player_reception_yds,Cam Skattebo,7.5,-120,-110,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betmgm,rec_yds,player_reception_yds,Malik Nabers,75.5,-115,-115,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betmgm,rec_yds,player_reception_yds,Tyrone Tracy Jr.,9.5,-111,-118,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betmgm,receptions,player_receptions,Cam Skattebo,1.5,110,-150,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betmgm,receptions,player_receptions,Malachi Fields,2.5,-135,100,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betmgm,receptions,player_receptions,Isaiah Likely,4.5,-155,115,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betmgm,receptions,player_receptions,Tyrone Tracy Jr.,1.5,-110,-120,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betmgm,receptions,player_receptions,Jalin Hyatt,0.5,-130,-105,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betmgm,receptions,player_receptions,Malik Nabers,6.5,100,-135,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betmgm,rush_yds,player_rush_yds,J.J. McCarthy,14.5,-120,-110,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betmgm,rush_yds,player_rush_yds,Tyrone Tracy Jr.,21.5,-115,-115,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,betmgm,rush_yds,player_rush_yds,Cam Skattebo,43.5,-115,-115,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,circasports,anytime_td,player_anytime_td,J.J. McCarthy,,625,-900,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,circasports,anytime_td,player_anytime_td,Jared Goff,,925,-1500,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,circasports,anytime_td,player_anytime_td,Jahmyr Gibbs,,-325,270,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,circasports,anytime_td,player_anytime_td,Cam Skattebo,,135,-155,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,circasports,anytime_td,player_anytime_td,Malachi Fields,,400,-510,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,circasports,anytime_td,player_anytime_td,Isaiah Likely,,150,-170,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,circasports,anytime_td,player_anytime_td,Malik Nabers,,165,-190,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,circasports,pass_tds,player_pass_tds,J.J. McCarthy,0.5,-370,305,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,circasports,pass_tds,player_pass_tds,Jared Goff,2.5,175,-200,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,circasports,pass_tds,player_pass_tds,J.J. McCarthy,1.5,130,-150,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,circasports,pass_tds,player_pass_tds,Jared Goff,1.5,-235,200,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,circasports,pass_yds,player_pass_yds,J.J. McCarthy,224.5,-110,-110,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,circasports,pass_yds,player_pass_yds,Jared Goff,260.5,-110,-110,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,circasports,rec_yds,player_reception_yds,Jahmyr Gibbs,35.5,-110,-110,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,circasports,rec_yds,player_reception_yds,Malik Nabers,75.5,-110,-110,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,circasports,rec_yds,player_reception_yds,Jameson Williams,65.5,-110,-110,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,circasports,rec_yds,player_reception_yds,Isaiah Likely,53.5,-110,-110,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,circasports,rec_yds,player_reception_yds,Malachi Fields,38.5,-110,-110,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,circasports,rec_yds,player_reception_yds,Amon-Ra St. Brown,68.5,-110,-110,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,circasports,rec_yds,player_reception_yds,Sam LaPorta,41.5,-110,-110,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,circasports,receptions,player_receptions,Amon-Ra St. Brown,6.5,125,-145,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,circasports,receptions,player_receptions,Jameson Williams,4.5,130,-150,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,circasports,receptions,player_receptions,Malik Nabers,6.5,110,-130,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,circasports,receptions,player_receptions,Isaiah Likely,4.5,-150,130,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,circasports,rush_yds,player_rush_yds,J.J. McCarthy,14.5,-110,-110,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,circasports,rush_yds,player_rush_yds,Jared Goff,2.5,-125,105,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,circasports,rush_yds,player_rush_yds,Jahmyr Gibbs,104.5,-110,-110,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,circasports,rush_yds,player_rush_yds,Cam Skattebo,46.5,-110,-110,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,anytime_td,player_anytime_td,Isaiah Likely,,145,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,anytime_td,player_anytime_td,Malik Nabers,,150,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,anytime_td,player_anytime_td,Cam Skattebo,,130,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,anytime_td,player_anytime_td,Jahmyr Gibbs,,-315,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,anytime_td,player_anytime_td,Detroit Lions Defense,,500,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,anytime_td,player_anytime_td,Sione Vaki,,600,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,anytime_td,player_anytime_td,Brock Wright,,725,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,anytime_td,player_anytime_td,Jared Goff,,800,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,anytime_td,player_anytime_td,Tyler Conklin,,1400,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,anytime_td,player_anytime_td,Jameson Williams,,140,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,anytime_td,player_anytime_td,Amon-Ra St. Brown,,-110,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,anytime_td,player_anytime_td,Tay Martin,,700,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,anytime_td,player_anytime_td,Sam LaPorta,,135,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,anytime_td,player_anytime_td,Malachi Fields,,420,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,anytime_td,player_anytime_td,Jalin Hyatt,,1200,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,anytime_td,player_anytime_td,Theo Johnson,,1700,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,anytime_td,player_anytime_td,J.J. McCarthy,,625,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,anytime_td,player_anytime_td,Tyrone Tracy Jr.,,350,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,anytime_td,player_anytime_td,Devin Singletary,,2200,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,anytime_td,player_anytime_td,Xavier Gipson,,1400,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,anytime_td,player_anytime_td,Patrick Ricard,,2500,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,anytime_td,player_anytime_td,New York Giants Defense,,625,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,anytime_td,player_anytime_td,Chris Manhertz,,3300,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,anytime_td,player_anytime_td,Jameis Winston,,285,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,anytime_td,player_anytime_td,Cedrick Wilson,,800,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,anytime_td,player_anytime_td,Jacob Saylors,,2800,,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,pass_tds,player_pass_tds,J.J. McCarthy,1.5,130,-170,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,pass_tds,player_pass_tds,Jared Goff,2.5,150,-200,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,pass_yds,player_pass_yds,J.J. McCarthy,192.5,-250,185,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,pass_yds,player_pass_yds,J.J. McCarthy,202.5,-190,145,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,pass_yds,player_pass_yds,J.J. McCarthy,212.5,-145,110,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,pass_yds,player_pass_yds,J.J. McCarthy,222.5,-115,-115,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,pass_yds,player_pass_yds,J.J. McCarthy,232.5,110,-145,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,pass_yds,player_pass_yds,J.J. McCarthy,242.5,140,-185,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,pass_yds,player_pass_yds,J.J. McCarthy,252.5,175,-240,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,pass_yds,player_pass_yds,Jared Goff,226.5,-250,185,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,pass_yds,player_pass_yds,Jared Goff,236.5,-190,145,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,pass_yds,player_pass_yds,Jared Goff,246.5,-145,110,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,pass_yds,player_pass_yds,Jared Goff,256.5,-115,-115,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,pass_yds,player_pass_yds,Jared Goff,266.5,110,-145,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,pass_yds,player_pass_yds,Jared Goff,276.5,140,-185,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,pass_yds,player_pass_yds,Jared Goff,286.5,170,-230,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,rec_yds,player_reception_yds,Amon-Ra St. Brown,58.5,-180,135,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,rec_yds,player_reception_yds,Amon-Ra St. Brown,63.5,-145,110,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,rec_yds,player_reception_yds,Amon-Ra St. Brown,68.5,-115,-115,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,rec_yds,player_reception_yds,Amon-Ra St. Brown,73.5,110,-145,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,rec_yds,player_reception_yds,Amon-Ra St. Brown,78.5,130,-170,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,rec_yds,player_reception_yds,Cam Skattebo,7.5,-120,-110,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,rec_yds,player_reception_yds,Isaiah Likely,43.5,-190,145,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,rec_yds,player_reception_yds,Isaiah Likely,48.5,-145,110,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,rec_yds,player_reception_yds,Isaiah Likely,53.5,-115,-115,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,rec_yds,player_reception_yds,Isaiah Likely,58.5,110,-145,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,rec_yds,player_reception_yds,Isaiah Likely,63.5,135,-180,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,rec_yds,player_reception_yds,Jahmyr Gibbs,25.5,-240,175,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,rec_yds,player_reception_yds,Jahmyr Gibbs,30.5,-165,125,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,rec_yds,player_reception_yds,Jahmyr Gibbs,35.5,-120,-110,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,rec_yds,player_reception_yds,Jahmyr Gibbs,40.5,110,-145,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,rec_yds,player_reception_yds,Jahmyr Gibbs,45.5,145,-190,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,rec_yds,player_reception_yds,Jalin Hyatt,3.5,-115,-115,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,rec_yds,player_reception_yds,Jameson Williams,53.5,-185,140,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,rec_yds,player_reception_yds,Jameson Williams,58.5,-145,110,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,rec_yds,player_reception_yds,Jameson Williams,63.5,-115,-115,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,rec_yds,player_reception_yds,Jameson Williams,68.5,110,-145,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,rec_yds,player_reception_yds,Jameson Williams,73.5,130,-170,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,rec_yds,player_reception_yds,Malachi Fields,27.5,-220,165,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,rec_yds,player_reception_yds,Malachi Fields,32.5,-160,120,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,rec_yds,player_reception_yds,Malachi Fields,37.5,-115,-115,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,rec_yds,player_reception_yds,Malachi Fields,42.5,115,-150,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,rec_yds,player_reception_yds,Malachi Fields,47.5,150,-200,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,rec_yds,player_reception_yds,Malik Nabers,64.5,-180,135,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,rec_yds,player_reception_yds,Malik Nabers,69.5,-145,110,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,rec_yds,player_reception_yds,Malik Nabers,74.5,-115,-115,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,rec_yds,player_reception_yds,Malik Nabers,79.5,105,-135,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,rec_yds,player_reception_yds,Malik Nabers,84.5,130,-170,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,rec_yds,player_reception_yds,Sam LaPorta,31.5,-210,155,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,rec_yds,player_reception_yds,Sam LaPorta,36.5,-150,115,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,rec_yds,player_reception_yds,Sam LaPorta,41.5,-115,-115,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,rec_yds,player_reception_yds,Sam LaPorta,46.5,115,-150,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,rec_yds,player_reception_yds,Sam LaPorta,51.5,145,-190,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,rec_yds,player_reception_yds,Tyrone Tracy Jr.,9.5,-110,-120,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,receptions,player_receptions,Amon-Ra St. Brown,5.5,-160,120,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,receptions,player_receptions,Cam Skattebo,1.5,110,-145,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,receptions,player_receptions,Isaiah Likely,4.5,-160,120,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,receptions,player_receptions,Jahmyr Gibbs,4.5,110,-145,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,receptions,player_receptions,Jalin Hyatt,0.5,-135,105,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,receptions,player_receptions,Jameson Williams,4.5,125,-165,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,receptions,player_receptions,Malachi Fields,2.5,-135,105,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,receptions,player_receptions,Malik Nabers,6.5,110,-145,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,receptions,player_receptions,Sam LaPorta,4.5,120,-160,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,receptions,player_receptions,Tyrone Tracy Jr.,1.5,-110,-120,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,rush_yds,player_rush_yds,Cam Skattebo,35.5,-230,170,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,rush_yds,player_rush_yds,Cam Skattebo,40.5,-160,120,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,rush_yds,player_rush_yds,Cam Skattebo,45.5,-115,-115,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,rush_yds,player_rush_yds,Cam Skattebo,50.5,120,-160,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,rush_yds,player_rush_yds,Cam Skattebo,55.5,155,-210,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,rush_yds,player_rush_yds,J.J. McCarthy,14.5,-120,-110,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,rush_yds,player_rush_yds,Jahmyr Gibbs,85.5,-290,210,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,rush_yds,player_rush_yds,Jahmyr Gibbs,95.5,-180,135,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,rush_yds,player_rush_yds,Jahmyr Gibbs,105.5,-115,-115,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,rush_yds,player_rush_yds,Jahmyr Gibbs,115.5,130,-170,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,rush_yds,player_rush_yds,Jahmyr Gibbs,125.5,190,-260,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,rush_yds,player_rush_yds,Jared Goff,2.5,-115,-115,71
+2026-12-29 00:03 UTC,NYG@DET,2026-12-29T01:15:00Z,bovada,rush_yds,player_rush_yds,Tyrone Tracy Jr.,22.5,-115,-115,71
