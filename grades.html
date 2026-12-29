@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>QB Grades - Football Data Hub</title>
+<title>Grades - Football Data Hub</title>
 <script src="hub.js" defer></script>
 <style>
 :root{--bg:#f4f6f2;--card:#fff;--ink:#14201a;--muted:#55605a;--line:#d9ded8;--accent:#1f6f4a;--out-bg:#fbe3e0;--out:#8a1f11;--q-bg:#fff0cc;--q:#6b4a00;--ok-bg:#ddf0e4;--ok:#14502f;--gr-bg:#e8ece7;--gr:#34403a;--hi-bg:#b9e3c8;--hi:#0d3d22}
@@ -39,6 +39,10 @@ tr.pick:hover td:first-child,tr.sel td:first-child{background:var(--gr-bg)}
 .strip{display:flex;align-items:flex-end;gap:3px;height:70px;overflow-x:auto}
 .strip div{flex:0 0 14px;background:var(--accent);border-radius:3px 3px 0 0;opacity:.85}
 .strip div.sm{opacity:.35}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chips button{min-height:38px;padding:4px 16px;border-radius:999px;font-weight:700;color:var(--accent);cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--accent);color:var(--bg);border-color:var(--accent)}
+.chips button:disabled{opacity:.45;cursor:default;color:var(--muted)}
 details summary{cursor:pointer;font-weight:600}
 details p{margin:8px 0 0}
 @media (max-width:1024px){
@@ -69,19 +73,20 @@ table.stack td .muted{display:inline}
 <body>
 <div class="wrap">
   <div>
-    <h1>QB Grades</h1>
-    <div class="muted">Our own quarterback grades from play-by-play. 60 is average, 72 is one standard deviation better, 84 is two. Tap a quarterback to see what drives the grade and his game-by-game grades.</div>
+    <h1>Grades</h1>
+    <div class="muted">Our own player grades from play-by-play. 60 is average, 72 is one standard deviation better, 84 is two. Pick a position, then tap a player to see what drives the grade and the game-by-game grades.</div>
   </div>
   <div class="card">
+    <div class="chips" id="chips" role="group" aria-label="Position"></div>
     <div class="controls">
       <label class="muted">Season <select id="season"></select></label>
-      <label class="muted">Sort <select id="sort"><option value="grade">Overall grade</option><option value="epa_db">EPA per dropback</option><option value="cpoe">Completion over expected</option><option value="success">Success rate</option><option value="sack_rate">Fewest sacks</option><option value="to_rate">Fewest turnovers</option><option value="name">Name</option></select></label>
+      <label class="muted">Sort <select id="sort"></select></label>
       <label class="muted chk"><input id="small" type="checkbox"> Include small samples</label>
       <label class="muted" style="flex:1 1 220px">Search <input id="q" type="search" placeholder="For example Mahomes" autocomplete="off"></label>
     </div>
     <div class="muted" id="note"></div>
     <details><summary>How a grade is made</summary>
-      <p class="muted">Every dropback (passes, sacks and scrambles, not spikes or kneel-downs) is measured on six things: EPA per dropback (40%), completion rate over what the throw predicts (20%), success rate (15%), sack rate (10%, fewer is better), turnover rate (10%, fewer is better) and completions of 20+ yards per attempt (5%). Each is compared with all quarterbacks that season (150+ dropbacks for a season, 15+ for a game), combined, and stretched onto a 0-100 scale. Quarterbacks below those cutoffs are marked small sample because their numbers move a lot from luck. These grades describe results. They cannot separate the quarterback from his line, receivers and play calling, especially on sacks and turnovers.</p>
+      <p class="muted" id="how"></p>
     </details>
   </div>
   <div id="detail"></div>
@@ -124,55 +129,62 @@ function pill(g) {
   const c = g >= 80 ? "g5" : g >= 66 ? "g4" : g >= 54 ? "g3" : g >= 44 ? "g2" : "g1";
   return '<span class="g ' + c + '">' + g + "</span>";
 }
-const COMPS = [["g_epa", "EPA per dropback", r => r.epa_db.toFixed(2)], ["g_cpoe", "Completion over expected", r => (r.cpoe >= 0 ? "+" : "") + r.cpoe.toFixed(1) + " pts"],
-  ["g_succ", "Success rate", r => pct(r.success)], ["g_sack", "Sack rate (fewer is better)", r => pct(r.sack_rate)],
-  ["g_to", "Turnover rate (fewer is better)", r => pct(r.to_rate)], ["g_expl", "Explosive completions", r => pct(r.expl_rate)]];
 const NUMF = ["season", "week", "games", "dropbacks", "attempts", "completions", "yards", "tds", "ints", "sacks", "epa_db", "cpoe", "success", "sack_rate", "to_rate", "expl_rate", "g_epa", "g_cpoe", "g_succ", "g_sack", "g_to", "g_expl", "grade", "rank"];
 function conv(r) { NUMF.forEach(k => { if (k in r) r[k] = num(r[k]); }); return r; }
-let SEAS = [], GAMES = [], SEL = "";
+const sgn = v => (v >= 0 ? "+" : "") + v.toFixed(1);
 
+/* One block of settings per position. To add a position: add a block here, a script that writes its two data files, and set ready by loading them. */
+const POS = {
+  QB: {
+    label: "QB", noun: "quarterbacks", seasons: "data/grades_qb_seasons.csv", games: "data/grades_qb_games.csv", volume: "dropbacks", volumeLabel: "Dropbacks", minGame: 15,
+    how: "Every dropback (passes, sacks and scrambles, not spikes or kneel-downs) is measured on six things: EPA per dropback (40%), completion rate over what the throw predicts (20%), success rate (15%), sack rate (10%, fewer is better), turnover rate (10%, fewer is better) and completions of 20+ yards per attempt (5%). Each is compared with all quarterbacks that season (150+ dropbacks for a season, 15+ for a game), combined, and stretched onto a 0-100 scale. Quarterbacks below those cutoffs are marked small sample because their numbers move a lot from luck. These grades describe results. They cannot separate the quarterback from his line, receivers and play calling, especially on sacks and turnovers.",
+    metrics: [
+      { k: "epa_db", g: "g_epa", label: "EPA per dropback", short: "EPA/dropback", fmt: r => r.epa_db.toFixed(2), low: false },
+      { k: "cpoe", g: "g_cpoe", label: "Completion over expected", short: "Comp. over exp.", fmt: r => sgn(r.cpoe), barFmt: r => sgn(r.cpoe) + " pts", low: false },
+      { k: "success", g: "g_succ", label: "Success rate", short: "Success", fmt: r => pct(r.success), low: false },
+      { k: "sack_rate", g: "g_sack", label: "Sack rate (fewer is better)", short: "Sack rate", fmt: r => pct(r.sack_rate), low: true, sortLabel: "Fewest sacks" },
+      { k: "to_rate", g: "g_to", label: "Turnover rate (fewer is better)", short: "Turnover rate", fmt: r => pct(r.to_rate), low: true, sortLabel: "Fewest turnovers" },
+      { k: "expl_rate", g: "g_expl", label: "Explosive completions", short: "Explosive", fmt: r => pct(r.expl_rate), low: false }],
+    gameCols: [["Opponent", g => "vs " + esc(g.opp)], ["Comp/Att", g => g.completions + "/" + g.attempts], ["Yards", g => g.yards], ["TD", g => g.tds], ["INT", g => g.ints], ["Sacks", g => g.sacks], ["EPA/dropback", g => g.epa_db.toFixed(2)]]
+  },
+  RB: { label: "RB", noun: "running backs", ready: false },
+  WR: { label: "WR", noun: "receivers", ready: false },
+  TE: { label: "TE", noun: "tight ends", ready: false }
+};
+let CUR = "QB", DATA = {}, SEL = "";
+
+function setupPos() {
+  const P = POS[CUR];
+  $("sort").innerHTML = '<option value="grade">Overall grade</option>' + P.metrics.map(m => '<option value="' + m.k + '">' + (m.sortLabel || m.label) + "</option>").join("") + '<option value="name">Name</option>';
+  $("how").textContent = P.how;
+  const seasons = Array.from(new Set(DATA[CUR].seas.map(r => r.season))).sort((a, b) => b - a);
+  $("season").innerHTML = seasons.map(s => "<option>" + s + "</option>").join("");
+  $("note").textContent = DATA[CUR].seas.filter(r => r.season === seasons[0] && r.sample === "full").length + " " + P.noun + " graded in " + seasons[0] + ". Small samples are hidden until you tick the box.";
+  SEL = "";
+  $("detail").innerHTML = "";
+}
+function drawChips() {
+  $("chips").innerHTML = Object.keys(POS).map(k => '<button type="button" data-pos="' + k + '" aria-pressed="' + (k === CUR) + '"' + (POS[k].ready ? "" : ' disabled title="Coming soon"') + ">" + POS[k].label + "</button>").join("");
+}
 function draw() {
+  const P = POS[CUR], seas = DATA[CUR].seas;
   const season = +$("season").value, sort = $("sort").value, q = $("q").value.trim().toLowerCase(), small = $("small").checked;
-  let list = SEAS.filter(r => r.season === season && (small || r.sample === "full") && (!q || r.name.toLowerCase().indexOf(q) >= 0));
+  let list = seas.filter(r => r.season === season && (small || r.sample === "full") && (!q || r.name.toLowerCase().indexOf(q) >= 0));
   if (sort === "name") list.sort((a, b) => a.name.localeCompare(b.name));
   else if (sort === "grade") list.sort((a, b) => (a.sample === b.sample ? 0 : a.sample === "full" ? -1 : 1) || b.grade - a.grade);
-  else { const dir = (sort === "sack_rate" || sort === "to_rate") ? 1 : -1; list.sort((a, b) => dir * (a[sort] - b[sort])); }
-  const head = ["QB", "Team", "Games", "Dropbacks", "Grade", "EPA/dropback", "Comp. over exp.", "Success", "Sack rate", "Turnover rate", "Explosive"];
-  const rows = list.map((r, i) => '<tr class="pick' + (r.gsis_id === SEL ? " sel" : "") + '" data-id="' + esc(r.gsis_id) + '">' +
-    td(esc(r.name) + (r.sample === "small" ? ' <span class="muted">small sample</span>' : "")) + td(esc(r.team)) + td(r.games, 1) + td(r.dropbacks, 1) + td(pill(r.grade), 1) +
-    td(r.epa_db.toFixed(2), 1) + td((r.cpoe >= 0 ? "+" : "") + r.cpoe.toFixed(1), 1) + td(pct(r.success), 1) + td(pct(r.sack_rate), 1) + td(pct(r.to_rate), 1) + td(pct(r.expl_rate), 1) + "</tr>");
-  $("list").innerHTML = rows.length ? tbl(head, rows, [2, 3, 4, 5, 6, 7, 8, 9, 10], true) : '<div class="muted">No quarterbacks match.</div>';
+  else { const m = P.metrics.find(x => x.k === sort), dir = m && m.low ? 1 : -1; list.sort((a, b) => dir * (a[sort] - b[sort])); }
+  const head = [P.label, "Team", "Games", P.volumeLabel, "Grade"].concat(P.metrics.map(m => m.short));
+  const rows = list.map(r => '<tr class="pick' + (r.gsis_id === SEL ? " sel" : "") + '" data-id="' + esc(r.gsis_id) + '">' +
+    td(esc(r.name) + (r.sample === "small" ? ' <span class="muted">small sample</span>' : "")) + td(esc(r.team)) + td(r.games, 1) + td(r[P.volume], 1) + td(pill(r.grade), 1) +
+    P.metrics.map(m => td(m.fmt(r), 1)).join("") + "</tr>");
+  $("list").innerHTML = rows.length ? tbl(head, rows, head.map((h, i) => i).filter(i => i >= 2), true) : '<div class="muted">No players match.</div>';
 }
 function drawDetail() {
-  const r = SEAS.find(x => x.gsis_id === SEL && x.season === +$("season").value);
+  const P = POS[CUR];
+  const r = DATA[CUR].seas.find(x => x.gsis_id === SEL && x.season === +$("season").value);
   if (!r) { $("detail").innerHTML = ""; return; }
-  const bars = COMPS.map(c => '<div class="bar"><div class="t"><span>' + c[1] + '</span><span>' + pill(r[c[0]]) + " &nbsp;" + c[2](r) + '</span></div><div class="tr"><div class="f" style="width:' + Math.max(0, Math.min(100, r[c[0]])) + '%"></div></div></div>').join("");
-  const gs = GAMES.filter(g => g.gsis_id === SEL && g.season === r.season).sort((a, b) => a.week - b.week);
+  const bars = P.metrics.map(m => '<div class="bar"><div class="t"><span>' + m.label + '</span><span>' + pill(r[m.g]) + " &nbsp;" + (m.barFmt || m.fmt)(r) + '</span></div><div class="tr"><div class="f" style="width:' + Math.max(0, Math.min(100, r[m.g])) + '%"></div></div></div>').join("");
+  const gs = DATA[CUR].games.filter(g => g.gsis_id === SEL && g.season === r.season).sort((a, b) => a.week - b.week);
   const strip = gs.map(g => '<div class="' + (g.sample === "small" ? "sm" : "") + '" style="height:' + Math.max(6, g.grade * 0.7) + 'px" title="Week ' + g.week + ': ' + g.grade + '"></div>').join("");
-  const head = ["Week", "Opponent", "Grade", "Dropbacks", "Comp/Att", "Yards", "TD", "INT", "Sacks", "EPA/dropback"];
-  const rows = gs.map(g => "<tr>" + td(g.week) + td("vs " + esc(g.opp)) + td(pill(g.grade) + (g.sample === "small" ? ' <span class="muted">small</span>' : ""), 1) + td(g.dropbacks, 1) + td(g.completions + "/" + g.attempts, 1) + td(g.yards, 1) + td(g.tds, 1) + td(g.ints, 1) + td(g.sacks, 1) + td(g.epa_db.toFixed(2), 1) + "</tr>");
-  $("detail").innerHTML = '<div class="card"><h3>' + esc(r.name) + ' <span class="muted">' + esc(r.team) + " &middot; " + r.season + " &middot; grade " + r.grade + (r.rank ? " &middot; rank " + r.rank : "") + " &middot; " + r.dropbacks + " dropbacks</span></h3>" +
-    '<div class="bars">' + bars + "</div>" + (gs.length ? '<div class="muted">Grade by week (faded bars are games under 15 dropbacks)</div><div class="strip">' + strip + '</div><div class="tw">' + tbl(head, rows, [2, 3, 4, 5, 6, 7, 8, 9], true) + "</div>" : "") + "</div>";
-}
-async function init() {
-  try { SEAS = (await loadCSV("data/grades_qb_seasons.csv")).map(conv); } catch (e) { $("note").textContent = "No grades yet. Run the Build QB grades workflow in GitHub Actions, then refresh."; return; }
-  try { GAMES = (await loadCSV("data/grades_qb_games.csv")).map(conv); } catch (e) {}
-  const seasons = Array.from(new Set(SEAS.map(r => r.season))).sort((a, b) => b - a);
-  $("season").innerHTML = seasons.map(s => "<option>" + s + "</option>").join("");
-  $("note").textContent = SEAS.filter(r => r.season === seasons[0] && r.sample === "full").length + " quarterbacks graded in " + seasons[0] + ". Small samples are hidden until you tick the box.";
-  ["season", "sort", "small"].forEach(id => $(id).addEventListener("change", () => { drawDetail(); draw(); }));
-  $("q").addEventListener("input", draw);
-  document.body.addEventListener("click", ev => {
-    const t = ev.target instanceof HTMLElement ? ev.target : null;
-    const row = t && t.closest("tr[data-id]");
-    if (!row) return;
-    SEL = row.dataset.id;
-    drawDetail(); draw();
-    $("detail").scrollIntoView({ behavior: "smooth", block: "start" });
-  });
-  draw();
-}
-init();
-</script>
-</body>
-</html>
+  const head = ["Week", "Grade", P.volumeLabel].concat(P.gameCols.map(c => c[0]));
+  const rows = gs.map(g => "<tr>" + td(g.week) + td(pill(g.grade) + (g.sample === "small" ? ' <span class="muted">small</span>' : ""), 1) + td(g[P.volume], 1) + P.gameCols.map(c => td(c[1](g), 1)).join("") +
