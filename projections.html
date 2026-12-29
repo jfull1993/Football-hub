@@ -65,7 +65,7 @@ input.px{width:100px}
     <div class="controls">
       <label class="muted">Stat <select id="stat"></select></label>
       <label class="muted">Game day <select id="day"></select></label>
-      <label class="muted">Sort <select id="sort"><option value="proj">Highest projection</option><option value="name">Player name</option></select></label>
+      <label class="muted">Sort <select id="sort"><option value="proj">Highest projection</option><option value="over">Highest chance of Over</option><option value="under">Lowest chance of Over</option><option value="name">Player name</option></select></label>
       <label class="muted">Fee per contract (cents) <input id="fee" type="number" inputmode="decimal" min="0" max="10" step="0.5" value="2"></label>
       <label class="muted" style="flex:1 1 220px">Search player <input id="q" type="search" placeholder="For example Kelce" autocomplete="off"></label>
     </div>
@@ -154,7 +154,18 @@ function draw() {
   const stat = $("stat").value, day = $("day").value, q = $("q").value.trim().toLowerCase(), sort = $("sort").value;
   lsSet("hubProjStat", stat);
   let list = PROPS.filter(r => r.stat === stat && (!day || r.day === day) && (!q || r.name.toLowerCase().indexOf(q) >= 0));
-  list.sort((a, b) => sort === "name" ? a.name.localeCompare(b.name) : (b.proj - a.proj));
+  const ch = r => stat === "anytime_td" ? r.proj : r.pBook;
+  list.sort((a, b) => {
+    if (sort === "name") return a.name.localeCompare(b.name);
+    if (sort === "over" || sort === "under") {
+      const x = ch(a), y = ch(b);
+      if (x === null && y === null) return b.proj - a.proj;
+      if (x === null) return 1;
+      if (y === null) return -1;
+      return sort === "over" ? y - x : x - y;
+    }
+    return b.proj - a.proj;
+  });
   list = list.slice(0, 120);
   const isTd = stat === "anytime_td";
   const head = isTd ? ["Player", "Game", "Chance to score", "Sportsbook price"] : ["Player", "Game", "Projected", "Likely range", "Sportsbook line", "Chance of Over"];
