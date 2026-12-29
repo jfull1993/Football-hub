@@ -1,0 +1,32 @@
+name: Weekly read-out email
+
+on:
+  schedule:
+    - cron: "0 15 * * 2"   # every Tuesday, 15:00 UTC (10 AM or 11 AM Eastern)
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  readout:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Build last week's read-out
+        run: python scripts/weekly_email.py
+
+      - name: Post it so GitHub emails you
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OWNER: ${{ github.repository_owner }}
+        run: |
+          { echo "@${OWNER}"; echo; cat weekly_readout.md; } > body.md
+          TITLE=$(head -1 weekly_readout.md | sed 's/^## //')
+          gh issue create --repo "${{ github.repository }}" --title "$TITLE" --body-file body.md
