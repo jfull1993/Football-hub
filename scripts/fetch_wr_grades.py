@@ -32,8 +32,9 @@ import wr_sources as src
 from fetch_context import PBP_URLS, download, write_csv
 from fetch_splits import YEARS_BACK, current_season, norm_team, to_float
 
-POSCFG = {"WR": dict(positions={"WR"}, tag="wr", boom=20.0, bust=8.0),
-          "TE": dict(positions={"TE"}, tag="te", boom=15.0, bust=6.0)}
+POSCFG = {"WR": dict(positions={"WR"}, tag="wr", boom=20.0, bust=8.0, game_t=4, season_t=50, dmin=(150, 40), opp=None),
+          "TE": dict(positions={"TE"}, tag="te", boom=15.0, bust=6.0, game_t=3, season_t=40, dmin=(80, 20),
+                     opp={"tgt_share": (0.30, 1), "air_share": (0.10, 1), "snap_share": (0.15, 1), "rz_share": (0.20, 1), "d3_share": (0.15, 1), "ez_share": (0.10, 1)})}
 GT_LOW, GT_HIGH = 0.05, 0.95
 QB_SHRINK = 60  # targets of league-average play mixed into each quarterback's number
 MIN = {"game": dict(t=4), "season": dict(t=50)}
@@ -409,12 +410,16 @@ def out_rows(rows, cols):
 
 
 def main():
+    global OPP, MIN
     pos = (sys.argv[1] if len(sys.argv) > 1 else "WR").upper()
     if pos not in POSCFG:
         print("Unknown position %s (use WR or TE)" % pos)
         sys.exit(1)
     cfg = POSCFG[pos]
     tag = cfg["tag"]
+    if cfg["opp"]:
+        OPP = cfg["opp"]
+    MIN = {"game": dict(t=cfg["game_t"]), "season": dict(t=cfg["season_t"])}
     out = {"std_g": "data/grades_%s_games.csv" % tag, "std_s": "data/grades_%s_seasons.csv" % tag,
            "plus_g": "data/grades_%sp_games.csv" % tag, "plus_s": "data/grades_%sp_seasons.csv" % tag}
     this = current_season()
