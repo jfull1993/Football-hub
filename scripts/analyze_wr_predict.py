@@ -33,6 +33,8 @@ CHECKPOINTS = (6, 9, 12)
 MIN_THROUGH = 25    # targets from week 1 to the checkpoint
 MIN_AFTER = 20      # targets after the checkpoint
 MIN_GAMES_AFTER = 3
+if POS == "TE":
+    MIN_THROUGH, MIN_AFTER = 18, 14
 TARGETS = [("fppg", "Fantasy points per game, rest of season"), ("epa_target", "EPA per target, rest of season")]
 # key, label, weight column, +1 higher is better / -1 lower is better, kind
 STATS = [
