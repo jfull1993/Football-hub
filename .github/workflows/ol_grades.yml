@@ -1,0 +1,28 @@
+name: Build OL grades and check OL grades predict
+on:
+  schedule:
+    - cron: "45 13 * * 2"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build the offensive line grades
+        run: python scripts/fetch_ol_grades.py
+      - name: Check whether the line grades predict
+        run: python scripts/analyze_ol_predict.py
+      - name: Save results
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add data/grades_olu_games.csv data/grades_olu_seasons.csv data/grades_olp_games.csv data/grades_olp_seasons.csv data/olu_predict.csv
+          git diff --cached --quiet || git commit -m "Update OL grades"
+          git pull --rebase
+          git push
