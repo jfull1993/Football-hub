@@ -1,0 +1,28 @@
+name: Build TE defense grades and check TE grades predict
+on:
+  schedule:
+    - cron: "45 12 * * 2"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build the defense grades against tight ends
+        run: python scripts/fetch_wr_defense.py TE
+      - name: Check whether the TE grades predict
+        run: python scripts/analyze_wr_predict.py TE
+      - name: Save results
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add data/grades_tedef_seasons.csv data/te_predict.csv
+          git diff --cached --quiet || git commit -m "Update TE defense grades and TE prediction check"
+          git pull --rebase
+          git push
