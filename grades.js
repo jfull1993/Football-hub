@@ -33,16 +33,18 @@ function pill(g) {
   const c = g >= 80 ? "g5" : g >= 66 ? "g4" : g >= 54 ? "g3" : g >= 44 ? "g2" : "g1";
   return '<span class="g ' + c + '">' + g + "</span>";
 }
-const NUMF = ["season", "week", "games", "dropbacks", "attempts", "completions", "yards", "tds", "ints", "sacks", "epa_db", "cpoe", "success", "sack_rate", "to_rate", "expl_rate", "g_epa", "g_cpoe", "g_succ", "g_sack", "g_to", "g_expl", "grade", "rank",
-  "adj_epa_db", "rush_epa_db", "rushes", "iw_rate", "hit_rate", "pa_rate", "ta_rate", "drop_rate", "oop_rate", "ttt", "aggr", "iay", "g_aepa", "g_rush", "g_iw", "g_p2s", "g_bad", "g_qbf", "g_catch", "gt_rate", "epa_pa", "pa_n", "epa_npa", "npa_n", "epa_sg", "sg_n", "epa_uc", "uc_n", "epa_oo", "oo_n", "epa_pk", "pk_n", "line_sack_rate", "rec_sep", "rec_yacoe", "epa_prs", "prs_n", "epa_cln", "cln_n", "epa_man", "man_n", "epa_zone", "zone_n", "qbf_rate", "catch_rate", "created_rate", "epa_blitz", "bl_n", "epa_noblitz", "nb_n", "wpa_100", "third_epa", "third_n", "rz_epa", "rz_n", "air_epa", "yac_epa", "epa_short", "sh_n", "epa_mid", "md_n", "epa_deep", "dp_n", "trail_rate", "epa_dome", "dome_n", "epa_out", "out_n", "epa_wx", "wx_n", "fp_g", "fpx_g", "fpoe", "grade_sd", "press_rate", "p2s_rate", "blitz_rate", "bad_rate", "co_rate", "co_cmp"];
-function conv(r) { NUMF.forEach(k => { if (k in r) r[k] = num(r[k]); }); return r; }
+const TEXTF = ["gsis_id", "name", "team", "opp", "game_id", "sample"];
+function conv(r) { Object.keys(r).forEach(k => { if (TEXTF.indexOf(k) < 0) r[k] = num(r[k]); }); return r; }
 const sgn = v => (v >= 0 ? "+" : "") + v.toFixed(1);
 const sgn2 = v => (v >= 0 ? "+" : "") + v.toFixed(2);
 
 const PAL = ["#2a7fbf", "#d9822b", "#8e5bb5", "#c2433d", "#1f9e89", "#b8a100", "#5a6b7a", "#d0579b"];
-let PRED = [];
 let CUR = "QB", DATA = {}, SEL = "", TREND = [], COLORS = {}, LABELS = {};
 const fam = k => POS[k].family || k;
+const noBlend = () => !!POS[fam(CUR)].noBlend;
+const wdef = P => P.wdef || "dropbacks";
+const AGG = ["dropbacks", "attempts", "completions", "yards", "tds", "ints", "sacks", "rushes"];
+let PREDS = {};
 const plusReady = f => !!(POS[f].plus && POS[POS[f].plus].ready);
 const allM = P => P.metrics.concat(P.info || []);
 const fv = (m, r) => (r[m.k] === null || r[m.k] === undefined || isNaN(r[m.k]) ? "-" : m.fmt(r));
@@ -52,8 +54,9 @@ function wavgN(rows, key, w) {
   rows.forEach(r => { const v = r[key], x = r[w]; if (v !== null && v !== undefined && !isNaN(v) && x) { n += v * x; d += x; } });
   return d ? n / d : null;
 }
+const TIE = () => POS[CUR].tie || "epa_db";
 function ranked(rows) {
-  rows.filter(r => r.sample === "full").sort((a, b) => (b.grade - a.grade) || ((b.epa_db || 0) - (a.epa_db || 0))).forEach((r, i) => { r.rank = i + 1; });
+  rows.filter(r => r.sample === "full").sort((a, b) => (b.grade - a.grade) || ((b[TIE()] || 0) - (a[TIE()] || 0))).forEach((r, i) => { r.rank = i + 1; });
   return rows;
 }
 /* The list for one season under the current View/Week settings. */
@@ -64,18 +67,21 @@ function viewRows(season, key) {
   if (mode === "one") return ranked(gs.map(g => Object.assign({}, g, { games: 1, rank: null })));
   const by = {};
   gs.forEach(g => { (by[g.gsis_id] = by[g.gsis_id] || []).push(g); });
-  const need = mode === "last" ? 60 : Math.max(P.minGame, Math.round(P.minSeason * Math.min(wk, 18) / 18));
+  const need = mode === "last" ? (P.lastNeed || 60) : Math.max(P.minGame, Math.round(P.minSeason * Math.min(wk, 18) / 18));
   const rows = Object.keys(by).map(id => {
     let L = by[id].sort((a, b) => a.week - b.week);
     if (mode === "last") L = L.slice(-4);
     const last = L[L.length - 1];
     const sum = k => L.reduce((t, g) => t + (g[k] || 0), 0);
-    const r = { season, gsis_id: id, name: last.name, team: last.team, games: L.length, dropbacks: sum("dropbacks"), attempts: sum("attempts"), completions: sum("completions"), yards: sum("yards"), tds: sum("tds"), ints: sum("ints"), sacks: sum("sacks"), rushes: sum("rushes"), rank: null };
-    r.epa_db = wavgN(L, "epa_db", "dropbacks") || 0;
-    allM(P).forEach(m => { r[m.k] = wavgN(L, m.k, m.w || "dropbacks"); });
-    P.metrics.forEach(m => { const v = wavgN(L, m.g, "dropbacks"); r[m.g] = v === null ? null : Math.round(v); });
-    r.grade = Math.round(wavgN(L, "grade", "dropbacks") || 0);
-    r.sample = r.dropbacks >= need ? "full" : "small";
+    const r = { season, gsis_id: id, name: last.name, team: last.team, games: L.length, rank: null };
+    (P.agg || AGG).forEach(k => { r[k] = sum(k); });
+    const tie = P.tie || "epa_db", wd = wdef(P);
+    r[tie] = wavgN(L, tie, wd) || 0;
+    allM(P).forEach(m => { r[m.k] = wavgN(L, m.k, m.w || wd); });
+    P.metrics.forEach(m => { const v = wavgN(L, m.g, m.gw || wd); r[m.g] = v === null ? null : Math.round(v); });
+    (P.extra || []).forEach(e => { const v = wavgN(L, e[1], e[2]); r[e[1]] = v === null ? null : Math.round(v); });
+    r.grade = Math.round(wavgN(L, "grade", P.gradeW || wd) || 0);
+    r.sample = r[P.volume] >= need ? "full" : "small";
     return r;
   });
   return ranked(rows);
@@ -92,10 +98,10 @@ function fillWeeks() {
   $("week").disabled = $("mode").value === "full" || !weeks.length;
 }
 function weekNote() {
-  const mode = $("mode").value, P = POS[CUR], wk = +$("week").value;
-  $("wknote").textContent = mode === "thru" ? "Showing every game up to week " + wk + ". Grades are the dropback-weighted average of his game grades, so they sit a little closer to 60 than full-season grades. A full sample here is about " + Math.max(P.minGame, Math.round(P.minSeason * Math.min(wk, 18) / 18)) + "+ dropbacks."
-    : mode === "last" ? "Showing each player's four most recent games up to week " + wk + ", a read on current form. Grades here are the dropback-weighted average of those game grades. A full sample is 60+ dropbacks."
-    : mode === "one" ? "Showing only week " + wk + " games. Single-game grades swing a lot; games under " + P.minGame + " dropbacks are small samples." : "";
+  const mode = $("mode").value, P = POS[CUR], wk = +$("week").value, vl = P.volumeLabel.toLowerCase();
+  $("wknote").textContent = mode === "thru" ? "Showing every game up to week " + wk + ". Grades are the " + vl + "-weighted average of his game grades, so they sit a little closer to 60 than full-season grades. A full sample here is about " + Math.max(P.minGame, Math.round(P.minSeason * Math.min(wk, 18) / 18)) + "+ " + vl + "."
+    : mode === "last" ? "Showing each player's four most recent games up to week " + wk + ", a read on current form. Grades here are the " + vl + "-weighted average of those game grades. A full sample is " + (P.lastNeed || 60) + "+ " + vl + "."
+    : mode === "one" ? "Showing only week " + wk + " games. Single-game grades swing a lot; games under " + P.minGame + " " + vl + " are small samples." : "";
 }
 function syncVer() {
   const f = fam(CUR), ok = plusReady(f);
@@ -107,7 +113,7 @@ function syncVer() {
 function setupPos(keep) {
   const P = POS[CUR];
   const prevSeason = $("season").value, prevSort = $("sort").value;
-  $("sort").innerHTML = '<option value="grade">Overall grade</option>' + P.metrics.map(m => '<option value="' + m.k + '">' + (m.sortLabel || m.label) + "</option>").join("") + (P.info || []).map(m => '<option value="' + m.k + '">' + m.sortLabel + "</option>").join("") + (plusReady(fam(CUR)) ? '<option value="blend">Career-blended Grade+</option>' : "") + '<option value="name">Name</option>';
+  $("sort").innerHTML = '<option value="grade">Overall grade</option>' + P.metrics.map(m => '<option value="' + m.k + '">' + (m.sortLabel || m.label) + "</option>").join("") + (P.info || []).map(m => '<option value="' + m.k + '">' + m.sortLabel + "</option>").join("") + (P.extra || []).map(e => '<option value="' + e[1] + '">' + e[0] + " grade</option>").join("") + (plusReady(fam(CUR)) && !noBlend() ? '<option value="blend">Career-blended Grade+</option>' : "") + '<option value="name">Name</option>';
   if (keep && Array.prototype.some.call($("sort").options, o => o.value === prevSort)) $("sort").value = prevSort;
   $("how").innerHTML = '<p class="muted">' + esc(P.how) + '</p><dl class="gl">' + P.gloss.map(g => "<div><dt>" + esc(g[0]) + "</dt><dd>" + g[1] + "</dd></div>").join("") + "</dl>";
   const seasons = Array.from(new Set(DATA[CUR].seas.map(r => r.season))).sort((a, b) => b - a);
@@ -153,9 +159,10 @@ function draw() {
   const cols = P.metrics.concat($("ctx").checked ? (P.info || []) : []);
   const f = fam(CUR), both = plusReady(f);
   const gS = both ? gradeMap(f, season) : null, gP = both ? gradeMap(POS[f].plus, season) : null;
-  const blendRow = r => (both && gP[r.gsis_id] ? blendOf(gP[r.gsis_id]) : null);
+  const blendRow = r => (both && !noBlend() && gP[r.gsis_id] ? blendOf(gP[r.gsis_id]) : null);
   if (sort === "blend") list.sort((a, b) => (blendRow(b) === null ? -1 : blendRow(b)) - (blendRow(a) === null ? -1 : blendRow(a)));
   else if (sort === "name") list.sort((a, b) => a.name.localeCompare(b.name));
+  else if ((P.extra || []).some(e => e[1] === sort)) { const v = r => (r[sort] === null || r[sort] === undefined ? -1 : r[sort]); list.sort((a, b) => v(b) - v(a)); }
   else if (sort === "grade") list.sort((a, b) => (a.sample === b.sample ? 0 : a.sample === "full" ? -1 : 1) || b.grade - a.grade);
   else {
     const m = allM(P).find(x => x.k === sort), dir = m && m.low ? 1 : -1, miss = dir === 1 ? Infinity : -Infinity;
@@ -164,10 +171,11 @@ function draw() {
   }
   $("note").textContent = all.filter(r => r.sample === "full").length + " " + P.noun + " graded for " + season + " (" + viewLabel() + ", " + (POS[CUR].family ? "Plus" : "Standard") + " grade). Small samples are hidden until you tick the box.";
   const gp = (map, r) => (map[r.gsis_id] ? pill(map[r.gsis_id].grade) : '<span class="muted">-</span>');
-  const head = [P.label, "Rank" + (both ? (POS[CUR].family ? " (Plus)" : " (Standard)") : ""), "Team", "Games", P.volumeLabel, "Grade"].concat(both ? ["Grade+", "Blend"] : []).concat(cols.map(m => m.short));
+  const head = [P.label, "Rank" + (both ? (POS[CUR].family ? " (Plus)" : " (Standard)") : ""), "Team", "Games", P.volumeLabel, "Grade"].concat(both ? (noBlend() ? ["Grade+"] : ["Grade+", "Blend"]) : []).concat((P.extra || []).map(e => e[0])).concat(cols.map(m => m.short));
   const rows = list.map(r => '<tr class="pick' + (r.gsis_id === SEL ? " sel" : "") + '" data-id="' + esc(r.gsis_id) + '">' +
     td(esc(r.name) + (r.sample === "small" ? ' <span class="muted">small sample</span>' : "")) + td(r.rank || "", 1) + td(esc(r.team)) + td(r.games, 1) + td(r[P.volume], 1) +
-    td(both ? gp(gS, r) : pill(r.grade), 1) + (both ? td(gp(gP, r), 1) + td(blendRow(r) === null ? '<span class="muted">-</span>' : pill(blendRow(r)), 1) : "") +
+    td(both ? gp(gS, r) : pill(r.grade), 1) + (both ? td(gp(gP, r), 1) + (noBlend() ? "" : td(blendRow(r) === null ? '<span class="muted">-</span>' : pill(blendRow(r)), 1)) : "") +
+    (P.extra || []).map(e => td(r[e[1]] === null || r[e[1]] === undefined ? '<span class="muted">-</span>' : pill(r[e[1]]), 1)).join("") +
     cols.map(m => td(fv(m, r), 1)).join("") + "</tr>");
   $("list").innerHTML = rows.length ? tbl(head, rows, head.map((h, i) => i).filter(i => i >= 1 && i !== 2), true) : '<div class="muted">No players match.</div>';
 }
@@ -216,8 +224,10 @@ function drawDetail() {
   let gtxt = "grade " + r.grade;
   if (both) {
     const a = gradeMap(f, season)[SEL], b = gradeMap(POS[f].plus, season)[SEL];
-    const bl = blendOf(b);
+    const bl = noBlend() ? null : blendOf(b);
     gtxt = "Grade " + (a ? a.grade : "-") + " &middot; Grade+ " + (b ? b.grade : "-") + (bl === null ? "" : " &middot; Blend " + bl);
+    const ex = (P.extra || []).filter(e => r[e[1]] !== null && r[e[1]] !== undefined).map(e => e[0] + " " + r[e[1]]);
+    if (ex.length) gtxt += " &middot; " + ex.join(" &middot; ");
   }
   $("detail").innerHTML = '<div class="card"><h3>' + esc(r.name) + ' <span class="muted">' + esc(r.team) + " &middot; " + r.season + " (" + viewLabel() + ") &middot; " + gtxt + (r.rank ? " &middot; rank " + r.rank + (both ? (POS[CUR].family ? " (Plus)" : " (Standard)") : "") : "") + " &middot; " + r[P.volume] + " " + P.volumeLabel.toLowerCase() + "</span></h3>" + otherLine(r) +
     '<div><button type="button" class="sm" data-chart="' + esc(SEL) + '">' + (on ? "Remove from year-over-year chart" : "Add to year-over-year chart") + "</button></div>" +
@@ -226,7 +236,7 @@ function drawDetail() {
 }
 function drawMoves() {
   const el = $("moves"), f = fam(CUR), pk = POS[f].plus;
-  if (!pk || !POS[pk].ready) { el.innerHTML = '<div class="muted">The Plus grades have not been built yet. Run Build QB grades plus in GitHub Actions.</div>'; return; }
+  if (!pk || !POS[pk].ready) { el.innerHTML = '<div class="muted">The Plus grades have not been built yet. Run the Build grades workflow for this position in GitHub Actions.</div>'; return; }
   const season = +$("season").value;
   const get = key => {
     const rows = DATA[key].seas.filter(r => r.season === season && r.sample === "full").map(r => Object.assign({}, r));
@@ -239,13 +249,15 @@ function drawMoves() {
   const avg = both.reduce((t, x) => t + Math.abs(x.d), 0) / both.length;
   const row = x => "<tr>" + td(esc(x.name)) + td("#" + x.s.rank + " &rarr; #" + x.p.rank, 1) + td(x.s.grade + " &rarr; " + x.p.grade, 1) + "</tr>";
   const up = both.filter(x => x.d > 0).sort((x, y) => y.d - x.d).slice(0, 6), down = both.filter(x => x.d < 0).sort((x, y) => x.d - y.d).slice(0, 6);
-  const h = ["Quarterback", "Rank", "Grade"];
-  el.innerHTML = '<p class="muted">Full-season ' + season + ' grades, standard against Plus. On average a quarterback moves ' + avg.toFixed(1) + ' places. Quarterbacks who run a lot, or who faced tougher defenses, can rise; those whose numbers came against weak defenses can fall.</p>' +
+  const h = [POS[f].single || "Quarterback", "Rank", "Grade"];
+  const single = (POS[f].single || "Quarterback"), why = POS[f].movesWhy || "Quarterbacks who run a lot, or who faced tougher defenses, can rise; those whose numbers came against weak defenses can fall.";
+  el.innerHTML = '<p class="muted">Full-season ' + season + ' grades, standard against Plus. On average a ' + single.toLowerCase() + ' moves ' + avg.toFixed(1) + ' places. ' + why + '</p>' +
     '<div class="two"><div><h3>Rise most with Plus</h3><div class="tw">' + (up.length ? tbl(h, up.map(row), [1, 2], false) : '<div class="muted">None.</div>') + '</div></div><div><h3>Fall most with Plus</h3><div class="tw">' + (down.length ? tbl(h, down.map(row), [1, 2], false) : '<div class="muted">None.</div>') + "</div></div></div>";
 }
 function drawPred() {
-  const el = $("pred");
-  if (!PRED.length) { el.innerHTML = '<div class="muted">The prediction check has not been run yet. Run Check QB grades predict in GitHub Actions, after Build QB grades plus.</div>'; return; }
+  const el = $("pred"), PRED = PREDS[fam(CUR)] || [];
+  if (!PRED.length) { el.innerHTML = '<div class="muted">The prediction check has not been run for this position yet. Run the prediction workflow in GitHub Actions, after the grades are built.</div>'; return; }
+  if (fam(CUR) !== "QB") { drawPredGeneric(el, PRED); return; }
   const all = PRED.filter(r => r.group === "all" && r.corr !== null).sort((a, b) => b.corr - a.corr);
   const by = {}; PRED.forEach(r => { (by[r.stat] = by[r.stat] || {})[r.group] = r; });
   const get = k => (by[k] && by[k].all && by[k].all.corr !== null ? by[k].all.corr : null);
@@ -271,6 +283,24 @@ function drawPred() {
   });
   el.innerHTML = '<p class="muted">For every quarterback with enough games, each stat from the start of the season to week 6, 9 and 12 is compared with his EPA per dropback in the weeks that followed. A correlation near 0 means the stat says nothing about the future, about +0.30 is a useful signal and +0.50 is strong. Stats where fewer is better are flipped so a positive number always means the stat points the right way. The same quarterbacks appear several times, so use this to see which stats carry signal, not as exact measurements.</p>' +
     (verdict ? "<p>" + verdict + "</p>" : "") + '<div class="tw">' + tbl(["Stat", "Where it is used", "All", "", "By wk 6", "By wk 9", "By wk 12", "Players"], rows, [2, 4, 5, 6, 7], false) + "</div>";
+}
+function drawPredGeneric(el, PRED) {
+  const all = PRED.filter(r => r.group === "all" && r.corr !== null);
+  const targets = Array.from(new Set(all.map(r => r.target))).filter(Boolean);
+  const f = v => (v === null || v === undefined ? "-" : (v >= 0 ? "+" : "") + v.toFixed(2));
+  const kindName = { summary: "Overall", graded: "In Grade+", context: "Context only" };
+  const by = {}; PRED.forEach(r => { (by[r.target + "|" + r.stat] = by[r.target + "|" + r.stat] || {})[r.group] = r; });
+  let html = '<p class="muted">For every back with enough touches, each stat from the start of the season to week 6, 9 and 12 is compared with what he did in the weeks that followed. A correlation near 0 means the stat says nothing about the future, about +0.30 is a useful signal and +0.50 is strong. Stats where fewer is better are flipped so a positive number always means the stat points the right way. The same backs appear several times, so use this to see which stats carry signal, not as exact measurements.</p>';
+  targets.forEach(t => {
+    const rows = all.filter(r => r.target === t).sort((a, b) => b.corr - a.corr).map(r => {
+      const c = x => (by[t + "|" + r.stat][x] && by[t + "|" + r.stat][x].corr !== null ? f(by[t + "|" + r.stat][x].corr) : "-");
+      const w = Math.max(0, Math.min(100, Math.abs(r.corr) * 160));
+      const bar = '<div style="height:8px;min-width:80px;border-radius:6px;background:var(--gr-bg);overflow:hidden"><div style="height:100%;width:' + w + '%;background:' + (r.corr < 0 ? "#c2433d" : "var(--accent)") + '"></div></div>';
+      return "<tr>" + td(esc(r.label)) + td(kindName[r.kind] || "") + td(f(r.corr), 1) + td(bar) + td(c("week 6"), 1) + td(c("week 9"), 1) + td(c("week 12"), 1) + td(r.n, 1) + "</tr>";
+    });
+    html += "<h3>" + esc(t) + '</h3><div class="tw">' + tbl(["Stat", "Where it is used", "All", "", "By wk 6", "By wk 9", "By wk 12", "Players"], rows, [2, 4, 5, 6, 7], false) + "</div>";
+  });
+  el.innerHTML = html;
 }
 function drawChart() {
   const el = $("cv"), D = DATA[CUR], metric = $("cmetric").value;
@@ -335,7 +365,9 @@ async function init() {
     if (!first) { drawChips(); $("note").textContent = "No grades yet. Run the Build QB grades workflow in GitHub Actions, then refresh."; return; }
     CUR = first;
   }
-  try { PRED = (await loadCSV("data/qb_predict.csv")).map(r => Object.assign(r, { corr: num(r.corr), n: num(r.n) })); } catch (e) { PRED = []; }
+  for (const [pos, file] of [["QB", "data/qb_predict.csv"], ["RB", "data/rb_predict.csv"]]) {
+    try { PREDS[pos] = (await loadCSV(file)).map(r => Object.assign(r, { corr: num(r.corr), n: num(r.n) })); } catch (e) { PREDS[pos] = []; }
+  }
   drawChips(); setupPos(false);
   $("chips").addEventListener("click", ev => {
     const b = ev.target instanceof HTMLElement ? ev.target.closest("button[data-pos]") : null;
