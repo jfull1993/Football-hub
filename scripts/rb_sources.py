@@ -126,15 +126,12 @@ def load_pfr_rec(years, ids):
                 continue
             gid = ids.get(row.get("pfr_player_id") or row.get("pfr_id") or "")
             wk = pick(row, ["week"])
-            tgt = pick(row, ["targets", "receiving_tgt", "tgt", "receiving_targets"])
-            if tgt is None:
-                tgt = pick(row, ["receptions", "receiving_rec", "rec"])
             if seen_r == 0:
                 print("  %d: PFR receiving columns: %s" % (y, ", ".join(list(row.keys())[:30])))
             seen_r += 1
-            if not gid or wk is None or tgt is None:
+            if not gid or wk is None:
                 continue
-            out[(y, int(wk), gid)] = {"tgt": tgt, "bt": pick(row, ["receiving_broken_tackles"]), "drop": pick(row, ["receiving_drop"])}
+            out[(y, int(wk), gid)] = {"bt": pick(row, ["receiving_broken_tackles"]), "drop": pick(row, ["receiving_drop"])}
             n += 1
         print("  %d: PFR receiving loaded (%d back-games)" % (y, n))
     return out
