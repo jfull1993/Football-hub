@@ -99,7 +99,7 @@ function fillWeeks() {
 }
 function weekNote() {
   const mode = $("mode").value, P = POS[CUR], wk = +$("week").value, vl = P.volumeLabel.toLowerCase();
-  $("wknote").textContent = mode === "thru" ? "Showing every game up to week " + wk + ". Grades are the " + vl + "-weighted average of his game grades, so they sit a little closer to 60 than full-season grades. A full sample here is about " + Math.max(P.minGame, Math.round(P.minSeason * Math.min(wk, 18) / 18)) + "+ " + vl + "."
+  $("wknote").textContent = mode === "thru" ? "Showing every game up to week " + wk + ". Grades are the " + vl + "-weighted average of " + (P.pron || "his") + " game grades, so they sit a little closer to 60 than full-season grades. A full sample here is about " + Math.max(P.minGame, Math.round(P.minSeason * Math.min(wk, 18) / 18)) + "+ " + vl + "."
     : mode === "last" ? "Showing each player's four most recent games up to week " + wk + ", a read on current form. Grades here are the " + vl + "-weighted average of those game grades. A full sample is " + (P.lastNeed || 60) + "+ " + vl + "."
     : mode === "one" ? "Showing only week " + wk + " games. Single-game grades swing a lot; games under " + P.minGame + " " + vl + " are small samples." : "";
 }
@@ -229,6 +229,10 @@ function drawDetail() {
     const ex = (P.extra || []).filter(e => r[e[1]] !== null && r[e[1]] !== undefined).map(e => e[0] + " " + r[e[1]]);
     if (ex.length) gtxt += " &middot; " + ex.join(" &middot; ");
   }
+  else {
+    const ex = (P.extra || []).filter(e => r[e[1]] !== null && r[e[1]] !== undefined).map(e => e[0] + " " + r[e[1]]);
+    if (ex.length) gtxt += " &middot; " + ex.join(" &middot; ");
+  }
   $("detail").innerHTML = '<div class="card"><h3>' + esc(r.name) + ' <span class="muted">' + esc(r.team) + " &middot; " + r.season + " (" + viewLabel() + ") &middot; " + gtxt + (r.rank ? " &middot; rank " + r.rank + (both ? (POS[CUR].family ? " (Plus)" : " (Standard)") : "") : "") + " &middot; " + r[P.volume] + " " + P.volumeLabel.toLowerCase() + "</span></h3>" + otherLine(r) +
     '<div><button type="button" class="sm" data-chart="' + esc(SEL) + '">' + (on ? "Remove from year-over-year chart" : "Add to year-over-year chart") + "</button></div>" +
     '<div class="bars">' + bars + "</div>" + (tiles ? '<div class="muted">Context stats (not part of the grade)</div><div class="tiles">' + tiles + "</div>" : "") +
@@ -236,7 +240,8 @@ function drawDetail() {
 }
 function drawMoves() {
   const el = $("moves"), f = fam(CUR), pk = POS[f].plus;
-  if (!pk || !POS[pk].ready) { el.innerHTML = '<div class="muted">The Plus grades have not been built yet. Run the Build grades workflow for this position in GitHub Actions.</div>'; return; }
+  if (!pk) { el.innerHTML = '<div class="muted">This position has a single version of the grade, so there is nothing to compare.</div>'; return; }
+  if (!POS[pk].ready) { el.innerHTML = '<div class="muted">The Plus grades have not been built yet. Run the Build grades workflow for this position in GitHub Actions.</div>'; return; }
   const season = +$("season").value;
   const get = key => {
     const rows = DATA[key].seas.filter(r => r.season === season && r.sample === "full").map(r => Object.assign({}, r));
@@ -256,6 +261,7 @@ function drawMoves() {
 }
 function drawPred() {
   const el = $("pred"), PRED = PREDS[fam(CUR)] || [];
+  if (!PRED.length && POS[fam(CUR)].predNote) { el.innerHTML = '<div class="muted">' + esc(POS[fam(CUR)].predNote) + "</div>"; return; }
   if (!PRED.length) { el.innerHTML = '<div class="muted">The prediction check has not been run for this position yet. Run the prediction workflow in GitHub Actions, after the grades are built.</div>'; return; }
   if (fam(CUR) !== "QB") { drawPredGeneric(el, PRED); return; }
   const all = PRED.filter(r => r.group === "all" && r.corr !== null).sort((a, b) => b.corr - a.corr);
@@ -291,7 +297,7 @@ function drawPredGeneric(el, PRED) {
   const kindName = { summary: "Overall", graded: "In Grade+", context: "Context only" };
   const by = {}; PRED.forEach(r => { (by[r.target + "|" + r.stat] = by[r.target + "|" + r.stat] || {})[r.group] = r; });
   const PP = POS[fam(CUR)];
-  let html = '<p class="muted">For every ' + PP.single.toLowerCase() + ' with enough ' + PP.volumeLabel.toLowerCase() + ', each stat from the start of the season to week 6, 9 and 12 is compared with what he did in the weeks that followed. A correlation near 0 means the stat says nothing about the future, about +0.30 is a useful signal and +0.50 is strong. Stats where fewer is better are flipped so a positive number always means the stat points the right way. The same ' + PP.noun + ' appear several times, so use this to see which stats carry signal, not as exact measurements.</p>';
+  let html = '<p class="muted">For every ' + PP.single.toLowerCase() + ' with enough ' + PP.volumeLabel.toLowerCase() + ', each stat from the start of the season to week 6, 9 and 12 is compared with what ' + (PP.pron === "their" ? "it" : "he") + ' did in the weeks that followed. A correlation near 0 means the stat says nothing about the future, about +0.30 is a useful signal and +0.50 is strong. Stats where fewer is better are flipped so a positive number always means the stat points the right way. The same ' + PP.noun + ' appear several times, so use this to see which stats carry signal, not as exact measurements.</p>';
   targets.forEach(t => {
     const rows = all.filter(r => r.target === t).sort((a, b) => b.corr - a.corr).map(r => {
       const c = x => (by[t + "|" + r.stat][x] && by[t + "|" + r.stat][x].corr !== null ? f(by[t + "|" + r.stat][x].corr) : "-");
