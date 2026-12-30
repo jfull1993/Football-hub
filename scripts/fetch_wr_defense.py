@@ -1,4 +1,4 @@
-"""Pass defense grades against wide receivers for every team, built from the free nflverse play-by-play. Rebuilt each run; changes nothing else in the hub.
+"""Pass defense grades against wide receivers (or tight ends) for every team, built from the free nflverse play-by-play. Rebuilt each run; changes nothing else in the hub.
 (Run as  python scripts/fetch_wr_defense.py TE  for tight ends.)
 
 Writes data/grades_wrdef_seasons.csv (tedef for tight ends): one row per team per season, with a grade for defending wide receivers, its rank, the same grade
@@ -264,9 +264,9 @@ def main():
     out = []
     for season in sorted({r["season"] for r in rows}, reverse=True):
         rs = [r for r in rows if r["season"] == season]
-        grade_group(rs, MIN[0], "wr_grade")
+        grade_group(rs, cfg["dmin"][0], "wr_grade")
         l4 = [r["_l4"] for r in rs]
-        grade_group(l4, MIN[1], "wr_grade")
+        grade_group(l4, cfg["dmin"][1], "wr_grade")
         l4m = {x["team"]: x for x in l4}
         for r in rs:
             r["sample"] = "full" if r["wr_grade_ok"] else "small"
