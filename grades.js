@@ -366,7 +366,7 @@ async function init() {
     if (!first) { drawChips(); $("note").textContent = "No grades yet. Run the Build QB grades workflow in GitHub Actions, then refresh."; return; }
     CUR = first;
   }
-  for (const [pos, file] of [["QB", "data/qb_predict.csv"], ["RB", "data/rb_predict.csv"], ["WR", "data/wr_predict.csv"]]) {
+  for (const [pos, file] of Object.keys(POS).filter(k => !POS[k].family).map(k => [k, "data/" + k.toLowerCase() + "_predict.csv"])) {
     try { PREDS[pos] = (await loadCSV(file)).map(r => Object.assign(r, { corr: num(r.corr), n: num(r.n) })); } catch (e) { PREDS[pos] = []; }
   }
   drawChips(); setupPos(false);
