@@ -417,7 +417,7 @@ def main():
             c["pf_car"], c["pf_ybc"], c["pf_yac"], c["pf_bt"] = p["car"], p["ybc"], p["yac"], p["bt"] or 0.0
         q = pfr_c.get((season, week, pl))
         if q:
-            c["pf_tgt"], c["pf_rbt"], c["pf_drop"] = q["tgt"], q["bt"] or 0.0, q["drop"] or 0.0
+            c["pf_tgt"], c["pf_rbt"], c["pf_drop"] = c["targets"], q["bt"] or 0.0, q["drop"] or 0.0
         s = snaps.get((season, week, pl))
         if s is not None:
             c["snap_sum"], c["snap_n"] = s, 1
