@@ -290,7 +290,8 @@ function drawPredGeneric(el, PRED) {
   const f = v => (v === null || v === undefined ? "-" : (v >= 0 ? "+" : "") + v.toFixed(2));
   const kindName = { summary: "Overall", graded: "In Grade+", context: "Context only" };
   const by = {}; PRED.forEach(r => { (by[r.target + "|" + r.stat] = by[r.target + "|" + r.stat] || {})[r.group] = r; });
-  let html = '<p class="muted">For every back with enough touches, each stat from the start of the season to week 6, 9 and 12 is compared with what he did in the weeks that followed. A correlation near 0 means the stat says nothing about the future, about +0.30 is a useful signal and +0.50 is strong. Stats where fewer is better are flipped so a positive number always means the stat points the right way. The same backs appear several times, so use this to see which stats carry signal, not as exact measurements.</p>';
+  const PP = POS[fam(CUR)];
+  let html = '<p class="muted">For every ' + PP.single.toLowerCase() + ' with enough ' + PP.volumeLabel.toLowerCase() + ', each stat from the start of the season to week 6, 9 and 12 is compared with what he did in the weeks that followed. A correlation near 0 means the stat says nothing about the future, about +0.30 is a useful signal and +0.50 is strong. Stats where fewer is better are flipped so a positive number always means the stat points the right way. The same ' + PP.noun + ' appear several times, so use this to see which stats carry signal, not as exact measurements.</p>';
   targets.forEach(t => {
     const rows = all.filter(r => r.target === t).sort((a, b) => b.corr - a.corr).map(r => {
       const c = x => (by[t + "|" + r.stat][x] && by[t + "|" + r.stat][x].corr !== null ? f(by[t + "|" + r.stat][x].corr) : "-");
@@ -365,7 +366,7 @@ async function init() {
     if (!first) { drawChips(); $("note").textContent = "No grades yet. Run the Build QB grades workflow in GitHub Actions, then refresh."; return; }
     CUR = first;
   }
-  for (const [pos, file] of [["QB", "data/qb_predict.csv"], ["RB", "data/rb_predict.csv"]]) {
+  for (const [pos, file] of [["QB", "data/qb_predict.csv"], ["RB", "data/rb_predict.csv"], ["WR", "data/wr_predict.csv"]]) {
     try { PREDS[pos] = (await loadCSV(file)).map(r => Object.assign(r, { corr: num(r.corr), n: num(r.n) })); } catch (e) { PREDS[pos] = []; }
   }
   drawChips(); setupPos(false);
