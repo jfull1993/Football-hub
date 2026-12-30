@@ -120,13 +120,19 @@ def load_pfr_rec(years, ids):
         except Exception as e:
             print("  %d: PFR receiving not available (%s)" % (y, e))
             continue
-        n = 0
+        n = seen_r = 0
         for row in csv.DictReader(io.StringIO(text)):
             if row.get("game_type") not in (None, "", "REG"):
                 continue
             gid = ids.get(row.get("pfr_player_id") or row.get("pfr_id") or "")
-            wk, tgt = pick(row, ["week"]), pick(row, ["targets"])
-            if not gid or wk is None or not tgt:
+            wk = pick(row, ["week"])
+            tgt = pick(row, ["targets", "receiving_tgt", "tgt", "receiving_targets"])
+            if tgt is None:
+                tgt = pick(row, ["receptions", "receiving_rec", "rec"])
+            if seen_r == 0:
+                print("  %d: PFR receiving columns: %s" % (y, ", ".join(list(row.keys())[:30])))
+            seen_r += 1
+            if not gid or wk is None or tgt is None:
                 continue
             out[(y, int(wk), gid)] = {"tgt": tgt, "bt": pick(row, ["receiving_broken_tackles"]), "drop": pick(row, ["receiving_drop"])}
             n += 1
