@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tight end matchups - Football Data Hub</title>
+<script src="hub.js" defer></script>
+<style>
+:root{--bg:#f4f6f2;--card:#fff;--ink:#14201a;--muted:#55605a;--line:#d9ded8;--accent:#1f6f4a;--out-bg:#fbe3e0;--out:#8a1f11;--q-bg:#fff0cc;--q:#6b4a00;--ok-bg:#ddf0e4;--ok:#14502f;--gr-bg:#e8ece7;--gr:#34403a;--hi-bg:#b9e3c8;--hi:#0d3d22}
+@media (prefers-color-scheme:dark){:root{--bg:#101612;--card:#18211b;--ink:#e8efe9;--muted:#a3b0a7;--line:#2c3a31;--accent:#6fcf9b;--out-bg:#4a1d18;--out:#ffb4a8;--q-bg:#4a3a10;--q:#ffd98a;--ok-bg:#173a27;--ok:#9be3b9;--gr-bg:#243029;--gr:#c4d0c8;--hi-bg:#1f5a38;--hi:#d4f5e1}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.4}
+.wrap{max-width:1100px;margin:0 auto;padding:20px 16px 80px;display:flex;flex-direction:column;gap:16px}
+h1{margin:0;font-size:28px}h3{margin:0;font-size:16px}
+.muted{color:var(--muted);font-size:13px}
+a{color:var(--accent);font-weight:600}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:10px}
+.controls{display:flex;gap:10px;flex-wrap:wrap;align-items:flex-end}
+.controls label{display:flex;flex-direction:column;gap:3px}
+input,select,button{font:inherit;padding:8px 10px;min-height:40px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th{text-align:left;font-size:12px;color:var(--muted);padding:6px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
+td{padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:middle}
+td.n,th.n{text-align:right;white-space:nowrap}
+tr.pick{cursor:pointer}
+tr.pick:hover td,tr.sel td{background:var(--gr-bg)}
+tr.sel td{font-weight:600}
+.g{display:inline-block;min-width:38px;text-align:center;padding:2px 8px;border-radius:999px;font-weight:700;font-size:13px}
+.g5{background:var(--hi-bg);color:var(--hi)}.g4{background:var(--ok-bg);color:var(--ok)}.g3{background:var(--gr-bg);color:var(--gr)}.g2{background:var(--q-bg);color:var(--q)}.g1{background:var(--out-bg);color:var(--out)}
+.bars{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:8px 18px}
+.bar{display:flex;flex-direction:column;gap:3px;font-size:13px}
+.bar .t{display:flex;justify-content:space-between;gap:8px}
+.bar .tr{height:8px;border-radius:6px;background:var(--gr-bg);overflow:hidden}
+.bar .f{height:100%;background:var(--accent)}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.tile{border:1px solid var(--line);border-radius:10px;padding:8px 10px}
+.tile b{display:block;font-size:16px}
+.tile span{font-size:12px;color:var(--muted)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.notes{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px;font-size:14px}
+@media (max-width:640px){.two{grid-template-columns:1fr}}
+@media (max-width:1024px){.tw table:not(.stack) td:first-child,.tw table:not(.stack) th:first-child{position:sticky;left:0;z-index:1;background:var(--card);box-shadow:1px 0 0 var(--line)}}
+@media (max-width:640px){
+.wrap{padding:12px 10px 70px;gap:12px}
+h1{font-size:22px}
+.card{padding:12px;border-radius:10px}
+.controls{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.controls select{width:100%;min-height:44px;font-size:16px}
+table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+table.stack thead{display:none}
+table.stack tr{border:1px solid var(--line);border-radius:10px;margin-bottom:10px;padding:6px 10px;background:var(--card)}
+table.stack td{border:0;padding:3px 0;display:flex;gap:10px;justify-content:space-between;align-items:center;text-align:right}
+table.stack td::before{content:attr(data-label);color:var(--muted);font-size:11px;text-align:left;flex:0 0 110px}
+table.stack td:first-child{font-weight:600}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div>
+    <h1>Tight end matchups</h1>
+    <div class="muted">Pass defenses graded on how they treat tight ends, set against the tight end grades. <a href="grades.html">&larr; Tight end grades</a> &middot; <a href="matchups.html">Quarterback matchups</a> &middot; <a href="matchups_rb.html">Running back matchups</a> &middot; <a href="matchups_wr.html">Receiver matchups</a></div>
+  </div>
+
+  <div class="card">
+    <h3>Tight ends this week</h3>
+    <div class="controls">
+      <label class="muted">Week <select id="gweek"></select></label>
+    </div>
+    <div class="muted" id="gnote"></div>
+    <div class="tw" id="games"></div>
+  </div>
+
+  <div class="card">
+    <h3>Tight end against a defense</h3>
+    <div class="controls">
+      <label class="muted">Tight end <select id="pq"></select></label>
+      <label class="muted">Opponent defense <select id="pd"></select></label>
+    </div>
+    <div id="pick"></div>
+  </div>
+
+  <div class="card">
+    <h3>Defense grades against tight ends</h3>
+    <div class="controls">
+      <label class="muted">Season <select id="season"></select></label>
+      <label class="muted">Sort <select id="sort">
+        <option value="wr_grade">Grade against tight ends</option><option value="wr_grade_l4">Grade, last four games</option><option value="adj_epa_t">Least adjusted EPA allowed per target</option>
+        <option value="fp_g">Most fantasy points allowed to tight ends</option><option value="man_rate">Plays the most man coverage</option><option value="epa_deep">Most EPA allowed on deep targets</option><option value="press_rate">Pressures the most</option><option value="team">Team</option></select></label>
+    </div>
+    <div class="muted" id="note"></div>
+    <details><summary style="cursor:pointer;font-weight:600">How a defense grade is made</summary>
+      <p class="muted">Every target to a tight end against a defense is measured on five things: opponent-adjusted EPA allowed per target (45 percent; garbage time is left out and each game is nudged for how good the passing game faced was), success rate allowed (20), explosive catches allowed of 15+ yards (15), completion over expected allowed (10) and yards after catch over expected allowed (10). Each is compared with the other defenses that season and stretched onto a 0-100 scale: 60 is average, 72 is one standard deviation better, 84 is two. Higher is a better defense. Fantasy points allowed (rank 1 means the most), touchdown rate and passer rating allowed, deep and short targets, middle against outside, how often the defense plays man and each zone shell and what tight ends do against each, EPA allowed by route type, play action, third down, red zone, contested targets, and how often the defense blitzes and pressures are shown for context and are not part of the grade. Man, zone, shell and route splits need the nflverse participation file, which stops at 2025 until nflverse publishes 2026. The grades describe results, so a defense's number also reflects its own pass rush, its offense (leads) and injuries.</p>
+    </details>
+    <div class="tw" id="list"></div>
+  </div>
+  <div id="detail"></div>
+</div>
+
+<script>
+const $ = id => document.getElementById(id);
+const esc = s => String(s === null || s === undefined ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const num = v => (v === "" || v === undefined || v === null ? null : (isNaN(Number(v)) ? null : Number(v)));
+function parseCSV(text) {
+  const rows = [];
+  let row = [], f = "", q = false;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (q) { if (c === '"') { if (text[i + 1] === '"') { f += '"'; i++; } else { q = false; } } else { f += c; } }
+    else if (c === '"') { q = true; }
+    else if (c === ",") { row.push(f); f = ""; }
+    else if (c === "\n") { row.push(f); rows.push(row); row = []; f = ""; }
+    else if (c !== "\r") { f += c; }
+  }
+  if (f !== "" || row.length) { row.push(f); rows.push(row); }
+  const head = rows.shift() || [];
+  return rows.filter(r => r.length > 1 || r[0]).map(r => Object.fromEntries(head.map((h, i) => [h, r[i] === undefined ? "" : r[i]])));
+}
+async function loadCSV(path) {
+  const res = await fetch(path + "?t=" + Date.now(), { cache: "no-store" });
+  if (!res.ok) throw new Error(path + " not found (" + res.status + ")");
+  return parseCSV(await res.text());
+}
+function tbl(head, rows, nums, stack) {
+  nums = nums || [];
+  if (stack) rows = rows.map(r => { let i = 0; return r.replace(/<td(?=[ >])/g, m => '<td data-label="' + esc(head[i++] || "") + '"'); });
+  return '<table' + (stack ? ' class="stack"' : "") + '><thead><tr>' + head.map((h, i) => "<th" + (nums.indexOf(i) >= 0 ? ' class="n"' : "") + ">" + esc(h) + "</th>").join("") + "</tr></thead><tbody>" + rows.join("") + "</tbody></table>";
+}
+const td = (v, n) => "<td" + (n ? ' class="n"' : "") + ">" + v + "</td>";
+const pct = v => (v === null || v === undefined ? "-" : (v * 100).toFixed(1) + "%");
+const sgn2 = v => (v === null || v === undefined ? "-" : (v >= 0 ? "+" : "") + v.toFixed(2));
+const n1 = v => (v === null || v === undefined ? "-" : v.toFixed(1));
+function pill(g) {
+  if (g === null || g === undefined) return '<span class="muted">-</span>';
+  const c = g >= 80 ? "g5" : g >= 66 ? "g4" : g >= 54 ? "g3" : g >= 44 ? "g2" : "g1";
+  return '<span class="g ' + c + '">' + g + "</span>";
+}
+const TEXTF = ["gsis_id", "name", "team", "sample", "opp", "game_id"];
+const conv = r => { Object.keys(r).forEach(k => { if (TEXTF.indexOf(k) < 0) r[k] = num(r[k]); }); return r; };
+const BAR = [["g_epa", "Adjusted EPA allowed per target", r => sgn2(r.adj_epa_t)], ["g_succ", "Success rate allowed", r => pct(r.succ_t)], ["g_expl", "Explosive catches allowed (15+)", r => pct(r.expl_t)],
+  ["g_cpoe", "Completion over expected allowed", r => (r.cpoe_t === null ? "-" : (r.cpoe_t >= 0 ? "+" : "") + r.cpoe_t.toFixed(1) + " pts")], ["g_yac", "Yards after catch over expected allowed", r => sgn2(r.yacoe_t)]];
+const TILES = [["fp_g", "Fantasy points allowed to tight ends per game", n1], ["wr_tgt_share", "Share of passes that go to tight ends", pct], ["td_rate", "Touchdown rate allowed per target", pct], ["rating", "Passer rating allowed to tight ends", n1], ["deep_rate", "Share of targets 20+ yards downfield", pct],
+  ["epa_deep", "EPA allowed, deep targets", sgn2], ["epa_short", "EPA allowed, short targets", sgn2], ["epa_mid", "EPA allowed, over the middle", sgn2], ["epa_out", "EPA allowed, left and right", sgn2], ["co_rate", "Share of targets contested (FTN)", pct],
+  ["epa_pa", "EPA allowed off play action", sgn2], ["man_rate", "Share of pass plays in man coverage", pct], ["epa_man", "EPA allowed, man coverage", sgn2], ["epa_zone", "EPA allowed, zone coverage", sgn2],
+  ["c1_rate", "Cover 1 share of pass plays", pct], ["c2_rate", "Cover 2 share", pct], ["c3_rate", "Cover 3 share", pct], ["c4_rate", "Cover 4 share", pct],
+  ["epa_c1", "EPA allowed, Cover 1", sgn2], ["epa_c2", "EPA allowed, Cover 2", sgn2], ["epa_c3", "EPA allowed, Cover 3", sgn2], ["epa_c4", "EPA allowed, Cover 4", sgn2],
+  ["epa_rt_deep", "EPA allowed, deep routes", sgn2], ["epa_rt_mid", "EPA allowed, medium routes", sgn2], ["epa_rt_quick", "EPA allowed, quick routes", sgn2],
+  ["d3_epa", "EPA allowed, 3rd and 4th down", sgn2], ["rz_epa", "Red zone EPA allowed", sgn2], ["press_rate", "Share of pass plays pressured", pct], ["blz_rate", "Share of pass plays with 5+ rushers", pct], ["epa_t", "Plain EPA allowed per target", sgn2]];
+let DEF = [], WR = [], GAMES = [], SEL = "";
+
+const latest = () => Math.max.apply(null, DEF.map(r => r.season));
+const defOf = (team, season) => DEF.find(r => r.team === team && r.season === season);
+function wrsOf(team, season) {
+  const rows = WR.filter(r => r.team === team && r.season === season).sort((a, b) => b.targets - a.targets);
+  if (!rows.length) return [];
+  return rows.filter((r, i) => i < 2 && (i === 0 || r.targets >= 0.4 * rows[0].targets));
+}
+const mean = (arr, k) => { const v = arr.map(r => r[k]).filter(x => x !== null && x !== undefined); return v.length ? v.reduce((a, b) => a + b, 0) / v.length : null; };
+const edgeOf = (a, b) => (a === null || a === undefined || b === null || b === undefined ? null : { e: a - b, label: a - b >= 10 ? "Favors the tight end" : a - b <= -10 ? "Favors the defense" : "Close" });
+const edgeTxt = e => (e ? (e.e >= 0 ? "+" : "") + e.e + ' <span class="muted">' + e.label + "</span>" : "-");
+const have = v => v !== null && v !== undefined;
+
+function notes(w, d) {
+  const season = d.season, all = DEF.filter(r => r.season === season && r.sample === "full"), ws = WR.filter(r => r.season === season && r.targets >= 35), out = [];
+  if (have(w.opp_grade) && w.opp_grade >= 72) out.push("A featured role: his opportunity score is " + w.opp_grade + ", so the targets are more likely to hold than the efficiency.");
+  else if (have(w.opp_grade) && w.opp_grade <= 48) out.push("A limited role (opportunity score " + w.opp_grade + "), so a good matchup helps him less than it would a primary target.");
+  const mr = mean(all, "man_rate");
+  if (have(d.man_rate) && have(mr) && have(w.epa_man) && have(w.epa_zone) && w.man_n >= 15 && w.zone_n >= 15) {
+    const diff = w.epa_man - w.epa_zone;
+    const lean = d.man_rate > mr + 0.05 ? "plays man more than most (" + pct(d.man_rate) + " of pass plays against " + pct(mr) + ")" : d.man_rate < mr - 0.05 ? "plays zone more than most (man on " + pct(d.man_rate) + " against " + pct(mr) + ")" : "plays man about as often as the league (" + pct(d.man_rate) + ")";
+    out.push("Man and zone: he has produced " + sgn2(w.epa_man) + " EPA per target against man and " + sgn2(w.epa_zone) + " against zone" + (Math.abs(diff) >= 0.1 ? ", so he does better against " + (diff > 0 ? "man" : "zone") : "") + ". This defense " + lean + ".");
+  }
+  const shells = [1, 2, 3, 4].filter(k => have(d["c" + k + "_rate"])).sort((a, b) => d["c" + b + "_rate"] - d["c" + a + "_rate"]);
+  if (shells.length) {
+    const k = shells[0];
+    if (have(w["epa_c" + k]) && w["c" + k + "_n"] >= 10) out.push("Its most common shell is Cover " + k + " (" + pct(d["c" + k + "_rate"]) + " of pass plays). Against Cover " + k + " he has produced " + sgn2(w["epa_c" + k]) + " EPA per target" + (have(w.epa_t) ? ", compared with " + sgn2(w.epa_t) + " overall" : "") + ".");
+  }
+  const dm = mean(ws, "deep_rate"), dd = mean(all, "epa_deep");
+  if (have(w.deep_rate) && have(dm) && w.deep_rate > dm + 0.05 && have(d.epa_deep) && have(dd)) out.push("He is a deep threat (" + pct(w.deep_rate) + " of his targets are 20+ yards downfield against " + pct(dm) + " for tight ends). This defense has allowed EPA " + sgn2(d.epa_deep) + " on deep targets against a league average of " + sgn2(dd) + (d.epa_deep > dd + 0.1 ? ", which is a soft spot." : d.epa_deep < dd - 0.1 ? ", so deep shots have been hard." : "."));
+  const lm = mean(ws, "loc_mid"), dmid = mean(all, "epa_mid");
+  if (have(w.loc_mid) && have(lm) && w.loc_mid > lm + 0.06 && have(d.epa_mid) && have(dmid)) out.push("He works the middle more than most (" + pct(w.loc_mid) + " of targets against " + pct(lm) + "), a closer fit to the slot than the outside. This defense has allowed EPA " + sgn2(d.epa_mid) + " over the middle against a league average of " + sgn2(dmid) + ".");
+  const qm = mean(ws, "rt_quick_rate"), dq = mean(all, "epa_rt_quick");
+  if (have(w.rt_quick_rate) && have(qm) && w.rt_quick_rate > qm + 0.06 && have(d.epa_rt_quick) && have(dq)) out.push("A quick-game tight end (" + pct(w.rt_quick_rate) + " of his targets come on slants, quick outs and drags). This defense has allowed EPA " + sgn2(d.epa_rt_quick) + " on quick routes against " + sgn2(dq) + " league-wide.");
+  const pm = mean(all, "press_rate");
+  if (have(d.press_rate) && have(pm) && Math.abs(d.press_rate - pm) > 0.04) out.push("This defense pressures the quarterback on " + pct(d.press_rate) + " of pass plays (league " + pct(pm) + ")" + (d.press_rate > pm ? ", which hurts the offense's deep and long-developing routes most." : ", so quarterbacks get time to find tight ends downfield."));
+  if (d.fp_rank) out.push("Fantasy points allowed to tight ends: " + n1(d.fp_g) + " per game, rank " + d.fp_rank + " of " + all.length + " (1 is the most allowed).");
+  return out;
+}
+
+function drawGames() {
+  const season = latest(), weeks = Array.from(new Set(GAMES.filter(g => g.season === String(season) && g.game_type === "REG").map(g => +g.week))).sort((a, b) => a - b);
+  if (!weeks.length) { $("games").innerHTML = '<div class="muted">No schedule found yet. Run the Dashboard workflow so data/dash_games.csv exists.</div>'; $("gweek").innerHTML = ""; return; }
+  if (!$("gweek").options.length) {
+    const unplayed = weeks.filter(w => GAMES.some(g => g.season === String(season) && +g.week === w && g.game_type === "REG" && g.away_score === ""));
+    $("gweek").innerHTML = weeks.map(w => "<option>" + w + "</option>").join("");
+    $("gweek").value = String(unplayed.length ? unplayed[0] : weeks[weeks.length - 1]);
+  }
+  const wk = +$("gweek").value;
+  const gs = GAMES.filter(g => g.season === String(season) && +g.week === wk && g.game_type === "REG");
+  const played = gs.some(g => g.away_score !== "");
+  $("gnote").textContent = "Season " + season + ", week " + wk + (played ? " (some games already played)" : "") + ". Each team's top two tight ends by targets this season are shown (a second tight end with under 40 percent of the top one's targets is left out), so check who is actually active. Edge is the tight end's Grade+ minus the defense's grade against tight ends: 10 or more favors the tight end, -10 or less favors the defense. That rule of thumb has not been tested against results. Tap a tight end in the next card for man, zone, route and depth detail.";
+  const head = ["Game", "Tight end", "Opportunity", "Grade+", "Opposing defense", "Defense grade", "Edge", "Man rate", "FP allowed", "Spread / total"];
+  const rows = [];
+  gs.forEach(g => {
+    const away = g.away, home = g.home;
+    const line = (g.spread_line !== "" ? (home + " " + (+g.spread_line > 0 ? "-" : "+") + Math.abs(+g.spread_line)) : "") + (g.total_line !== "" ? " / " + g.total_line : "");
+    let first = true;
+    [[away, home], [home, away]].forEach(p => {
+      const d = defOf(p[1], season), ws = wrsOf(p[0], season);
+      (ws.length ? ws : [null]).forEach(w => {
+        const e = w && d && d.sample === "full" ? edgeOf(w.grade, d.wr_grade) : null;
+        rows.push("<tr>" + td(first ? esc(away) + " at " + esc(home) : '<span class="muted">same game</span>') + td(w ? esc(w.name) + " (" + esc(p[0]) + ")" : esc(p[0]) + ' <span class="muted">no tight end data</span>') + td(w ? pill(w.opp_grade) : "", 1) + td(w ? pill(w.grade) : "", 1) +
+          td(esc(p[1]) + (d && d.rank ? ' <span class="muted">#' + d.rank + "</span>" : "")) + td(pill(d && d.sample === "full" ? d.wr_grade : null), 1) + td(edgeTxt(e), 1) + td(d && have(d.man_rate) ? pct(d.man_rate) : "-", 1) + td(d && have(d.fp_g) ? n1(d.fp_g) + (d.fp_rank ? ' <span class="muted">#' + d.fp_rank + "</span>" : "") : "-", 1) + td(first ? esc(line) : "", 1) + "</tr>");
+        first = false;
+      });
+    });
+  });
+  $("games").innerHTML = rows.length ? tbl(head, rows, [2, 3, 5, 6, 7, 8, 9], true) : '<div class="muted">No games listed for that week.</div>';
+}
+
+function drawPick() {
+  const season = latest(), w = WR.find(r => r.gsis_id === $("pq").value && r.season === season), d = defOf($("pd").value, season);
+  if (!w || !d) { $("pick").innerHTML = ""; return; }
+  const e = d.sample === "full" ? edgeOf(w.grade, d.wr_grade) : null, ns = notes(w, d);
+  const tile = (v, label) => '<div class="tile"><b>' + v + "</b><span>" + label + "</span></div>";
+  $("pick").innerHTML = '<div class="two"><div><h3>' + esc(w.name) + " (" + esc(w.team) + ')</h3><div class="muted">Season ' + season + ", " + w.targets + " targets, " + w.receptions + " catches</div><div class=\"tiles\">" +
+    tile(pill(w.grade), "Grade+") + tile(pill(w.opp_grade), "Opportunity score") + tile(pct(w.tgt_share), "Share of team targets") + tile(pct(w.air_share), "Share of team air yards") + tile(have(w.wopr) ? w.wopr.toFixed(2) : "-", "WOPR") + tile(have(w.yprr) ? w.yprr.toFixed(2) : "-", "Yards per estimated route") + tile(n1(w.fp_g), "Fantasy points per game") + tile(sgn2(w.fpoe), "Fantasy points over expected, per game") + tile(sgn2(w.epa_man), "EPA per target vs man") + tile(sgn2(w.epa_zone), "EPA per target vs zone") + "</div></div>" +
+    "<div><h3>" + esc(d.team) + ' defense against tight ends</h3><div class="muted">Rank ' + (d.rank || "-") + " of " + DEF.filter(r => r.season === season && r.sample === "full").length + ", last four games grade " + (d.wr_grade_l4 === null ? "-" : d.wr_grade_l4) + '</div><div class="tiles">' +
+    tile(pill(d.sample === "full" ? d.wr_grade : null), "Grade against tight ends") + tile(sgn2(d.adj_epa_t), "Adjusted EPA allowed per target") + tile(pct(d.expl_t), "Explosive catches allowed") + tile(n1(d.fp_g), "Fantasy points allowed per game") + tile(d.fp_rank ? "#" + d.fp_rank : "-", "Fantasy points allowed rank (1 is most)") + tile(pct(d.man_rate), "Share of pass plays in man coverage") + tile(sgn2(d.epa_deep), "EPA allowed, deep targets") + tile(pct(d.press_rate), "Share of pass plays pressured") + "</div></div></div>" +
+    "<p><b>Matchup: </b>" + (e ? e.label + " (Grade+ " + w.grade + " against defense grade " + d.wr_grade + ", edge " + (e.e >= 0 ? "+" : "") + e.e + ")" : "not enough data") + ".</p>" +
+    (ns.length ? '<ul class="notes">' + ns.map(n => "<li>" + esc(n) + "</li>").join("") + "</ul>" : '<div class="muted">Not enough detail data for this pairing yet.</div>');
+}
+
+function drawList() {
+  const season = +$("season").value, sort = $("sort").value;
+  const rows = DEF.filter(r => r.season === season);
+  const low = { adj_epa_t: 1 };
+  if (sort === "team") rows.sort((a, b) => a.team.localeCompare(b.team));
+  else rows.sort((a, b) => { const x = a[sort], y = b[sort], dir = low[sort] ? 1 : -1; if (x === null) return 1; if (y === null) return -1; return dir * (x - y); });
+  $("note").textContent = rows.length + " defenses for " + season + ". Tap a team for the
