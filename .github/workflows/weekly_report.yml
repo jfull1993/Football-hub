@@ -1,0 +1,78 @@
+name: Weekly report card
+
+on:
+  schedule:
+    - cron: "30 14 * * 2"   # Tuesday morning (9:30 a.m. ET in winter, 10:30 a.m. in summer): full recap
+    - cron: "30 14 * * 4"   # Thursday morning: game week preview
+  workflow_dispatch:
+    inputs:
+      edition:
+        description: "Which report to make"
+        type: choice
+        default: auto
+        options:
+          - auto
+          - recap
+          - preview
+
+permissions:
+  contents: write
+
+concurrency:
+  group: weekly-report
+  cancel-in-progress: false
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Save this week's team defense snapshot
+        run: python scripts/snapshot_report.py
+
+      - name: Commit the snapshot
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add data/report_history.csv
+          if git diff --cached --quiet; then
+            echo "No snapshot change to save."
+          else
+            git commit -m "Weekly report snapshot"
+            git pull --rebase origin "${GITHUB_REF_NAME}" || true
+            git push || echo "Push did not go through; the snapshot will be saved next run."
+          fi
+
+      - name: Pick the edition
+        id: ed
+        run: |
+          pick="${{ github.event.inputs.edition }}"
+          if [ -z "$pick" ] || [ "$pick" = "auto" ]; then
+            if [ "$(date -u +%u)" = "4" ]; then pick=preview; else pick=recap; fi
+          fi
+          echo "edition=$pick" >> "$GITHUB_OUTPUT"
+          echo "Making the $pick edition."
+
+      - name: Make the PDF and email it
+        env:
+          REPORT_SMTP_HOST: ${{ secrets.REPORT_SMTP_HOST }}
+          REPORT_SMTP_PORT: ${{ secrets.REPORT_SMTP_PORT }}
+          REPORT_SMTP_USER: ${{ secrets.REPORT_SMTP_USER }}
+          REPORT_SMTP_PASSWORD: ${{ secrets.REPORT_SMTP_PASSWORD }}
+          REPORT_TO: ${{ secrets.REPORT_TO }}
+        run: python scripts/send_report.py "${{ steps.ed.outputs.edition }}"
+
+      - name: Keep the PDF with this run
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: report-pdf
+          path: reports/*.pdf
+          retention-days: 30
+          if-no-files-found: ignore
