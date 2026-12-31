@@ -1,0 +1,25 @@
+position,metric,bucket,n,avg_diff,pct_above,se
+QB,Fantasy points over his own average,1,406,-1.54,0.409,0.38
+QB,Fantasy points over his own average,0,985,0.54,0.515,0.24
+QB,Fantasy points over his own average,-1,350,1.03,0.531,0.43
+QB,Passing yards over his own average,1,406,-8.73,0.461,3.43
+QB,Passing yards over his own average,0,985,0.03,0.497,2.29
+QB,Passing yards over his own average,-1,350,7.35,0.529,4.03
+RB,Rushing yards over his own average (run edge),1,600,-5.73,0.383,1.39
+RB,Rushing yards over his own average (run edge),0,1332,1.81,0.472,0.95
+RB,Rushing yards over his own average (run edge),-1,519,5.19,0.482,1.58
+RB,Receiving yards over his own average (pass edge),1,452,-4.56,0.327,0.87
+RB,Receiving yards over his own average (pass edge),0,1161,0.23,0.433,0.61
+RB,Receiving yards over his own average (pass edge),-1,408,3.85,0.52,0.98
+WR,Receiving yards over his own average,1,958,-6.39,0.372,1.13
+WR,Receiving yards over his own average,0,2444,-0.09,0.446,0.73
+WR,Receiving yards over his own average,-1,943,6.41,0.523,1.1
+WR,Fantasy points over his own average,1,958,-1.26,0.38,0.24
+WR,Fantasy points over his own average,0,2444,-0.11,0.435,0.15
+WR,Fantasy points over his own average,-1,943,1.36,0.524,0.23
+TE,Receiving yards over his own average,1,468,-2.96,0.393,1.12
+TE,Receiving yards over his own average,0,1184,1.16,0.461,0.74
+TE,Receiving yards over his own average,-1,406,6.01,0.534,1.24
+TE,Fantasy points over his own average,1,468,-0.53,0.378,0.28
+TE,Fantasy points over his own average,0,1184,0.2,0.439,0.18
+TE,Fantasy points over his own average,-1,406,1.24,0.532,0.3
