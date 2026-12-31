@@ -7,9 +7,9 @@
     bets: [["bets.html", "Bets"], ["weekly.html", "Weekly results"]],
     props: [["player.html", "Props"], ["projections.html", "Projections"], ["parlay.html", "Parlays"]]
   };
-  var POS = [["matchups.html", "QB"], ["matchups_rb.html", "RB"], ["matchups_wr.html", "WR"], ["matchups_te.html", "TE"], ["matchups_ol.html", "OL"]];
-  var POSFILE = { QB: "matchups.html", RB: "matchups_rb.html", WR: "matchups_wr.html", TE: "matchups_te.html", OL: "matchups_ol.html" };
-  var GRADEKEY = { QB: "QB", RB: "RB", WR: "WR", TE: "TE", OL: "OLU" }, GRADEPOS = { QB: "QB", RB: "RB", WR: "WR", TE: "TE", OLU: "OL", OLP: "OL" };
+  var POS = [["matchups.html", "QB"], ["matchups_rb.html", "RB"], ["matchups_wr.html", "WR"], ["matchups_te.html", "TE"], ["matchups_ol.html", "OL"], ["matchups_k.html", "K"]];
+  var POSFILE = { QB: "matchups.html", RB: "matchups_rb.html", WR: "matchups_wr.html", TE: "matchups_te.html", OL: "matchups_ol.html", K: "matchups_k.html" };
+  var GRADEKEY = { QB: "QB", RB: "RB", WR: "WR", TE: "TE", OL: "OLU", K: "K" }, GRADEPOS = { QB: "QB", RB: "RB", WR: "WR", TE: "TE", OLU: "OL", OLP: "OL", K: "K" };
   var CSS = [
     ".hubnav{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:4px;overflow-x:auto;padding:8px 12px;background:var(--card);border-bottom:1px solid var(--line);-webkit-overflow-scrolling:touch}",
     ".hubnav a{flex:0 0 auto;padding:8px 14px;border-radius:999px;text-decoration:none;font-weight:600;font-size:14px;color:var(--muted);white-space:nowrap}",
