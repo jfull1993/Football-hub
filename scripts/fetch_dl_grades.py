@@ -24,7 +24,7 @@ import os
 import sys
 from collections import Counter, defaultdict
 
-from fetch_context import BASE, PBP_URLS, SNAP_URL, download, write_csv
+from fetch_context import BASE, PBP_URLS, PLAYERS_URLS, SNAP_URL, download, write_csv
 from fetch_splits import YEARS_BACK, current_season, norm_team, to_float
 from rb_sources import load_pfr_ids, pick
 
@@ -34,6 +34,8 @@ OUT = {"EDGE": ("data/grades_edge_games.csv", "data/grades_edge_seasons.csv"), "
 
 EDGE_POS = {"DE", "OLB", "EDGE"}
 INT_POS = {"DT", "NT", "IDL"}
+GENERIC_POS = {"DL"}     # 2025 on, the snap counts label many linemen just "DL"; sorted into edge or interior below
+INTERIOR_WEIGHT = 290    # listed weight (lb) at or above which a "DL" with no other clue is treated as interior
 MIN_SEASON_PR = 150      # estimated pass-rush snaps for a full-sample season
 MIN_GAME_PR = 15         # and for a full-sample game
 OLB_MIN_ACTIONS = 8      # an outside linebacker counts as an edge rusher only with this many sacks + hits + pressures in the season
@@ -141,7 +143,7 @@ def load_snaps(years, ids):
             pos = (r.get("position") or "").strip().upper()
             seen[pos] += 1
             yseen[pos] += 1
-            if pos not in EDGE_POS and pos not in INT_POS:
+            if pos not in EDGE_POS and pos not in INT_POS and pos not in GENERIC_POS:
                 continue
             sn = to_float(r.get("defense_snaps"))
             if not sn:
@@ -163,6 +165,52 @@ def load_snaps(years, ids):
         if noid:
             print("  %d: %d of %d defensive line rows skipped because the player has no id match in the players file (for example %s)" % (y, noid, dl, ", ".join(ex)))
     return out, seen
+
+
+def load_player_info():
+    """{gsis_id: (listed position, listed weight in lb)} from the nflverse players file; {} if it cannot be read."""
+    out = {}
+    try:
+        for r in csv.DictReader(io.StringIO(download(PLAYERS_URLS))):
+            if r.get("gsis_id"):
+                out[r["gsis_id"]] = ((r.get("position") or "").strip().upper(), to_float(r.get("weight")))
+    except Exception as e:
+        print("  players file not read for positions (%s)" % str(e)[:80])
+    return out
+
+
+def resolve_generic(snaps):
+    """Turns each generic "DL" row into EDGE or IDL. Order: his own DE/DT/NT/OLB label in another season, the players file position, listed weight."""
+    own = defaultdict(Counter)
+    for (y, wk, gid), s in snaps.items():
+        if s["pos"] in EDGE_POS or s["pos"] in INT_POS:
+            own[gid][s["pos"]] += s["snaps"]
+    info = load_player_info()
+    how, unresolved, cache = Counter(), [], {}
+    for (y, wk, gid), s in snaps.items():
+        if s["pos"] not in GENERIC_POS:
+            continue
+        if gid not in cache:
+            res, src = None, ""
+            if own.get(gid):
+                lab = own[gid].most_common(1)[0][0]
+                res, src = ("IDL" if lab in INT_POS else "EDGE"), "his label in another season"
+            else:
+                pos, wt = info.get(gid, ("", None))
+                if pos in INT_POS:
+                    res, src = "IDL", "players file position"
+                elif pos in ("DE", "OLB", "EDGE"):
+                    res, src = "EDGE", "players file position"
+                elif wt:
+                    res, src = ("IDL" if wt >= INTERIOR_WEIGHT else "EDGE"), "listed weight"
+            cache[gid] = (res, src)
+            if res:
+                how[src] += 1
+            else:
+                unresolved.append(s["name"])
+        s["pos"] = cache[gid][0] or "DL"
+    print("  generic DL players sorted into edge or interior: " + (", ".join("%d by %s" % (n, k) for k, n in how.most_common()) or "none") +
+          ("; %d could not be sorted and are left out (for example %s)" % (len(unresolved), ", ".join(unresolved[:4])) if unresolved else ""))
 
 
 def load_pfr_def(years, ids):
@@ -298,6 +346,8 @@ def main():
         sys.exit(1)
     snaps, seen = load_snaps(years, ids)
     print("  positions in the snap counts: " + ", ".join("%s %d" % kv for kv in seen.most_common(14)))
+    resolve_generic(snaps)
+    snaps = {k: v for k, v in snaps.items() if v["pos"] in EDGE_POS or v["pos"] in INT_POS}
     if not snaps:
         print("No defensive line snap counts loaded; leaving existing files untouched.")
         sys.exit(1)
