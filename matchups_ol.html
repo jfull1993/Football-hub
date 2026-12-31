@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Offensive line matchups - Football Data Hub</title>
+<script src="hub.js" defer></script>
+<style>
+:root{--bg:#f4f6f2;--card:#fff;--ink:#14201a;--muted:#55605a;--line:#d9ded8;--accent:#1f6f4a;--out-bg:#fbe3e0;--out:#8a1f11;--q-bg:#fff0cc;--q:#6b4a00;--ok-bg:#ddf0e4;--ok:#14502f;--gr-bg:#e8ece7;--gr:#34403a;--hi-bg:#b9e3c8;--hi:#0d3d22}
+@media (prefers-color-scheme:dark){:root{--bg:#101612;--card:#18211b;--ink:#e8efe9;--muted:#a3b0a7;--line:#2c3a31;--accent:#6fcf9b;--out-bg:#4a1d18;--out:#ffb4a8;--q-bg:#4a3a10;--q:#ffd98a;--ok-bg:#173a27;--ok:#9be3b9;--gr-bg:#243029;--gr:#c4d0c8;--hi-bg:#1f5a38;--hi:#d4f5e1}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.4}
+.wrap{max-width:1100px;margin:0 auto;padding:20px 16px 80px;display:flex;flex-direction:column;gap:16px}
+h1{margin:0;font-size:28px}h3{margin:0;font-size:16px}
+.muted{color:var(--muted);font-size:13px}
+a{color:var(--accent);font-weight:600}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:10px}
+.controls{display:flex;gap:10px;flex-wrap:wrap;align-items:flex-end}
+.controls label{display:flex;flex-direction:column;gap:3px}
+input,select,button{font:inherit;padding:8px 10px;min-height:40px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th{text-align:left;font-size:12px;color:var(--muted);padding:6px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
+td{padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:middle}
+td.n,th.n{text-align:right;white-space:nowrap}
+tr.pick{cursor:pointer}
+tr.pick:hover td,tr.sel td{background:var(--gr-bg)}
+tr.sel td{font-weight:600}
+.g{display:inline-block;min-width:38px;text-align:center;padding:2px 8px;border-radius:999px;font-weight:700;font-size:13px}
+.g5{background:var(--hi-bg);color:var(--hi)}.g4{background:var(--ok-bg);color:var(--ok)}.g3{background:var(--gr-bg);color:var(--gr)}.g2{background:var(--q-bg);color:var(--q)}.g1{background:var(--out-bg);color:var(--out)}
+.bars{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:8px 18px}
+.bar{display:flex;flex-direction:column;gap:3px;font-size:13px}
+.bar .t{display:flex;justify-content:space-between;gap:8px}
+.bar .tr{height:8px;border-radius:6px;background:var(--gr-bg);overflow:hidden}
+.bar .f{height:100%;background:var(--accent)}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.tile{border:1px solid var(--line);border-radius:10px;padding:8px 10px}
+.tile b{display:block;font-size:16px}
+.tile span{font-size:12px;color:var(--muted)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.notes{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px;font-size:14px}
+@media (max-width:640px){.two{grid-template-columns:1fr}}
+@media (max-width:1024px){.tw table:not(.stack) td:first-child,.tw table:not(.stack) th:first-child{position:sticky;left:0;z-index:1;background:var(--card);box-shadow:1px 0 0 var(--line)}}
+@media (max-width:640px){
+.wrap{padding:12px 10px 70px;gap:12px}
+h1{font-size:22px}
+.card{padding:12px;border-radius:10px}
+.controls{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.controls select{width:100%;min-height:44px;font-size:16px}
+table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+table.stack thead{display:none}
+table.stack tr{border:1px solid var(--line);border-radius:10px;margin-bottom:10px;padding:6px 10px;background:var(--card)}
+table.stack td{border:0;padding:3px 0;display:flex;gap:10px;justify-content:space-between;align-items:center;text-align:right}
+table.stack td::before{content:attr(data-label);color:var(--muted);font-size:11px;text-align:left;flex:0 0 110px}
+table.stack td:first-child{font-weight:600}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div>
+    <h1>Offensive line matchups</h1>
+    <div class="muted">Each line's pass blocking and run blocking grades set against the pass rush and run defense it faces. <a href="grades.html">&larr; Grades</a> &middot; <a href="matchups.html">Quarterback matchups</a> &middot; <a href="matchups_rb.html">Running back matchups</a> &middot; <a href="matchups_wr.html">Receiver matchups</a> &middot; <a href="matchups_te.html">Tight end matchups</a></div>
+  </div>
+
+  <div class="card">
+    <h3>Lines this week</h3>
+    <div class="controls">
+      <label class="muted">Week <select id="gweek"></select></label>
+    </div>
+    <div class="muted" id="gnote"></div>
+    <div class="tw" id="games"></div>
+  </div>
+
+  <div class="card">
+    <h3>Line against a defense</h3>
+    <div class="controls">
+      <label class="muted">Offensive line <select id="pq"></select></label>
+      <label class="muted">Opponent defense <select id="pd"></select></label>
+    </div>
+    <div id="pick"></div>
+  </div>
+
+  <div class="card">
+    <h3>Pass rush and run defense grades</h3>
+    <div class="controls">
+      <label class="muted">Season <select id="season"></select></label>
+      <label class="muted">Sort <select id="sort">
+        <option value="rush_grade">Pass rush grade</option><option value="rush_grade_l4">Pass rush, last four games</option><option value="run_grade">Run defense grade</option><option value="run_grade_l4">Run defense, last four games</option>
+        <option value="sack_rate">Highest sack rate</option><option value="hit_rate">Highest QB hit rate</option><option value="press_rate">Highest pressure rate</option><option value="blitz_rate">Blitzes the most</option><option value="adj_epa_c">Least adjusted EPA allowed per carry</option><option value="team">Team</option></select></label>
+    </div>
+    <div class="muted" id="note"></div>
+    <details><summary style="cursor:pointer;font-weight:600">How these grades work</summary>
+      <p class="muted"><b>Pass rush grade.</b> Every dropback against a defense (passes, sacks and scrambles) is measured on four things, each nudged for how good the pass protection faced has been, with garbage time left out: sack rate (35 percent), quarterback hit rate (25), pressure rate (25) and the EPA the defense takes away with sacks and hits (15). Each is compared with the other defenses that season and stretched onto a 0-100 scale: 60 is average, 72 is one standard deviation better, 84 is two. Pressure rate needs the nflverse participation file, which stops at 2025 until nflverse publishes 2026; when it is missing the other three share its weight. <b>Run defense grade</b> is the grade from the running back matchup page. <b>Line grades</b> are the Pass blocking and Run blocking grades from the grades page (OL units). All of these are on the same scale, so the <b>edge</b> is the line's grade minus the defense's grade: 10 or more favors the line, -10 or less favors the defense. That rule of thumb has not been tested against results.</p>
+      <p class="muted"><b>Rates marked with a year</b> (for example "2025 rate") are last season's number, shown because this season's version needs the participation file. They describe the team a year ago, so use them as a rough guide only. The grades are results-based: a pass rush's number also reflects its coverage and its offense, and a line's number also reflects its quarterback and backs. Always check who is actually playing; the starters shown are the five linemen with the most snaps in the team's last game.</p>
+    </details>
+    <div class="tw" id="list"></div>
+  </div>
+  <div id="detail"></div>
+</div>
+
+<script>
+const $ = id => document.getElementById(id);
+const esc = s => String(s === null || s === undefined ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const num = v => (v === "" || v === undefined || v === null ? null : (isNaN(Number(v)) ? null : Number(v)));
+function parseCSV(text) {
+  const rows = [];
+  let row = [], f = "", q = false;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (q) { if (c === '"') { if (text[i + 1] === '"') { f += '"'; i++; } else { q = false; } } else { f += c; } }
+    else if (c === '"') { q = true; }
+    else if (c === ",") { row.push(f); f = ""; }
+    else if (c === "\n") { row.push(f); rows.push(row); row = []; f = ""; }
+    else if (c !== "\r") { f += c; }
+  }
+  if (f !== "" || row.length) { row.push(f); rows.push(row); }
+  const head = rows.shift() || [];
+  return rows.filter(r => r.length > 1 || r[0]).map(r => Object.fromEntries(head.map((h, i) => [h, r[i] === undefined ? "" : r[i]])));
+}
+async function loadCSV(path) {
+  const res = await fetch(path + "?t=" + Date.now(), { cache: "no-store" });
+  if (!res.ok) throw new Error(path + " not found (" + res.status + ")");
+  return parseCSV(await res.text());
+}
+function tbl(head, rows, nums, stack) {
+  nums = nums || [];
+  if (stack) rows = rows.map(r => { let i = 0; return r.replace(/<td(?=[ >])/g, m => '<td data-label="' + esc(head[i++] || "") + '"'); });
+  return '<table' + (stack ? ' class="stack"' : "") + '><thead><tr>' + head.map((h, i) => "<th" + (nums.indexOf(i) >= 0 ? ' class="n"' : "") + ">" + esc(h) + "</th>").join("") + "</tr></thead><tbody>" + rows.join("") + "</tbody></table>";
+}
+const td = (v, n) => "<td" + (n ? ' class="n"' : "") + ">" + v + "</td>";
+const pct = v => (v === null || v === undefined ? "-" : (v * 100).toFixed(1) + "%");
+const sgn2 = v => (v === null || v === undefined ? "-" : (v >= 0 ? "+" : "") + v.toFixed(2));
+const n1 = v => (v === null || v === undefined ? "-" : v.toFixed(1));
+function pill(g) {
+  if (g === null || g === undefined) return '<span class="muted">-</span>';
+  const c = g >= 80 ? "g5" : g >= 66 ? "g4" : g >= 54 ? "g3" : g >= 44 ? "g2" : "g1";
+  return '<span class="g ' + c + '">' + g + "</span>";
+}
+const TEXTF = ["gsis_id", "name", "team", "sample", "opp", "game_id"];
+const conv = r => { Object.keys(r).forEach(k => { if (TEXTF.indexOf(k) < 0) r[k] = num(r[k]); }); return r; };
+
+const RBAR = [["g_sack", "Sack rate (adjusted)", r => pct(r.adj_sack)], ["g_hit", "QB hit rate (adjusted)", r => pct(r.adj_hit)], ["g_press", "Pressure rate (adjusted)", r => pct(r.adj_press)], ["g_pe", "EPA taken away by sacks and hits", r => sgn2(r.adj_pe)]];
+let UNIT = [], UG = [], PL = [], PG = [], RUSH = [], RUND = [], GAMES = [], SEL = "";
+
+const have = v => v !== null && v !== undefined;
+const latest = () => Math.max.apply(null, UNIT.map(r => r.season));
+const rowOf = (arr, t, s) => arr.find(r => r.team === t && r.season === s);
+const mean = (arr, k) => { const v = arr.map(r => r[k]).filter(x => have(x)); return v.length ? v.reduce((a, b) => a + b, 0) / v.length : null; };
+const full = (arr, s) => arr.filter(r => r.season === s && r.sample === "full");
+/* this season's value, or last season's if this one is blank (flagged) */
+const fb = (arr, t, s, k) => { const c = rowOf(arr, t, s); if (c && have(c[k])) return { v: c[k], old: false }; const p = rowOf(arr, t, s - 1); return p && have(p[k]) ? { v: p[k], old: true } : { v: null, old: false }; };
+const fbMean = (arr, k, s) => { const v = full(arr, s).map(r => fb(arr, r.team, s, k).v).filter(x => have(x)); return v.length ? v.reduce((a, b) => a + b, 0) / v.length : null; };
+const fbP = (o, f, s) => (have(o.v) ? f(o.v) + (o.old ? " (" + (s - 1) + " rate)" : "") : "-");
+const fbTxt = (o, f, s) => (have(o.v) ? f(o.v) + (o.old ? ' <span class="muted">' + (s - 1) + " rate</span>" : "") : "-");
+const edgeOf = (a, b) => (!have(a) || !have(b) ? null : { e: a - b, label: a - b >= 10 ? "Favors the line" : a - b <= -10 ? "Favors the defense" : "Close" });
+const edgeTxt = e => (e ? (e.e >= 0 ? "+" : "") + e.e + ' <span class="muted">' + e.label + "</span>" : "-");
+const lastName = n => { const p = String(n).split(" ").filter(x => !/^(jr\.?|sr\.?|ii|iii|iv|v)$/i.test(x)); return p[p.length - 1] || n; };
+const rk = r => (r && r.rank ? ' <span class="muted">#' + r.rank + "</span>" : "");
+
+function l4(team, season, key, wkey, before) {
+  const gs = UG.filter(g => g.team === team && g.season === season && (before === undefined || g.week < before)).sort((a, b) => b.week - a.week).slice(0, 4);
+  let n = 0, d = 0;
+  gs.forEach(g => { if (have(g[key]) && g[wkey]) { n += g[key] * g[wkey]; d += g[wkey]; } });
+  return d ? Math.round(n / d) : null;
+}
+/* the five linemen with the most snaps in the team's latest game before `before`, and what changed from the game before that */
+function starters(team, season, before) {
+  const gs = PG.filter(r => r.team === team && r.season === season && r.week < before);
+  const weeks = Array.from(new Set(gs.map(r => r.week))).sort((a, b) => b - a);
+  if (!weeks.length) return null;
+  const top = wk => gs.filter(r => r.week === wk).sort((a, b) => b.snaps - a.snaps).slice(0, 5);
+  const last = top(weeks[0]), prev = weeks[1] ? top(weeks[1]) : null;
+  const pid = prev ? prev.map(r => r.gsis_id) : null, lid = last.map(r => r.gsis_id);
+  const grade = id => { const s = PL.find(r => r.gsis_id === id && r.season === season); return s ? s.grade : null; };
+  return { week: weeks[0], five: last.map(r => ({ id: r.gsis_id, name: r.name, grade: grade(r.gsis_id), isNew: pid ? pid.indexOf(r.gsis_id) < 0 : false })),
+    out: prev ? prev.filter(r => lid.indexOf(r.gsis_id) < 0).map(r => r.name) : [] };
+}
+const startersTxt = s => (s ? s.five.map(p => esc(lastName(p.name)) + " " + (have(p.grade) ? p.grade : "-") + (p.isNew ? ' <span class="muted">new</span>' : "")).join(", ") + (s.out.length ? '<div class="muted">out since the game before: ' + s.out.map(n => esc(lastName(n))).join(", ") + "</div>" : "") : '<span class="muted">-</span>');
+
+function notes(u, rs, rd, season) {
+  const out = [], units = full(UNIT, season), rush = full(RUSH, season), rund = full(RUND, season);
+  const lg = { sack: mean(units, "sack_rate"), cont: mean(units, "cont"), pen: mean(units, "pen_100") };
+  if (rs && have(u.pass_grade) && have(rs.rush_grade)) {
+    const a = l4(u.team, season, "pass_grade", "dropbacks"), b = rs.rush_grade_l4;
+    out.push("Pass: " + u.team + "'s line grades " + u.pass_grade + " in pass blocking" + (u.rank ? " (overall line rank " + u.rank + " of " + units.length + ")" : "") + " against a " + rs.team + " pass rush graded " + rs.rush_grade + (rs.rank ? " (rank " + rs.rank + " of " + rush.length + ")" : "") + (have(a) && have(b) ? ". Over the last four games the line is at " + a + " and the pass rush is at " + b : "") + ".");
+  }
+  if (rs && have(u.sack_rate) && have(rs.sack_rate) && have(lg.sack)) {
+    const est = Math.max(0, u.sack_rate + rs.sack_rate - lg.sack);
+    out.push("Sacks: the line has allowed sacks on " + pct(u.sack_rate) + " of dropbacks and this front gets them on " + pct(rs.sack_rate) + " (league " + pct(lg.sack) + "). Adding the two against the league average gives about " + pct(est) + ", roughly " + (est * 35).toFixed(1) + " sacks on 35 dropbacks. That is a rule of thumb, not a tested forecast.");
+  }
+  const lp = fb(UNIT, u.team, season, "press_raw"), dp = rs ? fb(RUSH, rs.team, season, "press_rate") : { v: null };
+  if (have(lp.v) && have(dp.v)) {
+    const m1 = fbMean(UNIT, "press_raw", season), m2 = fbMean(RUSH, "press_rate", season);
+    out.push("Pressure: the line has allowed pressure on " + fbP(lp, pct, season) + " of dropbacks (league " + pct(m1) + ") and this front pressures " + fbP(dp, pct, season) + " (league " + pct(m2) + ")" + (lp.old || dp.old ? ". A number marked with a year is last season's, because the participation file for " + season + " is not out yet" : "") + ".");
+  }
+  if (rs && have(rs.blitz_rate)) {
+    const bm = mean(rush, "blitz_rate");
+    if (have(bm) && Math.abs(rs.blitz_rate - bm) > 0.05) out.push("Blitz: this defense sends extra rushers on " + pct(rs.blitz_rate) + " of dropbacks (league " + pct(bm) + ")" + (rs.blitz_rate > bm ? ", so the line has to handle more bodies than most fronts bring. In our check, blitz rate faced had almost no link to how a line did afterward, so treat it as color." : ", so it mostly wins with four rushers."));
+  }
+  if (rd && have(u.run_grade) && have(rd.run_grade)) {
+    const a = l4(u.team, season, "run_grade", "rushes"), b = rd.run_grade_l4;
+    out.push("Run: " + u.team + "'s line grades " + u.run_grade + " in run blocking against a " + rd.team + " run defense graded " + rd.run_grade + (rd.run_rank ? " (rank " + rd.run_rank + " of " + rund.length + ")" : "") + (have(a) && have(b) ? ". Over the last four games the line is at " + a + " and the run defense is at " + b : "") + ".");
+  }
+  const dirs = [["left", u.epa_left], ["up the middle", u.epa_mid], ["right", u.epa_right]].filter(x => have(x[1]));
+  if (rd && dirs.length === 3 && have(rd.epa_in) && have(rd.epa_ous)) {
+    const best = dirs.slice().sort((a, b) => b[1] - a[1])[0];
+    const side = best[0] === "up the middle" ? "inside" : "outside";
+    const soft = rd.epa_in > rd.epa_ous + 0.03 ? "inside" : rd.epa_ous > rd.epa_in + 0.03 ? "outside" : "";
+    out.push("Direction: the line has run best " + best[0] + " (" + sgn2(best[1]) + " EPA per rush, against " + dirs.filter(x => x !== best).map(x => sgn2(x[1]) + " " + x[0]).join(" and ") + "). This defense has allowed " + sgn2(rd.epa_in) + " EPA per carry on inside runs and " + sgn2(rd.epa_ous) + " on outside runs" + (soft ? ", so it has been softer " + soft + (soft === side ? ", which fits where the line likes to run." : ".") : ", about the same either way."));
+  }
+  const bx = fb(UNIT, u.team, season, "box8_rate"), lt = rd ? fb(RUND, rd.team, season, "epa_lt") : { v: null }, st = rd ? fb(RUND, rd.team, season, "epa_st") : { v: null };
+  if (have(bx.v) && have(lt.v) && have(st.v)) out.push("Boxes: the line has seen 8 or more defenders in the box on " + fbP(bx, pct, season) + " of rushes. This defense has allowed " + fbP(lt, sgn2, season) + " EPA per carry against light boxes and " + fbP(st, sgn2, season) + " against stacked ones" + (bx.old || lt.old || st.old ? " (a year marks last season's number)" : "") + ".");
+  if (have(u.cont) && have(lg.cont) && u.cont < lg.cont - 0.4) out.push("Continuity: the line has kept " + u.cont.toFixed(1) + " of its five starters from game to game on average (league " + lg.cont.toFixed(1) + "), so it has been shuffled more than most. Lines that change often usually do worse; check who is playing.");
+  if (have(u.pen_100) && have(lg.pen) && u.pen_100 > lg.pen * 1.3) out.push("Penalties: the line is called for " + u.pen_100.toFixed(2) + " false starts, holds and similar fouls per 100 plays (league " + lg.pen.toFixed(2) + ").");
+  return out;
+}
+
+function drawGames() {
+  const season = latest(), weeks = Array.from(new Set(GAMES.filter(g => g.season === String(season) && g.game_type === "REG").map(g => +g.week))).sort((a, b) => a - b);
+  if (!weeks.length) { $("games").innerHTML = '<div class="muted">No schedule found yet. Run the Dashboard workflow so data/dash_games.csv exists.</div>'; $("gweek").innerHTML = ""; return; }
+  if (!$("gweek").options.length) {
+    const unplayed = weeks.filter(w => GAMES.some(g => g.season === String(season) && +g.week === w && g.game_type === "REG" && g.away_score === ""));
+    $("gweek").innerHTML = weeks.map(w => "<option>" + w + "</option>").join("");
+    $("gweek").value = String(unplayed.length ? unplayed[0] : weeks[weeks.length - 1]);
+  }
+  const wk = +$("gweek").value;
+  const gs = GAMES.filter(g => g.season === String(season) && +g.week === wk && g.game_type === "REG");
+  const played = gs.some(g => g.away_score !== "");
+  $("gnote").textContent = "Season " + season + ", week " + wk + (played ? " (some games already played)" : "") + ". Pass edge is the line's Pass blocking grade minus the opposing pass rush grade, run edge is Run blocking minus the run defense grade: 10 or more favors the line, -10 or less favors the defense. That rule of thumb has not been tested against results. Likely five are the linemen with the most snaps in the team's last game before this week, with their season grade; \"new\" means he was not in the five the game before, and \"out since\" lists who dropped out. Check the inactives before relying on it. Pick a line and a defense in the next card for the detail.";
+  const head = ["Game", "Line", "Pass blocking", "Pass rush faced", "Pass edge", "Run blocking", "Run defense faced", "Run edge", "Likely five (season grade)", "Spread / total"];
+  const rows = [];
+  gs.forEach(g => {
+    const away = g.away, home = g.home;
+    const line = (g.spread_line !== "" ? (home + " " + (+g.spread_line > 0 ? "-" : "+") + Math.abs(+g.spread_line)) : "") + (g.total_line !== "" ? " / " + g.total_line : "");
+    let first = true;
+    [[away, home], [home, away]].forEach(p => {
+      const u = rowOf(UNIT, p[0], season), rs = rowOf(RUSH, p[1], season), rd = rowOf(RUND, p[1], season);
+      const okU = u && u.sample === "full";
+      const pe = okU && rs && rs.sample === "full" ? edgeOf(u.pass_grade, rs.rush_grade) : null, re = okU && rd && rd.sample === "full" ? edgeOf(u.run_grade, rd.run_grade) : null;
+      rows.push("<tr>" + td(first ? esc(away) + " at " + esc(home) : '<span class="muted">same game</span>') + td(esc(p[0]) + (u && u.rank ? ' <span class="muted">#' + u.rank + "</span>" : "")) + td(pill(okU ? u.pass_grade : null), 1) +
+        td(esc(p[1]) + " " + (rs && rs.sample === "full" ? pill(rs.rush_grade) + rk(rs) : '<span class="muted">-</span>'), 1) + td(edgeTxt(pe), 1) + td(pill(okU ? u.run_grade : null), 1) +
+        td(esc(p[1]) + " " + (rd && rd.sample === "full" ? pill(rd.run_grade) + (rd.run_rank ? ' <span class="muted">#' + rd.run_rank + "</span>" : "") : '<span class="muted">-</span>'), 1) + td(edgeTxt(re), 1) + td(startersTxt(starters(p[0], season, wk))) + td(first ? esc(line) : "", 1) + "</tr>");
+      first = false;
+    });
+  });
+  $("games").innerHTML = rows.length ? tbl(head, rows, [2, 3, 4, 5, 6, 7, 9], true) : '<div class="muted">No games listed for that week.</div>';
+}
+
+function drawPick() {
+  const season = latest(), u = rowOf(UNIT, $("pq").value, season), rs = rowOf(RUSH, $("pd").value, season), rd = rowOf(RUND, $("pd").value, season);
+  if (!u || !rs) { $("pick").innerHTML = ""; return; }
+  const pe = u.sample === "full" && rs.sample === "full" ? edgeOf(u.pass_grade, rs.rush_grade) : null, re = rd && u.sample === "full" && rd.sample === "full" ? edgeOf(u.run_grade, rd.run_grade) : null;
+  const tile = (v, label) => '<div class="tile"><b>' + v + "</b><span>" + label + "</span></div>";
+  const F = (arr, t, k, f) => fbTxt(fb(arr, t, season, k), f, season);
+  const wk = +$("gweek").value || 99, st = starters(u.team, season, wk);
+  const stTxt = st ? '<div class="muted">Likely five (last game before week ' + (+$("gweek").value || "this") + "): " + startersTxt(st) + "</div>" : "";
+  const ns = notes(u, rs, rd, season);
+  $("pick").innerHTML = '<div class="two"><div><h3>' + esc(u.team) + ' offensive line</h3><div class="muted">Season ' + season + ", " + u.plays + " plays, " + u.sacks + " sacks allowed, rank " + (u.rank || "-") + " of " + full(UNIT, season).length + '</div><div class="tiles">' +
+    tile(pill(u.pass_grade), "Pass blocking") + tile(pill(u.run_grade), "Run blocking") + tile(pill(u.grade), "Overall line grade") + tile(pct(u.sack_rate), "Sack rate allowed") + tile(pct(u.hit_rate), "QB hit rate allowed (not sacks)") + tile(F(UNIT, u.team, "press_raw", pct), "Pressure rate allowed") +
+    tile(F(UNIT, u.team, "ttt", n1), "Time to throw (seconds)") + tile(sgn2(u.epa_db), "EPA per dropback") + tile(sgn2(u.epa_r), "EPA per rush") + tile(have(u.ypc) ? u.ypc.toFixed(2) : "-", "Yards per carry") + tile(F(UNIT, u.team, "box8_rate", pct), "Rushes into 8+ defenders") + tile(have(u.cont) ? u.cont.toFixed(1) : "-", "Starters kept from last game (of 5)") + "</div>" + stTxt + "</div>" +
+    "<div><h3>" + esc(rs.team) + ' pass rush and run defense</h3><div class="muted">Pass rush rank ' + (rs.rank || "-") + " of " + full(RUSH, season).length + ", last four games grade " + (have(rs.rush_grade_l4) ? rs.rush_grade_l4 : "-") + (rd ? "; run defense rank " + (rd.run_rank || "-") + ", last four games " + (have(rd.run_grade_l4) ? rd.run_grade_l4 : "-") : "") + '</div><div class="tiles">' +
+    tile(pill(rs.sample === "full" ? rs.rush_grade : null), "Pass rush grade") + tile(pill(rd && rd.sample === "full" ? rd.run_grade : null), "Run defense grade") + tile(pct(rs.sack_rate), "Sack rate") + tile(pct(rs.hit_rate), "QB hit rate (not sacks)") + tile(F(RUSH, rs.team, "press_rate", pct), "Pressure rate") + tile(pct(rs.blitz_rate), "Blitz rate (extra rushers)") +
+    tile(F(RUSH, rs.team, "ttt", n1), "Quarterback time to throw against them") + tile(rd ? sgn2(rd.adj_epa_c) : "-", "Adjusted EPA allowed per carry") + tile(rd ? pct(rd.stuff_c) : "-", "Carries stuffed (0 or fewer yards)") + tile(rd ? pct(rd.expl_c) : "-", "Explosive runs allowed (10+)") + tile(rd ? F(RUND, rd.team, "epa_lt", sgn2) : "-", "EPA per carry, light boxes") + tile(rd ? F(RUND, rd.team, "epa_st", sgn2) : "-", "EPA per carry, stacked boxes") + "</div></div></div>" +
+    "<p><b>Pass matchup: </b>" + (pe ? pe.label + " (pass blocking " + u.pass_grade + " against pass rush " + rs.rush_grade + ", edge " + (pe.e >= 0 ? "+" : "") + pe.e + ")" : "not enough data") + ". <b>Run matchup: </b>" + (re ? re.label + " (run blocking " + u.run_grade + " against run defense " + rd.run_grade + ", edge " + (re.e >= 0 ? "+" : "") + re.e + ")" : "not enough data") + ".</p>" +
+    (ns.length ? '<ul class="notes">' + ns.map(n => "<li>" + esc(n) + "</li>").join("") + "</ul>" : '<div class="muted">Not enough detail data for this pairing yet.</div>');
+}
+
+function drawList() {
+  const season = +$("season").value, sort = $("sort").value;
+  const rows = RUSH.filter(r => r.season === season).map(r => Object.assign({}, r, { run: rowOf(RUND, r.team, season) || {} }));
+  const key = r => (sort === "run_grade" || sort === "run_grade_l4" || sort === "adj_epa_c" ? r.run[sort] : r[sort]);
+  const low = { adj_epa_c: 1 };
+  if (sort === "team") rows.sort((a, b) => a.team.localeCompare(b.team));
+  else rows.sort((a, b) => { const x = key(a), y = key(b), dir = low[sort] ? 1 : -1; if (!have(x)) return 1; if (!have(y)) return -1; return dir * (x - y); });
+  $("note").textContent = rows.length + " defenses for " + season + ". Tap a team for the breakdown.";
+  const head = ["Team", "Pass rush", "Last 4", "Sack rate", "QB hit rate", "Pressure rate", "Blitz rate", "Run defense", "Last 4", "Adj. EPA / carry", "Stuff rate"];
+  const body = rows.map(r => { const o = r.run, pr = fb(RUSH, r.team, season, "press_rate");
+    return '<tr class="pick' + (r.team === SEL ? " sel" : "") + '" data-t="' + esc(r.team) + '">' + td(esc(r.team)) + td(pill(r.sample === "full" ? r.rush_grade : null) + rk(r), 1) + td(pill(r.rush_grade_l4) + (r.rank_l4 ? ' <span class="muted">#' + r.rank_l4 + "</span>" : ""), 1) +
+      td(pct(r.sack_rate), 1) + td(pct(r.hit_rate), 1) + td(fbTxt(pr, pct, season), 1) + td(pct(r.blitz_rate), 1) + td(pill(o.sample === "full" ? o.run_grade : null) + (o.run_rank ? ' <span class="muted">#' + o.run_rank + "</span>" : ""), 1) +
+      td(pill(o.run_grade_l4 === undefined ? null : o.run_grade_l4), 1) + td(sgn2(o.adj_epa_c === undefined ? null : o.adj_epa_c), 1) + td(pct(o.stuff_c === undefined ? null : o.stuff_c), 1) + "</tr>"; });
+  $("list").innerHTML = tbl(head, body, head.map((h, i) => i).filter(i => i > 0), true);
+  drawDetail();
+}
+function drawDetail() {
+  const season = +$("season").value, d = rowOf(RUSH, SEL, season);
+  if (!d) { $("detail").innerHTML = ""; return; }
+  const bars = RBAR.filter(b => have(d[b[0]])).map(b => '<div class="bar"><div class="t"><span>' + b[1] + "</span><span>" + pill(d[b[0]]) + " &nbsp;" + b[2](d) + '</span></div><div class="tr"><div class="f" style="width:' + Math.max(0, Math.min(100, d[b[0]])) + '%"></div></div></div>').join("");
+  const T = (v, label) => '<div class="tile"><b>' + v + "</b><span>" + label + "</span></div>";
+  const tiles = T(pct(d.sack_rate), "Sack rate (plain)") + T(pct(d.hit_rate), "QB hit rate (plain)") + T(fbTxt(fb(RUSH, d.team, season, "press_rate"), pct, season), "Pressure rate") + T(pct(d.blitz_rate), "Blitz rate (FTN)") + T(fbTxt(fb(RUSH, d.team, season, "ttt"), n1, season), "Time to throw against them") + T(sgn2(d.epa_allowed), "EPA allowed per dropback");
+  $("detail").innerHTML = '<div class="card"><h3>' + esc(d.team) + ' <span class="muted">' + d.season + " &middot; pass rush grade " + d.rush_grade + (d.rank ? " (rank " + d.rank + ")" : "") + " &middot; last four games " + (have(d.rush_grade_l4) ? d.rush_grade_l4 : "-") + " &middot; " + d.dropbacks + " dropbacks faced, " + d.sacks + " sacks, " + d.hits + " other QB hits</span></h3>" +
+    '<div class="bars">' + bars + '</div><div class="muted">Context (not part of the grade)</div><div class="tiles">' + tiles + "</div></div>";
+}
+
+async function init() {
+  try { UNIT = (await loadCSV("data/grades_olu_seasons.csv")).map(conv); } catch (e) { UNIT = []; }
+  try { RUSH = (await loadCSV("data/grades_rush_seasons.csv")).map(conv); } catch (e) { RUSH = []; }
+  if (!UNIT.length || !RUSH.length) { $("note").textContent = (UNIT.length ? "" : "No offensive line grades yet. Run Build OL grades and check OL grades predict in GitHub Actions. ") + (RUSH.length ? "" : "No pass rush grades yet. Run Build pass rush grades in GitHub Actions. ") + "Then refresh."; $("games").innerHTML = ""; return; }
+  try { RUND = (await loadCSV("data/grades_rundef_seasons.csv")).map(conv); } catch (e) { RUND = []; }
+  try { UG = (await loadCSV("data/grades_olu_games.csv")).map(conv); } catch (e) { UG = []; }
+  try { PL = (await loadCSV("data/grades_olp_seasons.csv")).map(conv); } catch (e) { PL = []; }
+  try { PG = (await loadCSV("data/grades_olp_games.csv")).map(conv); } catch (e) { PG = []; }
+  try { GAMES = await loadCSV("data/dash_games.csv"); } catch (e) { GAMES = []; }
+  const seasons = Array.from(new Set(RUSH.map(r => r.season))).sort((a, b) => b - a);
+  $("season").innerHTML = seasons.map(s => "<option>" + s + "</option>").join("");
+  const cur = latest(), teams = UNIT.filter(r => r.season === cur).map(r => r.team).sort();
+  $("pq").innerHTML = teams.map(t => "<option>" + t + "</option>").join("");
+  $("pd").innerHTML = teams.map(t => "<option>" + t + "</option>").join("");
+  if (teams.length > 1) $("pd").value = teams[1];
+  $("gweek").addEventListener("change", () => { drawGames(); drawPick(); });
+  $("pq").addEventListener("change", drawPick);
+  $("pd").addEventListener("change", drawPick);
+  $("season").addEventListener("change", drawList);
+  $("sort").addEventListener("change", drawList);
+  $("list").addEventListener("click", ev => { const r = ev.target instanceof HTMLElement ? ev.target.closest("tr[data-t]") : null; if (!r) return; SEL = r.dataset.t; drawList(); $("detail").scrollIntoView({ behavior: "smooth", block: "start" }); });
+  drawGames(); drawPick(); drawList();
+}
+init();
+</script>
+</body>
+</html>
