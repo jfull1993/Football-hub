@@ -1,7 +1,7 @@
 /* Shared by every page: the top menu, phone-friendly layout and the "Details" switch.
    Pages only need <script src="hub.js" defer></script> in their <head>. */
 (function () {
-  var PAGES = [["index.html", "Home"], ["g:bets", "Bets"], ["g:props", "Props"], ["players", "Players"], ["dashboard.html", "Dashboard"]];
+  var PAGES = [["index.html", "Home"], ["g:bets", "Bets"], ["g:props", "Props"], ["players", "Players"], ["dashboard.html", "Dashboard"], ["report.html", "Report"]];
   /* menu tabs that hold several pages behind a View switch */
   var GROUPS = {
     bets: [["bets.html", "Bets"], ["weekly.html", "Weekly results"]],
