@@ -1,8 +1,10 @@
 /* Shared by every page: the top menu, phone-friendly layout and the "Details" switch.
    Pages only need <script src="hub.js" defer></script> in their <head>. */
 (function () {
-  var PAGES = [["index.html", "Home"], ["lineup.html", "My lineup"], ["bets.html", "Bets"], ["parlay.html", "Parlays"], ["player.html", "Props"], ["dashboard.html", "Dashboard"], ["weekly.html", "Weekly"], ["projections.html", "Projections"], ["grades.html", "Grades"], ["matchups.html", "Matchups"]];
+  var PAGES = [["index.html", "Home"], ["lineup.html", "My lineup"], ["bets.html", "Bets"], ["parlay.html", "Parlays"], ["player.html", "Props"], ["dashboard.html", "Dashboard"], ["weekly.html", "Weekly"], ["projections.html", "Projections"], ["players", "Players"]];
   var POS = [["matchups.html", "QB"], ["matchups_rb.html", "RB"], ["matchups_wr.html", "WR"], ["matchups_te.html", "TE"], ["matchups_ol.html", "OL"]];
+  var POSFILE = { QB: "matchups.html", RB: "matchups_rb.html", WR: "matchups_wr.html", TE: "matchups_te.html", OL: "matchups_ol.html" };
+  var GRADEKEY = { QB: "QB", RB: "RB", WR: "WR", TE: "TE", OL: "OLU" }, GRADEPOS = { QB: "QB", RB: "RB", WR: "WR", TE: "TE", OLU: "OL", OLP: "OL" };
   var CSS = [
     ".hubnav{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:4px;overflow-x:auto;padding:8px 12px;background:var(--card);border-bottom:1px solid var(--line);-webkit-overflow-scrolling:touch}",
     ".hubnav a{flex:0 0 auto;padding:8px 14px;border-radius:999px;text-decoration:none;font-weight:600;font-size:14px;color:var(--muted);white-space:nowrap}",
@@ -44,21 +46,6 @@
     "  table.stack td::before{content:attr(data-label);flex:0 0 auto;color:var(--muted);font-size:12px;font-weight:600;text-align:left}",
     "  table.stack td:first-child{display:block;text-align:left;font-size:15px;padding-bottom:6px !important}",
     "  table.stack td:first-child::before{content:none}",
-    "}",
-    "html{-webkit-text-size-adjust:100%;text-size-adjust:100%}",
-    "button,a,select,input,label,summary{touch-action:manipulation}",
-    "img{max-width:100%}",
-    ".hubnav{padding-left:max(12px,env(safe-area-inset-left));padding-right:max(12px,env(safe-area-inset-right))}",
-    "@media (pointer:coarse){input,select,textarea{font-size:16px !important}button,select,input{min-height:44px}}",
-    "@media (min-width:641px) and (max-width:1100px){",
-    "  .wrap{padding:18px max(18px,env(safe-area-inset-right)) calc(70px + env(safe-area-inset-bottom)) max(18px,env(safe-area-inset-left)) !important}",
-    "  .hubnav a{padding:10px 16px}",
-    "}",
-    "@media (max-width:1100px){",
-    "  :not(.tw) > table{display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}",
-    "}",
-    "@media (max-width:640px){",
-    "  .wrap{padding-left:max(12px,env(safe-area-inset-left)) !important;padding-right:max(12px,env(safe-area-inset-right)) !important;padding-bottom:calc(56px + env(safe-area-inset-bottom)) !important}",
     "}"
   ].join("\n");
 
@@ -68,7 +55,6 @@
   function ready(fn) { if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", fn); else fn(); }
 
   ready(function () {
-    try { var vp = document.querySelector("meta[name=viewport]"); if (vp && vp.content.indexOf("viewport-fit") < 0) vp.content += ", viewport-fit=cover"; } catch (e) {}
     var st = document.createElement("style");
     st.textContent = CSS;
     document.head.appendChild(st);
@@ -77,36 +63,65 @@
     var nav = document.createElement("nav");
     nav.className = "hubnav";
     nav.setAttribute("aria-label", "Main menu");
-    var onMatch = /^matchups(_[a-z]+)?\.html$/.test(here);
-    if (onMatch) ls("hubMatchPos", here);
-    var lastPos = ls("hubMatchPos");
-    if (!POS.some(function (q) { return q[0] === lastPos; })) lastPos = "matchups.html";
+    var onMatch = /^matchups(_[a-z]+)?\.html$/.test(here), onGrades = here === "grades.html", onPlayers = onMatch || onGrades;
+    var posNames = {};
+    POS.forEach(function (q) { posNames[q[0]] = q[1]; });
+    if (onMatch) ls("hubPos", posNames[here]);
+    if (onPlayers) ls("hubView", onMatch ? "matchups" : "grades");
+    function matchHref() { return POSFILE[ls("hubPos")] || "matchups.html"; }
     nav.innerHTML = PAGES.map(function (p) {
-      var href = p[0] === "matchups.html" ? lastPos : p[0], on = p[0] === "matchups.html" ? onMatch : p[0] === here;
+      var href = p[0] === "players" ? (ls("hubView") === "matchups" ? matchHref() : "grades.html") : p[0], on = p[0] === "players" ? onPlayers : p[0] === here;
       return '<a href="' + href + '"' + (on ? ' class="here" aria-current="page"' : "") + ">" + p[1] + "</a>";
     }).join("") + '<span class="hubsp"></span><button class="hubref" type="button" title="Get the newest data">Refresh</button><button class="hubadv" hidden type="button"></button>';
     document.body.insertBefore(nav, document.body.firstChild);
 
-    /* ---- Matchups: one tab, with the position as a filter row ---- */
-    if (onMatch) {
+    /* ---- Players: one tab for Grades and Matchups, with a View switch and one shared position ---- */
+    if (onPlayers) {
       var mh = document.querySelector(".wrap");
       if (mh) {
-        var bar = document.createElement("div");
-        bar.className = "hubpos";
-        bar.innerHTML = '<span class="wl">Position:</span>' + POS.map(function (q) {
-          return '<a href="' + q[0] + '"' + (q[0] === here ? ' class="here" aria-current="page"' : "") + ">" + q[1] + "</a>";
-        }).join("");
+        var vbar = document.createElement("div");
+        vbar.className = "hubpos";
+        vbar.innerHTML = '<span class="wl">View:</span><a href="grades.html"' + (onGrades ? ' class="here" aria-current="page"' : "") + '>Grades</a><a id="hubvm" href="' + matchHref() + '"' + (onMatch ? ' class="here" aria-current="page"' : "") + ">Matchups</a>";
         var top = mh.firstElementChild;
         if (top) {
           var h = top.querySelector("h1");
           if (h && h.textContent.trim() === "Matchups") h.textContent = "Quarterback matchups";
-          var kids = Array.prototype.slice.call(top.querySelectorAll(".muted")[0] ? top.querySelectorAll(".muted")[0].childNodes : []);
-          kids.forEach(function (n) {
-            if (n.nodeType === 1 && n.tagName === "A" && /^matchups(_[a-z]+)?\.html/.test(n.getAttribute("href") || "")) n.remove();
+          var m1 = top.querySelector(".muted");
+          Array.prototype.slice.call(m1 ? m1.childNodes : []).forEach(function (n) {
+            if (n.nodeType === 1 && n.tagName === "A" && /^(matchups[a-z_]*|grades)\.html/.test(n.getAttribute("href") || "")) n.remove();
             else if (n.nodeType === 3 && /^[\s\u00b7]*$/.test(n.textContent) && n.textContent.indexOf("\u00b7") >= 0) n.remove();
           });
-          top.parentNode.insertBefore(bar, top);
-        } else mh.insertBefore(bar, mh.firstChild);
+          top.parentNode.insertBefore(vbar, top);
+        } else mh.insertBefore(vbar, mh.firstChild);
+        if (onMatch) {
+          var bar = document.createElement("div");
+          bar.className = "hubpos";
+          bar.innerHTML = '<span class="wl">Position:</span>' + POS.map(function (q) {
+            return '<a href="' + q[0] + '"' + (q[0] === here ? ' class="here" aria-current="page"' : "") + ">" + q[1] + "</a>";
+          }).join("");
+          vbar.parentNode.insertBefore(bar, vbar.nextSibling);
+        }
+      }
+      /* Grades page: keep the position chips and the Matchups link in step with the shared position */
+      var chips = document.getElementById("chips"), applied = false;
+      if (onGrades && chips) {
+        var syncPos = function () {
+          var on = chips.querySelector('button[aria-pressed="true"]'), cur = on ? on.getAttribute("data-pos") : "";
+          if (!cur) return;
+          var want = GRADEKEY[ls("hubPos")];
+          if (!applied) {
+            applied = true;
+            if (want && want !== cur) {
+              var b = chips.querySelector('button[data-pos="' + want + '"]');
+              if (b && !b.disabled) { b.click(); return; }
+            }
+          }
+          if (GRADEPOS[cur]) ls("hubPos", GRADEPOS[cur]);
+          var vm = document.getElementById("hubvm");
+          if (vm) vm.setAttribute("href", matchHref());
+        };
+        new MutationObserver(syncPos).observe(chips, { childList: true, subtree: true, attributes: true });
+        syncPos();
       }
     }
 
