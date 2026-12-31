@@ -35,9 +35,9 @@ PEN_TYPES = {"defensive pass interference", "defensive holding"}
 METRICS = [("cov_ys", "g_cov", "cov_snaps", True), ("cov_ypt", "g_ypt", "tgt", True), ("catch", "g_catch", "tgt", True),
            ("ball", "g_ball", "tgt", False), ("tackle_q", "g_tkl", "tk_att", False), ("run_stop", "g_stop", "run_snaps", False),
            ("pen", "g_pen", "cov_snaps", True), ("rush", "g_rush", "pr_p", False)]
-# starting weights; to be retuned from the prediction check (analyze_db_predict.py)
-WEIGHTS = {"CB": {"cov_ys": 25, "cov_ypt": 10, "catch": 10, "ball": 20, "tackle_q": 15, "run_stop": 10, "pen": 10, "rush": 0},
-           "S": {"cov_ys": 20, "cov_ypt": 5, "catch": 5, "ball": 15, "tackle_q": 15, "run_stop": 25, "pen": 5, "rush": 10}}
+# weights follow how well each part predicted later results in the prediction check (analyze_db_predict.py)
+WEIGHTS = {"CB": {"cov_ys": 30, "cov_ypt": 5, "catch": 15, "ball": 10, "tackle_q": 5, "run_stop": 30, "pen": 5, "rush": 0},
+           "S": {"cov_ys": 20, "cov_ypt": 5, "catch": 5, "ball": 15, "tackle_q": 5, "run_stop": 35, "pen": 5, "rush": 10}}
 REF_MIN = {"season": {"cov_ys": 100, "cov_ypt": 15, "catch": 15, "ball": 15, "tackle_q": 20, "run_stop": 100, "pen": 100, "rush": 100},
            "game": {"cov_ys": 10, "cov_ypt": 2, "catch": 2, "ball": 2, "tackle_q": 3, "run_stop": 8, "pen": 10, "rush": 8}}
 COUNTERS = ["def_snaps", "pr_snaps", "run_snaps", "cov_snaps", "stop", "tfl", "tkl", "mt", "tk_att", "ff", "pd", "ints", "tgt", "cmp", "cyd", "yac",
