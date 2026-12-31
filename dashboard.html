@@ -27,9 +27,14 @@ td{padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}
 td.n,th.n{text-align:right;white-space:nowrap}
 tr.pick{cursor:pointer}
 tr.pick:hover td{background:var(--gr-bg)}
-tr.g1 td{border-bottom:0;padding-bottom:3px}
-tr.g2 td{padding-top:0;font-size:13px}
-.refl{position:sticky;left:0;max-width:min(92vw,760px);white-space:normal}
+.gl{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:12px}
+.gc{border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:8px;cursor:pointer;background:var(--card)}
+.gc:hover{background:var(--gr-bg)}
+.gc .gh{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.gc .gt{font-weight:700;font-size:16px}
+.gc .gr{display:flex;flex-direction:column;gap:3px;font-size:13.5px}
+.gc .gr div span.k{color:var(--muted);display:inline-block;min-width:82px}
+.gc .rf{border-top:1px solid var(--line);padding-top:8px;display:flex;flex-direction:column;gap:3px;font-size:13.5px}
 tr.base td{font-weight:700;background:var(--gr-bg)}
 .view{display:flex;flex-direction:column;gap:16px}
 .view[hidden]{display:none}
@@ -236,16 +241,19 @@ function refTend(ref, season) {
   return REFC[k];
 }
 function refLine(g) {
-  if (!g.referee) return '<span class="muted">Referee: not assigned yet</span>';
-  const name = "<b>Referee: " + esc(g.referee) + "</b>";
+  if (!g.referee) return '<div class="muted">Referee: not assigned yet</div>';
+  const name = "<div><b>Referee: " + esc(g.referee) + "</b></div>";
+  const note = m => name + '<div class="muted">' + m + "</div>";
   if (!PENLOADED) return name;
-  if (PENFAIL || !Object.keys(PEN).length) return name + ' <span class="muted">&middot; penalty data not built yet (run Build referee penalty data)</span>';
-  if (!Object.keys(PEN).some(k => PEN[k][0].off_flags !== undefined)) return name + ' <span class="muted">&middot; run Build referee penalty data once to see offensive and defensive penalties</span>';
+  if (PENFAIL || !Object.keys(PEN).length) return note("Penalty data not built yet (run Build referee penalty data).");
+  if (!Object.keys(PEN).some(k => PEN[k][0].off_flags !== undefined)) return note("Run Build referee penalty data once to see offensive and defensive penalties.");
   const t = refTend(g.referee, g.season);
-  if (!t.mine.n || !t.lg.n) return name + ' <span class="muted">&middot; no penalty data for this crew</span>';
-  let out = name + ' <span class="muted">&middot; offensive penalties ' + f1(t.mine.off) + " (" + sd1(t.mine.off - t.lg.off) + "), defensive penalties " + f1(t.mine.def) + " (" + sd1(t.mine.def - t.lg.def) + ") per game, both teams, " + (g.season - 2) + "-" + g.season + ", " + t.mine.n + " games" + (t.mine.n < 8 ? " (small sample)" : "") + "</span>";
+  if (!t.mine.n || !t.lg.n) return note("No penalty data for this crew.");
+  let out = name + "<div>Offensive penalties per game: " + f1(t.mine.off) + ' <span class="muted">(' + sd1(t.mine.off - t.lg.off) + ' vs league)</span></div>' +
+    "<div>Defensive penalties per game: " + f1(t.mine.def) + ' <span class="muted">(' + sd1(t.mine.def - t.lg.def) + ' vs league)</span></div>' +
+    '<div class="muted">Both teams, ' + (g.season - 2) + "-" + g.season + ", " + t.mine.n + " games" + (t.mine.n < 8 ? " (small sample)" : "") + "</div>";
   const rows = PEN[g.game_id];
-  if (g.played && rows && rows.length >= 2) out += ' <span class="muted">&middot; this game: ' + rows.reduce((a, r) => a + (r.off_flags || 0), 0) + " offensive, " + rows.reduce((a, r) => a + (r.def_flags || 0), 0) + " defensive</span>";
+  if (g.played && rows && rows.length >= 2) out += "<div>This game: " + rows.reduce((a, r) => a + (r.off_flags || 0), 0) + " offensive, " + rows.reduce((a, r) => a + (r.def_flags || 0), 0) + " defensive</div>";
   return out;
 }
 function renderGames() {
@@ -253,17 +261,16 @@ function renderGames() {
   const list = G.filter(g => inScope(g) && (!t || g.home === t || g.away === t) && (!w || String(g.week) === w));
   list.sort((a, b) => (b.gameday + b.gametime).localeCompare(a.gameday + a.gametime));
   const shown = list.slice(0, GLIMIT);
-  $("gInfo").textContent = list.length + " games. Tap a game for the details. A positive number under \"Vs expected\" means the home team did better than the spread, or the game scored more than the total. The line under each game gives the referee and how many penalties his crews have called per game on offenses and on defenses (both teams combined, over that season and the two before it), with the difference from the league average in brackets, and for played games the penalties in that game.";
+  $("gInfo").textContent = list.length + " games. Tap a game for the details. A positive number under \"Vs expected\" means the home team did better than the spread, or the game scored more than the total. The bottom of each card gives the referee and how many penalties his crews have called per game on offenses and on defenses (both teams combined, over that season and the two before it), with the difference from the league average, and for played games the penalties in that game.";
   if (!PENLOADED) loadPens().then(() => { if (TAB === "games") renderGames(); });
-  const rows = [];
-  shown.forEach(g => {
+  const cards = shown.map(g => {
     const score = g.played ? esc(g.away) + " " + g.as + " at " + esc(g.home) + " " + g.hs : "Not played yet";
     const vs = g.played ? (g.mDiff === null ? "-" : '<span class="' + cls(g.mDiff) + '">Home ' + sg(g.mDiff) + "</span> \u00B7 total " + sg(g.tDiff)) : "";
-    rows.push('<tr class="pick g1" data-gid="' + esc(g.game_id) + '">' + td(esc(fmtDay(g.gameday))) + td(esc(g.away) + " @ " + esc(g.home) + '<div class="muted">Wk ' + g.week + (g.game_type !== "REG" ? " \u00B7 " + esc(g.game_type) : "") + "</div>") +
-      td(score) + td(esc(expText(g))) + td(vs) + td(esc(condText(g))) + "</tr>");
-    rows.push('<tr class="pick g2" data-gid="' + esc(g.game_id) + '"><td colspan="6"><div class="refl">' + refLine(g) + "</div></td></tr>");
+    const row = (k, v) => '<div><span class="k">' + k + "</span>" + v + "</div>";
+    return '<div class="gc" data-gid="' + esc(g.game_id) + '"><div class="gh"><span class="gt">' + esc(g.away) + " @ " + esc(g.home) + '</span><span class="muted">' + esc(fmtDay(g.gameday)) + " \u00B7 Wk " + g.week + (g.game_type !== "REG" ? " \u00B7 " + esc(g.game_type) : "") + "</span></div>" +
+      '<div class="gr">' + row("Score", score) + row("Expected", esc(expText(g))) + (g.played ? row("Vs expected", vs) : "") + row("Conditions", esc(condText(g))) + '</div><div class="rf">' + refLine(g) + "</div></div>";
   });
-  $("gTable").innerHTML = tbl(["Date", "Game", "Score", "Expected", "Vs expected", "Conditions"], rows);
+  $("gTable").innerHTML = '<div class="gl">' + cards.join("") + "</div>";
   $("gMore").hidden = list.length <= shown.length;
 }
 function gameDetail(id) {
@@ -511,40 +518,4 @@ function draw() {
   else if (TAB === "teams") renderTeams();
   else if (TAB === "league") renderLeague();
   else if (TAB === "refs") renderRefs();
-  else loadPlayers().then(() => { playerHits(); if (PSEL) renderPlayer(PSEL); else $("pOut").innerHTML = '<div class="muted">Search a player above to see season-by-season numbers, splits by weather, surface, home or away, and a game log.</div>'; });
-}
-async function init() {
-  try { G = (await loadCSV("data/dash_games.csv")).map(prep); } catch (e) { G = []; }
-  if (!G.length) { $("note").textContent = "The dashboard data has not been built yet. In GitHub, open Actions > Build dashboard data > Run workflow, wait for the green check, then refresh this page."; return; }
-  G.forEach(g => { GBY[g.game_id] = g; });
-  const seasons = Array.from(new Set(G.map(g => g.season))).sort((a, b) => b - a);
-  const latest = (G.filter(g => g.played).map(g => g.season).sort((a, b) => b - a))[0] || seasons[0];
-  $("season").innerHTML = '<option value="">All seasons</option>' + seasons.map(y => '<option value="' + y + '"' + (y === latest ? " selected" : "") + ">" + y + "</option>").join("");
-  const teams = Array.from(new Set(G.map(g => g.home).concat(G.map(g => g.away)))).sort();
-  $("gTeam").innerHTML = '<option value="">All teams</option>' + teams.map(t => "<option>" + esc(t) + "</option>").join("");
-  $("tTeam").innerHTML = '<option value="">Pick a team</option>' + teams.map(t => "<option>" + esc(t) + "</option>").join("");
-  let wk = '<option value="">All weeks</option>';
-  for (let i = 1; i <= 22; i++) wk += "<option>" + i + "</option>";
-  $("gWeek").innerHTML = wk;
-  const rc = {};
-  G.forEach(g => { if (g.referee) rc[g.referee] = (rc[g.referee] || 0) + 1; });
-  $("ref").innerHTML = '<option value="">Any</option>' + Object.keys(rc).sort().map(r => "<option>" + esc(r) + "</option>").join("");
-  const reset = () => { GLIMIT = 60; draw(); };
-  ["season", "gtype", "gTeam", "gWeek", "tTeam", "lSurf", "lRoof", "lWind", "lTemp", "ref", "rSort", "rMin"].forEach(id => $(id).addEventListener("change", reset));
-  $("pq").addEventListener("input", playerHits);
-  document.body.addEventListener("click", ev => {
-    const t = ev.target instanceof HTMLElement ? ev.target : null;
-    if (!t) return;
-    const tab = t.closest("[data-tab]"), rf = t.closest("[data-ref]"), row = t.closest("[data-gid]"), hit = t.closest("[data-pid]");
-    if (tab) setTab(tab.dataset.tab);
-    else if (rf) { $("ref").value = rf.dataset.ref; draw(); }
-    else if (hit) renderPlayer(hit.dataset.pid);
-    else if (row) gameDetail(row.dataset.gid);
-    else if (t.id === "gMore") { GLIMIT += 60; renderGames(); }
-  });
-  setTab(lsGet("hubDashTab"));
-}
-init();
-</script>
-</body>
-</html>
+  else loadPlayers().then(() => { playerHits(); if (PSEL) renderPlayer(PSEL); else $("pOut").innerHTML =
