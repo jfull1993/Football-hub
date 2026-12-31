@@ -32,8 +32,8 @@ PFRDEF_URLS = [BASE + "pfr_advstats/advstats_week_def_{y}.csv", BASE + "pfr_advs
 OL_SEASONS = "data/grades_olu_seasons.csv"
 OUT = {"EDGE": ("data/grades_edge_games.csv", "data/grades_edge_seasons.csv"), "DI": ("data/grades_di_games.csv", "data/grades_di_seasons.csv")}
 
-EDGE_POS = {"DE", "OLB"}
-INT_POS = {"DT", "NT"}
+EDGE_POS = {"DE", "OLB", "EDGE"}
+INT_POS = {"DT", "NT", "IDL"}
 MIN_SEASON_PR = 150      # estimated pass-rush snaps for a full-sample season
 MIN_GAME_PR = 15         # and for a full-sample game
 OLB_MIN_ACTIONS = 8      # an outside linebacker counts as an edge rusher only with this many sacks + hits + pressures in the season
@@ -134,11 +134,13 @@ def load_snaps(years, ids):
             continue
         n = dl = noid = 0
         ex = []
+        yseen = Counter()
         for r in rows:
             if r.get("game_type") not in (None, "", "REG"):
                 continue
             pos = (r.get("position") or "").strip().upper()
             seen[pos] += 1
+            yseen[pos] += 1
             if pos not in EDGE_POS and pos not in INT_POS:
                 continue
             sn = to_float(r.get("defense_snaps"))
@@ -157,6 +159,7 @@ def load_snaps(years, ids):
             out[(y, int(wk), gid)] = {"team": team, "pos": pos, "snaps": sn, "name": r.get("player") or gid}
             n += 1
         print("  %d: defensive line snap counts loaded (%d player-games from %d defensive line rows in the file)" % (y, n, dl))
+        print("  %d: every position label in the file: %s" % (y, ", ".join("%s %d" % kv for kv in yseen.most_common(40))))
         if noid:
             print("  %d: %d of %d defensive line rows skipped because the player has no id match in the players file (for example %s)" % (y, noid, dl, ", ".join(ex)))
     return out, seen
@@ -348,7 +351,7 @@ def main():
         pos = max(d.items(), key=lambda kv: kv[1])[0]
         if pos in INT_POS:
             groups[key] = "DI"
-        elif pos == "DE" or act[key] >= OLB_MIN_ACTIONS:
+        elif pos in ("DE", "EDGE") or act[key] >= OLB_MIN_ACTIONS:
             groups[key] = "EDGE"
     print("  player-seasons: %d edge, %d interior (outside linebackers with fewer than %d sacks, hits and pressures are left to the linebacker grades)" % (
         sum(1 for v in groups.values() if v == "EDGE"), sum(1 for v in groups.values() if v == "DI"), OLB_MIN_ACTIONS))
