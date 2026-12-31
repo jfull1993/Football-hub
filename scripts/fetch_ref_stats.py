@@ -3,7 +3,7 @@ nflverse play-by-play data. The Dashboard page joins this file to the games file
 
 Writes data/dash_penalties.csv: one row per team per game, last five seasons (regular season and playoffs).
 Columns: game_id, team, flags, yds, off_hold, def_hold, dpi, opi, false_start, illegal_contact, rough_passer,
-unnec_rough, face_mask, delay, neutral_zone, other.
+unnec_rough, face_mask, delay, neutral_zone, other, off_flags, def_flags (flags on the team that had the ball, and on the team defending).
 
 The play-by-play file records only one penalty type per play, and flags that were declined or offset are counted too,
 so treat these as tendencies rather than exact official totals. If a season cannot be loaded it is skipped."""
@@ -37,7 +37,7 @@ KINDS = {
 }
 COUNTS = ["off_hold", "def_hold", "dpi", "opi", "false_start", "illegal_contact", "rough_passer", "unnec_rough",
           "face_mask", "delay", "neutral_zone"]
-FIELDS = ["game_id", "team", "flags", "yds"] + COUNTS + ["other"]
+FIELDS = ["game_id", "team", "flags", "yds"] + COUNTS + ["other", "off_flags", "def_flags"]
 
 
 def open_pbp(season):
@@ -55,7 +55,7 @@ def open_pbp(season):
 
 
 def new_row(game_id, team):
-    r = {"game_id": game_id, "team": team, "flags": 0, "yds": 0, "other": 0}
+    r = {"game_id": game_id, "team": team, "flags": 0, "yds": 0, "other": 0, "off_flags": 0, "def_flags": 0}
     for c in COUNTS:
         r[c] = 0
     return r
@@ -78,6 +78,10 @@ def process(stream, games):
             continue
         r = games.setdefault((gid, team), new_row(gid, team))
         r["flags"] += 1
+        if team == norm_team(row.get("posteam") or ""):
+            r["off_flags"] += 1
+        elif team == norm_team(row.get("defteam") or ""):
+            r["def_flags"] += 1
         yds = to_float(row.get("penalty_yards"))
         r["yds"] += abs(yds) if yds is not None else 0
         kind = KINDS.get((row.get("penalty_type") or "").strip().lower())
