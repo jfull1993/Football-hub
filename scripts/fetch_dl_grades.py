@@ -43,8 +43,9 @@ SHRINK = 0.5             # how much of the opposing line's difference from avera
 # metric key, component grade column, volume column
 METRICS = [("adj_press", "g_press", "pr_snaps"), ("adj_sack", "g_sack", "pr_snaps"), ("run_stop", "g_stop", "run_snaps"),
            ("tackle_q", "g_tkl", "tk_att"), ("adj_hit", "g_hit", "pr_snaps")]
-WEIGHTS = {"EDGE": {"adj_press": 40, "adj_sack": 20, "run_stop": 20, "tackle_q": 10, "adj_hit": 10},
-           "DI": {"adj_press": 45, "adj_sack": 20, "run_stop": 20, "tackle_q": 10, "adj_hit": 5}}
+# weights follow how well each part predicted later results in the prediction check (analyze_dl_predict.py)
+WEIGHTS = {"EDGE": {"adj_press": 30, "adj_sack": 25, "run_stop": 30, "tackle_q": 5, "adj_hit": 10},
+           "DI": {"adj_press": 25, "adj_sack": 30, "run_stop": 30, "tackle_q": 5, "adj_hit": 10}}
 REF_MIN = {"season": {"adj_press": 100, "adj_sack": 100, "run_stop": 100, "tackle_q": 20, "adj_hit": 100},
            "game": {"adj_press": 15, "adj_sack": 15, "run_stop": 15, "tackle_q": 3, "adj_hit": 15}}
 COUNTERS = ["def_snaps", "pr_snaps", "run_snaps", "sk", "ht", "prs", "hur", "kd", "tfl", "stop", "tkl", "mt", "tk_att", "ff", "pd",
