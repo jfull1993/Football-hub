@@ -1,0 +1,26 @@
+name: Build kicker grades
+on:
+  schedule:
+    - cron: "15 12 * * 2,4"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build the kicker grades and matchups
+        run: python scripts/fetch_kicker_grades.py
+      - name: Save results
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add data/grades_k_games.csv data/grades_k_seasons.csv data/k_matchups.csv
+          git diff --cached --quiet || git commit -m "Update kicker grades"
+          git pull --rebase
+          git push
