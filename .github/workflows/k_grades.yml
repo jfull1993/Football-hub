@@ -14,13 +14,15 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Build the kicker grades and matchups
+      - name: Build kicker grades and matchups
         run: python scripts/fetch_kicker_grades.py
+      - name: Check whether the kicker grades predict
+        run: python scripts/analyze_k_predict.py
       - name: Save results
         run: |
           git config user.name "github-actions"
           git config user.email "github-actions@users.noreply.github.com"
-          git add data/grades_k_games.csv data/grades_k_seasons.csv data/k_matchups.csv
-          git diff --cached --quiet || git commit -m "Update kicker grades"
+          git add data/grades_k_games.csv data/grades_k_seasons.csv data/k_matchups.csv data/k_predict.csv
+          git diff --cached --quiet || git commit -m "Update kicker grades, matchups and prediction check"
           git pull --rebase
           git push
