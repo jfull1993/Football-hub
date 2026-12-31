@@ -15,6 +15,48 @@ const fv = (m, r) => {
 };
 const mean = a => { a = a.filter(x => x !== null && x !== undefined && !isNaN(x)); return a.length ? a.reduce((s, x) => s + x, 0) / a.length : null; };
 
+/* ---------- weather (forecast files the Home page uses; read as plain text so Y/N and words stay words) ---------- */
+let WXD = {};
+const ALIAS = { WAS: "WSH", JAC: "JAX", LA: "LAR", OAK: "LV", SD: "LAC", STL: "LAR" };
+const ab = t => ALIAS[t] || t;
+async function rawCSV(path) {
+  try {
+    const res = await fetch(path + "?t=" + Date.now(), { cache: "no-store" });
+    if (!res.ok) throw new Error(String(res.status));
+    return parseCSV(await res.text());
+  } catch (e) { MISSING.push(path); return []; }
+}
+async function loadWeather() {
+  const [ctx, up] = await Promise.all([rawCSV("data/game_context.csv"), rawCSV("data/games_upcoming.csv")]);
+  const out = {};
+  up.forEach(r => {
+    const k = ab(r.away_team) + "|" + ab(r.home_team);
+    out[k] = { indoor: (r.weather_note || "").indexOf("indoors") >= 0, temp: num(r.temp_f), wind: num(r.wind_mph), gust: null, precip: num(r.precip_pct), cond: "", note: r.weather_note || "" };
+  });
+  ctx.forEach(r => {
+    const k = ab(r.away) + "|" + ab(r.home);
+    const o = out[k] || (out[k] = { indoor: false, temp: null, wind: null, gust: null, precip: null, cond: "", note: "" });
+    if (r.indoor === "Y") o.indoor = true;
+    ["temp_f", "wind_mph", "gust_mph", "precip_prob"].forEach(c => { const v = num(r[c]); if (v !== null) o[{ temp_f: "temp", wind_mph: "wind", gust_mph: "gust", precip_prob: "precip" }[c]] = v; });
+    if (r.conditions) o.cond = r.conditions;
+  });
+  return out;
+}
+function weatherText(g) {
+  if (g.roof === "dome" || g.roof === "closed") return "Indoors";
+  const w = WXD[ab(g.away) + "|" + ab(g.home)];
+  if (w && w.indoor) return "Indoors";
+  const temp = w && w.temp !== null ? w.temp : (g.temp !== null && g.temp !== undefined ? g.temp : null);
+  const wind = w && w.wind !== null ? w.wind : (g.wind !== null && g.wind !== undefined ? g.wind : null);
+  const bits = [];
+  if (temp !== null) bits.push(Math.round(temp) + " F");
+  if (wind !== null) bits.push(Math.round(wind) + " mph wind" + (w && w.gust !== null && w.gust > wind + 4 ? " (gusts " + Math.round(w.gust) + ")" : ""));
+  if (w && w.precip !== null && w.precip >= 30) bits.push(Math.round(w.precip) + "% precip");
+  if (w && w.cond) bits.push(w.cond);
+  if (bits.length) return bits.join(", ");
+  return (w && w.note) || (g.roof === "outdoors" ? "Outdoors, forecast not posted yet" : "Forecast not posted yet");
+}
+
 /* ---------- team defense ---------- */
 function buildTeams(data) {
   const out = {};
@@ -161,7 +203,7 @@ function rbOf(team) {
 function outlookPage() {
   if (!S.next.length) return sec("outlook", "Outlook", "Next games", "", note("No upcoming games are on the schedule."));
   const when = g => (g.gameday ? new Date(g.gameday + "T12:00:00").toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric" }) : "") + (g.gametime ? " " + esc(g.gametime) : "");
-  const wx = g => (g.roof === "dome" || g.roof === "closed" ? "Indoors" : [g.temp !== null && g.temp !== undefined ? Math.round(g.temp) + " F" : "", g.wind ? Math.round(g.wind) + " mph wind" : ""].filter(Boolean).join(", ") || "-");
+  const wx = g => weatherText(g);
   const side = (team, opp) => {
     const q = qbOf(team), r = rbOf(team), o = TEAMS[opp];
     const pe = q && o && o.pass ? q.grade - o.pass[TEAM_FILES.pass.grade] : null;
@@ -178,7 +220,7 @@ function outlookPage() {
   const lead = (S.nextWeek === S.week ? "Games still to play in week " + S.week + ". " : "") + "Edge is the offensive player's grade minus the opposing defense's grade: a positive number means the offense is rated above the defense it faces.";
   return sec("outlook", "Outlook", "Week " + S.nextWeek + " game board", lead,
     table(["When", "Game", "Spread", "Total", "Weather", "Referee", "Offense against this defense"], rows, [2, 3]) +
-    note("QB and RB are the players with the most dropbacks or touches for the team this season, so an injured starter can make a line misleading. Referee crews fill in once the NFL assigns them."));
+    note("QB and RB are the players with the most dropbacks or touches for the team this season, so an injured starter can make a line misleading. Referee crews fill in once the NFL assigns them. Weather is the forecast and can change before kickoff."));
 }
 
 /* ---------- cover ---------- */
@@ -232,6 +274,7 @@ async function main() {
   try {
     const [games, history] = await Promise.all([tryCSV("data/dash_games.csv"), tryCSV("data/report_history.csv")]);
     HIST = history;
+    WXD = await loadWeather();
     if (!games.length) { root.innerHTML = note("The games file (data/dash_games.csv) is not available yet, so the report cannot be built."); return; }
     S = scheduleInfo(games);
     const td = {};
