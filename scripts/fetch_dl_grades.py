@@ -132,7 +132,8 @@ def load_snaps(years, ids):
         except Exception as e:
             print("  %d: snap counts not available (%s)" % (y, e))
             continue
-        n = 0
+        n = dl = noid = 0
+        ex = []
         for r in rows:
             if r.get("game_type") not in (None, "", "REG"):
                 continue
@@ -140,13 +141,24 @@ def load_snaps(years, ids):
             seen[pos] += 1
             if pos not in EDGE_POS and pos not in INT_POS:
                 continue
+            sn = to_float(r.get("defense_snaps"))
+            if not sn:
+                continue
+            dl += 1
             gid, wk = ids.get(r.get("pfr_player_id") or ""), to_float(r.get("week"))
-            sn, team = to_float(r.get("defense_snaps")), norm_team(r.get("team") or "")
-            if not gid or wk is None or not sn or not team:
+            team = norm_team(r.get("team") or "")
+            if not gid:
+                noid += 1
+                if len(ex) < 4 and (r.get("player") or "") not in ex:
+                    ex.append(r.get("player") or "?")
+                continue
+            if wk is None or not team:
                 continue
             out[(y, int(wk), gid)] = {"team": team, "pos": pos, "snaps": sn, "name": r.get("player") or gid}
             n += 1
-        print("  %d: defensive line snap counts loaded (%d player-games)" % (y, n))
+        print("  %d: defensive line snap counts loaded (%d player-games from %d defensive line rows in the file)" % (y, n, dl))
+        if noid:
+            print("  %d: %d of %d defensive line rows skipped because the player has no id match in the players file (for example %s)" % (y, noid, dl, ", ".join(ex)))
     return out, seen
 
 
