@@ -31,7 +31,8 @@ MIN_GAME = 20            # and for a full-sample game
 # metric key, component grade column, volume column, lower is better
 METRICS = [("run_stop", "g_stop", "run_snaps", False), ("cov_ys", "g_cov", "cov_snaps", True), ("cov_ypt", "g_ypt", "tgt", True),
            ("ball", "g_ball", "cov_snaps", False), ("tackle_q", "g_tkl", "tk_att", False), ("rush", "g_rush", "pr_p", False)]
-WEIGHTS = {"run_stop": 30, "cov_ys": 20, "cov_ypt": 15, "ball": 10, "tackle_q": 15, "rush": 10}
+# weights follow how well each part predicted later results in the prediction check (analyze_lb_predict.py)
+WEIGHTS = {"run_stop": 40, "cov_ys": 25, "cov_ypt": 5, "ball": 5, "tackle_q": 5, "rush": 20}
 REF_MIN = {"season": {"run_stop": 100, "cov_ys": 100, "cov_ypt": 15, "ball": 100, "tackle_q": 20, "rush": 100},
            "game": {"run_stop": 8, "cov_ys": 8, "cov_ypt": 2, "ball": 8, "tackle_q": 3, "rush": 8}}
 COUNTERS = ["def_snaps", "pr_snaps", "run_snaps", "cov_snaps", "stop", "tfl", "tkl", "mt", "tk_att", "ff", "pd", "ints", "tgt", "cmp", "cyd", "yac",
