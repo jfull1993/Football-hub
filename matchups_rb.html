@@ -98,6 +98,7 @@ table.stack td:first-child{font-weight:600}
   <div id="detail"></div>
 </div>
 
+<script src="matchup_proj.js"></script>
 <script>
 const $ = id => document.getElementById(id);
 const esc = s => String(s === null || s === undefined ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -177,18 +178,25 @@ function notes(b, d) {
 }
 
 function drawGames() {
-  const season = latest(), weeks = Array.from(new Set(GAMES.filter(g => g.season === String(season) && g.game_type === "REG").map(g => +g.week))).sort((a, b) => a - b);
-  if (!weeks.length) { $("games").innerHTML = '<div class="muted">No schedule found yet. Run the Dashboard workflow so data/dash_games.csv exists.</div>'; $("gweek").innerHTML = ""; return; }
+  const season = latest(), reg = GAMES.filter(g => g.season === String(season) && g.game_type === "REG");
+  if (!reg.length) { $("games").innerHTML = '<div class="muted">No schedule found yet. Run the Dashboard workflow so data/dash_games.csv exists.</div>'; $("gweek").innerHTML = ""; return; }
   if (!$("gweek").options.length) {
-    const unplayed = weeks.filter(w => GAMES.some(g => g.season === String(season) && +g.week === w && g.game_type === "REG" && g.away_score === ""));
+    const all = {};
+    reg.forEach(g => { all[+g.week] = 1; });
+    for (let w = 1; w <= 18; w++) all[w] = 1;
+    const weeks = Object.keys(all).map(Number).sort((a, b) => a - b);
+    let today = new Date().toISOString().slice(0, 10);
+    try { today = new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York" }).format(new Date()); } catch (e) {}
     $("gweek").innerHTML = weeks.map(w => "<option>" + w + "</option>").join("");
-    $("gweek").value = String(unplayed.length ? unplayed[0] : weeks[weeks.length - 1]);
+    const next = weeks.filter(w => reg.some(g => +g.week === w && g.gameday >= today));
+    $("gweek").value = String(next.length ? next[0] : weeks[weeks.length - 1]);
   }
   const wk = +$("gweek").value;
   const gs = GAMES.filter(g => g.season === String(season) && +g.week === wk && g.game_type === "REG");
   const played = gs.some(g => g.away_score !== "");
   $("gnote").textContent = "Season " + season + ", week " + wk + (played ? " (some games already played)" : "") + ". Each team's top back this season is shown, plus a second back if he has at least 40 percent of the top back's touches, so check who is actually active. Run edge is the back's rushing grade minus the defense's run grade; pass edge is his receiving grade minus the defense's backs-in-the-passing-game grade. 10 or more favors the back, -10 or less favors the defense. That rule of thumb has not been tested against results.";
-  const head = ["Game", "Back", "Role", "Rushing", "Receiving", "Opposing defense", "Run D", "Run edge", "Pass-game D", "Pass edge", "FP allowed", "Spread / total"];
+  $("gnote").textContent += " Projected lines come from the weekly projection model and exist only for games not yet played.";
+  const head = ["Game", "Back", "Role", "Rushing", "Receiving", "Opposing defense", "Run D", "Run edge", "Pass-game D", "Pass edge", "FP allowed", "Projected", "Spread / total"];
   const rows = [];
   gs.forEach(g => {
     const away = g.away, home = g.home;
@@ -200,13 +208,13 @@ function drawGames() {
       list.forEach((b, j) => {
         const re = b && d ? edgeOf(b.rush_grade, d.run_grade) : null, pe = b && d ? edgeOf(b.rec_grade, d.rec_sample === "full" ? d.rec_grade : null) : null;
         rows.push("<tr>" + td(first ? esc(away) + " at " + esc(home) : '<span class="muted">same game</span>') + td(b ? esc(b.name) + " (" + esc(p[0]) + ")" : esc(p[0]) + ' <span class="muted">no back data</span>') + td(b ? pill(b.opp_grade) : "", 1) + td(b ? pill(b.rush_grade) : "", 1) + td(b ? pill(b.rec_grade) : "", 1) +
-          td(esc(p[1]) + (d && d.run_rank ? ' <span class="muted">#' + d.run_rank + "</span>" : "")) + td(pill(d ? d.run_grade : null), 1) + td(edgeTxt(re), 1) + td(pill(d && d.rec_sample === "full" ? d.rec_grade : null), 1) + td(edgeTxt(pe), 1) + td(d && d.fp_g !== null ? n1(d.fp_g) + (d.fp_rank ? ' <span class="muted">#' + d.fp_rank + "</span>" : "") : "-", 1) + td(first ? esc(line) : "", 1) + "</tr>");
+          td(esc(p[1]) + (d && d.run_rank ? ' <span class="muted">#' + d.run_rank + "</span>" : "")) + td(pill(d ? d.run_grade : null), 1) + td(edgeTxt(re), 1) + td(pill(d && d.rec_sample === "full" ? d.rec_grade : null), 1) + td(edgeTxt(pe), 1) + td(d && d.fp_g !== null ? n1(d.fp_g) + (d.fp_rank ? ' <span class="muted">#' + d.fp_rank + "</span>" : "") : "-", 1) + td(MXP.txt(b && b.gsis_id, ["rush_yds", "rec_yds"])) + td(first ? esc(line) : "", 1) + "</tr>");
         first = false;
       });
     });
   });
   head.splice(2, 1, "Opportunity");
-  $("games").innerHTML = rows.length ? tbl(head, rows, [2, 3, 4, 6, 7, 8, 9, 10, 11], true) : '<div class="muted">No games listed for that week.</div>';
+  $("games").innerHTML = rows.length ? tbl(head, rows, [2, 3, 4, 6, 7, 8, 9, 10, 12], true) : '<div class="muted">No games for week ' + wk + ' in the schedule data (data/dash_games.csv) for the ' + season + ' season. If this week should have games, run Actions &gt; Build dashboard data &gt; Run workflow and refresh.</div>';
 }
 
 function drawPick() {
@@ -249,6 +257,7 @@ async function init() {
   if (!DEF.length) { $("note").textContent = "No run defense grades yet. Run Build run defense grades and check RB grades predict in GitHub Actions, then refresh."; $("games").innerHTML = ""; return; }
   try { RB = (await loadCSV("data/grades_rbp_seasons.csv")).map(conv); } catch (e) { RB = []; }
   try { GAMES = await loadCSV("data/dash_games.csv"); } catch (e) { GAMES = []; }
+  try { await MXP.load(); } catch (e) {}
   const seasons = Array.from(new Set(DEF.map(r => r.season))).sort((a, b) => b - a);
   $("season").innerHTML = seasons.map(s => "<option>" + s + "</option>").join("");
   const cur = latest();
