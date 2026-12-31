@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kicker matchups - Football Data Hub</title>
+<script src="hub.js" defer></script>
+<style>
+:root{--bg:#f4f6f2;--card:#fff;--ink:#14201a;--muted:#55605a;--line:#d9ded8;--accent:#1f6f4a;--out-bg:#fbe3e0;--out:#8a1f11;--q-bg:#fff0cc;--q:#6b4a00;--ok-bg:#ddf0e4;--ok:#14502f;--gr-bg:#e8ece7;--gr:#34403a;--hi-bg:#b9e3c8;--hi:#0d3d22}
+@media (prefers-color-scheme:dark){:root{--bg:#101612;--card:#18211b;--ink:#e8efe9;--muted:#a3b0a7;--line:#2c3a31;--accent:#6fcf9b;--out-bg:#4a1d18;--out:#ffb4a8;--q-bg:#4a3a10;--q:#ffd98a;--ok-bg:#173a27;--ok:#9be3b9;--gr-bg:#243029;--gr:#c4d0c8;--hi-bg:#1f5a38;--hi:#d4f5e1}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.4}
+.wrap{max-width:1100px;margin:0 auto;padding:20px 16px 80px;display:flex;flex-direction:column;gap:16px}
+h1{margin:0;font-size:28px}h3{margin:0;font-size:16px}
+.muted{color:var(--muted);font-size:13px}
+a{color:var(--accent);font-weight:600}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:10px}
+.controls{display:flex;gap:10px;flex-wrap:wrap;align-items:flex-end}
+.controls label{display:flex;flex-direction:column;gap:3px}
+input,select,button{font:inherit;padding:8px 10px;min-height:40px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th{text-align:left;font-size:12px;color:var(--muted);padding:6px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
+td{padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:middle}
+td.n,th.n{text-align:right;white-space:nowrap}
+.g{display:inline-block;min-width:38px;text-align:center;padding:2px 8px;border-radius:999px;font-weight:700;font-size:13px}
+.g5{background:var(--hi-bg);color:var(--hi)}.g4{background:var(--ok-bg);color:var(--ok)}.g3{background:var(--gr-bg);color:var(--gr)}.g2{background:var(--q-bg);color:var(--q)}.g1{background:var(--out-bg);color:var(--out)}
+.notes{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px;font-size:14px}
+@media (max-width:1024px){.tw table:not(.stack) td:first-child,.tw table:not(.stack) th:first-child{position:sticky;left:0;z-index:1;background:var(--card);box-shadow:1px 0 0 var(--line)}}
+@media (max-width:640px){
+.wrap{padding:12px 10px 70px;gap:12px}
+h1{font-size:22px}
+.card{padding:12px;border-radius:10px}
+.controls{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.controls select{width:100%;min-height:44px;font-size:16px}
+table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+table.stack thead{display:none}
+table.stack tr{border:1px solid var(--line);border-radius:10px;margin-bottom:10px;padding:6px 10px;background:var(--card)}
+table.stack td{border:0;padding:3px 0;display:flex;gap:10px;justify-content:space-between;align-items:center;text-align:right}
+table.stack td::before{content:attr(data-label);color:var(--muted);font-size:11px;text-align:left;flex:0 0 110px}
+table.stack td:first-child{font-weight:600}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div>
+    <h1>Kicker matchups</h1>
+    <div class="muted">Each team's kicker, the venue, and how many field goals and points to expect. <a href="grades.html">&larr; Kicker grades</a></div>
+  </div>
+
+  <div class="card">
+    <h3>Kickers this week</h3>
+    <div class="controls">
+      <label class="muted">Week <select id="gweek"></select></label>
+      <label class="muted">Sort <select id="sort">
+        <option value="game">Game order</option><option value="proj_pts">Most projected points</option><option value="proj_fg_att">Most projected field goal attempts</option>
+        <option value="grade">Highest kicker grade</option><option value="make_45">Best chance from 45 yards</option></select></label>
+    </div>
+    <div class="muted" id="gnote"></div>
+    <div class="tw" id="games"></div>
+  </div>
+
+  <div class="card">
+    <h3>How to read this</h3>
+    <ul class="notes">
+      <li><b>Kicker and grade.</b> The kicker who attempted the most kicks for the team in its latest game with a kick, and his grade this season. A grade on fewer than 8 attempts is marked small sample.</li>
+      <li><b>Venue.</b> Dome, or the surface and the weather. If the games file has no posted forecast, temperature and wind are that stadium's average for outdoor games at this time of year and are marked typical. They are not a forecast, so check the real one before game day.</li>
+      <li><b>Chance from 35, 45 and 55 yards.</b> The odds a kick from that distance goes in at this venue in those conditions, with his skill added in (shrunk toward average, because a season is only about 30 kicks).</li>
+      <li><b>Projected attempts.</b> The average of how many field goals his team attempts per game and how many this opponent's defense allows per game this season. Teams that stall in the red zone, and defenses that make them stall, produce more field goals.</li>
+      <li><b>Projected points.</b> Projected attempts times the make chance at his average distance times 3, plus projected extra points at the league rate. It is a plain estimate, not a betting line, and it does not know about injuries, game script or the total.</li>
+    </ul>
+  </div>
+</div>
+
+<script>
+const $ = id => document.getElementById(id);
+const esc = s => String(s === null || s === undefined ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const num = v => (v === "" || v === undefined || v === null ? null : (isNaN(Number(v)) ? null : Number(v)));
+function parseCSV(text) {
+  const rows = [];
+  let row = [], f = "", q = false;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (q) { if (c === '"') { if (text[i + 1] === '"') { f += '"'; i++; } else { q = false; } } else { f += c; } }
+    else if (c === '"') { q = true; }
+    else if (c === ",") { row.push(f); f = ""; }
+    else if (c === "\n") { row.push(f); rows.push(row); row = []; f = ""; }
+    else if (c !== "\r") { f += c; }
+  }
+  if (f !== "" || row.length) { row.push(f); rows.push(row); }
+  const head = rows.shift() || [];
+  return rows.filter(r => r.length > 1 || r[0]).map(r => Object.fromEntries(head.map((h, i) => [h, r[i] === undefined ? "" : r[i]])));
+}
+async function loadCSV(path) {
+  const res = await fetch(path + "?t=" + Date.now(), { cache: "no-store" });
+  if (!res.ok) throw new Error(path + " not found (" + res.status + ")");
+  return parseCSV(await res.text());
+}
+function tbl(head, rows, nums, stack) {
+  nums = nums || [];
+  if (stack) rows = rows.map(r => { let i = 0; return r.replace(/<td(?=[ >])/g, m => '<td data-label="' + esc(head[i++] || "") + '"'); });
+  return '<table' + (stack ? ' class="stack"' : "") + '><thead><tr>' + head.map((h, i) => "<th" + (nums.indexOf(i) >= 0 ? ' class="n"' : "") + ">" + esc(h) + "</th>").join("") + "</tr></thead><tbody>" + rows.join("") + "</tbody></table>";
+}
+const td = (v, n) => "<td" + (n ? ' class="n"' : "") + ">" + v + "</td>";
+const have = v => v !== null && v !== undefined;
+const pct0 = v => (have(v) ? Math.round(v * 100) + "%" : "-");
+const n1 = v => (have(v) ? v.toFixed(1) : "-");
+const n2 = v => (have(v) ? v.toFixed(2) : "-");
+function pill(g) {
+  if (!have(g)) return '<span class="muted">-</span>';
+  const c = g >= 80 ? "g5" : g >= 66 ? "g4" : g >= 54 ? "g3" : g >= 44 ? "g2" : "g1";
+  return '<span class="g ' + c + '">' + g + "</span>";
+}
+const TEXTF = ["game_id", "gameday", "team", "opp", "gsis_id", "kicker", "roof", "surface"];
+const conv = r => { Object.keys(r).forEach(k => { if (TEXTF.indexOf(k) < 0) r[k] = num(r[k]); }); return r; };
+let M = [];
+
+function venue(r) {
+  const dome = r.roof === "dome" || r.roof === "closed";
+  if (dome) return "Dome";
+  const surf = r.surface ? r.surface.replace("fieldturf", "turf").replace("sportturf", "turf") : "outdoors";
+  const wx = (have(r.temp) ? Math.round(r.temp) + "&deg;F" : "") + (have(r.wind) ? ", wind " + Math.round(r.wind) + " mph" : "");
+  return esc(surf) + (wx ? " &middot; " + wx : "") + (r.typical ? ' <span class="muted">typical</span>' : "");
+}
+
+function drawGames() {
+  const wk = +$("gweek").value, sort = $("sort").value;
+  const rows = M.filter(r => r.week === wk);
+  if (sort !== "game") rows.sort((a, b) => (b[sort] === null ? -1e9 : b[sort]) - (a[sort] === null ? -1e9 : a[sort]));
+  const typ = rows.some(r => r.typical);
+  $("gnote").textContent = "Week " + wk + ". " + rows.length / 2 + " games." + (typ ? " Outdoor weather shown as typical for the stadium and time of year, not a forecast." : "") + " What each column means is in the box below.";
+  const head = ["Game", "Kicker", "Grade", "Venue", "From 35 yds", "From 45 yds", "From 55 yds", "Projected FG attempts", "Make chance", "Projected FG pts", "Projected total pts"];
+  const body = rows.map(r => "<tr>" + td(esc(r.team) + ' <span class="muted">' + (r.home ? "vs " : "at ") + esc(r.opp) + "</span>") + td(r.gsis_id ? esc(r.kicker) + (r.fg_att_season < 8 ? ' <span class="muted">small sample</span>' : "") : '<span class="muted">no kicker found</span>') +
+    td(pill(r.fg_att_season >= 1 ? r.grade : null), 1) + td(venue(r)) + td(pct0(r.make_35), 1) + td(pct0(r.make_45), 1) + td(pct0(r.make_55), 1) +
+    td(n2(r.proj_fg_att) + ' <span class="muted">(' + n1(r.team_fg_pg) + " + " + n1(r.opp_fg_allowed_pg) + ")</span>", 1) + td(pct0(r.proj_make), 1) + td(n1(r.proj_fg_pts), 1) + td("<b>" + n1(r.proj_pts) + "</b>", 1) + "</tr>");
+  $("games").innerHTML = body.length ? tbl(head, body, [2, 4, 5, 6, 7, 8, 9, 10], true) : '<div class="muted">No games for week ' + wk + ' in data/k_matchups.csv. If this week should have games, run Actions &gt; Build kicker grades &gt; Run workflow and refresh.</div>';
+}
+
+async function init() {
+  try { M = (await loadCSV("data/k_matchups.csv")).map(conv); } catch (e) { M = []; }
+  if (!M.length) { $("games").innerHTML = '<div class="muted">No kicker matchups yet. Run Actions &gt; Build kicker grades &gt; Run workflow, then refresh.</div>'; return; }
+  const weeks = Array.from(new Set(M.map(r => r.week))).sort((a, b) => a - b);
+  let today = new Date().toISOString().slice(0, 10);
+  try { today = new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York" }).format(new Date()); } catch (e) {}
+  $("gweek").innerHTML = weeks.map(w => "<option>" + w + "</option>").join("");
+  const next = weeks.filter(w => M.some(r => r.week === w && r.gameday >= today));
+  $("gweek").value = String(next.length ? next[0] : weeks[0]);
+  $("gweek").addEventListener("change", drawGames);
+  $("sort").addEventListener("change", drawGames);
+  drawGames();
+}
+init();
+</script>
+</body>
+</html>
