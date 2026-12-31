@@ -65,7 +65,8 @@ table.stack td:first-child{font-weight:600}
     <h3>How to read this</h3>
     <ul class="notes">
       <li><b>Kicker and grade.</b> The kicker who attempted the most kicks for the team in its latest game with a kick, and his grade this season. A grade on fewer than 8 attempts is marked small sample.</li>
-      <li><b>Venue.</b> Dome, or the surface and the weather. If the games file has no posted forecast, temperature and wind are that stadium's average for outdoor games at this time of year and are marked typical. They are not a forecast, so check the real one before game day.</li>
+      <li><b>Venue and weather.</b> Dome, or the surface and the forecast for kickoff: temperature, sustained wind, gusts when they are 20 mph or more, and rain or snow chance when it is 30% or more. The forecast is the same one the Home page uses. Games further out use an Open-Meteo forecast, which can read a little windier. If neither exists, it shows that stadium's typical weather and says so. Roofs marked dome are the stadium's usual setting, so a retractable roof can still be open on game day.</li>
+      <li><b>Wind and gusts.</b> The make chances use sustained wind, the same measure the history is graded on. Gusts are shown but not used, so in a game with big gusts, lean a little lower than the number.</li>
       <li><b>Chance from 35, 45 and 55 yards.</b> The odds a kick from that distance goes in at this venue in those conditions, with his skill added in (shrunk toward average, because a season is only about 30 kicks).</li>
       <li><b>Projected attempts.</b> The average of how many field goals his team attempts per game and how many this opponent's defense allows per game this season. Teams that stall in the red zone, and defenses that make them stall, produce more field goals.</li>
       <li><b>Projected points.</b> Projected attempts times the make chance at his average distance times 3, plus projected extra points at the league rate. It is a plain estimate, not a betting line, and it does not know about injuries, game script or the total.</li>
@@ -112,25 +113,26 @@ function pill(g) {
   const c = g >= 80 ? "g5" : g >= 66 ? "g4" : g >= 54 ? "g3" : g >= 44 ? "g2" : "g1";
   return '<span class="g ' + c + '">' + g + "</span>";
 }
-const TEXTF = ["game_id", "gameday", "team", "opp", "gsis_id", "kicker", "roof", "surface"];
+const TEXTF = ["game_id", "gameday", "team", "opp", "gsis_id", "kicker", "roof", "surface", "wx_source", "conditions"];
 const conv = r => { Object.keys(r).forEach(k => { if (TEXTF.indexOf(k) < 0) r[k] = num(r[k]); }); return r; };
 let M = [];
 
 function venue(r) {
-  const dome = r.roof === "dome" || r.roof === "closed";
-  if (dome) return "Dome";
-  const surf = r.surface ? r.surface.replace("fieldturf", "turf").replace("sportturf", "turf") : "outdoors";
-  const wx = (have(r.temp) ? Math.round(r.temp) + "&deg;F" : "") + (have(r.wind) ? ", wind " + Math.round(r.wind) + " mph" : "");
-  return esc(surf) + (wx ? " &middot; " + wx : "") + (r.typical ? ' <span class="muted">typical</span>' : "");
+  if (r.roof === "dome" || r.roof === "closed" || r.wx_source === "dome") return "Dome";
+  const surf = r.surface ? r.surface.replace("fieldturf", "turf").replace("sportturf", "turf").replace("matrixturf", "turf").replace("a_turf", "turf").replace("astroturf", "turf") : "outdoors";
+  const wx = (have(r.temp) ? Math.round(r.temp) + "&deg;F" : "") + (have(r.wind) ? ", wind " + Math.round(r.wind) + " mph" : "") + (have(r.gust) && r.gust >= 20 ? " (gusts " + Math.round(r.gust) + ")" : "");
+  const cond = (r.conditions ? esc(r.conditions) : "") + (have(r.precip) && r.precip >= 30 ? " " + Math.round(r.precip) + "% rain or snow" : "");
+  const src = r.wx_source === "typical" ? ' <span class="muted">typical for this stadium, not a forecast</span>' : r.wx_source === "open-meteo" ? ' <span class="muted">forecast (Open-Meteo)</span>' : r.wx_source ? ' <span class="muted">forecast</span>' : "";
+  return esc(surf) + (wx ? " &middot; " + wx : "") + (cond ? " &middot; " + cond : "") + src;
 }
 
 function drawGames() {
   const wk = +$("gweek").value, sort = $("sort").value;
   const rows = M.filter(r => r.week === wk);
   if (sort !== "game") rows.sort((a, b) => (b[sort] === null ? -1e9 : b[sort]) - (a[sort] === null ? -1e9 : a[sort]));
-  const typ = rows.some(r => r.typical);
-  $("gnote").textContent = "Week " + wk + ". " + rows.length / 2 + " games." + (typ ? " Outdoor weather shown as typical for the stadium and time of year, not a forecast." : "") + " What each column means is in the box below.";
-  const head = ["Game", "Kicker", "Grade", "Venue", "From 35 yds", "From 45 yds", "From 55 yds", "Projected FG attempts", "Make chance", "Projected FG pts", "Projected total pts"];
+  const typ = rows.some(r => r.wx_source === "typical" || (!r.wx_source && r.typical)), om = rows.some(r => r.wx_source === "open-meteo");
+  $("gnote").textContent = "Week " + wk + ". " + rows.length / 2 + " games." + (om ? " Games more than about a week out use an Open-Meteo forecast until the hub's own forecast covers them." : "") + (typ ? " Some outdoor games have no forecast yet and show the stadium's typical weather instead." : "") + " What each column means is in the box below.";
+  const head = ["Game", "Kicker", "Grade", "Venue and weather", "From 35 yds", "From 45 yds", "From 55 yds", "Projected FG attempts", "Make chance", "Projected FG pts", "Projected total pts"];
   const body = rows.map(r => "<tr>" + td(esc(r.team) + ' <span class="muted">' + (r.home ? "vs " : "at ") + esc(r.opp) + "</span>") + td(r.gsis_id ? esc(r.kicker) + (r.fg_att_season < 8 ? ' <span class="muted">small sample</span>' : "") : '<span class="muted">no kicker found</span>') +
     td(pill(r.fg_att_season >= 1 ? r.grade : null), 1) + td(venue(r)) + td(pct0(r.make_35), 1) + td(pct0(r.make_45), 1) + td(pct0(r.make_55), 1) +
     td(n2(r.proj_fg_att) + ' <span class="muted">(' + n1(r.team_fg_pg) + " + " + n1(r.opp_fg_allowed_pg) + ")</span>", 1) + td(pct0(r.proj_make), 1) + td(n1(r.proj_fg_pts), 1) + td("<b>" + n1(r.proj_pts) + "</b>", 1) + "</tr>");
