@@ -1,7 +1,9 @@
 """Kicker grades, and the kicker matchup table for upcoming games.
 
 Everything comes from free nflverse data (play-by-play for field goals, extra points and kickoffs, the games file for
-roof, wind and temperature, the players file for names). Nothing is charted by hand.
+roof, wind and temperature, the players file for names). Weather for upcoming games comes from the hub's own forecast
+file (data/game_context.csv, the same one the Home page uses), then the free Open-Meteo forecast, then the stadium's
+average for the time of year. Nothing is charted by hand.
 
 How a field goal is judged: a logistic curve is fitted on every field goal in the loaded seasons, using distance, wind,
 cold, dome, and Denver's altitude. That gives each attempt an expected chance of going through. A kicker's field goal
@@ -17,6 +19,7 @@ If a source cannot be loaded the existing files are left untouched.
 """
 import csv
 import io
+import json
 import math
 import sys
 from collections import Counter, defaultdict
@@ -27,6 +30,8 @@ from fetch_splits import GAMES_URL, YEARS_BACK, current_season, get, norm_team, 
 OUT_GAMES = "data/grades_k_games.csv"
 OUT_SEASONS = "data/grades_k_seasons.csv"
 OUT_MATCH = "data/k_matchups.csv"
+HUB_WEATHER = "data/game_context.csv"
+ESPN_TEAM = {"WSH": "WAS", "LAR": "LA", "JAC": "JAX", "OAK": "LV", "SD": "LAC", "STL": "LA"}
 
 LONG = 45                      # a "long" field goal is this many yards or more
 MIN_SEASON_FG = 15             # field goal attempts for a full-sample season
@@ -305,35 +310,106 @@ def load_games_file():
     return rows
 
 
+def load_hub_weather():
+    """The hub's own forecast for upcoming games, keyed by (away team, home team). Empty if the file is missing."""
+    out = {}
+    try:
+        with open(HUB_WEATHER, newline="", encoding="utf-8") as f:
+            for r in csv.DictReader(f):
+                if "SCHEDULED" not in (r.get("status") or "SCHEDULED"):
+                    continue
+                away = norm_team(ESPN_TEAM.get(r.get("away", ""), r.get("away", "")))
+                home = norm_team(ESPN_TEAM.get(r.get("home", ""), r.get("home", "")))
+                out[(away, home)] = {"indoor": (r.get("indoor") or "").strip().upper() == "Y", "temp": to_float(r.get("temp_f")),
+                                     "wind": to_float(r.get("wind_mph")), "gust": to_float(r.get("gust_mph")),
+                                     "precip": to_float(r.get("precip_prob")), "conditions": (r.get("conditions") or "").strip()}
+    except (OSError, csv.Error) as e:
+        print("  hub weather file not used (%s)" % str(e)[:80])
+    return out
+
+
 def month_gap(a, b):
     d = abs(a - b)
     return min(d, 12 - d)
 
 
-def venue_conditions(games, home, gameday, this, upcoming_row):
-    """Roof, temperature and wind for an upcoming game. A posted forecast is used if the file has one; otherwise the
-    average for that stadium's outdoor games in the same part of the year (flagged typical)."""
+# stadium latitude and longitude, by home team, for the weather forecast
+STADIUMS = {
+    "ARI": (33.5276, -112.2626), "ATL": (33.7554, -84.4009), "BAL": (39.2780, -76.6227), "BUF": (42.7738, -78.7870),
+    "CAR": (35.2258, -80.8528), "CHI": (41.8623, -87.6167), "CIN": (39.0955, -84.5161), "CLE": (41.5061, -81.6995),
+    "DAL": (32.7473, -97.0945), "DEN": (39.7439, -105.0201), "DET": (42.3400, -83.0456), "GB": (44.5013, -88.0622),
+    "HOU": (29.6847, -95.4107), "IND": (39.7601, -86.1639), "JAX": (30.3239, -81.6373), "KC": (39.0489, -94.4839),
+    "LV": (36.0909, -115.1833), "LAC": (33.9535, -118.3392), "LA": (33.9535, -118.3392), "MIA": (25.9580, -80.2389),
+    "MIN": (44.9738, -93.2575), "NE": (42.0909, -71.2643), "NO": (29.9511, -90.0812), "NYG": (40.8135, -74.0745),
+    "NYJ": (40.8135, -74.0745), "PHI": (39.9008, -75.1675), "PIT": (40.4468, -80.0158), "SF": (37.4030, -121.9697),
+    "SEA": (47.5952, -122.3316), "TB": (27.9759, -82.5033), "TEN": (36.1665, -86.7713), "WAS": (38.9076, -76.8645),
+}
+_FORECASTS = {}
+
+
+def fetch_forecast(team, day, kickoff):
+    """Average temperature (F) and wind (mph) from kickoff to three hours later, from the free Open-Meteo forecast.
+    Returns None if the game is too far out, the stadium is unknown or the call fails."""
+    pt = STADIUMS.get(team)
+    if not pt or not day:
+        return None
+    key = (team, day)
+    if key not in _FORECASTS:
+        url = ("https://api.open-meteo.com/v1/forecast?latitude=%s&longitude=%s&hourly=temperature_2m,wind_speed_10m"
+               "&temperature_unit=fahrenheit&wind_speed_unit=mph&timezone=America%%2FNew_York&start_date=%s&end_date=%s" % (pt[0], pt[1], day, day))
+        try:
+            h = json.loads(get(url).decode("utf-8"))["hourly"]
+            _FORECASTS[key] = list(zip(h["time"], h["temperature_2m"], h["wind_speed_10m"]))
+        except Exception as e:
+            print("  no forecast for %s on %s (%s)" % (team, day, str(e)[:60]))
+            _FORECASTS[key] = None
+    rows = _FORECASTS[key]
+    if not rows:
+        return None
+    try:
+        hr = int((kickoff or "13:00")[:2])
+    except ValueError:
+        hr = 13
+    sel = [(t, w) for ts, t, w in rows if ts[11:13].isdigit() and hr <= int(ts[11:13]) <= hr + 3 and t is not None and w is not None]
+    if not sel:
+        return None
+    return sum(t for t, _ in sel) / len(sel), sum(w for _, w in sel) / len(sel)
+
+
+def venue_conditions(games, home, gameday, this, upcoming_row, hub=None):
+    """Roof, temperature and wind for an upcoming game. Order of preference: the hub's own forecast file, then values
+    posted in the games file, then the Open-Meteo forecast for kickoff time, then the average for that stadium's outdoor
+    games in the same part of the year. 'source' says which one was used."""
     hist = [g for g in games if g["home_team"] == home and (to_float(g.get("season")) or 0) >= this - YEARS_BACK and g.get("home_score") not in (None, "")]
     roofs = Counter((g.get("roof") or "").strip().lower() for g in hist if (g.get("roof") or "").strip())
     roof = roofs.most_common(1)[0][0] if roofs else ((upcoming_row.get("roof") or "").strip().lower() or "outdoors")
-    dome = roof in ("dome", "closed")
     surfaces = Counter((g.get("surface") or "").strip().lower() for g in hist if (g.get("surface") or "").strip())
     surface = (upcoming_row.get("surface") or "").strip().lower() or (surfaces.most_common(1)[0][0] if surfaces else "")
-    if dome:
-        return {"roof": roof, "dome": True, "temp": None, "wind": None, "typical": 0, "surface": surface}
+    base = {"roof": roof, "surface": surface, "gust": None, "precip": None, "conditions": ""}
+    h = (hub or {}).get((upcoming_row.get("away_team"), home))
+    if h and h["indoor"]:
+        return dict(base, dome=True, temp=None, wind=None, typical=0, forecast=0, source="dome", roof="dome")
+    if h and h["temp"] is not None and h["wind"] is not None:
+        return dict(base, dome=False, temp=h["temp"], wind=h["wind"], gust=h["gust"], precip=h["precip"], conditions=h["conditions"],
+                    typical=0, forecast=1, source="hub forecast", roof="outdoors" if roof in ("dome", "closed") else roof)
+    if roof in ("dome", "closed"):
+        return dict(base, dome=True, temp=None, wind=None, typical=0, forecast=0, source="dome")
     t, w = to_float(upcoming_row.get("temp")), to_float(upcoming_row.get("wind"))
     if t is not None and w is not None:
-        return {"roof": roof, "dome": False, "temp": t, "wind": w, "typical": 0, "surface": surface}
+        return dict(base, dome=False, temp=t, wind=w, typical=0, forecast=1, source="games file")
+    fc = fetch_forecast(home, gameday, upcoming_row.get("gametime"))
+    if fc:
+        return dict(base, dome=False, temp=fc[0], wind=fc[1], typical=0, forecast=1, source="open-meteo")
     month = int(gameday[5:7]) if gameday and len(gameday) >= 7 else 12
     near = [g for g in hist if (g.get("roof") or "").strip().lower() in ("outdoors", "open", "")
             and (g.get("gameday") or "")[5:7].isdigit() and month_gap(int(g["gameday"][5:7]), month) <= 1]
     ts = [to_float(g.get("temp")) for g in near if to_float(g.get("temp")) is not None]
     ws = [to_float(g.get("wind")) for g in near if to_float(g.get("wind")) is not None]
-    return {"roof": roof, "dome": False, "temp": sum(ts) / len(ts) if ts else None, "wind": sum(ws) / len(ws) if ws else None,
-            "typical": 1, "surface": surface}
+    return dict(base, dome=False, temp=sum(ts) / len(ts) if ts else None, wind=sum(ws) / len(ws) if ws else None,
+                typical=1, forecast=0, source="typical")
 
 
-def build_matchups(this, plays, season_rows, model, xp_rate, games, names):
+def build_matchups(this, plays, season_rows, model, xp_rate, games, names, hub=None):
     done = [g for g in games if g.get("season") == str(this) and g.get("home_score") not in (None, "")]
     todo = [g for g in games if g.get("season") == str(this) and g.get("home_score") in (None, "")]
     if not todo:
@@ -367,7 +443,7 @@ def build_matchups(this, plays, season_rows, model, xp_rate, games, names):
     out = []
     for g in todo:
         gd = g.get("gameday") or ""
-        cond = venue_conditions(games, g["home_team"], gd, this, g)
+        cond = venue_conditions(games, g["home_team"], gd, this, g, hub)
         for team, opp, is_home in ((g["home_team"], g["away_team"], 1), (g["away_team"], g["home_team"], 0)):
             gp_t, gp_o = max(played[team], 1), max(played[opp], 1)
             fg_pg = fg_for[team] / gp_t if played[team] else lg_fg
@@ -391,7 +467,8 @@ def build_matchups(this, plays, season_rows, model, xp_rate, games, names):
                 "season": this, "week": g.get("week"), "game_id": g.get("game_id"), "gameday": gd, "team": team, "opp": opp, "home": is_home,
                 "gsis_id": kid, "kicker": names.get(kid) or (kr["name"] if kr else ""), "grade": kr["grade"] if kr else "",
                 "fg_att_season": att, "fg_pct": kr["fg_pct"] if kr else "", "avg_dist": dist,
-                "roof": cond["roof"], "surface": cond["surface"], "temp": cond["temp"], "wind": cond["wind"], "typical": cond["typical"],
+                "roof": cond["roof"], "surface": cond["surface"], "temp": cond["temp"], "wind": cond["wind"], "typical": cond["typical"], "forecast": cond["forecast"], "wx_source": cond["source"],
+                "gust": cond["gust"], "precip": cond["precip"], "conditions": cond["conditions"],
                 "team_fg_pg": fg_pg, "opp_fg_allowed_pg": ag_pg, "proj_fg_att": att_proj,
                 "make_35": mk(35), "make_45": mk(45), "make_55": mk(55), "proj_make": mp,
                 "proj_fg_pts": att_proj * mp * 3, "proj_xp_att": xp_proj, "proj_xp_pts": xp_proj * xp_rate,
@@ -401,7 +478,7 @@ def build_matchups(this, plays, season_rows, model, xp_rate, games, names):
 
 
 MATCH_COLS = ["season", "week", "game_id", "gameday", "team", "opp", "home", "gsis_id", "kicker", "grade", "fg_att_season", "fg_pct",
-              "avg_dist", "roof", "surface", "temp", "wind", "typical", "team_fg_pg", "opp_fg_allowed_pg", "proj_fg_att",
+              "avg_dist", "roof", "surface", "temp", "wind", "typical", "forecast", "wx_source", "gust", "precip", "conditions", "team_fg_pg", "opp_fg_allowed_pg", "proj_fg_att",
               "make_35", "make_45", "make_55", "proj_make", "proj_fg_pts", "proj_xp_att", "proj_xp_pts", "proj_pts"]
 
 
@@ -490,7 +567,7 @@ def main():
 
     try:
         games = load_games_file()
-        m = build_matchups(this, plays, season_rows, model, xp_now, games, names)
+        m = build_matchups(this, plays, season_rows, model, xp_now, games, names, load_hub_weather())
         if m:
             m.sort(key=lambda r: (int(float(r["week"] or 0)), r["gameday"], r["game_id"] or "", -r["home"]))
             write_csv(OUT_MATCH, [rounded(r) for r in m], MATCH_COLS)
