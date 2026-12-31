@@ -141,7 +141,7 @@ const TEXTF = ["gsis_id", "name", "team", "sample", "opp", "game_id"];
 const conv = r => { Object.keys(r).forEach(k => { if (TEXTF.indexOf(k) < 0) r[k] = num(r[k]); }); return r; };
 
 const RBAR = [["g_sack", "Sack rate (adjusted)", r => pct(r.adj_sack)], ["g_hit", "QB hit rate (adjusted)", r => pct(r.adj_hit)], ["g_press", "Pressure rate (adjusted)", r => pct(r.adj_press)], ["g_pe", "EPA taken away by sacks and hits", r => sgn2(r.adj_pe)]];
-let UNIT = [], UG = [], PL = [], PG = [], RUSH = [], RUND = [], GAMES = [], SEL = "";
+let UNIT = [], UG = [], PL = [], PG = [], RUSH = [], RUND = [], GAMES = [], PEN = {}, PENSPLIT = false, SEL = "";
 
 const have = v => v !== null && v !== undefined;
 const latest = () => Math.max.apply(null, UNIT.map(r => r.season));
@@ -157,6 +157,31 @@ const edgeOf = (a, b) => (!have(a) || !have(b) ? null : { e: a - b, label: a - b
 const edgeTxt = e => (e ? (e.e >= 0 ? "+" : "") + e.e + ' <span class="muted">' + e.label + "</span>" : "-");
 const lastName = n => { const p = String(n).split(" ").filter(x => !/^(jr\.?|sr\.?|ii|iii|iv|v)$/i.test(x)); return p[p.length - 1] || n; };
 const rk = r => (r && r.rank ? ' <span class="muted">#' + r.rank + "</span>" : "");
+
+const sg1 = v => { const r = Math.round(v * 10) / 10; return (r >= 0 ? "+" : "") + (r === 0 ? 0 : r).toFixed(1); };
+/* penalties in one game, both teams together, from data/dash_penalties.csv */
+function crewOf(g) {
+  const rows = PEN[g.game_id];
+  if (!rows || rows.length < 2) return null;
+  const sum = k => rows.reduce((a, r) => a + r[k], 0);
+  return { off: sum("off_flags"), def: sum("def_flags") };
+}
+function crewAvg(gs) {
+  let n = 0, o = 0, d = 0;
+  gs.forEach(g => { const c = crewOf(g); if (c) { n++; o += c.off; d += c.def; } });
+  return { n, off: n ? o / n : null, def: n ? d / n : null };
+}
+/* how one referee's crews flag offenses and defenses per game over the last three seasons, against the league */
+function refCell(g, season) {
+  if (!g.referee) return '<span class="muted">not assigned yet</span>';
+  if (!Object.keys(PEN).length) return esc(g.referee) + '<div class="muted">penalty data not built yet (run Build referee penalty data)</div>';
+  if (!PENSPLIT) return esc(g.referee) + '<div class="muted">penalty data needs one refresh to split offense and defense (run Build referee penalty data)</div>';
+  const played = x => x.away_score !== "" && +x.season >= season - 2;
+  const mine = crewAvg(GAMES.filter(x => x.referee === g.referee && played(x))), lg = crewAvg(GAMES.filter(played));
+  if (!mine.n || !lg.n) return esc(g.referee) + '<div class="muted">no games on record</div>';
+  const part = (label, a, b) => label + " " + a.toFixed(1) + " (" + sg1(a - b) + ")";
+  return esc(g.referee) + '<div class="muted">' + part("Offensive penalties", mine.off, lg.off) + "<br>" + part("Defensive penalties", mine.def, lg.def) + "<br>" + mine.n + " games" + (mine.n < 8 ? ", a small sample" : "") + "</div>";
+}
 
 function l4(team, season, key, wkey, before) {
   const gs = UG.filter(g => g.team === team && g.season === season && (before === undefined || g.week < before)).sort((a, b) => b.week - a.week).slice(0, 4);
@@ -227,8 +252,8 @@ function drawGames() {
   const wk = +$("gweek").value;
   const gs = GAMES.filter(g => g.season === String(season) && +g.week === wk && g.game_type === "REG");
   const played = gs.some(g => g.away_score !== "");
-  $("gnote").textContent = "Season " + season + ", week " + wk + (played ? " (some games already played)" : "") + ". Pass edge is the line's Pass blocking grade minus the opposing pass rush grade, run edge is Run blocking minus the run defense grade: 10 or more favors the line, -10 or less favors the defense. That rule of thumb has not been tested against results. Likely five are the linemen with the most snaps in the team's last game before this week, with their season grade; \"new\" means he was not in the five the game before, and \"out since\" lists who dropped out. Check the inactives before relying on it. Pick a line and a defense in the next card for the detail.";
-  const head = ["Game", "Line", "Pass blocking", "Pass rush faced", "Pass edge", "Run blocking", "Run defense faced", "Run edge", "Likely five (season grade)", "Spread / total"];
+  $("gnote").textContent = "Season " + season + ", week " + wk + (played ? " (some games already played)" : "") + ". Pass edge is the line's Pass blocking grade minus the opposing pass rush grade, run edge is Run blocking minus the run defense grade: 10 or more favors the line, -10 or less favors the defense. That rule of thumb has not been tested against results. Likely five are the linemen with the most snaps in the team's last game before this week, with their season grade; \"new\" means he was not in the five the game before, and \"out since\" lists who dropped out. Check the inactives before relying on it. Referee is the head referee the NFL has assigned. The numbers under his name are how many penalties his crews have called on offenses and on defenses per game over the last three seasons, both teams combined, with the difference from the league average in brackets; they are tendencies, not official totals, and a few games swing them. The NFL announces crews during the week, so \"not assigned yet\" early in the week is normal: run the Dashboard workflow later in the week to fill it. Pick a line and a defense in the next card for the detail.";
+  const head = ["Game", "Line", "Pass blocking", "Pass rush faced", "Pass edge", "Run blocking", "Run defense faced", "Run edge", "Likely five (season grade)", "Spread / total", "Referee"];
   const rows = [];
   gs.forEach(g => {
     const away = g.away, home = g.home;
@@ -240,7 +265,7 @@ function drawGames() {
       const pe = okU && rs && rs.sample === "full" ? edgeOf(u.pass_grade, rs.rush_grade) : null, re = okU && rd && rd.sample === "full" ? edgeOf(u.run_grade, rd.run_grade) : null;
       rows.push("<tr>" + td(first ? esc(away) + " at " + esc(home) : '<span class="muted">same game</span>') + td(esc(p[0]) + (u && u.rank ? ' <span class="muted">#' + u.rank + "</span>" : "")) + td(pill(okU ? u.pass_grade : null), 1) +
         td(esc(p[1]) + " " + (rs && rs.sample === "full" ? pill(rs.rush_grade) + rk(rs) : '<span class="muted">-</span>'), 1) + td(edgeTxt(pe), 1) + td(pill(okU ? u.run_grade : null), 1) +
-        td(esc(p[1]) + " " + (rd && rd.sample === "full" ? pill(rd.run_grade) + (rd.run_rank ? ' <span class="muted">#' + rd.run_rank + "</span>" : "") : '<span class="muted">-</span>'), 1) + td(edgeTxt(re), 1) + td(startersTxt(starters(p[0], season, wk))) + td(first ? esc(line) : "", 1) + "</tr>");
+        td(esc(p[1]) + " " + (rd && rd.sample === "full" ? pill(rd.run_grade) + (rd.run_rank ? ' <span class="muted">#' + rd.run_rank + "</span>" : "") : '<span class="muted">-</span>'), 1) + td(edgeTxt(re), 1) + td(startersTxt(starters(p[0], season, wk))) + td(first ? esc(line) : "", 1) + td(first ? refCell(g, season) : "") + "</tr>");
       first = false;
     });
   });
@@ -301,6 +326,7 @@ async function init() {
   try { PL = (await loadCSV("data/grades_olp_seasons.csv")).map(conv); } catch (e) { PL = []; }
   try { PG = (await loadCSV("data/grades_olp_games.csv")).map(conv); } catch (e) { PG = []; }
   try { GAMES = await loadCSV("data/dash_games.csv"); } catch (e) { GAMES = []; }
+  try { (await loadCSV("data/dash_penalties.csv")).forEach(r => { Object.keys(r).forEach(k => { if (k !== "game_id" && k !== "team") r[k] = num(r[k]) || 0; }); (PEN[r.game_id] = PEN[r.game_id] || []).push(r); }); PENSPLIT = Object.keys(PEN).some(k => "off_flags" in PEN[k][0]); } catch (e) { PEN = {}; }
   const seasons = Array.from(new Set(RUSH.map(r => r.season))).sort((a, b) => b - a);
   $("season").innerHTML = seasons.map(s => "<option>" + s + "</option>").join("");
   const cur = latest(), teams = UNIT.filter(r => r.season === cur).map(r => r.team).sort();
