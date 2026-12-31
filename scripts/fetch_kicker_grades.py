@@ -38,10 +38,10 @@ MIN_SEASON_FG = 15             # field goal attempts for a full-sample season
 MIN_GAME_FG = 2                # field goal attempts for a full-sample game
 # metric key, component grade column, volume column, weight in the overall grade
 METRICS = [
-    ("fg_oe", "g_fgoe", "fg_att", 50),
-    ("fg_long", "g_long", "long_att", 15),
-    ("xp_oe", "g_xp", "xp_att", 10),
-    ("ko_epa", "g_ko", "ko_n", 25),
+    ("fg_oe", "g_fgoe", "fg_att", 60),
+    ("fg_long", "g_long", "long_att", 25),
+    ("xp_oe", "g_xp", "xp_att", 5),
+    ("ko_epa", "g_ko", "ko_n", 10),
 ]
 # how many attempts a row needs before it helps set the average and spread for that metric
 REF_MIN = {
