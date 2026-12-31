@@ -518,4 +518,40 @@ function draw() {
   else if (TAB === "teams") renderTeams();
   else if (TAB === "league") renderLeague();
   else if (TAB === "refs") renderRefs();
-  else loadPlayers().then(() => { playerHits(); if (PSEL) renderPlayer(PSEL); else $("pOut").innerHTML =
+  else loadPlayers().then(() => { playerHits(); if (PSEL) renderPlayer(PSEL); else $("pOut").innerHTML = '<div class="muted">Search a player above to see season-by-season numbers, splits by weather, surface, home or away, and a game log.</div>'; });
+}
+async function init() {
+  try { G = (await loadCSV("data/dash_games.csv")).map(prep); } catch (e) { G = []; }
+  if (!G.length) { $("note").textContent = "The dashboard data has not been built yet. In GitHub, open Actions > Build dashboard data > Run workflow, wait for the green check, then refresh this page."; return; }
+  G.forEach(g => { GBY[g.game_id] = g; });
+  const seasons = Array.from(new Set(G.map(g => g.season))).sort((a, b) => b - a);
+  const latest = (G.filter(g => g.played).map(g => g.season).sort((a, b) => b - a))[0] || seasons[0];
+  $("season").innerHTML = '<option value="">All seasons</option>' + seasons.map(y => '<option value="' + y + '"' + (y === latest ? " selected" : "") + ">" + y + "</option>").join("");
+  const teams = Array.from(new Set(G.map(g => g.home).concat(G.map(g => g.away)))).sort();
+  $("gTeam").innerHTML = '<option value="">All teams</option>' + teams.map(t => "<option>" + esc(t) + "</option>").join("");
+  $("tTeam").innerHTML = '<option value="">Pick a team</option>' + teams.map(t => "<option>" + esc(t) + "</option>").join("");
+  let wk = '<option value="">All weeks</option>';
+  for (let i = 1; i <= 22; i++) wk += "<option>" + i + "</option>";
+  $("gWeek").innerHTML = wk;
+  const rc = {};
+  G.forEach(g => { if (g.referee) rc[g.referee] = (rc[g.referee] || 0) + 1; });
+  $("ref").innerHTML = '<option value="">Any</option>' + Object.keys(rc).sort().map(r => "<option>" + esc(r) + "</option>").join("");
+  const reset = () => { GLIMIT = 60; draw(); };
+  ["season", "gtype", "gTeam", "gWeek", "tTeam", "lSurf", "lRoof", "lWind", "lTemp", "ref", "rSort", "rMin"].forEach(id => $(id).addEventListener("change", reset));
+  $("pq").addEventListener("input", playerHits);
+  document.body.addEventListener("click", ev => {
+    const t = ev.target instanceof HTMLElement ? ev.target : null;
+    if (!t) return;
+    const tab = t.closest("[data-tab]"), rf = t.closest("[data-ref]"), row = t.closest("[data-gid]"), hit = t.closest("[data-pid]");
+    if (tab) setTab(tab.dataset.tab);
+    else if (rf) { $("ref").value = rf.dataset.ref; draw(); }
+    else if (hit) renderPlayer(hit.dataset.pid);
+    else if (row) gameDetail(row.dataset.gid);
+    else if (t.id === "gMore") { GLIMIT += 60; renderGames(); }
+  });
+  setTab(lsGet("hubDashTab"));
+}
+init();
+</script>
+</body>
+</html>
