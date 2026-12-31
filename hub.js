@@ -1,7 +1,8 @@
 /* Shared by every page: the top menu, phone-friendly layout and the "Details" switch.
    Pages only need <script src="hub.js" defer></script> in their <head>. */
 (function () {
-  var PAGES = [["index.html", "Home"], ["lineup.html", "My lineup"], ["bets.html", "Bets"], ["parlay.html", "Parlays"], ["player.html", "Props"], ["dashboard.html", "Dashboard"], ["weekly.html", "Weekly"], ["projections.html", "Projections"], ["grades.html", "Grades"], ["matchups_ol.html", "OL matchups"], ["matchups_wr.html", "WR matchups"], ["matchups_te.html", "TE matchups"]];
+  var PAGES = [["index.html", "Home"], ["lineup.html", "My lineup"], ["bets.html", "Bets"], ["parlay.html", "Parlays"], ["player.html", "Props"], ["dashboard.html", "Dashboard"], ["weekly.html", "Weekly"], ["projections.html", "Projections"], ["grades.html", "Grades"], ["matchups.html", "Matchups"]];
+  var POS = [["matchups.html", "QB"], ["matchups_rb.html", "RB"], ["matchups_wr.html", "WR"], ["matchups_te.html", "TE"], ["matchups_ol.html", "OL"]];
   var CSS = [
     ".hubnav{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:4px;overflow-x:auto;padding:8px 12px;background:var(--card);border-bottom:1px solid var(--line);-webkit-overflow-scrolling:touch}",
     ".hubnav a{flex:0 0 auto;padding:8px 14px;border-radius:999px;text-decoration:none;font-weight:600;font-size:14px;color:var(--muted);white-space:nowrap}",
@@ -20,6 +21,10 @@
     ".hubwin button{min-height:34px;padding:4px 12px;font-size:13px;background:var(--card);color:var(--accent);border:1px solid var(--line);border-radius:999px;font-weight:600;cursor:pointer}",
     ".hubwin button[aria-pressed=true]{background:var(--accent);color:var(--bg);border-color:var(--accent)}",
     ".hubwin .wn{flex-basis:100%;font-size:12.5px;color:var(--muted)}",
+    ".hubpos{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px}",
+    ".hubpos .wl{font-size:13px;font-weight:600;color:var(--muted);margin-right:2px}",
+    ".hubpos a{display:inline-flex;align-items:center;min-height:38px;padding:4px 16px;font-size:14px;background:var(--card);color:var(--accent);border:1px solid var(--line);border-radius:999px;font-weight:600;text-decoration:none}",
+    ".hubpos a.here{background:var(--accent);color:var(--bg);border-color:var(--accent)}",
     ".hubnote{padding:12px 14px;border-radius:10px;background:var(--q-bg);color:var(--q);font-size:14px;line-height:1.4}",
     "@media (max-width:640px){",
     "  .wrap{padding:12px 12px 56px !important;gap:14px !important}",
@@ -72,10 +77,38 @@
     var nav = document.createElement("nav");
     nav.className = "hubnav";
     nav.setAttribute("aria-label", "Main menu");
+    var onMatch = /^matchups(_[a-z]+)?\.html$/.test(here);
+    if (onMatch) ls("hubMatchPos", here);
+    var lastPos = ls("hubMatchPos");
+    if (!POS.some(function (q) { return q[0] === lastPos; })) lastPos = "matchups.html";
     nav.innerHTML = PAGES.map(function (p) {
-      return '<a href="' + p[0] + '"' + (p[0] === here ? ' class="here" aria-current="page"' : "") + ">" + p[1] + "</a>";
+      var href = p[0] === "matchups.html" ? lastPos : p[0], on = p[0] === "matchups.html" ? onMatch : p[0] === here;
+      return '<a href="' + href + '"' + (on ? ' class="here" aria-current="page"' : "") + ">" + p[1] + "</a>";
     }).join("") + '<span class="hubsp"></span><button class="hubref" type="button" title="Get the newest data">Refresh</button><button class="hubadv" hidden type="button"></button>';
     document.body.insertBefore(nav, document.body.firstChild);
+
+    /* ---- Matchups: one tab, with the position as a filter row ---- */
+    if (onMatch) {
+      var mh = document.querySelector(".wrap");
+      if (mh) {
+        var bar = document.createElement("div");
+        bar.className = "hubpos";
+        bar.innerHTML = '<span class="wl">Position:</span>' + POS.map(function (q) {
+          return '<a href="' + q[0] + '"' + (q[0] === here ? ' class="here" aria-current="page"' : "") + ">" + q[1] + "</a>";
+        }).join("");
+        var top = mh.firstElementChild;
+        if (top) {
+          var h = top.querySelector("h1");
+          if (h && h.textContent.trim() === "Matchups") h.textContent = "Quarterback matchups";
+          var kids = Array.prototype.slice.call(top.querySelectorAll(".muted")[0] ? top.querySelectorAll(".muted")[0].childNodes : []);
+          kids.forEach(function (n) {
+            if (n.nodeType === 1 && n.tagName === "A" && /^matchups(_[a-z]+)?\.html/.test(n.getAttribute("href") || "")) n.remove();
+            else if (n.nodeType === 3 && /^[\s\u00b7]*$/.test(n.textContent) && n.textContent.indexOf("\u00b7") >= 0) n.remove();
+          });
+          top.parentNode.insertBefore(bar, top);
+        } else mh.insertBefore(bar, mh.firstChild);
+      }
+    }
 
     var btn = nav.querySelector(".hubadv");
     function setAdv(on) {
