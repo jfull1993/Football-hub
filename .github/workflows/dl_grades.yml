@@ -16,11 +16,13 @@ jobs:
           python-version: "3.12"
       - name: Build edge and interior grades
         run: python scripts/fetch_dl_grades.py
+      - name: Check whether the defensive line grades predict
+        run: python scripts/analyze_dl_predict.py
       - name: Save results
         run: |
           git config user.name "github-actions"
           git config user.email "github-actions@users.noreply.github.com"
-          git add data/grades_edge_games.csv data/grades_edge_seasons.csv data/grades_di_games.csv data/grades_di_seasons.csv
-          git diff --cached --quiet || git commit -m "Update defensive line grades"
+          git add data/grades_edge_games.csv data/grades_edge_seasons.csv data/grades_di_games.csv data/grades_di_seasons.csv data/edge_predict.csv data/di_predict.csv
+          git diff --cached --quiet || git commit -m "Update defensive line grades and prediction check"
           git pull --rebase
           git push
