@@ -1,7 +1,12 @@
 /* Shared by every page: the top menu, phone-friendly layout and the "Details" switch.
    Pages only need <script src="hub.js" defer></script> in their <head>. */
 (function () {
-  var PAGES = [["index.html", "Home"], ["lineup.html", "My lineup"], ["bets.html", "Bets"], ["parlay.html", "Parlays"], ["player.html", "Props"], ["dashboard.html", "Dashboard"], ["weekly.html", "Weekly"], ["projections.html", "Projections"], ["players", "Players"]];
+  var PAGES = [["index.html", "Home"], ["g:bets", "Bets"], ["g:props", "Props"], ["players", "Players"], ["dashboard.html", "Dashboard"]];
+  /* menu tabs that hold several pages behind a View switch */
+  var GROUPS = {
+    bets: [["bets.html", "Bets"], ["weekly.html", "Weekly results"]],
+    props: [["player.html", "Props"], ["projections.html", "Projections"], ["parlay.html", "Parlays"]]
+  };
   var POS = [["matchups.html", "QB"], ["matchups_rb.html", "RB"], ["matchups_wr.html", "WR"], ["matchups_te.html", "TE"], ["matchups_ol.html", "OL"]];
   var POSFILE = { QB: "matchups.html", RB: "matchups_rb.html", WR: "matchups_wr.html", TE: "matchups_te.html", OL: "matchups_ol.html" };
   var GRADEKEY = { QB: "QB", RB: "RB", WR: "WR", TE: "TE", OL: "OLU" }, GRADEPOS = { QB: "QB", RB: "RB", WR: "WR", TE: "TE", OLU: "OL", OLP: "OL" };
@@ -69,8 +74,17 @@
     if (onMatch) ls("hubPos", posNames[here]);
     if (onPlayers) ls("hubView", onMatch ? "matchups" : "grades");
     function matchHref() { return POSFILE[ls("hubPos")] || "matchups.html"; }
+    var grp = "";
+    Object.keys(GROUPS).forEach(function (g) { if (GROUPS[g].some(function (v) { return v[0] === here; })) grp = g; });
+    if (grp) ls("hubView_" + grp, here);
+    function groupHref(g) {
+      var last = ls("hubView_" + g);
+      return GROUPS[g].some(function (v) { return v[0] === last; }) ? last : GROUPS[g][0][0];
+    }
     nav.innerHTML = PAGES.map(function (p) {
-      var href = p[0] === "players" ? (ls("hubView") === "matchups" ? matchHref() : "grades.html") : p[0], on = p[0] === "players" ? onPlayers : p[0] === here;
+      var isG = p[0].indexOf("g:") === 0, g = isG ? p[0].slice(2) : "";
+      var href = p[0] === "players" ? (ls("hubView") === "matchups" ? matchHref() : "grades.html") : isG ? groupHref(g) : p[0];
+      var on = p[0] === "players" ? onPlayers : isG ? grp === g : p[0] === here;
       return '<a href="' + href + '"' + (on ? ' class="here" aria-current="page"' : "") + ">" + p[1] + "</a>";
     }).join("") + '<span class="hubsp"></span><button class="hubref" type="button" title="Get the newest data">Refresh</button><button class="hubadv" hidden type="button"></button>';
     document.body.insertBefore(nav, document.body.firstChild);
@@ -227,6 +241,15 @@
           }
         });
       });
+    }
+    /* ---- Tabs that hold several pages: a View switch at the top ---- */
+    if (host && grp) {
+      var gbar = document.createElement("div");
+      gbar.className = "hubpos";
+      gbar.innerHTML = '<span class="wl">View:</span>' + GROUPS[grp].map(function (v) {
+        return '<a href="' + v[0] + '"' + (v[0] === here ? ' class="here" aria-current="page"' : "") + ">" + v[1] + "</a>";
+      }).join("");
+      host.insertBefore(gbar, host.firstChild);
     }
     if (host && (here === "bets.html" || here === "parlay.html" || here === "player.html")) {
       function note(msg) {
