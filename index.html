@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Football Data Hub</title>
 <script src="hub.js" defer></script>
+<script src="calib.js"></script>
 <style>
 :root{--bg:#f4f6f2;--card:#fff;--ink:#14201a;--muted:#55605a;--line:#d9ded8;--accent:#1f6f4a;--out-bg:#fbe3e0;--out:#8a1f11;--q-bg:#fff0cc;--q:#6b4a00;--ok-bg:#ddf0e4;--ok:#14502f;--gr-bg:#e8ece7;--gr:#34403a}
 @media (prefers-color-scheme:dark){:root{--bg:#101612;--card:#18211b;--ink:#e8efe9;--muted:#a3b0a7;--line:#2c3a31;--accent:#6fcf9b;--out-bg:#4a1d18;--out:#ffb4a8;--q-bg:#4a3a10;--q:#ffd98a;--ok-bg:#173a27;--ok:#9be3b9;--gr-bg:#243029;--gr:#c4d0c8}}
@@ -53,6 +54,7 @@ a.btn{display:inline-block;padding:8px 14px;border-radius:8px;background:var(--a
   <div class="card" id="betsCard">
     <h2>Best leans right now</h2>
     <div class="muted" id="betsNote">Player props where our models agree and see a better chance than the sportsbook does, ranked by how far the weakest model is above the book. Gaps over 15 points are left out as likely model errors. Not advice: a lean is a lean, not a lock.</div>
+    <div class="muted" id="honestNote"></div>
     <div id="bests" class="grid"></div>
     <div><a class="btn" href="parlay.html">Build a parlay</a> <a class="btn" href="bets.html" style="background:var(--card);color:var(--accent);border:1px solid var(--line)">See every prop</a></div>
   </div>
@@ -306,6 +308,7 @@ function calAdj(CAL, model, stat, p) {
   else { out = p; for (let i = 1; i < pts.length; i++) if (p <= pts[i].x) { const a = pts[i - 1], b = pts[i], f = b.x === a.x ? 0 : (p - a.x) / (b.x - a.x); out = a.y + f * (b.y - a.y); break; } }
   return Math.min(0.97, Math.max(0.03, out));
 }
+function honestOn() { let raw = ""; try { raw = localStorage.getItem("hubRaw") || ""; } catch (e) {} return !!(window.HubCal && HubCal.loaded() && raw !== "1"); }
 function isOutStatus(s) { return /\b(out|ir|doubtful|inactive|suspended|sus|pup|nfi|reserve)\b/i.test(s || ""); }
 
 let LEAN_SKIPPED = 0;
@@ -346,30 +349,34 @@ function computeLeans(P) {
       if (!ps.length) return;
       pBook = ps.reduce((a, b) => a + b, 0) / ps.length;
     }
+    const H = honestOn() && !isTD;
+    /* Honest chances: each model is pulled toward the sportsbook's chance by how overconfident it was in past seasons (Model A borrows Model B's correction; TD props are not adjusted). */
+    const cal = (model, stat, v) => H ? HubCal.anchor(model === "Model A" ? "Model B" : model, stat, v, pBook) : calAdj(CAL, model, stat, v);
     const m = [];
     if (!isTD) {
       const sc = (r.scaled || "").split(";").filter(Boolean).map(Number);
-      if (sc.length) m.push(calAdj(CAL, "Model A", r.stat, (sc.filter(v => v > L).length + 0.5) / (sc.length + 1)));
-    } else if (num(r.p_over) !== null) m.push(calAdj(CAL, "Model A", r.stat, num(r.p_over)));
+      if (sc.length) m.push(cal("Model A", r.stat, (sc.filter(v => v > L).length + 0.5) / (sc.length + 1)));
+    } else if (num(r.p_over) !== null) m.push(cal("Model A", r.stat, num(r.p_over)));
     const b = PB[id];
-    if (b) { const v = isTD ? num(b.b_p_over) : num(b.b_p_at_book); if (v !== null) m.push(calAdj(CAL, "Model B", r.stat, v)); }
+    if (b) { const v = isTD ? num(b.b_p_over) : num(b.b_p_at_book); if (v !== null) m.push(cal("Model B", r.stat, v)); }
     const bp = BP[id];
-    if (bp && bp.bp_better === "Y") { const v = isTD ? num(bp.bp_p_over) : num(bp.bp_p_at_book); if (v !== null) m.push(calAdj(CAL, "Model B+", r.stat, v)); }
+    if (bp && bp.bp_better === "Y") { const v = isTD ? num(bp.bp_p_over) : num(bp.bp_p_at_book); if (v !== null) m.push(cal("Model B+", r.stat, v)); }
     /* Models C, D and E count only on stats where the backtest says they beat Model B, the same rule as B+. Model F must beat both B and B+ by the same margin. */
     const pcr = PC[id];
-    if (pcr && pcr.c_better === "Y") { const v = isTD ? num(pcr.c_p_over) : num(pcr.c_p_at_book); if (v !== null) m.push(calAdj(CAL, "Model C", r.stat, v)); }
+    if (pcr && pcr.c_better === "Y") { const v = isTD ? num(pcr.c_p_over) : num(pcr.c_p_at_book); if (v !== null) m.push(cal("Model C", r.stat, v)); }
     const pdr = PD[id];
-    if (pdr && pdr.d_better === "Y") { const v = isTD ? num(pdr.d_p_over) : num(pdr.d_p_at_book); if (v !== null) m.push(calAdj(CAL, "Model D", r.stat, v)); }
+    if (pdr && pdr.d_better === "Y") { const v = isTD ? num(pdr.d_p_over) : num(pdr.d_p_at_book); if (v !== null) m.push(cal("Model D", r.stat, v)); }
     const per = PE[id];
-    if (per && per.e_better === "Y") { const v = isTD ? num(per.e_p_over) : num(per.e_p_at_book); if (v !== null) m.push(calAdj(CAL, "Model E", r.stat, v)); }
+    if (per && per.e_better === "Y") { const v = isTD ? num(per.e_p_over) : num(per.e_p_at_book); if (v !== null) m.push(cal("Model E", r.stat, v)); }
     const pfr = PF[id];
-    if (pfr && pfr.f_better === "Y") { const v = isTD ? num(pfr.f_p_over) : num(pfr.f_p_at_book); if (v !== null) m.push(calAdj(CAL, "Model F", r.stat, v)); }
+    if (pfr && pfr.f_better === "Y") { const v = isTD ? num(pfr.f_p_over) : num(pfr.f_p_at_book); if (v !== null) m.push(cal("Model F", r.stat, v)); }
     if (m.length < 2) return;
     (isTD ? ["over"] : ["over", "under"]).forEach(side => {
       const ps = m.map(v => side === "over" ? v : 1 - v);
       const p = ps.reduce((a, c) => a + c, 0) / ps.length;
       const bk = side === "over" ? pBook : 1 - pBook;
-      if (Math.min.apply(null, ps) < 0.55 || p < 0.62 || p - bk < 0.04) return;
+      if (H) { if (!ps.every(v => v > bk) || p - bk < 0.015) return; }
+      else if (Math.min.apply(null, ps) < 0.55 || p < 0.62 || p - bk < 0.04) return;
       /* A model chance far from the sportsbook's is more often the model missing something than a real edge. */
       if (Math.abs(p - bk) > 0.15) { if (side === "over" || isTD) skipped++; return; }
       out.push({ r, side, L, p, bk, edge: p - bk, cons: Math.min.apply(null, ps) - bk, isTD });
@@ -421,7 +428,7 @@ function renderGlance(games, ctx, chg, leans, leansLoaded) {
   const bad = recent.filter(r => /out|doubtful|reserve/i.test(r.new_status) && !/out|doubtful|reserve/i.test(r.old_status)).slice(-4).reverse();
   if (bad.length) items.push("<b>Injury news:</b> " + bad.map(r => esc(r.player) + " (" + esc(r.team) + ") is now " + esc(r.new_status)).join("; ") + ".");
   else items.push("<b>Injuries:</b> no new players ruled out or doubtful lately.");
-  if (leansLoaded) items.push(leans.length ? "<b>" + leans.length + " player-prop leans</b> where our models agree and beat the book by 4+ points (best ones below)." : "<b>Player props:</b> no strong leans right now.");
+  if (leansLoaded) items.push(leans.length ? "<b>" + leans.length + " player-prop leans</b> where our models agree and beat the book by " + (honestOn() ? "a small margin (1.5+ points)" : "4+ points") + " (best ones below)." : "<b>Player props:</b> no strong leans right now.");
   document.getElementById("glance").innerHTML = items.map(t => "<li>" + t + "</li>").join("");
 }
 
@@ -465,6 +472,13 @@ function showError(id, e) {
 }
 
 async function init() {
+  if (window.HubCal) { try { await HubCal.ready; } catch (e) {} }
+  const hn = document.getElementById("honestNote");
+  if (hn) {
+    if (honestOn()) hn.innerHTML = "Chances are adjusted for overconfidence: in past seasons the raw models were about five times too sure of themselves and did not beat the sportsbook line, so any lean here is small and not proven. Model A uses Model B's adjustment, and touchdown props are not adjusted. <button type=\"button\" id=\"rawToggle\" style=\"padding:3px 8px;min-height:28px;font-size:12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--accent);font-weight:600;cursor:pointer\">Show raw model numbers</button>";
+    else if (window.HubCal && HubCal.loaded()) hn.innerHTML = "Showing raw, unadjusted model chances. <button type=\"button\" id=\"rawToggle\" style=\"padding:3px 8px;min-height:28px;font-size:12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--accent);font-weight:600;cursor:pointer\">Show adjusted numbers</button>";
+  }
+  document.addEventListener("click", ev => { if (ev.target && ev.target.id === "rawToggle") { try { localStorage.setItem("hubRaw", localStorage.getItem("hubRaw") === "1" ? "0" : "1"); } catch (e) {} location.reload(); } });
   const [games, hist, inj, chg, ctx, inact, props, pb, bp, pc, pd, pe, pf, book, cal, bias] = await Promise.allSettled([
     load(FILES.games), load(FILES.hist), load(FILES.inj), load(FILES.chg), load(FILES.ctx), load(FILES.inact),
     load(FILES.props), load(FILES.pb), load(FILES.bp), load(FILES.pc), load(FILES.pd), load(FILES.pe), load(FILES.pf), load(FILES.book), load(FILES.cal), load(FILES.bias)
