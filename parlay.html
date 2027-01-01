@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Parlays - Football Data Hub</title>
 <script src="hub.js" defer></script>
+<script src="calib.js"></script>
 <style>
 :root{--bg:#f4f6f2;--card:#fff;--ink:#14201a;--muted:#55605a;--line:#d9ded8;--accent:#1f6f4a;--out-bg:#fbe3e0;--out:#8a1f11;--q-bg:#fff0cc;--q:#6b4a00;--ok-bg:#ddf0e4;--ok:#14502f;--gr-bg:#e8ece7;--gr:#34403a}
 @media (prefers-color-scheme:dark){:root{--bg:#101612;--card:#18211b;--ink:#e8efe9;--muted:#a3b0a7;--line:#2c3a31;--accent:#6fcf9b;--out-bg:#4a1d18;--out:#ffb4a8;--q-bg:#4a3a10;--q:#ffd98a;--ok-bg:#173a27;--ok:#9be3b9;--gr-bg:#243029;--gr:#c4d0c8}}
@@ -72,10 +73,11 @@ input.tl2{width:72px;min-height:38px}
       <label class="muted"><input type="checkbox" id="oAgree" checked> every model must agree (each at least 55% on the same side)</label>
       <label class="muted"><input type="checkbox" id="oBp" checked> count Model B+ only on stats where it tested better than B</label>
       <label class="muted"><input type="checkbox" id="oCd" checked> also count Models C, D, E and F, only on stats where they tested better than B (F must beat B+ too)</label>
-      <label class="muted"><input type="checkbox" id="oCal" checked> correct chances using the backtest (models have been overconfident before)</label>
+      <label class="muted"><input type="checkbox" id="oCal" checked> adjust chances for the models' past overconfidence (keeps them close to the sportsbook's own chance)</label>
       <label class="muted"><input type="checkbox" id="oCap" checked> skip legs where the models and the sportsbook are more than 15 points apart (usually the models missing something)</label>
     </div>
     <div class="muted" id="poolInfo"></div>
+    <div class="muted" id="honestNote"></div>
     <div class="muted" id="wxInfo"></div>
   </div>
 
@@ -223,6 +225,7 @@ function pOverA(r, L) {
 }
 
 /* Backtest correction: if a model said 70% but those calls only hit 62%, pull its chance down. Works on the Over chance. */
+function honestOn() { return !!(window.HubCal && HubCal.loaded() && lsGet("hubRaw") !== "1"); }
 function calAdj(model, stat, p) {
   const pts = CAL[stat + "|" + model];
   if (!pts || pts.length < 3 || p === null) return p;
@@ -255,7 +258,12 @@ function buildLegs() {
     if (!r.isTD && L === null) return;
     const atBook = !!(b && (r.isTD || b.line !== null));
     const m = [];
-    const adj = (nm, v) => useCal ? calAdj(nm, r.stat, v) : v;
+    const bkP = b && b.pBook !== null && b.line !== null ? b.pBook : null;
+    const adj = (nm, v) => {
+      if (!useCal || v === null) return v;
+      if (honestOn() && !r.isTD) { const mm = nm === "Model A" ? "Model B" : nm; return atBook && bkP !== null ? HubCal.anchor(mm, r.stat, v, bkP) : HubCal.shrink(mm, r.stat, v); }
+      return calAdj(nm, r.stat, v);
+    };
     const pa = adj("Model A", pOverA(r, L));
     if (pa !== null) m.push({ name: "A", p: pa });
     const pb = PB[r.id];
@@ -871,6 +879,7 @@ function betTable() {
 }
 
 async function init() {
+  if (window.HubCal) { try { await HubCal.ready; } catch (e) {} }
   const keys = Object.keys(FILES);
   const res = await Promise.allSettled(keys.map(k => loadCSV(FILES[k])));
   const R = {}, failed = [];
@@ -912,6 +921,12 @@ async function init() {
   if (failed.includes("backtest_calibration.csv")) { $("oCal").checked = false; msgs.push("No backtest results yet, so chances are not corrected."); }
   if (!Object.keys(BOOK).length) { $("oBook").checked = false; msgs.push("No sportsbook lines are loaded, so the book-line filter is off and legs use the model line."); }
   $("note").textContent = msgs.join(" ");
+  const hn = $("honestNote");
+  if (hn) {
+    if (honestOn()) hn.innerHTML = "Chances are adjusted for overconfidence: in past seasons the raw models were about five times too sure of themselves and did not beat the sportsbook's line, so a leg's chance now stays close to the book's own and a parlay's edge will usually be near zero or negative. Model A uses Model B's adjustment, and touchdown legs are not adjusted. <button type=\"button\" class=\"alt sm\" id=\"rawToggle\">Show raw model numbers</button>";
+    else if (window.HubCal && HubCal.loaded()) hn.innerHTML = "Showing raw, unadjusted model chances (the older backtest correction still applies if ticked). <button type=\"button\" class=\"alt sm\" id=\"rawToggle\">Show adjusted numbers</button>";
+    else hn.textContent = "The adjustment file (data/calibration.csv) was not found, so the older backtest correction is used.";
+  }
   const bs = lsGet("hubBlend");
   if (bs && Array.from($("blend").options).some(o => o.value === bs)) $("blend").value = bs;
   $("blend").addEventListener("change", () => lsSet("hubBlend", $("blend").value));
@@ -934,6 +949,8 @@ async function init() {
       if (BETS[+i]) { BETS[+i].result = res; saveBets(); renderBets(); }
     } else if (t.dataset.bdel !== undefined) {
       BETS.splice(+t.dataset.bdel, 1); saveBets(); renderBets();
+    } else if (t.id === "rawToggle") {
+      lsSet("hubRaw", lsGet("hubRaw") === "1" ? "0" : "1"); location.reload();
     } else if (t.dataset.copy !== undefined) {
       const text = t.dataset.copy;
       const done = () => { t.textContent = "Copied"; };
