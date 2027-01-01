@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bets - Football Data Hub</title>
 <script src="hub.js" defer></script>
+<script src="calib.js"></script>
 <style>
 :root{--bg:#f4f6f2;--card:#fff;--ink:#14201a;--muted:#55605a;--line:#d9ded8;--accent:#1f6f4a;--out-bg:#fbe3e0;--out:#8a1f11;--q-bg:#fff0cc;--q:#6b4a00;--ok-bg:#ddf0e4;--ok:#14502f;--gr-bg:#e8ece7;--gr:#34403a}
 @media (prefers-color-scheme:dark){:root{--bg:#101612;--card:#18211b;--ink:#e8efe9;--muted:#a3b0a7;--line:#2c3a31;--accent:#6fcf9b;--out-bg:#4a1d18;--out:#ffb4a8;--q-bg:#4a3a10;--q:#ffd98a;--ok-bg:#173a27;--ok:#9be3b9;--gr-bg:#243029;--gr:#c4d0c8}}
@@ -58,6 +59,7 @@ details .in{padding:6px 0;font-size:12.5px}
   <div class="card">
     <h2>Best bets right now</h2>
     <div class="muted">Props where our models agree with each other and see a better chance than the sportsbook does. A lean is not a lock.</div>
+    <div class="muted" id="honestNote"></div>
     <div class="bets" id="bestList"><div class="muted">Loading...</div></div>
   </div>
 
@@ -113,7 +115,19 @@ const FILES = {
   stints: "data/coordinators.csv", def: "data/defense_allowed.csv", props: "data/props.csv", book: "data/book_props.csv",
   pb: "data/props_b.csv", sum: "data/backtest_summary.csv", cal: "data/backtest_calibration.csv"
 };
-const EDGE = 0.07;
+const EDGE_RAW = 0.07, EDGE_HONEST = 0.02;
+const ADJ_MODEL = "Model B";   // Model A was not part of the audit, so it borrows Model B's correction
+const honestOn = () => !!(window.HubCal && HubCal.loaded() && lsGet("hubRaw") !== "1");
+const edgeFor = r => (r.isTD || !honestOn() ? EDGE_RAW : EDGE_HONEST);
+function honest(r, p, pBook) {
+  if (p === null || p === undefined || r.isTD || !honestOn()) return p;
+  return pBook !== null && pBook !== undefined ? HubCal.anchor(ADJ_MODEL, r.stat, p, pBook) : HubCal.shrink(ADJ_MODEL, r.stat, p);
+}
+function honestAs(r, p, model, useBook) {
+  if (p === null || p === undefined || r.isTD || !honestOn()) return p;
+  const bi = useBook ? bookInfo(r) : null;
+  return bi && bi.pBook !== null ? HubCal.anchor(model, r.stat, p, bi.pBook) : HubCal.shrink(model, r.stat, p);
+}
 const ORDER_STATS = ["pass_yds", "completions", "pass_tds", "rush_yds", "carries", "receptions", "rec_yds", "anytime_td"];
 let GAMES = [], HIST = [], TR = {}, STINTS = [], DEF = {}, PROPS = [], BOOK = {}, PB = {}, SUMM = [], CALIB = [], ROWS = [], SLIP = [], ENTERED = {}, PAYOUT = "";
 
@@ -215,8 +229,8 @@ function bCell(r) {
   const b = PB[r.id];
   if (!b) return '<span class="muted">-</span>';
   if (r.isTD) return "TD " + pct(num(b.b_p_over)) + '<div class="muted">avg ' + f1(b.b_mean, 2) + "</div>";
-  const bl = num(b.book_line), pbk = num(b.b_p_at_book);
-  let out = "<strong>" + esc(b.b_line) + '</strong><div class="muted">avg ' + f1(b.b_mean) + " · Over " + pct(bl !== null && pbk !== null ? pbk : num(b.b_p_over)) + (bl !== null ? " at book" : "") + "</div>";
+  const bl = num(b.book_line), pbk = honestAs(r, num(b.b_p_at_book), "Model B", true);
+  let out = "<strong>" + esc(b.b_line) + '</strong><div class="muted">avg ' + f1(b.b_mean) + " · Over " + pct(bl !== null && pbk !== null ? pbk : honestAs(r, num(b.b_p_over), "Model B", false)) + (bl !== null ? " at book" : "") + "</div>";
   if (bl !== null) {
     const ma = num(r.mean), mb = num(b.b_mean), t = Math.max(0.5, bl * 0.04);
     if (ma !== null && mb !== null && ma - bl > t && mb - bl > t) out += '<span class="chip ok">Both like Over</span>';
@@ -285,8 +299,8 @@ function gamePropsHTML(g) {
       const slipOn = SLIP.some(s => s.id === r.id);
       let gapCell = '<span class="muted">-</span>';
       if (e.gap !== null) {
-        const cls = e.gap >= EDGE ? "ok" : e.gap <= -EDGE ? "q" : "";
-        const lab = e.gap >= EDGE ? "Likes Over" : e.gap <= -EDGE ? "Likes Under" : "Close";
+        const cls = e.gap >= edgeFor(r) ? "ok" : e.gap <= -edgeFor(r) ? "q" : "";
+        const lab = e.gap >= edgeFor(r) ? "Likes Over" : e.gap <= -edgeFor(r) ? "Likes Under" : "Close";
         gapCell = '<span class="chip ' + cls + '">' + lab + "</span>";
       }
       body += "<tr><td>" + '<a href="player.html?id=' + encodeURIComponent(r.gsis_id) + '"><strong>' + esc(r.name) + "</strong></a>" + statusChip(r.status) +
@@ -369,14 +383,15 @@ function evalRow(r) {
   const b = bookInfo(r);
   const mine = num(ENTERED[r.id]);
   const L = r.isTD ? null : (mine !== null ? mine : (b && b.line !== null ? b.line : num(r.line)));
-  const p = pOver(r, L);
+  const pRaw = pOver(r, L);
+  const p = (!r.isTD && b && b.pBook !== null && b.line !== null && L === b.line) ? honest(r, pRaw, b.pBook) : honest(r, pRaw, null);
   let gap = null;
   if (b && b.pBook !== null) {
-    const pAtBook = r.isTD ? p : pOver(r, b.line);
+    const pAtBook = r.isTD ? pRaw : honest(r, pOver(r, b.line), b.pBook);
     gap = pAtBook === null ? null : pAtBook - b.pBook;
   }
   const hits = r.isTD || L === null ? null : r.rawArr.filter(v => v > L).length;
-  return { r, b, L, p, gap, hits, mine };
+  return { r, b, L, p, pRaw, gap, hits, mine };
 }
 function ctx(r) {
   const out = [];
@@ -423,14 +438,14 @@ function renderProps() {
     const slipOn = SLIP.some(s => s.id === r.id);
     let gapCell = '<span class="muted">No book line to compare</span>';
     if (e.gap !== null) {
-      const cls = e.gap >= EDGE ? "ok" : e.gap <= -EDGE ? "q" : "";
+      const cls = e.gap >= edgeFor(r) ? "ok" : e.gap <= -edgeFor(r) ? "q" : "";
       const pbk = e.b.pBook, pm = e.gap + pbk;
-      const lab = e.gap >= EDGE ? (r.isTD ? "Leans Yes" : "Leans Over") : e.gap <= -EDGE ? "Leans Under" : "Too close to call";
-      const detail = e.gap >= EDGE ? "Model " + pct(pm) + " vs book " + pct(pbk) : e.gap <= -EDGE ? "Model says Under " + pct(1 - pm) + " vs book " + pct(1 - pbk) : "Model and book agree";
+      const lab = e.gap >= edgeFor(r) ? (r.isTD ? "Leans Yes" : "Leans Over") : e.gap <= -edgeFor(r) ? "Leans Under" : "Too close to call";
+      const detail = e.gap >= edgeFor(r) ? "Model " + pct(pm) + " vs book " + pct(pbk) : e.gap <= -edgeFor(r) ? "Model says Under " + pct(1 - pm) + " vs book " + pct(1 - pbk) : "Model and book agree";
       gapCell = '<span class="chip ' + cls + '">' + lab + "</span><div class=\"muted\">" + detail + (e.b.vig ? " (book price includes vig)" : "") + "</div>";
     }
-    const chance = r.isTD ? "Model chance of a TD: <strong>" + pct(e.p) + "</strong><div class=\"muted\">fair odds " + esc(fairOdds(e.p)) + "</div>"
-      : "Over " + (e.L === null ? "" : e.L) + ": <strong>" + pct(e.p) + "</strong><div class=\"muted\">Under " + pct(e.p === null ? null : 1 - e.p) + " · last 10 raw: Over hit " + e.hits + "/" + r.rawArr.length + "</div>";
+    const chance = r.isTD ? "Model chance of a TD: <strong>" + pct(e.p) + "</strong><div class=\"muted\">fair odds " + esc(fairOdds(e.p)) + " · not adjusted</div>"
+      : "Over " + (e.L === null ? "" : e.L) + ": <strong>" + pct(e.p) + "</strong><div class=\"muted\">Under " + pct(e.p === null ? null : 1 - e.p) + " · last 10 raw: Over hit " + e.hits + "/" + r.rawArr.length + "</div>" + (honestOn() && e.pRaw !== null && e.pRaw !== e.p ? '<div class="muted">before adjusting: ' + pct(e.pRaw) + "</div>" : "");
     const history = ctx(r);
     return '<tr><td><a href="player.html?id=' + encodeURIComponent(r.gsis_id) + '"><strong>' + esc(r.name) + "</strong></a>" + statusChip(r.status) + '<div class="muted">' + esc(r.team) + " · " + esc(r.pos) + " · " + (r.home === "Y" ? "vs " : "@ ") + esc(r.opp) + " · " + esc(r.gameday.slice(5)) + "</div>" +
       (r.thin === "Y" ? '<span class="chip q">thin sample</span>' : "") + "</td>" +
@@ -816,7 +831,7 @@ function bpCell(r) {
   const tag = b.bp_better === "Y" ? '<div><span class="chip ok">tested better than B</span></div>' : '<div class="muted">not shown to beat B yet</div>';
   if (r.isTD) return "TD " + pct(num(b.bp_p_over)) + '<div class="muted">avg ' + f1(b.bp_mean, 2) + "</div>" + tag;
   const hasBook = PB[r.id] && num(PB[r.id].book_line) !== null && num(b.bp_p_at_book) !== null;
-  return "<strong>" + esc(b.bp_line) + '</strong><div class="muted">avg ' + f1(b.bp_mean) + " · Over " + pct(hasBook ? num(b.bp_p_at_book) : num(b.bp_p_over)) + (hasBook ? " at book" : "") + "</div>" + tag;
+  return "<strong>" + esc(b.bp_line) + '</strong><div class="muted">avg ' + f1(b.bp_mean) + " · Over " + pct(hasBook ? honestAs(r, num(b.bp_p_at_book), "Model B+", true) : honestAs(r, num(b.bp_p_over), "Model B+", false)) + (hasBook ? " at book" : "") + "</div>" + tag;
 }
 const _bCell = bCell;
 bCell = function (r) { return _bCell(r) + '</td><td class="adv">' + bpCell(r); };
@@ -838,6 +853,7 @@ function bestBets() {
   CALIB.forEach(r => { if (+r.n >= 20 && num(r.avg_predicted) !== null && num(r.actual_rate) !== null) (CAL[r.stat + "|" + r.model] = CAL[r.stat + "|" + r.model] || []).push({ x: +r.avg_predicted, y: +r.actual_rate }); });
   Object.keys(CAL).forEach(k => CAL[k].sort((a, b) => a.x - b.x));
   const out = [];
+  const H = honestOn();
   ROWS.forEach(r => {
     if (isOutStatus(r.statusNow)) return;
     if (!winOK(r.game_id)) return;
@@ -845,18 +861,20 @@ function bestBets() {
     if (!bi || bi.pBook === null) return;
     const L = bi.line;
     const m = [];
+    const cal = (model, v) => (H && !r.isTD ? HubCal.anchor(model === "Model A" ? ADJ_MODEL : model, r.stat, v, bi.pBook) : calAdj(CAL, model, r.stat, v));
     const pa = r.isTD ? num(r.p_over) : pOver(r, L);
-    if (pa !== null) m.push(calAdj(CAL, "Model A", r.stat, pa));
+    if (pa !== null) m.push(cal("Model A", pa));
     const b = PB[r.id];
-    if (b) { const v = r.isTD ? num(b.b_p_over) : num(b.b_p_at_book); if (v !== null) m.push(calAdj(CAL, "Model B", r.stat, v)); }
+    if (b) { const v = r.isTD ? num(b.b_p_over) : num(b.b_p_at_book); if (v !== null) m.push(cal("Model B", v)); }
     const bp = BP[r.id];
-    if (bp && bp.bp_better === "Y") { const v = r.isTD ? num(bp.bp_p_over) : num(bp.bp_p_at_book); if (v !== null) m.push(calAdj(CAL, "Model B+", r.stat, v)); }
+    if (bp && bp.bp_better === "Y") { const v = r.isTD ? num(bp.bp_p_over) : num(bp.bp_p_at_book); if (v !== null) m.push(cal("Model B+", v)); }
     if (m.length < 2) return;
     (r.isTD ? ["over"] : ["over", "under"]).forEach(side => {
       const ps = m.map(v => side === "over" ? v : 1 - v);
       const p = ps.reduce((a, c) => a + c, 0) / ps.length;
       const bk = side === "over" ? bi.pBook : 1 - bi.pBook;
-      if (Math.min.apply(null, ps) < 0.55 || p < 0.62 || p - bk < 0.04) return;
+      if (H && !r.isTD) { if (!ps.every(v => v > bk) || p - bk < 0.015) return; }
+      else if (Math.min.apply(null, ps) < 0.55 || p < 0.62 || p - bk < 0.04) return;
       out.push({ r, side, L, p, bk, edge: p - bk });
     });
   });
@@ -892,6 +910,7 @@ function redraw() { renderProps(); renderSlip(); drawBest(); }
 function redrawAll() { renderGames(); redraw(); }
 
 async function init() {
+  if (window.HubCal) { try { await HubCal.ready; } catch (e) {} }
   try { ENTERED = JSON.parse(lsGet("hubLines") || "{}"); SLIP = JSON.parse(lsGet("hubSlip") || "[]"); PAYOUT = lsGet("hubPayout"); } catch (e) { ENTERED = {}; SLIP = []; }
   const keys = Object.keys(FILES);
   const res = await Promise.allSettled(keys.map(k => loadCSV(FILES[k])));
@@ -906,6 +925,12 @@ async function init() {
   const missing = failed.filter(f => !["book_props.csv", "props_b.csv", "backtest_summary.csv", "backtest_calibration.csv"].includes(f));
   $("note").textContent = missing.length ? "Some data files didn't load, so parts of the page may be empty: " + missing.join(", ") : "";
   prepare();
+  const hn = $("honestNote");
+  if (hn) {
+    if (honestOn()) hn.innerHTML = "Chances here are adjusted for overconfidence. In past seasons the raw models were about five times too sure of themselves (a 76% call really hit about 52%) and did not beat the sportsbook's own line, so treat every lean as small. Model A has no adjustment of its own and uses Model B's; touchdown props are not adjusted. <button class=\"alt sm\" id=\"rawToggle\">Show raw model numbers</button>";
+    else if (window.HubCal && HubCal.loaded()) hn.innerHTML = "Showing the raw, unadjusted model chances. <button class=\"alt sm\" id=\"rawToggle\">Show adjusted numbers</button>";
+    else hn.textContent = "The adjustment file (data/calibration.csv) was not found, so raw model chances are shown.";
+  }
   fillFilters();
   document.addEventListener("toggle", ev => {
     const d = ev.target;
@@ -924,6 +949,7 @@ async function init() {
     if (t.dataset.add) { if (!SLIP.some(s => s.id === t.dataset.add)) SLIP.push({ id: t.dataset.add, side: t.dataset.side }); saveSlip(); redrawAll(); }
     else if (t.dataset.rm) { SLIP = SLIP.filter(s => s.id !== t.dataset.rm); saveSlip(); redrawAll(); }
     else if (t.id === "clearSlip") { SLIP = []; saveSlip(); redrawAll(); }
+    else if (t.id === "rawToggle") { lsSet("hubRaw", lsGet("hubRaw") === "1" ? "0" : "1"); location.reload(); }
   });
   document.body.addEventListener("change", ev => {
     const t = ev.target;
