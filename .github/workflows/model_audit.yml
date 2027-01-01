@@ -1,0 +1,38 @@
+name: Audit the models
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: model-audit
+  cancel-in-progress: false
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Score every model against the sportsbook
+        run: python scripts/audit_models.py
+
+      - name: Save the scorecard
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add data/model_audit.csv
+          if git diff --cached --quiet; then
+            echo "No change to save."
+          else
+            git commit -m "Model audit scorecard"
+            git pull --rebase origin "${GITHUB_REF_NAME}" || true
+            git push || echo "Push did not go through; the scorecard is in the log above."
+          fi
