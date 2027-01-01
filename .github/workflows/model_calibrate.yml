@@ -1,0 +1,38 @@
+name: Recalibrate the models
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: model-calibrate
+  cancel-in-progress: false
+
+jobs:
+  calibrate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fix overconfidence and score it on held-out seasons
+        run: python scripts/calibrate_models.py
+
+      - name: Save the fitted numbers
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add data/calibration.csv
+          if git diff --cached --quiet; then
+            echo "No change to save."
+          else
+            git commit -m "Model recalibration numbers"
+            git pull --rebase origin "${GITHUB_REF_NAME}" || true
+            git push || echo "Push did not go through; the results are in the log above."
+          fi
