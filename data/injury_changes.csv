@@ -4458,3 +4458,24 @@ detected_at,team,player,position,old_status,new_status,detail,comment
 2026-12-31 23:30 UTC,Minnesota Vikings,Carson Wentz,QB,Active,REMOVED,,
 2026-12-31 23:30 UTC,New York Giants,Isaiah Likely,TE,Active,REMOVED,,
 2026-12-31 23:30 UTC,Philadelphia Eagles,Zach Ertz,TE,Active,REMOVED,,
+2027-01-01 01:13 UTC,Baltimore Ravens,Aeneas Peebles,DT,Active,Out,Not Specified,inactive
+2027-01-01 01:13 UTC,Baltimore Ravens,Rayshaun Benny,DT,NEW,Out,Not Specified,inactive
+2027-01-01 01:13 UTC,Baltimore Ravens,Keyon Martin,CB,Active,Out,Not Specified,Martin (concussion) does not have an injury designation for Thursday's game against the Bengals.
+2027-01-01 01:13 UTC,Cincinnati Bengals,Brian Parker II,OT,Active,Out,Not Specified,inactive
+2027-01-01 01:13 UTC,Cincinnati Bengals,Landon Robinson,DT,Active,Out,Not Specified,inactive
+2027-01-01 01:13 UTC,Dallas Cowboys,Michael Trigg,TE,NEW,Active,,"The Cowboys signed Trigg from their practice squad to their active roster Thursday, Tommy Yarrish of the Cowboys' official site reports."
+2027-01-01 01:13 UTC,Denver Broncos,Malcolm Roach,DT,NEW,Active,,
+2027-01-01 01:13 UTC,Jacksonville Jaguars,Brenton Strange,TE,NEW,Active,,Strange caught three of five targets for 40 yards during Sunday night's 30-24 win over the Cowboys.
+2027-01-01 01:13 UTC,Los Angeles Rams,David Quessenberry,OT,Questionable,Active,,
+2027-01-01 01:13 UTC,San Francisco 49ers,Renardo Green,CB,NEW,Questionable,Not Specified,questionable
+2027-01-01 01:13 UTC,San Francisco 49ers,Christian McCaffrey,RB,Questionable,Doubtful,Not Specified,"McCaffrey (kidney) is expected to miss Sunday's game against the Eagles, Ian Rapoport of NFL Network reports."
+2027-01-01 01:13 UTC,Seattle Seahawks,Derick Hall,LB,Questionable,Active,,
+2027-01-01 01:13 UTC,Seattle Seahawks,Emanuel Wilson,RB,Questionable,Active,,"Wilson (shoulder) practiced fully Thursday, John Boyle of the Seahawks' official site reports."
+2027-01-01 01:13 UTC,Tampa Bay Buccaneers,Cody Mauch,G,NEW,Questionable,Not Specified,questionable
+2027-01-01 01:13 UTC,Tampa Bay Buccaneers,Al-Quadin Muhammad,LB,Questionable,Active,,
+2027-01-01 01:13 UTC,Baltimore Ravens,Ja'Kobi Lane,WR,Active,REMOVED,,
+2027-01-01 01:13 UTC,Dallas Cowboys,Camden Brown,WR,Injured Reserve,REMOVED,,
+2027-01-01 01:13 UTC,Denver Broncos,Taylor Rapp,S,Active,REMOVED,,
+2027-01-01 01:13 UTC,Jacksonville Jaguars,Kaevon Merriweather,S,Active,REMOVED,,
+2027-01-01 01:13 UTC,San Francisco 49ers,Brock Purdy,QB,Active,REMOVED,,
+2027-01-01 01:13 UTC,Tampa Bay Buccaneers,Craig Reynolds,RB,Active,REMOVED,,
