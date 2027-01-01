@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Props - Football Data Hub</title>
 <script src="hub.js" defer></script>
+<script src="calib.js"></script>
 <style>
 :root{--bg:#f4f6f2;--card:#fff;--ink:#14201a;--muted:#55605a;--line:#d9ded8;--accent:#1f6f4a;--out-bg:#fbe3e0;--out:#8a1f11;--q-bg:#fff0cc;--q:#6b4a00;--ok-bg:#ddf0e4;--ok:#14502f;--gr-bg:#e8ece7;--gr:#34403a}
 @media (prefers-color-scheme:dark){:root{--bg:#101612;--card:#18211b;--ink:#e8efe9;--muted:#a3b0a7;--line:#2c3a31;--accent:#6fcf9b;--out-bg:#4a1d18;--out:#ffb4a8;--q-bg:#4a3a10;--q:#ffd98a;--ok-bg:#173a27;--ok:#9be3b9;--gr-bg:#243029;--gr:#c4d0c8}}
@@ -61,7 +62,7 @@ svg .vl{fill:var(--ink);font-size:10px}
 const FILES = { props: "data/props.csv", logs: "data/player_games.csv", book: "data/book_props.csv", games: "data/games_upcoming.csv", def: "data/defense_allowed.csv", trends: "data/team_trends.csv", rec: "data/coordinator_record.csv" };
 const DEFCOL = { pass_yds: [["pass_yds_pg", "passing yards"]], completions: [["rec_pg", "completions"]], pass_tds: [["pass_td_pg", "passing TDs"]], rush_yds: [["rush_yds_pg", "rushing yards"]], carries: [["rush_yds_pg", "rushing yards"]], receptions: [["rec_pg", "receptions"]], rec_yds: [["rec_yds_pg", "receiving yards"]], anytime_td: [["rush_td_pg", "rushing TDs"], ["rec_td_pg", "receiving TDs"]] };
 const ORDER = ["pass_yds", "completions", "pass_tds", "rush_yds", "carries", "receptions", "rec_yds", "anytime_td"];
-const EDGE = 0.07;
+const honestOn = () => !!(window.HubCal && HubCal.loaded() && lsGet("hubRaw") !== "1");
 let PROPS = [], LOGS = {}, BOOK = {}, GAMES = {}, ENTERED = {}, CUR = null, STAT = null, PLAYERS = [], DEFR = {}, TR = {}, REC = [];
 
 function parseCSV(text) {
@@ -274,9 +275,21 @@ function render() {
   const mine = num(ENTERED[id]);
   const L = isTD ? null : (mine !== null ? mine : (b && b.line !== null ? b.line : num(r.line)));
   const src = isTD ? "" : (mine !== null ? "your line" : (b && b.line !== null ? "sportsbook line" : "model line"));
-  const p = pOverModel(r, L);
+  /* Honest chances: the raw model was about 5x overconfident, so it is pulled toward the sportsbook's chance (Model B's correction; TD props are not adjusted). */
+  const adjOn = honestOn() && !isTD;
+  const EDGE = adjOn ? 0.02 : 0.07;
+  const pRaw = pOverModel(r, L);
+  const p = adjOn && pRaw !== null ? (b && b.pBook !== null && b.line !== null && L === b.line ? HubCal.anchor("Model B", r.stat, pRaw, b.pBook) : HubCal.shrink("Model B", r.stat, pRaw)) : pRaw;
   let gap = null;
-  if (b && b.pBook !== null) { const pAt = isTD ? p : pOverModel(r, b.line); gap = pAt === null ? null : pAt - b.pBook; }
+  if (b && b.pBook !== null) {
+    const pAtRaw = isTD ? pRaw : pOverModel(r, b.line);
+    const pAt = adjOn && pAtRaw !== null ? HubCal.anchor("Model B", r.stat, pAtRaw, b.pBook) : pAtRaw;
+    gap = pAt === null ? null : pAt - b.pBook;
+  }
+  const rawNote = adjOn && pRaw !== null && pRaw !== p ? " · before adjusting: " + pct(pRaw) : "";
+  let honestNote = "";
+  if (adjOn) honestNote = '<div class="muted">Chances are adjusted for overconfidence: in past seasons the raw models were about five times too sure of themselves and did not beat the sportsbook line, so treat any lean as small. The hit-rate tables further down are real past games and are not adjusted. <button type="button" class="alt sm" id="rawToggle">Show raw model numbers</button></div>';
+  else if (window.HubCal && HubCal.loaded() && !isTD) honestNote = '<div class="muted">Showing raw, unadjusted model chances. <button type="button" class="alt sm" id="rawToggle">Show adjusted numbers</button></div>';
   const splits = splitsFor(r, L, logs, gm);
 
   const tabs = CUR.map(x => '<button class="' + (x.stat === STAT ? "on" : "alt") + ' sm" data-stat="' + esc(x.stat) + '">' + esc(x.label) + "</button>").join(" ");
@@ -311,13 +324,14 @@ function render() {
     "<div>" + tabs + "</div></div>" +
 
     '<div class="card"><h3>' + esc(r.label) + ": model vs book</h3><div class=\"kv\">" +
-    (isTD ? '<div class="k"><div class="lab">Model chance of a TD</div><div class="val">' + pct(p) + '</div><div class="muted">fair odds ' + esc(fairOdds(p)) + "</div></div>"
+    (isTD ? '<div class="k"><div class="lab">Model chance of a TD</div><div class="val">' + pct(p) + '</div><div class="muted">fair odds ' + esc(fairOdds(p)) + " · not adjusted</div></div>"
       : '<div class="k"><div class="lab">Model line</div><div class="val">' + esc(r.line) + '</div><div class="muted">range ' + f1(r.floor) + " to " + f1(r.ceiling) + " · average " + f1(r.mean) + "</div></div>" +
-        '<div class="k"><div class="lab">Chance of Over ' + L + " (" + src + ')</div><div class="val">' + pct(p) + '</div><div class="muted">Under ' + pct(p === null ? null : 1 - p) + "</div></div>") +
+        '<div class="k"><div class="lab">Chance of Over ' + L + " (" + src + ')</div><div class="val">' + pct(p) + '</div><div class="muted">Under ' + pct(p === null ? null : 1 - p) + esc(rawNote) + "</div></div>") +
     '<div class="k"><div class="lab">Sportsbook</div><div class="val" style="font-size:15px">' + (b ? esc(b.text) : "none loaded") + '</div><div class="muted">' + gapChip + "</div></div></div>" +
     '<div class="controls">' + (isTD ? "" : '<label class="muted">Your line: <input class="line" id="myline" inputmode="decimal" value="' + esc(ENTERED[id] === undefined ? "" : ENTERED[id]) + '" placeholder="' + esc(L === null ? "" : L) + '"></label>') +
     (slipOn ? '<span class="chip ok">On your parlay slip</span>' : '<button class="sm" data-slip="over">Add Over to slip</button>' + (isTD ? "" : ' <button class="alt sm" data-slip="under">Add Under to slip</button>')) +
     ' <a href="bets.html">View slip</a></div>' +
+    honestNote +
     '<div class="muted">Adjustments (1.00 = none): ' + esc(adj) + (r.notes ? "<br>Notes: " + esc(r.notes) : "") + "</div></div>" +
 
     oppCard(r, gm) +
@@ -331,6 +345,7 @@ function render() {
 
 /* ---------- start ---------- */
 async function init() {
+  if (window.HubCal) { try { await HubCal.ready; } catch (e) {} }
   try { ENTERED = JSON.parse(lsGet("hubLines") || "{}"); } catch (e) { ENTERED = {}; }
   const keys = Object.keys(FILES);
   const res = await Promise.allSettled(keys.map(k => loadCSV(FILES[k])));
@@ -350,7 +365,8 @@ async function init() {
   document.body.addEventListener("click", ev => {
     const t = ev.target;
     if (!(t instanceof HTMLElement)) return;
-    if (t.dataset.pick) pick(t.dataset.pick);
+    if (t.id === "rawToggle") { lsSet("hubRaw", lsGet("hubRaw") === "1" ? "0" : "1"); render(); }
+    else if (t.dataset.pick) pick(t.dataset.pick);
     else if (t.dataset.stat) { STAT = t.dataset.stat; render(); }
     else if (t.dataset.slip) {
       const r = CUR.find(x => x.stat === STAT), id = r.gsis_id + "|" + r.stat;
