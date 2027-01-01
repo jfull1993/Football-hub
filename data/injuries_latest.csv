@@ -54,8 +54,8 @@ Baltimore Ravens,Justice Hill,RB,Active,,,,2027-01-01T06:15Z,Hill rushed 10 time
 Baltimore Ravens,Jacoby Brissett,QB,Active,,,,2027-01-01T06:08Z,Brissett completed 23 of 31 passes for 328 yards with a touchdown and no interceptions and added one carry for no gain in the Ravens' 37-30 overtime loss to the Bengals on Thursday. He also lost a fumble.
 Baltimore Ravens,Zay Flowers,WR,Active,,,,2027-01-01T05:55Z,Flowers brought in seven of 11 targets for 120 yards and recorded a 39-yard gain on his one carry in the Ravens' 37-30 overtime loss to the Bengals on Thursday.
 Baltimore Ravens,Derrick Henry,RB,Active,,,,2027-01-01T05:48Z,Henry rushed 16 times for 109 yards and two touchdowns and brought in his sole target for eight yards in the Ravens' 37-30 overtime loss to the Bengals on Thursday.
-Baltimore Ravens,Nate Wiggins,CB,Questionable,Knee,,2027-01-10,2027-01-01T05:18Z,"Wiggins (knee) was on crutches in Baltimore's locker room following Thursday's overtime loss to Cincinnati, Jonas Shaffer of TheBaltimoreBanner.com reports."
-Baltimore Ravens,Kaimon Rucker,LB,Questionable,Shoulder,,2027-01-10,2027-01-01T03:06Z,Rucker (shoulder) has been ruled out for the remainder of Thursday's matchup against the Bengals.
+Baltimore Ravens,Nate Wiggins,CB,Questionable,Knee,Not Specified,2027-01-10,2027-01-01T05:18Z,"Wiggins (knee) was on crutches in Baltimore's locker room following Thursday's overtime loss to Cincinnati, Jonas Shaffer of TheBaltimoreBanner.com reports."
+Baltimore Ravens,Kaimon Rucker,LB,Questionable,Shoulder,Not Specified,2027-01-10,2027-01-01T03:06Z,Rucker (shoulder) has been ruled out for the remainder of Thursday's matchup against the Bengals.
 Baltimore Ravens,Aeneas Peebles,DT,Out,Coach's Decision,Not Specified,2027-01-10,2026-12-31T23:48Z,inactive
 Baltimore Ravens,Kyle Hamilton,S,Out,Groin,Not Specified,2027-01-10,2026-12-31T23:48Z,inactive
 Baltimore Ravens,Marlon Humphrey,CB,Out,Neck,Stinger,2027-01-10,2026-12-31T23:48Z,inactive
@@ -154,7 +154,7 @@ Cincinnati Bengals,Chase Brown,RB,Active,,,,2027-01-01T06:02Z,Brown rushed four 
 Cincinnati Bengals,Tee Higgins,WR,Active,,,,2027-01-01T05:44Z,Higgins secured seven of 13 targets for 106 yards in the Bengals' 37-30 overtime win over the Ravens on Thursday.
 Cincinnati Bengals,Ja'Marr Chase,WR,Active,,,,2027-01-01T05:39Z,Chase brought in 12 of 20 targets for 185 yards and three touchdowns in the Bengals' 37-30 overtime win over the Ravens on Thursday.
 Cincinnati Bengals,Joe Burrow,QB,Active,,,,2027-01-01T05:34Z,Burrow completed 36 of 59 passes for 410 yards with four touchdowns and no interceptions and rushed once for two yards in the Bengals' 37-30 overtime win over the Ravens on Thursday.
-Cincinnati Bengals,Bryan Cook,S,Out,Concussion,,2027-01-10,2027-01-01T02:09Z,Cook is being evaluated for a possible concussion and is questionable to return to Thursday's Week 17 battle against Baltimore.
+Cincinnati Bengals,Bryan Cook,S,Questionable,Concussion,Concussion,2027-01-10,2027-01-01T02:31Z,Cook (concussion) has been ruled out for the remainder of Thursday's matchup against the Ravens.
 Cincinnati Bengals,Brian Parker II,OT,Out,Coach's Decision,Not Specified,2027-01-10,2026-12-31T23:47Z,inactive
 Cincinnati Bengals,Landon Robinson,DT,Out,Coach's Decision,Not Specified,2027-01-10,2026-12-31T23:47Z,inactive
 Cincinnati Bengals,Dax Hill,CB,Out,Concussion,Concussion,2027-01-10,2026-12-31T23:47Z,inactive
