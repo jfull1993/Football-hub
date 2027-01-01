@@ -2733,22 +2733,22 @@ game_id,season,week,game_type,gameday,gametime,away,home,away_score,home_score,s
 2026_16_SF_KC,2026,16,REG,2026-12-27,16:25,SF,KC,9,20,-1.5,47.5,-123,104,outdoors,,,,Ronald Torbert,GEHA Field at Arrowhead Stadium,10,6,0,0,Brock Purdy,Patrick Mahomes,Kyle Shanahan,Andy Reid
 2026_16_JAX_DAL,2026,16,REG,2026-12-27,20:20,JAX,DAL,30,24,-3,57.5,-163,138,closed,,,,Alan Eck,AT&T Stadium,7,7,0,0,Trevor Lawrence,Dak Prescott,Liam Coen,Brian Schottenheimer
 2026_16_NYG_DET,2026,16,REG,2026-12-28,20:15,NYG,DET,10,17,7,50.5,287,-359,dome,,,,Scott Novak,Ford Field,8,8,0,0,J.J. McCarthy,Jared Goff,John Harbaugh,Dan Campbell
-2026_17_BAL_CIN,2026,17,REG,2026-12-31,20:15,BAL,CIN,,,10.5,51.5,453,-610,outdoors,fieldturf,,,,Paycor Stadium,4,5,1,,Jacoby Brissett,Joe Burrow,Jesse Minter,Zac Taylor
-2026_17_WAS_JAX,2026,17,REG,2027-01-02,16:30,WAS,JAX,,,6.5,43.5,252,-311,outdoors,grass,,,,EverBank Stadium,7,6,0,,Jayden Daniels,Trevor Lawrence,Dan Quinn,Liam Coen
-2026_17_KC_LAC,2026,17,REG,2027-01-02,20:00,KC,LAC,,,-7.5,44.5,-402,317,dome,matrixturf,,,,SoFi Stadium,6,6,1,,Patrick Mahomes,Justin Herbert,Andy Reid,Jim Harbaugh
+2026_17_BAL_CIN,2026,17,REG,2026-12-31,20:15,BAL,CIN,30,37,10.5,52.5,437,-586,outdoors,,,,Bill Vinovich,Paycor Stadium,4,5,1,1,Jacoby Brissett,Joe Burrow,Jesse Minter,Zac Taylor
+2026_17_WAS_JAX,2026,17,REG,2027-01-02,16:30,WAS,JAX,,,6.5,43.5,250,-307,outdoors,grass,,,,EverBank Stadium,7,6,0,,Jayden Daniels,Trevor Lawrence,Dan Quinn,Liam Coen
+2026_17_KC_LAC,2026,17,REG,2027-01-02,20:00,KC,LAC,,,-7.5,43.5,-409,322,dome,matrixturf,,,,SoFi Stadium,6,6,1,,Patrick Mahomes,Justin Herbert,Andy Reid,Jim Harbaugh
 2026_17_NO_ATL,2026,17,REG,2027-01-03,13:00,NO,ATL,,,-2.5,45.5,-132,112,,fieldturf,,,,Mercedes-Benz Stadium,7,7,1,,Spencer Rattler,Daniel Jones,Kellen Moore,Kevin Stefanski
-2026_17_SEA_CAR,2026,17,REG,2027-01-03,13:00,SEA,CAR,,,-3.5,45.5,-190,159,outdoors,grass,,,,Bank of America Stadium,9,7,0,,Sam Darnold,Bryce Young,Mike Macdonald,Dave Canales
-2026_17_IND_CLE,2026,17,REG,2027-01-03,13:00,IND,CLE,,,6.5,41.5,244,-300,outdoors,grass,,,,Huntington Bank Field,8,7,0,,Anthony Richardson,Shedeur Sanders,Shane Steichen,Todd Monken
-2026_17_NYG_DAL,2026,17,REG,2027-01-03,13:00,NYG,DAL,,,3,53.5,137,-162,,matrixturf,,,,AT&T Stadium,6,7,1,,J.J. McCarthy,Dak Prescott,John Harbaugh,Brian Schottenheimer
-2026_17_BUF_MIA,2026,17,REG,2027-01-03,13:00,BUF,MIA,,,-16.5,43.5,-1700,940,outdoors,grass,,,,Hard Rock Stadium,9,7,1,,Josh Allen,Kyle McCord,Joe Brady,Jeff Hafley
-2026_17_MIN_NYJ,2026,17,REG,2027-01-03,13:00,MIN,NYJ,,,-4.5,38.5,-201,168,outdoors,fieldturf,,,,MetLife Stadium,8,7,0,,Kirk Cousins,Geno Smith,Kevin O'Connell,Aaron Glenn
-2026_17_LA_TB,2026,17,REG,2027-01-03,13:00,LA,TB,,,-3.5,40.5,-195,164,outdoors,grass,,,,Raymond James Stadium,9,7,0,,Matthew Stafford,Baker Mayfield,Sean McVay,Todd Bowles
+2026_17_SEA_CAR,2026,17,REG,2027-01-03,13:00,SEA,CAR,,,-3.5,45.5,-201,168,outdoors,grass,,,,Bank of America Stadium,9,7,0,,Sam Darnold,Bryce Young,Mike Macdonald,Dave Canales
+2026_17_IND_CLE,2026,17,REG,2027-01-03,13:00,IND,CLE,,,6.5,41.5,248,-305,outdoors,grass,,,,Huntington Bank Field,8,7,0,,Anthony Richardson,Shedeur Sanders,Shane Steichen,Todd Monken
+2026_17_NYG_DAL,2026,17,REG,2027-01-03,13:00,NYG,DAL,,,3,53.5,137,-163,,matrixturf,,,,AT&T Stadium,6,7,1,,J.J. McCarthy,Dak Prescott,John Harbaugh,Brian Schottenheimer
+2026_17_BUF_MIA,2026,17,REG,2027-01-03,13:00,BUF,MIA,,,-16.5,44.5,-1860,990,outdoors,grass,,,,Hard Rock Stadium,9,7,1,,Josh Allen,Kyle McCord,Joe Brady,Jeff Hafley
+2026_17_MIN_NYJ,2026,17,REG,2027-01-03,13:00,MIN,NYJ,,,-3.5,38.5,-194,162,outdoors,fieldturf,,,,MetLife Stadium,8,7,0,,Kirk Cousins,Geno Smith,Kevin O'Connell,Aaron Glenn
+2026_17_LA_TB,2026,17,REG,2027-01-03,13:00,LA,TB,,,-3.5,40.5,-191,160,outdoors,grass,,,,Raymond James Stadium,9,7,0,,Matthew Stafford,Baker Mayfield,Sean McVay,Todd Bowles
 2026_17_PIT_TEN,2026,17,REG,2027-01-03,13:00,PIT,TEN,,,-2.5,38.5,-146,124,outdoors,grass,,,,Nissan Stadium,7,7,0,,Will Howard,Cam Ward,Mike McCarthy,Robert Saleh
-2026_17_LV_ARI,2026,17,REG,2027-01-03,16:05,LV,ARI,,,-5.5,46.5,-252,208,,grass,,,,State Farm Stadium,7,7,0,,Fernando Mendoza,Kedon Slovis,Klint Kubiak,Mike LaFleur
-2026_17_DET_CHI,2026,17,REG,2027-01-03,16:25,DET,CHI,,,5.5,49.5,198,-239,outdoors,grass,,,,Soldier Field,6,9,1,,Jared Goff,Caleb Williams,Dan Campbell,Ben Johnson
-2026_17_PHI_SF,2026,17,REG,2027-01-03,16:25,PHI,SF,,,16.5,41.5,980,-1800,outdoors,grass,,,,Levi's Stadium,10,7,0,,Joe Milton III,Brock Purdy,Nick Sirianni,Kyle Shanahan
-2026_17_DEN_NE,2026,17,REG,2027-01-03,20:20,DEN,NE,,,-2.5,38.5,-142,120,outdoors,fieldturf,,,,Gillette Stadium,9,7,0,,Bo Nix,Tommy DeVito,Sean Payton,Mike Vrabel
-2026_17_HOU_GB,2026,17,REG,2027-01-04,20:15,HOU,GB,,,3.5,41.5,146,-173,outdoors,grass,,,,Lambeau Field,11,10,0,,C.J. Stroud,Jordan Love,DeMeco Ryans,Matt LaFleur
+2026_17_LV_ARI,2026,17,REG,2027-01-03,16:05,LV,ARI,,,-4.5,46.5,-234,194,,grass,,,,State Farm Stadium,7,7,0,,Fernando Mendoza,Kedon Slovis,Klint Kubiak,Mike LaFleur
+2026_17_DET_CHI,2026,17,REG,2027-01-03,16:25,DET,CHI,,,6,49.5,194,-233,outdoors,grass,,,,Soldier Field,6,9,1,,Jared Goff,Caleb Williams,Dan Campbell,Ben Johnson
+2026_17_PHI_SF,2026,17,REG,2027-01-03,16:25,PHI,SF,,,15.5,38.5,810,-1340,outdoors,grass,,,,Levi's Stadium,10,7,0,,Joe Milton III,Brock Purdy,Nick Sirianni,Kyle Shanahan
+2026_17_DEN_NE,2026,17,REG,2027-01-03,20:20,DEN,NE,,,-2.5,38.5,-148,125,outdoors,fieldturf,,,,Gillette Stadium,9,7,0,,Bo Nix,Tommy DeVito,Sean Payton,Mike Vrabel
+2026_17_HOU_GB,2026,17,REG,2027-01-04,20:15,HOU,GB,,,3.5,40.5,148,-176,outdoors,grass,,,,Lambeau Field,11,10,0,,C.J. Stroud,Jordan Love,DeMeco Ryans,Matt LaFleur
 2026_18_SF_ARI,2026,18,REG,2027-01-10,13:00,SF,ARI,,,,,,,,grass,,,,State Farm Stadium,7,7,1,,,,Kyle Shanahan,Mike LaFleur
 2026_18_PIT_BAL,2026,18,REG,2027-01-10,13:00,PIT,BAL,,,,,,,outdoors,grass,,,,M&T Bank Stadium,7,10,1,,,,Mike McCarthy,Jesse Minter
 2026_18_NYJ_BUF,2026,18,REG,2027-01-10,13:00,NYJ,BUF,,,,,,,outdoors,a_turf,,,,Highmark Stadium,7,7,1,,,,Aaron Glenn,Joe Brady
