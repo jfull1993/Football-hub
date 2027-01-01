@@ -1,0 +1,63 @@
+section,label,n,hit,roi
+tilt,Bet every Under,8990,0.5225,-0.02
+tilt,Bet every Over,8990,0.4775,-0.1054
+tilt,Bet every Under [line shopping],8990,0.6062,0.1412
+tilt,Bet every Over [line shopping],8990,0.5423,0.0178
+model_side,"Model B, over picks only",2414,0.4975,-0.065
+model_side,"Model B, under picks only",4716,0.5282,-0.0059
+model_side,"Model B+, over picks only",2585,0.4886,-0.0791
+model_side,"Model B+, under picks only",4545,0.5349,0.0052
+model_side,"Model C, over picks only",2465,0.4856,-0.0871
+model_side,"Model C, under picks only",4711,0.5279,-0.0065
+model_side,"Model D, over picks only",2424,0.4938,-0.0724
+model_side,"Model D, under picks only",4727,0.5268,-0.0078
+model_side,"Model E, over picks only",2494,0.4972,-0.0649
+model_side,"Model E, under picks only",4655,0.5295,-0.0053
+model_side,"Model F, over picks only",2717,0.5002,-0.0593
+model_side,"Model F, under picks only",4386,0.5374,0.0086
+consensus,"Consensus, both sides, 3+ pts",5767,0.523,-0.0159
+consensus,"Consensus Unders only, 3+ pts",3883,0.5367,0.0097
+consensus,"Consensus Overs only, 3+ pts",1884,0.4947,-0.0682
+consensus,"Consensus, both sides, 3+ pts [line shopping]",5767,0.5953,0.1235
+consensus,"Consensus Unders only, 3+ pts [line shopping]",3883,0.6217,0.1734
+consensus,"Consensus Overs only, 3+ pts [line shopping]",1884,0.5409,0.0218
+consensus,"Consensus, both sides, 5+ pts",5254,0.5261,-0.0098
+consensus,"Consensus Unders only, 5+ pts",3591,0.5386,0.0135
+consensus,"Consensus Overs only, 5+ pts",1663,0.4991,-0.0596
+consensus,"Consensus, both sides, 5+ pts [line shopping]",5254,0.5994,0.1317
+consensus,"Consensus Unders only, 5+ pts [line shopping]",3591,0.6246,0.1795
+consensus,"Consensus Overs only, 5+ pts [line shopping]",1663,0.5448,0.0297
+pocket consensus,stat: pass_yds,146,0.5205,-0.0243
+pocket consensus,stat: rec_yds,2802,0.5236,-0.0167
+pocket consensus,stat: receptions,1433,0.5234,-0.0125
+pocket consensus,stat: rush_yds,1386,0.5216,-0.0171
+pocket consensus,position: QB,466,0.515,-0.0292
+pocket consensus,position: RB,1923,0.5309,-0.0006
+pocket consensus,position: TE,900,0.5467,0.0318
+pocket consensus,position: WR,2478,0.5097,-0.0427
+pocket consensus,books posting: 2-3,91,0.5165,-0.0081
+pocket consensus,books posting: 4-6,1007,0.5353,0.0065
+pocket consensus,books posting: 7+,4669,0.5205,-0.0209
+pocket consensus,part of season: wk 1-6,1892,0.528,-0.0093
+pocket consensus,part of season: wk 13+,1919,0.5133,-0.0353
+pocket consensus,part of season: wk 7-12,1956,0.5276,-0.0034
+pocket consensus,line size (per stat): high,1841,0.5128,-0.0382
+pocket consensus,line size (per stat): low,1932,0.5264,-0.0026
+pocket consensus,line size (per stat): mid,1994,0.5291,-0.0084
+pocket every Under,stat: pass_yds,318,0.4906,-0.0806
+pocket every Under,stat: rec_yds,4458,0.5195,-0.023
+pocket every Under,stat: receptions,2150,0.5381,-0.002
+pocket every Under,stat: rush_yds,2064,0.5174,-0.0233
+pocket every Under,position: QB,813,0.4982,-0.0606
+pocket every Under,position: RB,3093,0.5283,-0.0077
+pocket every Under,position: TE,1443,0.5059,-0.0498
+pocket every Under,position: WR,3641,0.5295,-0.0098
+pocket every Under,books posting: 2-3,122,0.5656,0.0492
+pocket every Under,books posting: 4-6,1541,0.5334,0.0001
+pocket every Under,books posting: 7+,7327,0.5194,-0.0254
+pocket every Under,part of season: wk 1-6,2950,0.5139,-0.0368
+pocket every Under,part of season: wk 13+,3010,0.5223,-0.0227
+pocket every Under,part of season: wk 7-12,3030,0.531,-0.0012
+pocket every Under,line size (per stat): high,2540,0.5291,-0.0083
+pocket every Under,line size (per stat): low,3263,0.5167,-0.0271
+pocket every Under,line size (per stat): mid,3187,0.5231,-0.0222
