@@ -1,0 +1,73 @@
+set,model,stat,season,n,brier,book_brier,diff,t,picks3,hit3,roi3,picks6,roi6,verdict
+test,Model B,ALL,ALL,8990,0.2583,0.2488,0.0095,7.6,7130,0.5178,-0.0261,5453,-0.0178,WORSE than the book
+test,Model B+,ALL,ALL,8990,0.2571,0.2488,0.0083,6.78,7130,0.5181,-0.0256,5351,-0.0141,WORSE than the book
+test,Model C,ALL,ALL,8990,0.2585,0.2488,0.0097,7.94,7176,0.5134,-0.0344,5406,-0.0306,WORSE than the book
+test,Model D,ALL,ALL,8990,0.2585,0.2488,0.0097,7.76,7151,0.5156,-0.0299,5453,-0.0106,WORSE than the book
+test,Model E,ALL,ALL,8990,0.2582,0.2488,0.0094,7.61,7149,0.5183,-0.0262,5400,-0.0247,WORSE than the book
+test,Model F,ALL,ALL,8990,0.2569,0.2488,0.0081,6.65,7103,0.5232,-0.0176,5373,-0.0094,WORSE than the book
+test,Model B,pass_yds,ALL,318,,,,,220,0.5045,-0.0553,,,
+test,Model B+,pass_yds,ALL,318,,,,,253,0.502,-0.056,,,
+test,Model C,pass_yds,ALL,318,,,,,221,0.4661,-0.1308,,,
+test,Model D,pass_yds,ALL,318,,,,,224,0.4866,-0.0906,,,
+test,Model E,pass_yds,ALL,318,,,,,235,0.5745,0.0798,,,
+test,Model F,pass_yds,ALL,318,,,,,251,0.5299,-0.0022,,,
+test,Model B,rush_yds,ALL,2064,,,,,1728,0.5191,-0.0217,,,
+test,Model B+,rush_yds,ALL,2064,,,,,1672,0.5221,-0.0175,,,
+test,Model C,rush_yds,ALL,2064,,,,,1723,0.5084,-0.0436,,,
+test,Model D,rush_yds,ALL,2064,,,,,1718,0.5175,-0.0243,,,
+test,Model E,rush_yds,ALL,2064,,,,,1690,0.5089,-0.0402,,,
+test,Model F,rush_yds,ALL,2064,,,,,1672,0.5281,-0.0065,,,
+test,Model B,rec_yds,ALL,4458,,,,,3446,0.5194,-0.0246,,,
+test,Model B+,rec_yds,ALL,4458,,,,,3486,0.5123,-0.0377,,,
+test,Model C,rec_yds,ALL,4458,,,,,3479,0.5197,-0.0237,,,
+test,Model D,rec_yds,ALL,4458,,,,,3466,0.5196,-0.0242,,,
+test,Model E,rec_yds,ALL,4458,,,,,3468,0.519,-0.0259,,,
+test,Model F,rec_yds,ALL,4458,,,,,3428,0.5204,-0.0236,,,
+test,Model B,receptions,ALL,2150,,,,,1736,0.515,-0.0298,,,
+test,Model B+,receptions,ALL,2150,,,,,1719,0.5282,-0.0043,,,
+test,Model C,receptions,ALL,2150,,,,,1753,0.5117,-0.0345,,,
+test,Model D,receptions,ALL,2150,,,,,1743,0.5095,-0.039,,,
+test,Model E,receptions,ALL,2150,,,,,1756,0.5182,-0.0276,,,
+test,Model F,receptions,ALL,2150,,,,,1752,0.5228,-0.0184,,,
+test,Model B,ALL,2024,,,,,,2600,0.5108,-0.0415,,,
+test,Model B,ALL,2025,,,,,,4530,0.5219,-0.0172,,,
+test,Model B+,ALL,2024,,,,,,2615,0.512,-0.0405,,,
+test,Model B+,ALL,2025,,,,,,4515,0.5216,-0.017,,,
+test,Model C,ALL,2024,,,,,,2623,0.5105,-0.0425,,,
+test,Model C,ALL,2025,,,,,,4553,0.515,-0.0297,,,
+test,Model D,ALL,2024,,,,,,2598,0.5112,-0.0408,,,
+test,Model D,ALL,2025,,,,,,4553,0.5181,-0.0236,,,
+test,Model E,ALL,2024,,,,,,2583,0.5029,-0.0565,,,
+test,Model E,ALL,2025,,,,,,4566,0.5269,-0.0091,,,
+test,Model F,ALL,2024,,,,,,2599,0.5121,-0.0405,,,
+test,Model F,ALL,2025,,,,,,4504,0.5295,-0.0043,,,
+live,Model B,ALL,ALL,549,0.2486,0.2455,0.003,0.62,422,0.5284,-0.2325,317,-0.2556,no better than the book
+live,Model B+,ALL,ALL,549,0.2478,0.2455,0.0023,0.5,428,0.5187,-0.1307,304,-0.2262,no better than the book
+live,Model C,ALL,ALL,324,0.2498,0.246,0.0038,0.59,243,0.5556,-0.2325,186,-0.3855,no better than the book
+live,Model D,ALL,ALL,324,0.25,0.246,0.004,0.6,253,0.5613,-0.2325,190,-0.3855,no better than the book
+live,Model E,ALL,ALL,324,0.2511,0.246,0.0051,0.77,252,0.5357,-0.3571,181,-0.3838,no better than the book
+live,Model F,ALL,ALL,324,0.2503,0.246,0.0043,0.68,253,0.5296,-0.1079,178,-0.2311,no better than the book
+live,Model B,pass_yds,ALL,49,,,,,38,0.4737,-1.0,,,
+live,Model B+,pass_yds,ALL,49,,,,,35,0.4286,-1.0,,,
+live,Model C,pass_yds,ALL,49,,,,,20,0.5,-1.0,,,
+live,Model D,pass_yds,ALL,49,,,,,21,0.4762,-1.0,,,
+live,Model E,pass_yds,ALL,49,,,,,21,0.4286,-1.0,,,
+live,Model F,pass_yds,ALL,49,,,,,25,0.36,-1.0,,,
+live,Model B,rush_yds,ALL,88,,,,,74,0.6081,-0.0614,,,
+live,Model B+,rush_yds,ALL,88,,,,,71,0.5915,-0.3743,,,
+live,Model C,rush_yds,ALL,88,,,,,41,0.6585,-0.0614,,,
+live,Model D,rush_yds,ALL,88,,,,,43,0.6977,-0.0614,,,
+live,Model E,rush_yds,ALL,88,,,,,41,0.6585,-0.0614,,,
+live,Model F,rush_yds,ALL,88,,,,,45,0.6889,-0.0614,,,
+live,Model B,rec_yds,ALL,169,,,,,127,0.5354,-0.2895,,,
+live,Model B+,rec_yds,ALL,169,,,,,135,0.5259,-0.0539,,,
+live,Model C,rec_yds,ALL,169,,,,,74,0.5135,-0.188,,,
+live,Model D,rec_yds,ALL,169,,,,,76,0.5263,-0.2895,,,
+live,Model E,rec_yds,ALL,169,,,,,79,0.5316,-0.4644,,,
+live,Model F,rec_yds,ALL,169,,,,,78,0.5,-0.2501,,,
+live,Model B,receptions,ALL,190,,,,,150,0.4933,-0.17,,,
+live,Model B+,receptions,ALL,190,,,,,152,0.5132,0.0547,,,
+live,Model C,receptions,ALL,190,,,,,89,0.5281,-0.2623,,,
+live,Model D,receptions,ALL,190,,,,,89,0.5169,-0.17,,,
+live,Model E,receptions,ALL,190,,,,,91,0.5165,-0.2623,,,
+live,Model F,receptions,ALL,190,,,,,84,0.5238,0.0547,,,
