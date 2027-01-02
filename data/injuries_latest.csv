@@ -578,7 +578,7 @@ New York Giants,Francis Mauigoa,OT,Out,Knee,Not Specified,2027-01-10,2027-01-02T
 New York Giants,Korie Black,CB,Out,Calf,Not Specified,2027-01-10,2027-01-02T03:14Z,Black (calf) has been ruled out for Sunday's game against the Cowboys.
 New York Giants,Greg Newsome II,CB,Injured Reserve,Ankle,Surgery,2027-01-03,2027-01-02T01:39Z,Newsome (ankle) is questionable for Sunday's game against the Cowboys.
 New York Giants,Paulson Adebo,CB,Active,,,,2027-01-02T01:27Z,Adebo (shoulder) doesn't have an injury designation for Sunday's game against the Cowboys.
-New York Giants,Deonte Banks,CB,Questionable,Concussion,Concussion,2027-01-03,2027-01-02T01:25Z,Banks (concussion) is questionable for Sunday's game against the Cowboys.
+New York Giants,Deonte Banks,CB,Out,Concussion,Concussion,2027-01-10,2027-01-02T01:25Z,Banks (concussion) is questionable for Sunday's game against the Cowboys.
 New York Giants,Darnell Mooney,WR,Active,,,,2027-01-01T22:37Z,Mooney (knee) doesn't have an injury designation for Sunday's game at Dallas.
 New York Giants,Jon Runyan,G,Active,,,,2027-01-01T22:32Z,
 New York Giants,Dawuane Smoot,LB,Doubtful,Hip,Not Specified,2027-01-03,2027-01-01T22:31Z,doubtful
@@ -649,6 +649,7 @@ Philadelphia Eagles,Cooper DeJean,CB,Active,,,,2026-12-25T17:34Z,DeJean posted 1
 Philadelphia Eagles,Andrew Mukuba,S,Active,,,,2026-12-25T17:32Z,Mukuba posted 10 tackles (five solo) during the Eagles' 17-13 loss to the Texans on Thursday.
 Philadelphia Eagles,Elijah Moore,WR,Active,,,,2026-12-25T17:27Z,Moore turned one carry into minus-2 yards during Thursday's 17-13 loss to Houston.
 Philadelphia Eagles,Jake Elliott,PK,Active,,,,2026-12-25T16:11Z,Elliott made both of his field-goal attempts and his lone extra-point try during the Eagles' 17-13 loss to the Texans on Thursday.
+Pittsburgh Steelers,Mason McCormick,G,Questionable,Ankle,Dislocated,2027-01-03,2027-01-02T18:18Z,questionable
 Pittsburgh Steelers,Jamel Dean,CB,Questionable,Quadriceps,Not Specified,2027-01-03,2027-01-01T23:03Z,"Dean (quadriceps) is listed as questionable for Sunday's game against the Titans, Brooke Pryor of ESPN.com reports."
 Pittsburgh Steelers,Chris Boswell,PK,Active,,,,2027-01-01T19:09Z,"Boswell (illness) doesn't have an injury designation for Sunday's game at Tennessee, Brooke Pryor of ESPN.com reports."
 Pittsburgh Steelers,Pat Freiermuth,TE,Active,,,,2027-01-01T19:08Z,"Freiermuth (knee/hamstring) doesn't have an injury designation for Sunday's game at Tennessee, Brooke Pryor of ESPN.com reports."
@@ -673,7 +674,6 @@ Pittsburgh Steelers,DK Metcalf,WR,Active,,,,2026-12-27T22:32Z,Metcalf caught fou
 Pittsburgh Steelers,Rico Dowdle,RB,Active,,,,2026-12-27T22:27Z,Dowdle carried the ball seven times for 20 yards and caught one of four targets for 11 yards in Sunday's 16-6 loss to the Panthers.
 Pittsburgh Steelers,Jaylen Warren,RB,Active,,,,2026-12-27T22:21Z,Warren carried the ball 13 times for 23 yards and caught his only target for eight yards in Sunday's 16-6 loss to the Panthers.
 Pittsburgh Steelers,Will Howard,QB,Active,,,,2026-12-27T22:12Z,Howard completed 10 of 26 passes for 116 yards and four interceptions in Sunday's 16-6 loss to the Panthers.
-Pittsburgh Steelers,Drew Allar,QB,Active,,,,2026-12-27T22:10Z,"Steelers head coach Mike McCarthy said after Sunday's 16-6 loss to the Panthers that Allar will start Week 17 versus the Titans, Nick Farabaugh of PennLive.com reports."
 San Francisco 49ers,Dominick Puni,G,Out,Knee,Not Specified,2027-01-10,2027-01-02T03:29Z,"Puni (knee) has been ruled out for Sunday's game against the Eagles and is considered week-to-week, Nick Wagoner of ESPN.com reports."
 San Francisco 49ers,Kaelon Black,RB,Active,,,,2027-01-02T02:42Z,"Black will be the 49ers' starting running back against the Eagles on Sunday after Christian McCaffrey (kidney) was ruled out, Adam Schefter of ESPN reports."
 San Francisco 49ers,Mykel Williams,DE,Out,Concussion,Concussion,2027-01-10,2027-01-02T02:33Z,Williams (concussion) has been ruled out for Sunday's game against the Eagles.
@@ -774,12 +774,12 @@ Tennessee Titans,Joey Slye,PK,Active,,,,2026-12-28T04:02Z,Slye made his only fie
 Tennessee Titans,Gunnar Helm,TE,Active,,,,2026-12-28T03:16Z,Helm brought in one of four targets for seven yards in the Titans' 16-10 loss to the Raiders on Sunday.
 Tennessee Titans,Cam Ward,QB,Active,,,,2026-12-28T02:51Z,Ward completed 20 of 35 passes for 225 yards with no touchdowns and one interception and added three carries for 15 yards in the Titans' 16-10 loss to the Raiders on Sunday. He also committed two fumbles but recovered both.
 Tennessee Titans,Tony Pollard,RB,Active,,,,2026-12-28T02:35Z,Pollard rushed 19 times for 51 yards and a touchdown and brought in all five targets for 44 yards in the Titans' 16-10 loss to the Raiders on Sunday.
+Washington Commanders,Stefon Diggs,WR,Questionable,Illness,Not Specified,2027-01-02,2027-01-02T18:03Z,"Diggs (illness) is ""trending positively"" toward playing Saturday against the Jaguars, Jeremy Fowler of ESPN.com reports."
 Washington Commanders,Jauan Jennings,WR,Active,,,,2027-01-01T23:18Z,"The Commanders elevated Jennings from their practice squad to their active roster Friday, ahead of Saturday's game in Jacksonville."
 Washington Commanders,Amik Robertson,CB,Active,,,,2027-01-01T01:33Z,Robertson (ankle) doesn't have an injury designation for Saturday's clash against Jacksonville.
 Washington Commanders,Tim Settle,DT,Active,,,,2026-12-31T21:38Z,
 Washington Commanders,Austin Keys,LB,Active,,,,2026-12-31T21:38Z,
 Washington Commanders,Sam Cosmi,G,Active,,,,2026-12-31T21:38Z,
-Washington Commanders,Stefon Diggs,WR,Questionable,Illness,Not Specified,2027-01-02,2026-12-31T21:09Z,Diggs (illness) is listed as questionable for Saturday's game at Jacksonville.
 Washington Commanders,Treylon Burks,WR,Out,Quadriceps,Not Specified,2027-01-10,2026-12-31T17:50Z,"Commanders head coach Dan Quinn said that Burks (quadriceps) has been ruled out for Saturday's game at Jacksonville, Nicki Jhabvala of The Athletic reports."
 Washington Commanders,Quan Martin,S,Out,Groin,Not Specified,2027-01-10,2026-12-31T17:49Z,"Martin (groin) has been ruled out for Saturday's game against Jacksonville, Nicki Jhabvala of The Athletic reports."
 Washington Commanders,Percy Butler,S,Out,Hamstring,Not Specified,2027-01-10,2026-12-31T17:47Z,"Butler (hamstring) has been ruled out for Saturday's game against the Jaguars, Nicki Jhabvala of The Athletic reports."
