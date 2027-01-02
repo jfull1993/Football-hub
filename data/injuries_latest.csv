@@ -24,6 +24,7 @@ Arizona Cardinals,Harrison Wallace III,WR,Active,,,,2026-12-27T23:29Z,Wallace ca
 Arizona Cardinals,Jeremiyah Love,RB,Active,,,,2026-12-27T23:06Z,Love carried the ball 13 times for 66 yards and caught all three of his targets for 42 yards in Sunday's 41-16 loss to the Saints.
 Arizona Cardinals,Josh Sweat,LB,Questionable,Foot,Not Specified,2027-01-03,2026-12-27T21:08Z,Sweat (foot) has been ruled out for the remainder of Sunday's game against the Saints.
 Arizona Cardinals,Ke'Shawn Williams,WR,Active,,,,2026-12-27T17:06Z,Williams (knee) is active for Sunday's game against the Saints.
+Atlanta Falcons,Brian Robinson Jr.,RB,Active,,,,2027-01-02T15:13Z,"Robinson led the Falcons' backfield in Week 16 against the Buccaneers, but he'll revert to being the backup for Sunday's game against the Saints due to the return of Bijan Robinson (knee), Tori McElhaney of the Falcons' official site reports."
 Atlanta Falcons,Zach Harrison,DE,Out,Knee,Not Specified,2027-01-10,2027-01-01T23:13Z,"Harrison (knee) has been ruled out for Sunday's game against the Saints, Tori McElhaney of the Falcons' official site reports."
 Atlanta Falcons,DeMarcco Hellams,S,Active,,,,2027-01-01T23:10Z,"Hellams (foot) does not have an injury designation for Sunday's game against the Saints, Tori McElhaney of the Falcons' official site reports."
 Atlanta Falcons,Kendal Daniels,LB,Active,,,,2027-01-01T23:07Z,"Daniels (Achilles) does not have an injury designation for Sunday's game against the Saints, Tori McElhaney of the Falcons' official site reports."
@@ -48,7 +49,6 @@ Atlanta Falcons,Jack Strand,QB,Active,,,,2026-12-28T18:20Z,
 Atlanta Falcons,Cameron Williams,OT,Active,,,,2026-12-28T18:20Z,
 Atlanta Falcons,Zachariah Branch,WR,Active,,,,2026-12-28T16:26Z,Branch caught four of five targets for 39 yards in Sunday's loss to Tampa Bay. He added two punt returns for 42 yards and one kickoff return for 31 yards.
 Atlanta Falcons,Jake Moody,PK,Active,,,,2026-12-28T03:20Z,Moody made all three field-goal attempts in Sunday's 26-9 loss to the Bucs.
-Atlanta Falcons,Jahan Dotson,WR,Active,,,,2026-12-27T22:30Z,Dotson secured five of seven targets for 77 yards in the Falcons' 26-9 loss to the Buccaneers on Sunday.
 Baltimore Ravens,Roquan Smith,LB,Active,,,,2027-01-02T01:36Z,Smith registered nine tackles (four solo) during the Ravens' 37-30 overtime loss to the Bengals on Thursday.
 Baltimore Ravens,Gage Larvadain,WR,Active,,,,2027-01-02T01:22Z,"Larvadain reverted to the Ravens' practice squad Friday, per the NFL's transaction log."
 Baltimore Ravens,Ja'Kobi Lane,WR,Active,,,,2027-01-01T22:20Z,Lane caught two of three passes for 26 yards during the Ravens' 37-30 overtime loss to the Bengals on Thursday.
@@ -375,13 +375,13 @@ Jacksonville Jaguars,Parker Washington,WR,Active,,,,2026-12-28T05:45Z,Washington
 Jacksonville Jaguars,Trevor Lawrence,QB,Active,,,,2026-12-28T05:44Z,"Lawrence (concussion) completed 12 of 24 passes for 141 yards, two touchdowns and one interception in Sunday's 30-24 win over the Cowboys. He also rushed four times for 20 yards."
 Jacksonville Jaguars,Cam Little,PK,Active,,,,2026-12-28T05:29Z,Little went 3-for-3 on field-goal attempts and made all three of his PATs during Sunday night's 30-24 win over Dallas.
 Kansas City Chiefs,Omarr Norman-Lott,DT,Injured Reserve,Knee,Not Specified,2027-02-15,2027-01-02T02:34Z,The Chiefs placed Norman-Lott (knee) on injured reserve Friday.
-Kansas City Chiefs,Bryson Eason,DT,Out,Personal,,2027-01-10,2027-01-02T02:21Z,Eason (personal) has been ruled out for Saturday's game against the Chargers.
-Kansas City Chiefs,Harrison Butker,PK,Out,Personal,,2027-01-10,2027-01-01T22:34Z,Butker (personal) has been ruled out for Saturday's game against the Chargers.
+Kansas City Chiefs,Bryson Eason,DT,Out,Personal,Not Specified,2027-01-10,2027-01-02T02:21Z,Eason (personal) has been ruled out for Saturday's game against the Chargers.
+Kansas City Chiefs,Harrison Butker,PK,Out,Personal,Not Specified,2027-01-10,2027-01-01T22:34Z,Butker (personal) has been ruled out for Saturday's game against the Chargers.
 Kansas City Chiefs,Xavier Worthy,WR,Out,Shoulder,Not Specified,2027-01-10,2027-01-01T20:59Z,"Worthy (shoulder) won't play Sunday against the Chargers but isn't believed to have a serious injury, Ian Rapoport of NFL Network reports."
 Kansas City Chiefs,Jadon Canady,CB,Out,Shoulder,Dislocated,2027-01-10,2027-01-01T04:36Z,Canady (shoulder) has been ruled out for Saturday's game against the Chargers.
 Kansas City Chiefs,Cyrus Allen,WR,Active,,,,2027-01-01T00:40Z,Allen may move up the Chiefs' WR pecking order with Xavier Worthy (shoulder) ruled out for Saturday's clash against the Chargers.
 Kansas City Chiefs,Felix Anudike-Uzomah,DE,Out,Elbow,Dislocated,2027-01-10,2027-01-01T00:30Z,Anudike-Uzomah (elbow) has been ruled out for Saturday's game against the Chargers.
-Kansas City Chiefs,R Mason Thomas,DE,Questionable,Ankle,,2027-01-02,2026-12-31T20:29Z,questionable
+Kansas City Chiefs,R Mason Thomas,DE,Questionable,Ankle,Not Specified,2027-01-02,2026-12-31T20:29Z,questionable
 Kansas City Chiefs,Justin Fields,QB,Active,,,,2026-12-31T15:39Z,Fields was listed as a full participant at Wednesday's practice after sitting out Tuesday's session due to a personal matter.
 Kansas City Chiefs,Ashton Gillotte,DE,Active,,,,2026-12-31T01:53Z,"Gillotte recorded four tackles (two solo), including 2.0 sacks, one pass defense and a forced fumble during the Chiefs' 20-9 win over the 49ers on Sunday."
 Kansas City Chiefs,Drue Tranquill,LB,Active,,,,2026-12-31T01:47Z,"Tranquill finished Sunday's 20-9 win over the 49ers with seven tackles (four solo), one interception and one fumble recovery."
@@ -599,7 +599,7 @@ New York Giants,Malachi Fields,WR,Active,,,,2026-12-29T18:11Z,Fields caught one 
 New York Giants,Devin Singletary,RB,Active,,,,2026-12-29T18:08Z,Singletary rushed two times for 10 yards in Monday night's 17-10 loss to the Lions.
 New York Giants,J.C. Davis,OT,Active,,,,2026-12-29T12:06Z,
 New York Giants,Thomas Fidone II,TE,Active,,,,2026-12-29T12:06Z,
-New York Jets,Geno Smith,QB,Questionable,Knee - MCL,Sprain,2027-01-03,2027-01-01T16:25Z,"Smith (knee) will be listed as questionable for Sunday's 1:00 p.m. ET game against the Vikings, according to Eric Allen of the Jets' official site."
+New York Jets,Geno Smith,QB,Questionable,Knee - MCL,Sprain,2027-01-03,2027-01-02T15:33Z,"Smith (knee) is listed as questionable for Sunday's game against the Vikings and is considered a game-time decision, Brian Costello of the New York Post reports."
 New York Jets,Josh Myers,C,Active,,,,2026-12-31T21:19Z,
 New York Jets,Jamien Sherwood,LB,Active,,,,2026-12-31T03:48Z,Sherwood recorded six tackles (three solo) during the Jets' 34-0 win over the Patriots on Sunday.
 New York Jets,Kingsley Enagbare,LB,Active,,,,2026-12-31T03:44Z,"Enagbare posted three solo tackles, including 2.0 sacks, during the Jets' 34-0 win over the Patriots on Sunday."
